@@ -1,5 +1,7 @@
 # FastWAM
 
+[空白机器一键准备环境、模型和数据](setup/skill_budget/README.md)
+
 **Fast-WAM: Do World Action Models Need Test-time Future Imagination?** 的官方代码仓库。
 
 [![English](https://img.shields.io/badge/README-English-111111.svg)](./README.md)

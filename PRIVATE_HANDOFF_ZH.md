@@ -1,5 +1,7 @@
 # FastWAM 私有代码快照
 
+[空白机器环境、权重、仿真器和数据集安装指南](setup/skill_budget/README.md)
+
 本仓库保留 FastWAM 上游 main 至 7faa711 的历史、本地交接提交 3f65478，以及 2026-12-17 工作区的研究代码与未提交改动。它是独立私库，运行中的集群作业不会自动同步状态。
 
 - [技能预算交接入口](docs/skill_budget/README.md)和 [V2 设计](docs/skill_budget/SKILL_BUDGET_V2_ZH.md)保留了实验启动前的设计记录。
