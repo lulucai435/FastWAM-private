@@ -1,0 +1,55 @@
+{
+  "status": "prepared_pending_exact_target_approval",
+  "scope": "One model-free full RoboTwin task-initialization diagnostic with isolated NumPy1.26.4: dependency hashes, CPU collision bridge, GPU rendering, click_alarmclock setup and three-camera/14D-state observations for clean/randomized at initial eval seed4300000. No policy weights, expert admission, policy rollout, training, simulator semantic changes or automatic retries.",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "job_name": "fastwam-robotwin-task-setup-v1-spot",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "requested_gpus": 1,
+  "requested_cpus": 22,
+  "requested_memory_gib": 230,
+  "priority": "NORMAL",
+  "quota_type": "spot",
+  "automatic_fault_tolerance": false,
+  "max_create_attempts": 1,
+  "worker_timeout_seconds": 1800,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "bash /data/code/FastWAM/audit_runs/robotwin_h64/task_setup_source_v1/scripts/robotwin_task_setup_worker.sh",
+  "environment": {
+    "NVIDIA_DRIVER_CAPABILITIES": "all"
+  },
+  "output": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_task_setup_v1_spot",
+  "source": {
+    "path": "/data/code/FastWAM/audit_runs/robotwin_h64/task_setup_source_v1",
+    "content_sha256": "bb06a321a66bd38b8532f734e072822a555b86c1c26cbdddb69a21efb78fe941",
+    "files": 258,
+    "worker_sha256": "583412423d84dd23a77f5240b4ba9b93124e53b26e19a15c9e386a31c9094622",
+    "task_probe_sha256": "977da4768c2c459c0c4fc6371f201895d79254fe0a8269ecfb3abd74a0d1e06e"
+  },
+  "robotwin_source": "/data/code/FastWAM/audit_runs/robotwin_h64/eval_source_v4",
+  "robotwin_source_content_sha256": "bcc30d5a26c905f30c533ef04b17174596b8a39120f645423776921e3fde6648",
+  "robotwin_render_self_test_sha256": "4426c0e313e51995d28858bc2c264ba01ce28fcc56275a56e9efff682f2f84f8",
+  "previous_job": "pt-jshjb196",
+  "previous_findings": "audit_runs/robotwin_h64/EVAL_V5_DIAGNOSIS.json",
+  "pre_submission_gates": [
+    "Explicit approval for this exact one-GPU Spot30-minute task-setup target",
+    "Verify source/worker hashes, NumPy/h5py RECORD hashes and unchanged eval_source_v4",
+    "20 CPU tests, actual917file NumPy integrity check, compatible planner bridge and simulator entrypoint import passed",
+    "Read current SCO create help/capacity; refuse duplicate name or reused output",
+    "Exactly one create request; verify resulting resources,image,mounts,command and env"
+  ],
+  "success_criteria": "TASK_SETUP_PASSED.json plus per-condition real setup and finite three-camera/14D-state observations; no expert-admission or policy-quality claim",
+  "authorization": {
+    "approach_approved": false,
+    "submission_approved": false
+  },
+  "numpy_overlay": {
+    "path": "/data/code/FastWAM/data/robotwin_h64_assets/runtime_numpy126_v1",
+    "version": "1.26.4",
+    "record_sha256": "f51fff5450e699a618f37f06f04504942461dbecad297af0209d7e57f78a5d31",
+    "hashed_files": 917
+  }
+}

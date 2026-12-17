@@ -1,0 +1,10 @@
+{
+  "root": "/data/code/FastWAM/audit_runs/prior_guided_compute_20260927_v1/frozen_v1",
+  "source": "/data/code/FastWAM/audit_runs/prior_guided_compute_20260927_v1/frozen_v1/source_v1",
+  "plan_sha256": "3776cde6330c145cafbdc17cd91f819d82fc5bffcade6006df551253802b094d",
+  "source_manifest_sha256": "d57bcf718bc1df5aadf1faa1be254d1a930469ecd448a735032e7fb5ae17ca59",
+  "source_files": 174,
+  "harness_files": 15,
+  "schedule_shift": 5.0,
+  "authorized": true
+}

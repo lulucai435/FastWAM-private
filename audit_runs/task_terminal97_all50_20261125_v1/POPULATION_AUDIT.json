@@ -1,0 +1,257 @@
+{
+  "episodes": 27500,
+  "prompts_checked": 165000,
+  "matches": 165000,
+  "per_task": {
+    "adjust_bottle": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "beat_block_hammer": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "blocks_ranking_rgb": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "blocks_ranking_size": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "click_alarmclock": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "click_bell": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "dump_bin_bigbin": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "grab_roller": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "handover_block": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "handover_mic": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "hanging_mug": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "lift_pot": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "move_can_pot": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "move_pillbottle_pad": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "move_playingcard_away": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "move_stapler_pad": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "open_laptop": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "open_microwave": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "pick_diverse_bottles": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "pick_dual_bottles": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_a2b_left": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_a2b_right": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_bread_basket": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_bread_skillet": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_burger_fries": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_can_basket": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_cans_plasticbox": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_container_plate": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_dual_shoes": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_empty_cup": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_fan": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_mouse_pad": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_object_basket": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_object_scale": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_object_stand": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_phone_stand": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "place_shoe": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "press_stapler": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "put_bottles_dustbin": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "put_object_cabinet": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "rotate_qrcode": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "scan_object": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "shake_bottle": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "shake_bottle_horizontally": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "stack_blocks_three": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "stack_blocks_two": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "stack_bowls_three": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "stack_bowls_two": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "stamp_seal": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    },
+    "turn_switch": {
+      "episodes": 550,
+      "checked": 3300,
+      "matches": 3300
+    }
+  }
+}

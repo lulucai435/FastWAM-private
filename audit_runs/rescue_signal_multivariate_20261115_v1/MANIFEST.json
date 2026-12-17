@@ -1,0 +1,12 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/DATASET.json": "cab9db172760de731c21be1fa321d66373c7fb699d91074c366b7e0f59757643",
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/DATASET.npz": "ee943b904faf2e1bd4edea5f6c20304c06a10bef5f45f9b49b5e4da74f6d3d64",
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/PROTOCOL.json": "8b6e6c56658d78e810ae709c431ec324b52f9568fa0c64d009c07fd8834d07b9",
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/SOURCE_INPUTS.json": "56d8102398c608c8f09d626b6e1e5dd703cd922bb8bcc8cb840441d7d9c865ec",
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/build_dataset.py": "f178316c262e1f2f585022d63528b2ce2848e86eaea2b6e2e0acbb8936a61385",
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/classify.py": "c8a87d59e445c62511073ede79c497637d5688fb0d6e057afb2a0ba169a7858c",
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/explore.py": "66a1c4a25c2be1d1b1a96474399ca4c4fcf64855f49bfd72699d0e312b80c17e"
+  },
+  "frozen_unix": 1794719035.96551
+}

@@ -1,0 +1,52 @@
+{
+  "experiment": "first_plan_full120_20261120_v1",
+  "tasks": [
+    "open_laptop",
+    "open_microwave",
+    "click_alarmclock",
+    "hanging_mug",
+    "put_bottles_dustbin",
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "handover_block",
+    "place_a2b_left",
+    "place_burger_fries",
+    "stack_blocks_three"
+  ],
+  "phases": [
+    "remaining_failures",
+    "success_guards"
+  ],
+  "maximum_rollouts": 112,
+  "total_scenes": 120,
+  "task_seed_starts": {
+    "adjust_bottle": 4300001,
+    "beat_block_hammer": 4300000,
+    "blocks_ranking_rgb": 4300000,
+    "click_alarmclock": 4300001,
+    "handover_block": 4300000,
+    "hanging_mug": 4300002,
+    "open_laptop": 4300000,
+    "open_microwave": 4300000,
+    "place_a2b_left": 4300000,
+    "place_burger_fries": 4300000,
+    "put_bottles_dustbin": 4300001,
+    "stack_blocks_three": 4300000
+  },
+  "task_method_timeout_seconds": 18000,
+  "phase_timeout_seconds": 85000,
+  "policy": "Every rollout uses165 at first plan,97 at all later plans",
+  "stopping": "Run all declared cases regardless of outcomes; no replacement or window search",
+  "pairing": "Canonical RGB/proprio/actors/instruction/setup+rollout RNG, first165 action SHA equal to paired global50",
+  "missing_historical_fields": "Original fixed97 has no model input or stage hash; no such equality is claimed",
+  "observation": "No additional stage observer or shadow inference",
+  "cohort": "Original exposed 12 tasks x 10 canonical scenes; fixed rule selected after earlier exploration",
+  "baselines": {
+    "full": 105,
+    "global50": 108,
+    "fixed97": 102,
+    "total": 120
+  },
+  "timing": "Diagnostic serialization and simulator wall reported separately from per-plan model time; historical allocations differ"
+}

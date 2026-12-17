@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "user_message": "提交",
+  "scope": "Complete the same authorized v3 submission after documented local request-body construction failure. Correct CLI environment separator only; all approved target settings and values unchanged. No automatic retries.",
+  "plan_file": "audit_runs/robotwin_h64/PREFLIGHT_PLAN_V3_RETRY2.json",
+  "plan_sha256": "1dab5ad39734d14d15e2107504e3ac47f46deea783a6fb101b521a753dfd33ef",
+  "prior_failure_evidence": "dispatch_v3_retry1/create_failure.json",
+  "submission_attempt_limit": 1
+}

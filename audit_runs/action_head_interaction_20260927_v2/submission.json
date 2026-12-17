@@ -1,0 +1,11 @@
+{
+  "job_id": "pt-z8rztyll",
+  "display_name": "fastwam-action-head-interaction-0927-v2",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "command": "bash /data/code/FastWAM/audit_runs/action_head_interaction_20260927_v2/frozen_v2/run.sh",
+  "harness_manifest_sha256": "fb07057689877682bde274cc3ff3777d2edda39323c43b73c079733daa6ea11b",
+  "submitted_at_utc": "2026-09-27T07:36:58.178269+00:00",
+  "create_result": "submitted successfully, please wait for scheduling",
+  "format_flag_attempt": "unknown flag: --format; local parse failure before creation"
+}

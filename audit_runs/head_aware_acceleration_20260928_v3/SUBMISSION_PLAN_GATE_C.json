@@ -1,0 +1,59 @@
+{
+  "stage": "Gate C frozen head assignments and matched controls on 108 frozen states",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "gpus": 1,
+  "quota": "SPOT",
+  "priority": "NORMAL",
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "mounts": [
+    "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data",
+    "01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share"
+  ],
+  "display_name": "fastwam-head-aware-v3-gate-c-0928",
+  "command": "bash /data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/frozen_v3_fix2/run_gate_c.sh",
+  "output": "/data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/results_v3/per_state_actions",
+  "timeout_seconds": 7200,
+  "kill_grace_seconds": 30,
+  "retries": 0,
+  "training_steps": 0,
+  "environment_steps": 0,
+  "states": 108,
+  "methods": 18,
+  "per_state_calls": 16,
+  "classification_thresholds": [
+    0.001,
+    0.01,
+    0.05
+  ],
+  "random_seeds": [
+    3407,
+    3408,
+    3409
+  ],
+  "source_manifest_sha256": "a927c2b754c033e03e1eb02b6cc5c426ceb668f2719f0beffd33962423e02c5b",
+  "assignment_manifest_sha256": "0df6bca0bd69c80a9ab2e7c7aa8d2df5d7a4cabba04d318caaa5179a4e026596",
+  "harness_file_sha256": {
+    "assign_heads.py": "7a0616c1964d3629e3ee6145a529729ed4bc4320fda33fb3d715f04e21e7c3c1",
+    "intervention.py": "4344bf2b5159e29da7137ea2557045bca3489c83cd218dc494f8634a27401a50",
+    "gate_c.py": "686e1dea75d148df196278934d80108f39cd8a8710c47ba1d2e14d4c5151bb61",
+    "run_gate_c.sh": "38a908addeeca17a1e5b9e2a3ce22c2dce6fd0ea7bc52ff5745ba169327707aa",
+    "test_gate_bc.py": "1aeeddfea2593a8c0e6c9551415462383c4d2388d89a805eb4bf2489db0a7c3b",
+    "summarize_gate_c.py": "b1b1d3d477c2f00fae70f819558c3c12b2bb368e5dd38289a12468152231d406"
+  },
+  "authorization_basis": "User authorized current v3 audit; same one-GPU Spot resources and 2-hour cap as Gate A/B.",
+  "post_submission_code_note": "Added pure discovery_states helper and one CPU test after submission; no Gate C runtime rule or assignment changed.",
+  "post_submission_hash_changes": {
+    "assign_heads.py": {
+      "at_submission": "c5f2634fa7149f163453e3fd02f4aa8cbb52464660cf5b5269b350d185435aff",
+      "after_test_scope_fix": "7a0616c1964d3629e3ee6145a529729ed4bc4320fda33fb3d715f04e21e7c3c1"
+    },
+    "test_gate_bc.py": {
+      "at_submission": "49e6bb517585a2f7168ddb3ddb0efd1910474ef589ed39e591fac81351d56109",
+      "after_test_scope_fix": "1aeeddfea2593a8c0e6c9551415462383c4d2388d89a805eb4bf2489db0a7c3b"
+    }
+  }
+}

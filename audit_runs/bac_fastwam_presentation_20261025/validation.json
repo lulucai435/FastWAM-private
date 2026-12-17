@@ -1,0 +1,25 @@
+{
+  "slides": 21,
+  "all_text_and_charts_editable": true,
+  "dimensions": [
+    1280,
+    720
+  ],
+  "xml_parts_parsed": 95,
+  "mask_reuses": 135,
+  "mask_calls": 300,
+  "issues": [],
+  "sources": {
+    "audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md": "faaaaf9752111f5538718d8c2525a34a965d5d28bca36b5514dd498f9eed91ae",
+    "audit_runs/fastwam_joint_budget_20261024_v1/REPORT.md": "34a9de41720de3bf1b250836c3b41fce921ec79e61d2ed58546b1dfb0347e611",
+    "audit_runs/full_bac_20261021_v1/attempts/bac_d43394a4-6dc9-4572-a52a-0a7da408b61e/REPORT.md": "e791bd91f0365be5c231cb9c665b4effb4579a872255effbeedd136727cd7ce3",
+    "audit_runs/action_residual_acs_20261019_v1/protocol.py": "9342742eaae8dc98de1bfc52a251dec352ddf25ac93841b27611477560b13677",
+    "audit_runs/fastwam_joint_budget_20261024_v1/global50.json": "3a92f3a0de01810b1ff1b1dea27d635330d1b7226d789c3e4b34a02e92bd75bc"
+  },
+  "pptx_sha256": "824f87aa4231242d7f8ad18caeae943f4e33e1b31db364bfe5535b152a8ce239",
+  "limitations": [
+    "PowerPoint/LibreOffice renderer unavailable locally; package/XML and geometry validated.",
+    "Preview uses the same layout scene, not a PowerPoint render."
+  ],
+  "online_service": "Blank native deck created, but artifact inspection failed before content editing; local PPTX is the completed deliverable."
+}

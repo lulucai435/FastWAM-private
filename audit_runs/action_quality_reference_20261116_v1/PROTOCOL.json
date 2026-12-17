@@ -1,0 +1,18 @@
+{
+  "objective": "Use a causal free action reference to test relative-quality-triggered budget acquisition",
+  "scope": "CPU-only exploratory saved-state probe following v4; no new rollout or quality labels",
+  "quality_model": "Exactly frozen v4 augmented/rms_pair shared quality, with full42 paired states plus32 ordinary training candidates and same15-scene LOSO",
+  "families": ["phase_action", "prefix_action", "world_action"],
+  "reference": "Previous source plan's normalized action[8:16], evaluated under current state's context; this segment was predicted but not yet executed at the current replan point",
+  "current": "Current recorded normalized low97 first8 action candidate",
+  "acquisition": "Acquire165 iff q(current_state,current97)-q(current_state,previous_plan_remaining8)<-1e-12",
+  "high_selection": "After paying, use unchanged v2/v3/v4 independent paired ranker; preference>0.5+1e-12 selects165, otherwise97",
+  "causality": ["Reference was produced at previous inference and is available without165", "No held-out high candidate or high quality in acquisition", "No previous-state final outcome label assigned to the reference at current state", "Both candidates scored in exactly the same current state encoding"],
+  "data": {"primary_history_states": 32, "original_training_paired_states": 42, "ordinary_training_candidates": 32, "first_plans": "No valid reference; excluded from primary evaluation and not used to offset historical harms"},
+  "isolation": "Training data, model loss, scales, hyperparameters, folds and paid ranker unchanged; assert currentq97 and paidranker reproduce frozenv4 perstate",
+  "controls": ["Always97 on same32history states", "Direct165 on same32history states", "V4 absoluteq97<0.5 gate", "Matched-acquisition-count random expectations"],
+  "cost": {"retain_low": 97, "acquire_high": 232, "head_latency": "Both low and reference scoring counted; CPU timing separate from whole inference"},
+  "selection": {"reported_primary": "world_action", "priority": ["world_action", "prefix_action", "phase_action"], "required": ["history net rescue>0", "history mean blocks<165"], "scope": "Exploratory shortlist; fresh closed-loop validation required for any passing candidate"},
+  "no_tuning": "No sign reversal, margin threshold search, control selection or new training based on results",
+  "limitations": ["Old development states reused", "Reference is unlabelled at current state and may itself be poor", "Training97/165 contrasts may not generalize to old-plan versus current-plan differences", "Candidate8 actions may have unequal physical durations", "Fixed97 continuation labels do not imply repeated adaptive rollout SR"]
+}

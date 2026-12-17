@@ -1,0 +1,16 @@
+{
+  "job": "pt-o4d81zpe",
+  "state": "SUCCEEDED",
+  "configuration_verified": true,
+  "build": "COMPLETE",
+  "gpu_preflight": "PASSED",
+  "inference_results_available": true,
+  "source_build_in_worker": true,
+  "build_progress": [
+    "73",
+    "85"
+  ],
+  "attempt": "/data/code/FastWAM/audit_runs/motus_sourcebuild_20261022_v1/jobs/motus/attempts/8f03024d-6c9a-4641-8b17-4a5b893ac816",
+  "hardware": "NVIDIA H100 80GB HBM3",
+  "results": "/data/code/FastWAM/audit_runs/motus_sourcebuild_20261022_v1/RESULTS.json"
+}

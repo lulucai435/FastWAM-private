@@ -1,0 +1,62 @@
+{
+  "states": [
+    {
+      "id": 0,
+      "key": [
+        "libero_10",
+        0,
+        0,
+        0
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "file": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task00/episode000/plan0000.npz",
+      "sha256": "ae301dc6c27012a6fc2862621e39dd242b6a039af45dc02e4ea451745ebc9fa6",
+      "env_step": 30,
+      "has_previous": false,
+      "has_next": true
+    },
+    {
+      "id": 1,
+      "key": [
+        "libero_10",
+        0,
+        0,
+        1
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "file": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task00/episode000/plan0001.npz",
+      "sha256": "98f1ee50fa096d8c45fa40fcf328731d0627acfac7b29ec3ed1a2ed22fac34e9",
+      "env_step": 46,
+      "has_previous": true,
+      "has_next": true
+    }
+  ],
+  "production_source_sha256": "ca66b3052f13c28c27f9636d00da2dbaa84dae3ed9500df9cdf32be48b52eed3",
+  "reference_config_sha256": "ddf9a5209ea13130ed8cb204d628e52b150b92bf164a90a9ea2d0eacd294c247",
+  "reference_runtime_sha256": "9f81a839503b69131b165ac67925250eba638c157b4fbae58ff104f83f639fab",
+  "reference_record_sha256": {
+    "0": "8e48601abb3992dfc64ef6eb0737a20c81bfdd734044049d20d3c7067081b20b",
+    "1": "49366acc6963b0dda5060ac4a178e43c6114d30ce968f0ef8c23ea6b5589443d"
+  },
+  "cases": [
+    {
+      "order": "recovery",
+      "replicate": 0
+    },
+    {
+      "order": "historical",
+      "replicate": 0
+    },
+    {
+      "order": "recovery",
+      "replicate": 1
+    },
+    {
+      "order": "historical",
+      "replicate": 1
+    }
+  ],
+  "joint_prefills_total": 44,
+  "action_nfe_total": 560,
+  "environment_steps": 0
+}

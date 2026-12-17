@@ -1,0 +1,19 @@
+{
+  "job_id": "pt-su5qdf1o",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "observed_state": "SUCCEEDED",
+  "start_time": "2026-09-27T17:49:06Z",
+  "complete_time": "2026-09-27T18:10:04Z",
+  "duration_seconds": 1258,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "states": 772,
+  "measured_nfe": 77200,
+  "warmup_nfe": 30,
+  "environment_steps": 0,
+  "raw_complete_sha256": "00ca7a8f6e3969110b8d0e7cfd58812c70634c5bbe6a188bfbc542c056651f10",
+  "summary_sha256": "dc6eb3932bcacc5c02f1127542ee500a7e60ae9e7150e086a15499ffb99485f6",
+  "raw_and_analysis_review_passed": true,
+  "phase_b_submitted": false,
+  "overall_goal_complete": false
+}

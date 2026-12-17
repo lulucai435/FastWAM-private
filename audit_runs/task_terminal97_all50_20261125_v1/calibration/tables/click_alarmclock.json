@@ -1,0 +1,20 @@
+{
+  "task": "click_alarmclock",
+  "input_fingerprint": "4723b2d27ea2522a733cc7f2fbc638ce53e5a661d4d5607c54651c4cc445ba05",
+  "state_receipts_sha256": "21058ab070d5f46e8e1fcb75580d0534e0236e739fa1a73480ef30ec85114c07",
+  "inputs_manifest_sha256": "77835bfb0ed38fae9726cb6cfe5152e1ff41efe5a4054be8d55d8c0cd8841923",
+  "episodes": [
+    2260,
+    2542,
+    2543,
+    2591,
+    2625,
+    2643,
+    2669,
+    2724
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "71d89053197941b40840055304563cbeb08f8f1679b1d521c1e4977b79308890",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

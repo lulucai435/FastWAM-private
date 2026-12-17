@@ -1,0 +1,20 @@
+{
+  "task": "open_microwave",
+  "input_fingerprint": "71ad77aef02c20477026468e5796c4383b1e8c157ff4569a5061754d912fd1b0",
+  "state_receipts_sha256": "7c6100d2f20add6fca4b87ffc0ca16b1caa87d52f2b04b1d8d13d31023ca5c0d",
+  "inputs_manifest_sha256": "bc64830421f8eeff7971c9caa2f2bdd695adeaa7231c1e2a98370c8d86ec9da2",
+  "episodes": [
+    9402,
+    9438,
+    9596,
+    9663,
+    9778,
+    9791,
+    9799,
+    9860
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "435e36078877f42f7a6cd91583793e54861e1ae78ebffccca484d91ce37105bd",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

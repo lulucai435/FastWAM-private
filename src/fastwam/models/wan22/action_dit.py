@@ -130,9 +130,24 @@ class ActionDiT(nn.Module):
         if skip_dit_load_from_pretrain:
             logger.info(
                 "Skipping ActionDiT pretrained load (`skip_dit_load_from_pretrain=True`); "
-                "initializing action expert randomly and expecting checkpoint override."
+                "materializing an empty action expert and expecting a complete checkpoint override."
             )
-            return cls(**action_dit_config).to(device=device, dtype=torch_dtype)
+            previous_default_dtype = torch.get_default_dtype()
+            try:
+                torch.set_default_dtype(torch_dtype)
+                with torch.device("meta"):
+                    action_expert = cls(**action_dit_config)
+            finally:
+                torch.set_default_dtype(previous_default_dtype)
+            # Bypass the legacy `_apply(fn)` override; torch 2.7 `to_empty`
+            # passes a `recurse` kwarg that the override does not accept.
+            torch.nn.Module._apply(
+                action_expert, lambda tensor: torch.empty_like(tensor, device=device)
+            )
+            action_expert.freqs = precompute_freqs_cis(
+                int(action_expert.attn_head_dim), end=1024
+            ).to(device=device)
+            return action_expert
         if not action_dit_pretrained_path:
             logger.info("No `action_dit_pretrained_path` provided, initializing ActionDiT with random weights.")
             return cls(**action_dit_config).to(device=device, dtype=torch_dtype)

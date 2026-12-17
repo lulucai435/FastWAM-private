@@ -1,0 +1,11 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/plan1_value_discovery_20261122_v2/analyze_clean_v2.py": "8ba5006a0b0b0c9f7e831fc32e52b01945ecbd79dda2934f0f3634adc3563083",
+    "/data/code/FastWAM/audit_runs/plan1_value_discovery_20261122_v2/MANIFEST.json": "54d1dbb66797452bc264f7b154adc2e2353d60643062443152cef885c93d65e0"
+  },
+  "fixes": [
+    "Exclude fresh positions from residual reuse feature",
+    "Fix output path concatenation; source feature files unchanged"
+  ],
+  "validation_unchanged": true
+}

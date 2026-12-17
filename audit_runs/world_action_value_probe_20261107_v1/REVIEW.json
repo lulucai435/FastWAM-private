@@ -1,0 +1,217 @@
+{
+  "status": "cpu_and_static_review_passed_gpu_gates_pending",
+  "reviewer": "dynamic_scope_audit",
+  "scope": "8个已暴露development状态、原始exchange138/global50；eager与compiled、probe开关；不训练、不跑SR。",
+  "historical_backend_gate": {
+    "sources": [
+      "audit_runs/world_action_model_20261107_v1/run_experiment.py",
+      "audit_runs/weighted138_sr_20261104_v1/sr_adapter.py"
+    ],
+    "rmse32_max": 0.02,
+    "max_abs_max": 0.25,
+    "boundary": "仅继承既有gross backend一致性上限，不能放行probe on/off变化，不能把此阈值当动作质量阈值。"
+  },
+  "historical_observed_backend_differences": [
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00000/metrics.json",
+      "comparison": "compiled global50 vs eager same arm",
+      "rmse8": 0.003844176690745375,
+      "rmse32": 0.003727144687688483,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00000/metrics.json",
+      "comparison": "compiled exchange138 vs eager same arm",
+      "rmse8": 0.0035439455623782045,
+      "rmse32": 0.0037397599052723597,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00006/metrics.json",
+      "comparison": "compiled global50 vs eager same arm",
+      "rmse8": 0.003597895440785738,
+      "rmse32": 0.003431100337715002,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00006/metrics.json",
+      "comparison": "compiled exchange138 vs eager same arm",
+      "rmse8": 0.002986181609658247,
+      "rmse32": 0.003147244471814029,
+      "max_abs": 0.01171875
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00012/metrics.json",
+      "comparison": "compiled global50 vs eager same arm",
+      "rmse8": 0.0033302734726820063,
+      "rmse32": 0.00349868142825515,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00012/metrics.json",
+      "comparison": "compiled exchange138 vs eager same arm",
+      "rmse8": 0.003329953853364347,
+      "rmse32": 0.0033517773153215937,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00018/metrics.json",
+      "comparison": "compiled global50 vs eager same arm",
+      "rmse8": 0.003058725305159475,
+      "rmse32": 0.003092294942566666,
+      "max_abs": 0.01171875
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00018/metrics.json",
+      "comparison": "compiled exchange138 vs eager same arm",
+      "rmse8": 0.0036495903016621465,
+      "rmse32": 0.003430324719933156,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00024/metrics.json",
+      "comparison": "compiled global50 vs eager same arm",
+      "rmse8": 0.0029441838156257366,
+      "rmse32": 0.0028882041573872084,
+      "max_abs": 0.0078125
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00024/metrics.json",
+      "comparison": "compiled exchange138 vs eager same arm",
+      "rmse8": 0.0032788192412868283,
+      "rmse32": 0.0032485098265155345,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00030/metrics.json",
+      "comparison": "compiled global50 vs eager same arm",
+      "rmse8": 0.0036469645918442554,
+      "rmse32": 0.003616337606600734,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00030/metrics.json",
+      "comparison": "compiled exchange138 vs eager same arm",
+      "rmse8": 0.0034160998158859644,
+      "rmse32": 0.004307629391746555,
+      "max_abs": 0.03125
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00036/metrics.json",
+      "comparison": "compiled global50 vs eager same arm",
+      "rmse8": 0.00354844771820035,
+      "rmse32": 0.003747649477943444,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00036/metrics.json",
+      "comparison": "compiled exchange138 vs eager same arm",
+      "rmse8": 0.00335447543420255,
+      "rmse32": 0.0034717302125178663,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00042/metrics.json",
+      "comparison": "compiled global50 vs eager same arm",
+      "rmse8": 0.004048877134533206,
+      "rmse32": 0.0044699955937298926,
+      "max_abs": 0.015625
+    },
+    {
+      "source": "audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00042/metrics.json",
+      "comparison": "compiled exchange138 vs eager same arm",
+      "rmse8": 0.003783617109679676,
+      "rmse32": 0.004180478580107969,
+      "max_abs": 0.015625
+    }
+  ],
+  "required_checks": [
+    {
+      "id": "probe_action_identity",
+      "requirement": "eager probe off/on输出精确一致；compiled同分段执行路径off/on也应精确一致。额外probe输出若改变fusion，记录门禁失败，不借compiled/eager大阈值放行。"
+    },
+    {
+      "id": "backend_reference",
+      "requirement": "分段eager与独立固定mask eager精确一致；compiled-vs-eager逐状态完整保存，另报告同后端分段与固定mask差，保留历史后端门槛来源。"
+    },
+    {
+      "id": "actual_prefix_counts",
+      "requirement": "实际block callback观测prefix visits=fresh=33，逐步[30,3,0,0,0,0,0,0,0,0]；suffix起点step1/layer3，最终visits=300，fresh=138或165，suffix单独105或132。编译图内Python计数不代表每次replay实际计数；eager callback证明与冻结图结构应明确区分。"
+    },
+    {
+      "id": "prefix_cache_integrity",
+      "requirement": "同prefix执行low→high→low，prefix/cache/features不变；前缀只执行一次，各suffix不复算前缀。"
+    },
+    {
+      "id": "graph_alias_ABA",
+      "requirement": "图输出是借用的静态存储；保存基准立即clone/CPUcopy。同形状不同输入A→B→A同时测前缀与两后缀；只重复相同输入无法发现遗漏copy_。"
+    },
+    {
+      "id": "input_integrity",
+      "requirement": "初始noise/context/worldKV等所有tensor在检查前后精确不变；feature finite且只在已执行33次前缀之后读取。"
+    },
+    {
+      "id": "timing",
+      "requirement": "7轮固定种子乱序交错、各分支完整warmup/capture后锁allow_capture=False。同步计时；分开action event/wall与完整infer_action wall，完整路径包含probe/同步/分派/返回；预处理是否纳入要明示。计时前后capture_count与Dynamo unique_graphs不变。"
+    },
+    {
+      "id": "small_sample_reporting",
+      "requirement": "8状态与7轮仅烟测和延迟初筛；保存原始时间及顺序，区分正常后端数值差、probe增量与真实预算gain，不宣称SR或泛化。"
+    }
+  ],
+  "runner_review": {
+    "result": "当前版本未发现尚未修复的提交阻断；可进入授权8状态GPU烟测，不代表GPU数值/捕获/时延门禁已通过。",
+    "files_sha256": {
+      "run_experiment.py": "1b26f57faea9d8974eba4e5cd591cf90f3055578bea7a0ac37bbde775ec6de43",
+      "probe_runtime.py": "5598b60f721a2d1d63c52cac849ba920a9ae947c1605a8b90751e9706f38fa06",
+      "review_smoke.py": "1f96098f5183061ac913b4104c7c63936db97d0e05b2ba17d0dc380822a4bc80",
+      "seal.py": "fe88c3d31b5e27986e93e7eb5b206f2e4568af7491627ef970519c612e40b7a2",
+      "PROTOCOL.json": "3baa1e87cecf5e461c9357d7759c6b332d95d14b41c06a0fa8784dd8c0b78a07"
+    },
+    "fixed_findings": [
+      {
+        "issue": "runner导入不存在的seal.verify",
+        "resolution": "已改为from seal import main as verify_manifest；verify_manifest(check=True)，与真实接口一致。"
+      },
+      {
+        "issue": "协议要求FP32 reference但原runner只有BF16 eager/compiled比较",
+        "resolution": "新增只在非计时路径运行的局部FP32 attention参考；明确是在已捕获QKV上重算joint/action，并非完整FP32模型。"
+      },
+      {
+        "issue": "attention宽度3072与action hidden宽度1024不同",
+        "resolution": "同伴修正投影后的shape检查；本独立测试用真实3072→1024宽度验证root FP32参考。"
+      }
+    ],
+    "CPU_checks": {
+      "command": "python audit_runs/world_action_value_probe_20261107_v1/review_smoke.py -v",
+      "tests": 3,
+      "passed": 3,
+      "test_runtime_seconds": 0.427,
+      "cases": [
+        "root fp32_signal_reference与独立PyTorch SDPA一致；真实24head、3072→1024投影；二维/四维bool mask均验证，故意引入10%部署numerator差并核对relative difference",
+        "root count_fresh实际hook记录33次前缀和105/132次后缀；hook输出不改动作/特征，正常及异常出口恢复原method；low-high-low后prefix所有tensor不变",
+        "只改变world V的A-B-A：feature与动作确实改变，恢复A精确一致，原输入tensor无污染"
+      ]
+    },
+    "static_checked": [
+      "六条whole/split off/on low/high路径均预热；同后端on/off精确门禁独立于宽松backend gate",
+      "GraphLoop输入为tensor/list/tuple；prefix返回7项continuation+18维feature，suffix传state[:-1]匹配冻结接口；selector输出单标量并显式.item同步",
+      "图输出比较基准立即复制到CPU，low-high-low验证live prefix/cache不被suffix更新；不同noise和worldKV输入A-B-A与plain compiled参考对比",
+      "实际计数来自eager QKV wrapper及独立300次ActionLoop observer；不是在CUDA replay里计Python callback",
+      "7轮固定seed交错，action repeats=3，完整infer_action含staging、probe、GPU→CPU标量分派与返回；计时前锁capture并前后核对unique_graphs/capture_count",
+      "FP32局部参考在计时之前，固定mask/gain标签不进入强制门控；两分支±inf仅用于路径烟测，不声称学习到预算策略"
+    ],
+    "pending_GPU_only": [
+      "compiled on/off精确一致：额外probe输出可能改变fusion，失败时须保留失败并修实现，不能借backend容差放行",
+      "CUDA graph A-B-A及动态输入拷贝、输出生命周期验证",
+      "真实8状态7轮包含同步的全路径延迟；CPU测试不能给成本结论"
+    ],
+    "interpretation_notes": [
+      "历史RMSE32≤0.02/max_abs≤0.25仅作gross backend门禁；要同时阅读每状态实际差和同后端whole-vs-split差。",
+      "action_event是包含主机分派间隙的CUDA事件跨度，不等同纯kernel算力；部署结论以完整wall为准。",
+      "实际调用计数的证据是eager执行观测加冻结编译图结构，不声称每次CUDA replay由Python counter实测。",
+      "本审查没有训练模型、启动GPU或提交任务；8状态数据仍是已暴露development。"
+    ]
+  },
+  "gpu_executed_by_reviewer": false
+}

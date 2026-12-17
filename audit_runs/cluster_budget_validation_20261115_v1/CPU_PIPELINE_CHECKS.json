@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "gpu_used": false,
+  "files": {
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/common.py": "c849a50ea8609ce0cafdb040de90926d94b246c5aabf059f29b4ff0e91d9337c",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/runner.py": "7c482ddced163c2ad17653286df55124a53aed692e9576fefd30b6fd63360282",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/analyze.py": "0ac7b8d6ffbd9a315bdb17bba66086474273d138775bf2eb8745ab5abe2b07f4",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/robotwin_root/script/eval_policy.py": "5d3c66c1fadec0a77337c035bfd7347bffffe904d1ed1eb668511ebe13b43add"
+  },
+  "checks": [
+    "Python AST for four entrypoints",
+    "Actual protocol maps 30 cases to six new scenes with all five arms",
+    "Synthetic admission and rollout resume",
+    "Thirty synthetic episode receipts and six complete scene reports",
+    "Tampered random draw rejected",
+    "Cluster decision without history rejected",
+    "Unequal paired first-plan input hashes rejected",
+    "Unequal first165 action hashes rejected"
+  ],
+  "scope": "CPU interface and synthetic receipt validation; no simulator or model execution"
+}

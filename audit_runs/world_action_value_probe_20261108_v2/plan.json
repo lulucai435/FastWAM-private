@@ -1,0 +1,49 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e-02",
+  "name": "fastwam-world-action-value-probe-20261108-v2",
+  "spec": "N6lS.Iu.I10.1.8c128g",
+  "workers": 1,
+  "gpus": 1,
+  "cpu": 8,
+  "memory_gib": 128,
+  "quota_type": "spot",
+  "priority": "NORMAL",
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "mounts": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "timeout --signal=TERM --kill-after=60s 7200 bash /data/code/FastWAM/audit_runs/world_action_value_probe_20261108_v2/worker.sh attempt1",
+  "max_running_seconds": 7200,
+  "retries": 0,
+  "authorization": "This is the v2 correction run for the previously authorized eight-state development smoke; root agent may create exactly one job only after review and sealing, with the exact probe on/off gate retained.",
+  "scope": "Frozen exposed development states; no predictor fitting, simulator SR, new tasks or held-out test",
+  "resolved_mounts": [
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/data",
+      "name": "",
+      "region": "",
+      "subdir": "/L202500128",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    },
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/share",
+      "name": "",
+      "region": "",
+      "subdir": "/share-folder",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    }
+  ],
+  "output_root": "/data/code/FastWAM/audit_runs/world_action_value_probe_20261108_v2/attempts/attempt1",
+  "log_root": "/data/code/FastWAM/audit_runs/world_action_value_probe_20261108_v2/jobs/attempt1",
+  "resource_inventory": "/data/code/FastWAM/audit_runs/world_action_value_probe_20261108_v2/resource_inventory/SUMMARY.json"
+}

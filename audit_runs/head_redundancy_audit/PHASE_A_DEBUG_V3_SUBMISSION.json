@@ -1,0 +1,25 @@
+{
+  "plan": "PHASE_A_DEBUG_V3_PLAN.json",
+  "authorization": "User explicitly requested one more resubmission on 2026-10-09.",
+  "submitted_at_utc": "2026-10-08T16:21:01Z",
+  "job_name": "fastwam-robotwin-head-redundancy-phase-a-debug-v3-spot",
+  "job_id": "pt-ajox6lyg",
+  "job_uid": "9deeaf7cd6924c1e9094454dd5f349bd",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "initial_state": "QUEUEING",
+  "final_state": "FAILED",
+  "completed_at_utc": "2026-10-08T17:04:42Z",
+  "failure_cause": "Observer patched _apply_post_with_optional_checkpoint, but infer_action uses the tensor-cache path and calls _apply_expert_post_block_tensor. Thus layer_index stayed zero and the 30-layer assertion failed on state 0.",
+  "worker_log": "phase_a_debug_v3.worker.log",
+  "verified": {
+    "worker_spec": "N6lS.Iu.I10.1",
+    "gpus": 1,
+    "workers": 1,
+    "quota_type": "SPOT",
+    "priority": "NORMAL",
+    "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+    "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_debug_v2/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_debug_v3 --state-ids 0",
+    "mounts": ["/data", "/share"]
+  }
+}

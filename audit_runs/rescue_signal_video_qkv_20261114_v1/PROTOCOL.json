@@ -1,0 +1,77 @@
+{
+  "objective": "Explore intrinsic Video DiT Q/K/V readouts for per-inference budget selection",
+  "states": 42,
+  "first_plan_counts": {
+    "states": 10,
+    "rescue": 5,
+    "harm": 1,
+    "tie": 4
+  },
+  "history_counts": {
+    "states": 32,
+    "rescue": 2,
+    "harm": 6,
+    "tie": 24
+  },
+  "new_rollouts": 0,
+  "action_denoise_blocks": 0,
+  "current_video_prefill": "Native current observation only, t=0, 120 spatial tokens,30layers,24heads; no future prediction",
+  "capture": "Observational hooks clone videoexpert native postQKnorm/postRoPE Q,K and projectedV, return original tensors unchanged",
+  "layer_bands": {
+    "early": [
+      0,
+      10
+    ],
+    "middle": [
+      10,
+      20
+    ],
+    "late": [
+      20,
+      30
+    ]
+  },
+  "pooling": "All heads and patch positions, fixed equal weighting; band average of10 layer scalars; no head/view/layer selection from labels",
+  "main_readout_families": [
+    "static_attention_weighted_value_dispersion",
+    "natural_history_joint_read_mismatch"
+  ],
+  "mechanism_diagnostic_families": [
+    "attention_entropy",
+    "Q_cosine_novelty",
+    "K_cosine_novelty",
+    "V_cosine_novelty",
+    "attention_JS",
+    "routing_read_mismatch",
+    "content_read_mismatch"
+  ],
+  "static_dispersion": "mean over heads and queries of (E_attention||V||^2-||attention*V||^2)/E_attention||V||^2",
+  "entropy": "perhead/query Shannon entropy divided by log120, then mean",
+  "history_query_policy": "For read mismatch, current videoQ fixed: Acur=softmax(QcurKcur^T/sqrt(head_dim)), Aold=softmax(QcurKold^T/sqrt(head_dim))",
+  "joint_read_mismatch": "RMS(Acur*Vcur-Aold*Vold)/RMS(Vcur)",
+  "routing_read_mismatch": "RMS(Acur*Vcur-Aold*Vcur)/RMS(Vcur)",
+  "content_read_mismatch": "RMS(Acur*Vcur-Acur*Vold)/RMS(Vcur)",
+  "mismatch_aggregation": "Global layer RMS over all heads,queries,channels; maps pooled by root-mean-square acrosspatches; average10 layer ratios for eachband",
+  "normalization": "Fixed EPS1e-12; preserve V/read denominators and zero-norm diagnostics",
+  "natural_history": "Actual preceding plan image,proprio,prompt prefill; candidate could reuse cached previousbank online",
+  "controlled_history": "Previousimage re-prefilled with currentproprio,prompt andallothercurrentkwargs; diagnostic only, additionalofflineprefill",
+  "history_missing": "No history readouts forfirstplan; do not imputezero",
+  "checks": [
+    "CapturedK/V exact equal native returnedcache eachprefill",
+    "Current vscontrolledprevious context exact",
+    "Firststate unhooked/current-hooked K/V exact",
+    "Firststate identity readout withsamebank",
+    "Readout banksunchanged; zeroactionblocks",
+    "Actualprefill blockcounts30percall"
+  ],
+  "analysis": "No fittedselector/threshold. Report fixedlayerband matrix; separatefirstplan/history andfixedmatchedcases; contextcontrolledversionneverchosenasbetteronlinecandidate",
+  "limits": [
+    "Currentvideoquery doesnot read actiontokens",
+    "DeepQKV includes previouslayers prompt/proprio crossattention; not pureimage",
+    "History mismatch is not ACS cacheerror, which concerns within-inference action residualreuse",
+    "Attentiondispersion is content mixture, not calibrateduncertainty",
+    "Existing outcome-selected42 states; not independentvalidation",
+    "CapturingQKV addsno completeblock butreadout QK/AV/memory/synchronization costtime"
+  ],
+  "max_gpu_seconds": 1200
+}

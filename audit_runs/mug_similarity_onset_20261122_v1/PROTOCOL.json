@@ -1,0 +1,34 @@
+{
+  "experiment": "mug_similarity_onset_20261122_v1",
+  "tasks": [
+    "hanging_mug"
+  ],
+  "phases": [
+    "interventions"
+  ],
+  "task_seed_starts": {
+    "hanging_mug": 4300003
+  },
+  "selection": {
+    "lookback": 12,
+    "peak": "maximum within12plans before previously selected valley; exclude first2plans",
+    "onset": "first subsequent plan at least0.005 below that peak",
+    "stable": "latest window fully before onset; mean>=onset+0.005, range<=0.015, maximum absolute adjacent change<=0.006; window length equals onset-through-valley duration; no fallback if absent",
+    "budgets": "165 in window,97 elsewhere",
+    "arms": [
+      "onset_single",
+      "onset_three",
+      "onset_through_valley",
+      "stable_single",
+      "stable_three",
+      "stable_duration_matched"
+    ]
+  },
+  "retrospective": true,
+  "interpretation": "Offline mechanism experiment; onset backtracking and duration use future baseline valley, not an online gate. Thresholds fixed before these new outcomes; earlier valley results already known.",
+  "compare": "Compare within each scene, equal high-plan counts; reference completed prior valley and ordinary windows",
+  "stopping": "Run all declared cases; reuse identical old windows; no outcome-based changes",
+  "maximum_rollouts": 24,
+  "new_rollouts": 23,
+  "reused_rollouts": 1
+}

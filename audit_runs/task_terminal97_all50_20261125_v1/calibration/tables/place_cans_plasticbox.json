@@ -1,0 +1,20 @@
+{
+  "task": "place_cans_plasticbox",
+  "input_fingerprint": "49a8df906a95a53386a82a12fbb31c7ffe27bb75e2fafbbf0fba245af55cbb5b",
+  "state_receipts_sha256": "cdf77048ea480cf61957a92fbbf537b0bf921d3d21c5752cb635957686c4c9d1",
+  "inputs_manifest_sha256": "615a38e356967fffa859faa8f511de6aa511752587f1b8328637ec53779938a5",
+  "episodes": [
+    14306,
+    14316,
+    14402,
+    14416,
+    14568,
+    14586,
+    14671,
+    14805
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "8b3232e1d06a58a805ced0ce84812e35e3fe25702711617a706629f83e48c8d0",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

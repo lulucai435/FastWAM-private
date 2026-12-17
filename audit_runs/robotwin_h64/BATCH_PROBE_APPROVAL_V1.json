@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "试一下",
+  "scope": "One finite single-GPU batch-capacity probe on the previously reviewed Spot target; no 8-GPU job, full training, evaluation or automatic resubmission.",
+  "plan_file": "audit_runs/robotwin_h64/BATCH_PROBE_PLAN_V1.json",
+  "plan_sha256": "73df8ecc7a2a2ec9b5456d5c8616785eb6a7d237ac51053a5e4d561f32d9aca7",
+  "submission_attempt_limit": 1
+}

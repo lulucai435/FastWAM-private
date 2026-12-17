@@ -1,0 +1,69 @@
+{
+  "objective": "Local world-change/action-reading interaction for per-inference ACS budget selection",
+  "states": 42,
+  "history_states": 32,
+  "new_rollouts": 0,
+  "decision_prefix_action_blocks": 30,
+  "additional_online_fresh_blocks": 0,
+  "offline_action_blocks_per_state": 60,
+  "offline_unhooked_repeat": "30 blocks for exact native output check, not a proposed online cost",
+  "video_maps_source": "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1",
+  "video_maps": "Pinned round10 natural and controlled history read mismatch maps; no completed action suffix",
+  "action_read": "Native first denoising step sigma=1; first8 of32 queries, all24 heads; joint world+action softmax; retain actual world mass",
+  "layer_pairing": "video output location l -> action world-reading location l+1, l=0..28; no head-to-head pairing",
+  "bands": [
+    [
+      0,
+      10
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      20,
+      29
+    ]
+  ],
+  "primary": [
+    "joint_read_change_weighted_by_actual_action_world_attention",
+    "weighted_score_minus_mean32_stratified_shuffle_score"
+  ],
+  "score": "sqrt(sum_j(w_action[l+1,j] * video_joint_delta_mse[l,j])) / sqrt(mean_j(current_video_V_mse[l,j]))",
+  "uniform": "Same actual world mass /120 at every patch; same denominator",
+  "enrichment": "weighted/uniform -1 per layer, then fixed band mean",
+  "permutations": {
+    "count": 32,
+    "seed": 20261114,
+    "strata": "camera x camera_border_or_interior",
+    "mapping": "Same maps for all states/layers/sources; shuffle content while keeping weights fixed",
+    "independent_environment_samples": false
+  },
+  "controls": [
+    "content_only_fixed_video_routing_change at video l paired action l+1",
+    "direct_V_cosine_novelty at same layer j=l+1, weighted linear sum; no RMS denominator",
+    "uniform same-world-mass reading",
+    "fixed cross-state mean conditional attention template, multiplied by current mass; diagnosis only",
+    "controlled history: old image/current context; diagnosis only"
+  ],
+  "missing_history": "10 first-plan states have no history scores; no zero imputation",
+  "template": "For each state and layer, divide its mean actual world weights w by its own mean world mass m; average these w/m maps equally over42 states; multiply the mean map by the evaluated state mass. This differs from averaging perhead/query conditional distributions. Uses no labels; development diagnosis only.",
+  "selection": "Fixed bands and readout families; no fitted thresholds, best-head/view/layer picking or posthoc direction reversal",
+  "checks": [
+    "All42 hooked and unhooked native first-step predictions exactly equal",
+    "All native input tensors unchanged",
+    "Actual postblock counts30video+60action per state; zero blocks in readout",
+    "World weight sum equals mean world mass; conditional weights sum1",
+    "All pinned source/input hashes verified before GPU loading",
+    "CPU toy tests for head/query conditionalization and masking"
+  ],
+  "limits": [
+    "Selected development states; no new SR or rollout-level speed claim",
+    "Intrinsic delta map is preprojection/gate/FFN; location co-occurrence is not causal propagation",
+    "Video heads averaged before action weighting; not a matched-head pathway",
+    "Initial-step action queries may still be dominated by noise",
+    "More attention does not itself establish benefit from raising compute",
+    "No additional fresh block does not imply zero latency: capture, softmax and map reductions cost time"
+  ],
+  "max_gpu_seconds": 1200
+}

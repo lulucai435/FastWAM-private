@@ -1,0 +1,12 @@
+{
+  "job_id": "pt-ggup14eq",
+  "state": "STARTING",
+  "configuration_verified": true,
+  "replicas": 0,
+  "attempt": "a3",
+  "gpu": 1,
+  "cpu": 8,
+  "memory_gib": 128,
+  "max_running_seconds": 10800,
+  "retries": 0
+}

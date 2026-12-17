@@ -1,0 +1,11 @@
+{
+  "checkpoint": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384.pt",
+  "source_step": 29355,
+  "sections": ["mot", "proprio_encoder"],
+  "tensor_counts": {"mot": 1649, "proprio_encoder": 2},
+  "method": "Instantiate full-size H64 WanVideoDiT/ActionDiT/MoT/proprio modules on meta; compare complete keys and shapes against weights_only/mmap checkpoint metadata.",
+  "all_keys_and_shapes_match": true,
+  "optimizer_present": false,
+  "tensor_values_loaded": false,
+  "gpu_training_verified": false
+}

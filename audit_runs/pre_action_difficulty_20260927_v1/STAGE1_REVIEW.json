@@ -1,0 +1,14 @@
+{
+  "stage1_independent_checks_passed": true,
+  "overall_goal_complete": false,
+  "all_772_current_feature_rows_checked": true,
+  "all_fixed_oof_predictions_checked": true,
+  "all_28_nested_selections_recomputed": true,
+  "outer_tasks_excluded_from_all_inner_fits": true,
+  "selected_candidate": "cosine_dispersion",
+  "selected_in_outer_folds": 28,
+  "new_action_nfe": 0,
+  "new_video_prefills": 0,
+  "source_sha256": "245f09c3c970b1095304aba459f2ebd54a365951d8e988c1511fc8d465f768fd",
+  "summary_sha256": "54bc6271f8e12e04f70cf6c96cfe711c10d9fa8fd7a1910d289d4896c67f9ab3"
+}

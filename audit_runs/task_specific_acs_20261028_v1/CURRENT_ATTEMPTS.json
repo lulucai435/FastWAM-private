@@ -1,0 +1,21 @@
+{
+  "job": "pt-gfdcsn81",
+  "state": "SUCCEEDED",
+  "checked_at": "2026-10-28T11:19:41.852659+00:00",
+  "submission_root": "/data/code/FastWAM/audit_runs/task_specific_acs_20261028_v1/jobs/main",
+  "resource_verified": true,
+  "completed_states": 142,
+  "target_states": 142,
+  "methods": [
+    "global36",
+    "task3"
+  ],
+  "budgets": [
+    50,
+    60,
+    75
+  ],
+  "gpu_progress_confirmed": true,
+  "results_complete": true,
+  "results_hashes_verified": true
+}

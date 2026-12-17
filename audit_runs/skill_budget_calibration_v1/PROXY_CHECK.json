@@ -1,0 +1,9 @@
+{
+  "episodes": 40,
+  "tasks": 20,
+  "transport_calls": 291,
+  "transport_one_hand_held": 291,
+  "transport_moving_lifted_object": 250,
+  "handover_calls": 15,
+  "handover_both_hands_touching_object": 14
+}

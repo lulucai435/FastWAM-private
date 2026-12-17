@@ -1,0 +1,19 @@
+{
+  "job_id": "pt-7jsbgqs2",
+  "display_name": "fastwam-followup-prior-0912-v1",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e-02",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "worker_count": 1,
+  "quota_type": "SPOT",
+  "timeout_seconds": 7200,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "afs_volume": "01995896-d54c-7816-90b3-0ce73bce9936",
+  "afs_subdir": "/L202500128",
+  "afs_mount": "/data",
+  "source_snapshot": "/data/code/FastWAM/audit_runs/followup_20260912_v1/source",
+  "source_sha256": "4e6edc5811b753f580c0e730b36cb45366555c329d943a1c84f5f587255ee0fd",
+  "output": "/data/ckpt/FastWAM/audits/20260912_followup_v1",
+  "pilot": "/data/ckpt/FastWAM/audits/20260912_034314/audit"
+}

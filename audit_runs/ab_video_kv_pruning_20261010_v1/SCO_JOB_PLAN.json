@@ -1,0 +1,37 @@
+{
+  "job_name": "fastwam-ab-video-kv-20261010-v1",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "worker_nodes": 1,
+  "gpu_count": 1,
+  "cpu_count": 22,
+  "memory_gib": 230,
+  "quota_type": "spot",
+  "priority": "NORMAL",
+  "fault_tolerance": false,
+  "timeout_seconds": 14400,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "mounts": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "bash /data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/run_worker.sh",
+  "output": "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1",
+  "source_manifest_sha256": "35693a7c15215886a6c777d6a874c0e273a4419f8fd18d0983b098bd609fb3a1",
+  "model_calls_max": 1058,
+  "primary_keep": 49,
+  "one_adaptive_secondary_keep": [
+    74,
+    25
+  ],
+  "calibration_states": 36,
+  "confirmation_states": 72,
+  "methods": [
+    "Full",
+    "Random",
+    "A_shared",
+    "A",
+    "B_shared",
+    "B"
+  ],
+  "authorization": "User /goal explicitly requests execution of this bounded inference pilot on SCO; no unrelated previous experiment is submitted."
+}

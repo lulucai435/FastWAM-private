@@ -1,0 +1,20 @@
+{
+  "task": "place_a2b_right",
+  "input_fingerprint": "21c86da1a51a0485a6dc76437278bfc1cb287591938f616f1fd3d4b059d9739c",
+  "state_receipts_sha256": "bcf58cb6bdb6cd3045caaba0a47eaa7bcedea1f21c228d0d3966001442bc2645",
+  "inputs_manifest_sha256": "3f99e74da7803b9dcba0afef253688170006aa660fdd57577d27b713eb39ccff",
+  "episodes": [
+    11671,
+    11699,
+    11738,
+    11742,
+    11785,
+    11797,
+    11807,
+    12092
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "35269e755cc7581bdcf564a2b74ea0bf918764be47ee1defb9ebcef05ae0ae7a",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

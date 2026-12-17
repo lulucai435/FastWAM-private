@@ -1,0 +1,20 @@
+{
+  "task": "adjust_bottle",
+  "input_fingerprint": "14deeca8835b9b9b777b590f6d97b49c7aa7d8e59b267976f83650dc88e4b288",
+  "state_receipts_sha256": "e70d6926f4080c0c192b0fad8dbea4f2af0af574047927fdd1c6cea48f6aef6c",
+  "inputs_manifest_sha256": "72700ece49b620a29e164c964fa760ca8da2933c7c5eda417189e6fa2bf88399",
+  "episodes": [
+    4,
+    127,
+    163,
+    233,
+    290,
+    436,
+    473,
+    487
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "81dd1d306b86efd1a3e7b19b51e296613262a0d0e9d7f4c22fd46725e5b27570",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

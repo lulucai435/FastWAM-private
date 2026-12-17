@@ -1,0 +1,195 @@
+[
+  {
+    "task": 0,
+    "name": "adjust_bottle",
+    "n": 18,
+    "mean": 0.9116084372310481,
+    "first": 0.9079773926072651,
+    "second": 0.916740592762276,
+    "later_mean": 0.9118220280912707,
+    "first_min": false,
+    "baseline_success": 10,
+    "fail_scenes": [],
+    "rescue_scenes": []
+  },
+  {
+    "task": 1,
+    "name": "beat_block_hammer",
+    "n": 14,
+    "mean": 0.9175070384743983,
+    "first": 0.9110909628426589,
+    "second": 0.9194432789308052,
+    "later_mean": 0.9180005827537628,
+    "first_min": false,
+    "baseline_success": 10,
+    "fail_scenes": [],
+    "rescue_scenes": []
+  },
+  {
+    "task": 2,
+    "name": "blocks_ranking_rgb",
+    "n": 59,
+    "mean": 0.9148002123875731,
+    "first": 0.9090913628869586,
+    "second": 0.917016713729611,
+    "later_mean": 0.9148986408272389,
+    "first_min": false,
+    "baseline_success": 10,
+    "fail_scenes": [],
+    "rescue_scenes": []
+  },
+  {
+    "task": 3,
+    "name": "click_alarmclock",
+    "n": 10,
+    "mean": 0.9192784261394431,
+    "first": 0.9121502642057562,
+    "second": 0.9201094177696442,
+    "later_mean": 0.920070444132075,
+    "first_min": true,
+    "baseline_success": 6,
+    "fail_scenes": [
+      0,
+      1,
+      4,
+      6
+    ],
+    "rescue_scenes": [
+      0,
+      4,
+      6
+    ]
+  },
+  {
+    "task": 4,
+    "name": "handover_block",
+    "n": 36,
+    "mean": 0.9091079105810863,
+    "first": 0.8940862481020114,
+    "second": 0.9034137046778644,
+    "later_mean": 0.9095371009376313,
+    "first_min": true,
+    "baseline_success": 9,
+    "fail_scenes": [
+      3
+    ],
+    "rescue_scenes": []
+  },
+  {
+    "task": 5,
+    "name": "hanging_mug",
+    "n": 43,
+    "mean": 0.9046960408817479,
+    "first": 0.9076921467427853,
+    "second": 0.9155366812591199,
+    "later_mean": 0.9046247050279137,
+    "first_min": false,
+    "baseline_success": 6,
+    "fail_scenes": [
+      1,
+      2,
+      8,
+      9
+    ],
+    "rescue_scenes": []
+  },
+  {
+    "task": 6,
+    "name": "open_laptop",
+    "n": 29,
+    "mean": 0.9092338781376603,
+    "first": 0.8957608944619145,
+    "second": 0.9041309895780352,
+    "later_mean": 0.9097150561260798,
+    "first_min": true,
+    "baseline_success": 9,
+    "fail_scenes": [
+      5
+    ],
+    "rescue_scenes": []
+  },
+  {
+    "task": 7,
+    "name": "open_microwave",
+    "n": 71,
+    "mean": 0.9136721569741214,
+    "first": 0.9099242131136082,
+    "second": 0.9195108360935144,
+    "later_mean": 0.9137256990292716,
+    "first_min": false,
+    "baseline_success": 8,
+    "fail_scenes": [
+      5,
+      7
+    ],
+    "rescue_scenes": []
+  },
+  {
+    "task": 8,
+    "name": "place_a2b_left",
+    "n": 19,
+    "mean": 0.9131389459334386,
+    "first": 0.9091018264161215,
+    "second": 0.9155091273122362,
+    "later_mean": 0.9133632303510674,
+    "first_min": false,
+    "baseline_success": 10,
+    "fail_scenes": [],
+    "rescue_scenes": []
+  },
+  {
+    "task": 9,
+    "name": "place_burger_fries",
+    "n": 31,
+    "mean": 0.916267117165038,
+    "first": 0.9132623224346726,
+    "second": 0.91963304468879,
+    "later_mean": 0.9163672769893835,
+    "first_min": false,
+    "baseline_success": 9,
+    "fail_scenes": [
+      4
+    ],
+    "rescue_scenes": [
+      4
+    ]
+  },
+  {
+    "task": 10,
+    "name": "put_bottles_dustbin",
+    "n": 67,
+    "mean": 0.9115128457832891,
+    "first": 0.8895692318236388,
+    "second": 0.903265421964504,
+    "later_mean": 0.9118453247826777,
+    "first_min": true,
+    "baseline_success": 6,
+    "fail_scenes": [
+      0,
+      4,
+      6,
+      9
+    ],
+    "rescue_scenes": [
+      4,
+      6
+    ]
+  },
+  {
+    "task": 11,
+    "name": "stack_blocks_three",
+    "n": 60,
+    "mean": 0.9155698212753107,
+    "first": 0.9123946520134255,
+    "second": 0.9210513551367653,
+    "later_mean": 0.9156236377034783,
+    "first_min": false,
+    "baseline_success": 9,
+    "fail_scenes": [
+      9
+    ],
+    "rescue_scenes": [
+      9
+    ]
+  }
+]

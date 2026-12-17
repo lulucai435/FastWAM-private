@@ -1,0 +1,38 @@
+{
+  "source_manifest_sha256": "6855a4136f7559d516574a6487810b938e1cac4bd39198853a99f3418dfdbd5b",
+  "collection_receipt_sha256": "be9ca72598c94c04fb8e618ea8552f7f2855bc32aa097b8263af6e27da812ea3",
+  "original_analysis_sha256": "13768d30c040b7a7e8864e876a1927d2e85c0e2527644b50ff2799f55f1fca12",
+  "script_sha256": "caafb9c8e8ba58e6ed60d41231e046ec02e5cb69dc2777587c906559edf7aa9d",
+  "groups": {
+    "baseline": [],
+    "convergence": [
+      "cached_convergence"
+    ],
+    "revision": [
+      "plan_revision"
+    ],
+    "action_controls": [
+      "cached_convergence",
+      "plan_revision"
+    ],
+    "controls_denoise_world": [
+      "cached_convergence",
+      "plan_revision",
+      "denoise_action"
+    ],
+    "controls_temporal_world": [
+      "cached_convergence",
+      "plan_revision",
+      "temporal_action"
+    ],
+    "controls_hidden_world": [
+      "cached_convergence",
+      "plan_revision",
+      "denoise_hidden"
+    ]
+  },
+  "alpha": 100,
+  "primary_contrast": "controls_denoise_world minus action_controls",
+  "status": "post_hoc_development_not_independent_confirmation",
+  "limitation": "All four scene3 development episodes were previously inspected."
+}

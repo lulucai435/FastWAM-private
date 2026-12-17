@@ -1,0 +1,6 @@
+{
+  "root": "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1/frozen_v1",
+  "plan_sha256": "3042901b5d4b9bc61a2724679272a77877aa53ca0c33a26946d462710372c673",
+  "source_manifest_sha256": "d57bcf718bc1df5aadf1faa1be254d1a930469ecd448a735032e7fb5ae17ca59",
+  "gpu_authorized": true
+}

@@ -1,0 +1,16 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/LABELS.json": "62c43c2845efd682c5e12cb919f5ca193ceba3a24eb51ebaa60cc5e541da11bb",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/PROTOCOL.json": "824dacb748ce70e724dff188d1060a4106445c40499ebdcba8d400e4c5bdca21",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/SNAPSHOT.json": "ca98474bf953451275f926dafb763f5829b60e176b2b2c6c8d8471059608a5bc",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/STATES.json": "bfebd6d21b5dee2e246085b258b899c88ca10f297dffc6aa7cd65c716428283d",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/analyze.py": "a1e17d944ddf17f1837a0284d84f9dd988e42f4464c6c007b2097f92802d8ec9",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/collect.py": "b1e6ccb487a9268a5d6f6de39532ccc87fb227c3c63df3397a019651bdc78271",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/legacy_features.py": "367a863cc0c19ab3adee2ca768defed5e53f1b2b043c0db64133c59dd2610c4c",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/rescue_common.py": "d52d3add7edfd13693be678d2989bdeb8630e294b6a6b2c1f68ddaeafa389fb7",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/video_probe.py": "097cd1c96e9eae572ed6bcbbe85a61b79b3cd22146229211790a5efbae6ef6fe",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_qkv_20261114_v1/worker.sh": "861e8e3c1ab47cd41df2cf8c209d150b5e0aeb101671764d92c4cbb2e70447d1"
+  },
+  "previous_analysis_file": "/data/code/FastWAM/audit_runs/rescue_signal_late61_holdout_20261114_v1/results/LATE61_HOLDOUT_RESULTS.json",
+  "previous_analysis_sha256": "44427c84eb00de709467bd2b841a9614d586f8b032dfa62670ab41444fe933d9"
+}

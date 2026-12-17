@@ -1,0 +1,25 @@
+{
+  "plan": "PHASE_A_DEBUG_V2_PLAN.json",
+  "authorization": "User identified predecessor failure as Spot resource reclamation and explicitly requested one resubmission.",
+  "submitted_at_utc": "2026-10-08T15:39:37Z",
+  "job_name": "fastwam-robotwin-head-redundancy-phase-a-debug-v2-spot",
+  "job_id": "pt-w7048f45",
+  "job_uid": "c7e43005014348fa8d25b126e0a0fdba",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "initial_state": "STARTING",
+  "final_state": "FAILED",
+  "completed_at_utc": "2026-10-08T16:05:06Z",
+  "last_durable_stage": "model_init_start",
+  "observed_failure": "Worker terminated without Python traceback or shell EXIT marker; platform cause not present in SCO describe metadata.",
+  "verified": {
+    "worker_spec": "N6lS.Iu.I10.1",
+    "gpus": 1,
+    "workers": 1,
+    "quota_type": "SPOT",
+    "priority": "NORMAL",
+    "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+    "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_debug_v2/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_debug_v2 --state-ids 0",
+    "mounts": ["/data", "/share"]
+  }
+}

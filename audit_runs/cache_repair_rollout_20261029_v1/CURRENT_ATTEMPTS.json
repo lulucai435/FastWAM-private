@@ -1,0 +1,33 @@
+{
+  "jobs": {
+    "0": {
+      "shard": 0,
+      "job": "pt-5l3ddz56",
+      "state": "FAILED",
+      "resource_verified": true,
+      "observed_update_time": "2026-10-29T23:57:30.25358+08:00"
+    },
+    "1": {
+      "shard": 1,
+      "job": "pt-15tnu8iw",
+      "state": "FAILED",
+      "resource_verified": true,
+      "observed_update_time": "2026-10-30T00:08:26.648428+08:00"
+    },
+    "2": {
+      "shard": 2,
+      "job": "pt-p9j7bu9b",
+      "state": "FAILED",
+      "resource_verified": true,
+      "observed_update_time": "2026-10-30T00:06:51.243989+08:00"
+    },
+    "3": {
+      "shard": 3,
+      "job": "pt-n2m3fisv",
+      "state": "RUNNING",
+      "resource_verified": true,
+      "observed_update_time": "2026-10-30T00:26:33.104334+08:00"
+    }
+  },
+  "complete": false
+}

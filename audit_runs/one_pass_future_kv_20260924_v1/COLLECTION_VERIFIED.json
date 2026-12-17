@@ -1,0 +1,121 @@
+{
+  "collection_verified": true,
+  "audit_passed": false,
+  "source_content_sha256": "ca66b3052f13c28c27f9636d00da2dbaa84dae3ed9500df9cdf32be48b52eed3",
+  "result_sha256": "22a8b5b975a352382ea939e52b5de1d990665d335c0acae18b44a833d6317e07",
+  "independent_tensor_comparisons": 8,
+  "independent_layer_kv_comparisons": 480,
+  "seed72_evidence": "worker metrics and traces only; no independently saved seed72 tensors",
+  "files": [
+    {
+      "path": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/libero_10_compiled_0.pt",
+      "sha256": "81bf2be1f7e11248e7be3b7e7ed5bb7809012b9db860fcee4aa79e0fded54f0e"
+    },
+    {
+      "path": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/libero_10_compiled_1.pt",
+      "sha256": "4232d1bf8aa053946d8a637aa04433c8a62035449bf7ba00f88b8411648698f1"
+    },
+    {
+      "path": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/libero_goal_compiled_0.pt",
+      "sha256": "327ee4efe5ec3916723c751005a35bd05ce20ac22c230e88045d7917faac952e"
+    },
+    {
+      "path": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/libero_goal_compiled_1.pt",
+      "sha256": "617e99e565760662f003a52e9743f59fa9cdab1675078557dabaff6337a5ffc7"
+    },
+    {
+      "path": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/libero_object_compiled_0.pt",
+      "sha256": "5980b69f8eb39b106ecd37ed88d62a5d1e897766ffcaf62c0c70ba00f4affd72"
+    },
+    {
+      "path": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/libero_object_compiled_1.pt",
+      "sha256": "b0bee3ca846e2ee08e7bc7480f4a4e69b853d266006af16f6bb242b8fd7ed748"
+    },
+    {
+      "path": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/libero_spatial_compiled_0.pt",
+      "sha256": "31f6ef1b71589648aeada41d4de09a9e1180ef872aa602dd6ca304886bd0bb74"
+    },
+    {
+      "path": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/libero_spatial_compiled_1.pt",
+      "sha256": "239dbc72c9281b8942eedfd94e3259e58c6847aae2d794305e164eed3b273daf"
+    }
+  ],
+  "table": [
+    {
+      "suite": "libero_10",
+      "compiled": false,
+      "kv_pass": true,
+      "action_rmse": 0.0,
+      "current_only": 27.533665920297306,
+      "joint": 27.312238017718
+    },
+    {
+      "suite": "libero_10",
+      "compiled": true,
+      "kv_pass": false,
+      "action_rmse": 0.002074782546850414,
+      "current_only": 7.112336034576098,
+      "joint": 9.647120287021002
+    },
+    {
+      "suite": "libero_goal",
+      "compiled": false,
+      "kv_pass": true,
+      "action_rmse": 0.0,
+      "current_only": 27.577402566870052,
+      "joint": 27.185174946983654
+    },
+    {
+      "suite": "libero_goal",
+      "compiled": true,
+      "kv_pass": false,
+      "action_rmse": 0.0016457679481463926,
+      "current_only": 7.122009371717771,
+      "joint": 9.760325898726782
+    },
+    {
+      "suite": "libero_object",
+      "compiled": false,
+      "kv_pass": true,
+      "action_rmse": 0.0,
+      "current_only": 27.830469732483227,
+      "joint": 27.421169479688007
+    },
+    {
+      "suite": "libero_object",
+      "compiled": true,
+      "kv_pass": true,
+      "action_rmse": 0.0018263438342725436,
+      "current_only": 7.154639437794685,
+      "joint": 9.794103602568308
+    },
+    {
+      "suite": "libero_spatial",
+      "compiled": false,
+      "kv_pass": true,
+      "action_rmse": 0.0,
+      "current_only": 27.829588080445927,
+      "joint": 27.948781351248424
+    },
+    {
+      "suite": "libero_spatial",
+      "compiled": true,
+      "kv_pass": true,
+      "action_rmse": 0.002159767496283493,
+      "current_only": 7.150966549913089,
+      "joint": 9.663531805078188
+    }
+  ],
+  "timing": {
+    "False": {
+      "current_ms": 27.692781575024128,
+      "joint_ms": 27.46684094890952,
+      "ratio": 0.9918411725632365
+    },
+    "True": {
+      "current_ms": 7.134987848500411,
+      "joint_ms": 9.71627039834857,
+      "ratio": 1.3617781283805097
+    }
+  }
+}

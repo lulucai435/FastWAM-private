@@ -1,0 +1,20 @@
+{
+  "task": "put_object_cabinet",
+  "input_fingerprint": "5d2a149a35e2239419e1b20bd06794cd5515a3a7cec042232aaff39c3b0fe520",
+  "state_receipts_sha256": "fc369f2910e15cdfb1dbf89fbbacbc013ab5151e59a5c53b22aaa8bc9643d0f1",
+  "inputs_manifest_sha256": "9b3467df4b71d46107b2928ded7fafe62bff5844277048ac8d86d7c289f1f348",
+  "episodes": [
+    21475,
+    21501,
+    21613,
+    21618,
+    21638,
+    21692,
+    21755,
+    21944
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "82d101b9d1c6a4d0f103a5798e1ebf4d63748bd07b2dfaf87f6813ce572bc3b9",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

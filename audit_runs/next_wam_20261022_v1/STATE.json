@@ -1,0 +1,62 @@
+{
+  "status": "FastWAM SR smoke and native Motus profiling complete",
+  "jobs": [
+    {
+      "kind": "sr",
+      "job": "pt-nzf2e66y",
+      "state": "SUCCEEDED",
+      "worker_pending": false,
+      "configuration_verified": true
+    },
+    {
+      "kind": "motus",
+      "job": "pt-q5j0ybuo",
+      "state": "FAILED",
+      "worker_pending": false,
+      "configuration_verified": true
+    }
+  ],
+  "authorization": "ok\uff0c\u63d0\u4ea4sco\u8dd1\u5427",
+  "resource_pool": "computing-cluster-01e-02",
+  "per_job": {
+    "gpu": 1,
+    "cpu": 8,
+    "memory_gib": 128,
+    "max_seconds": 10800,
+    "automatic_retries": 0
+  },
+  "sr_scope": "2 tasks x 3 methods x 1 episode, paired initial scene verification; smoke only",
+  "motus_scope": "3 real RoboTwin states; native joint inference, 3 wall repeats and separate component timing; no SR",
+  "motus_assets_verified": true,
+  "background_local_downloads_required": false,
+  "motus_recovery_directory": "/data/code/FastWAM/audit_runs/motus_recovery_20261022_v1",
+  "motus_recovery": {
+    "job": "pt-t7ga2ihb",
+    "state": "FAILED",
+    "configuration_verified": true,
+    "dependency_import_in_target_image": "FAILED: requires GLIBC_2.32, target 2.31",
+    "gpu_preflight": "FAILED before inference"
+  },
+  "motus_sourcebuild_recovery": {
+    "job": "pt-o4d81zpe",
+    "state": "SUCCEEDED",
+    "configuration_verified": true,
+    "build": "COMPLETE",
+    "gpu_preflight": "PASSED",
+    "inference_results_available": true,
+    "source_build_in_worker": true,
+    "build_progress": [
+      "73",
+      "85"
+    ],
+    "attempt": "/data/code/FastWAM/audit_runs/motus_sourcebuild_20261022_v1/jobs/motus/attempts/8f03024d-6c9a-4641-8b17-4a5b893ac816",
+    "hardware": "NVIDIA H100 80GB HBM3",
+    "results": "/data/code/FastWAM/audit_runs/motus_sourcebuild_20261022_v1/RESULTS.json"
+  },
+  "motus_bac_experiment": {
+    "job": "pt-f2s5j536",
+    "state": "SUCCEEDED",
+    "directory": "/data/code/FastWAM/audit_runs/motus_bac_20261023_v1",
+    "results": "/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/RESULTS.json"
+  }
+}

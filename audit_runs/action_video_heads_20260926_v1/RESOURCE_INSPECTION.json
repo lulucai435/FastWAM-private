@@ -1,0 +1,14 @@
+{
+  "inspected_at_utc": "2026-09-26T08:06:21.099951+00:00",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "reference_job": "pt-ygmo479i",
+  "create_help_inspected": true,
+  "running_jobs_query_scope": "first 30 RUNNING jobs, read-only; not exhaustive uniqueness proof",
+  "pool_usage": "+-----------------+----------------+---------------+---------------+------------+-----------+-----------+\n|  RESOURCE NAME  | RESERVED TOTAL | RESERVED USED | RESERVED IDLE | SPOT TOTAL | SPOT USED | SPOT IDLE |\n+-----------------+----------------+---------------+---------------+------------+-----------+-----------+\n|   GPU_NUMBER    |      280       |      130      |      150      |    280     |    88     |    62     |\n| GPU_MEMORY (GB) |     22400      |     10400     |     12000     |   22400    |   7040    |   4960    |\n|   vCPU_NUMBER   |      6160      |     2688      |     3472      |    6160    |   1682    |   1790    |\n|  MEMORY (GiB)   |     64400      |     29380     |     35020     |   64400    |   19178   |   15842   |\n+-----------------+----------------+---------------+---------------+------------+-----------+-----------+\n",
+  "local_cuda_available": false,
+  "local_cuda_error": "304; no /dev/nvidia devices visible",
+  "resource_created": false,
+  "recheck_required_before_submission": true
+}

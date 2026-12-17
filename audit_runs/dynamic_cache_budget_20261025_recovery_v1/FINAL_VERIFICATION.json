@@ -1,0 +1,23 @@
+{
+  "job": "pt-wy9qh499",
+  "state": "SUCCEEDED",
+  "source_manifests_verified": true,
+  "phase_receipts_verified": true,
+  "analysis_receipt_verified": true,
+  "action_shape": [
+    995,
+    4,
+    32,
+    14
+  ],
+  "timing_shape": [
+    995,
+    4,
+    3
+  ],
+  "all_finite": true,
+  "rmse_recomputed_exactly": true,
+  "gates": 112,
+  "sr_measured": false,
+  "deployed_dynamic_latency_measured": false
+}

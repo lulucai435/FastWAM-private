@@ -1,0 +1,43 @@
+{
+  "scope": "Exploratory offline source-candidate screen, followed by fresh rollout only for an eligible predeclared candidate",
+  "data": {
+    "matched_pairs": 42,
+    "paired_scene_groups": 10,
+    "supplement_candidates": 32,
+    "supplement_scene_groups": 10,
+    "merged_scene_groups": 15,
+    "ordinary_success_failure": [15, 17],
+    "labels": "Actual source candidate first8 actions then fixed97 continuation success; no outcome assigned to new replay action",
+    "source_action_candidates_total": 116
+  },
+  "features": {
+    "action": "All112 normalized coordinates of the actually executed first8 action tokens",
+    "state": "Current14 proprio coordinates, log1p plan index, has history and previous budget flags/value",
+    "prefix": "Full2048 pooled shared-first-step hidden coordinates",
+    "world": "Full27648 existing native videoV camera/layer pooled coordinates",
+    "excluded": ["terminal eager candidate hidden", "scene ID", "seed", "final trajectory length", "sampling fraction", "future outcomes", "165 features before acquisition"]
+  },
+  "models": {
+    "families": ["phase_action", "prefix_action", "world_action"],
+    "datasets": ["paired_only", "augmented"],
+    "acquisition": "Scene-weighted L2 logistic; train97 candidates only; full standardized linear+context-action product kernel",
+    "ranking": "Independent L2 logistic on training-scene discordant pairs; training RMS-scaled action deltas plus context interactions; both swapped orders and no intercept",
+    "l2": 0.1,
+    "rank": "Complete nonzero sample-Gram eigenspace; only numerical PSD tolerance, no PCA3 truncation",
+    "threshold_primary": 0.5,
+    "threshold_descriptive": [0.25, 0.75],
+    "selection_rule": "Acquire if q97<threshold; after paying select165 only if pair preference>0.5+1e-12; otherwise retain97"
+  },
+  "validation": "Leave one physical scene group out; supplemental samples from held-out group also excluded; all scalers/kernel fits training-only; no threshold or hyperparameter search",
+  "controls": ["Frozen v1 PCA3 workflow", "Always97", "Always165 direct", "First10 plans165 direct", "Label oracle", "Matched acquisition-count random expected", "All-pairs-paid ranking diagnostic"],
+  "advance_to_rollout": {
+    "reported_primary": "augmented/world_action",
+    "candidate_priority": ["augmented/world_action", "augmented/prefix_action", "augmented/phase_action"],
+    "fixed_criteria": ["threshold0.5 all-state net rescue>0", "threshold0.5 subsequent-plan net rescue>0", "saved-state mean action blocks<165"],
+    "interpretation": "Candidate selection is exploratory development, not a confirmation claim; any chosen auxiliary is explicitly reported as such. Paired-only and descriptive thresholds do not substitute.",
+    "fresh_validation": "New scene seeds, unchanged selected model/threshold, same backend controls, full rollout SR and actual planning latency"
+  },
+  "cost": {"low_action_blocks": 97, "paid_pair_action_blocks": 232, "count_all_acquisitions": true},
+  "timing": "Single-thread CPU single-candidate/pair head timing on predetermined firstfold; excludes GPU features, transfer, video prefill and simulator",
+  "limitations": ["Prior42 states repeatedly used for development", "Outcome-balanced ordinary sampling does not equal deployment prevalence", "Few independent rescue scenes", "Fixed97 continuation labels do not automatically transfer to repeated adaptive policy", "Compared with v1 both representation and objectives change; not an isolated PCA ablation"]
+}

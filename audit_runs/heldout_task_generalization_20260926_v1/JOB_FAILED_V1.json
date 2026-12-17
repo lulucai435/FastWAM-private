@@ -1,0 +1,16 @@
+{
+  "job_id": "pt-ygmo479i",
+  "scheduler_state": "FAILED",
+  "start_time": "2026-09-26T07:51:10Z",
+  "complete_time": "2026-09-26T08:49:05Z",
+  "retries": 0,
+  "collection_succeeded": true,
+  "catalog_succeeded": true,
+  "episodes": 84,
+  "states": 856,
+  "transitions": 772,
+  "failure_stage": "features",
+  "failure_before_model_instantiation": true,
+  "exception": "UnsupportedInterpolationType: now (full_key: output_dir)",
+  "replacement_submitted": false
+}

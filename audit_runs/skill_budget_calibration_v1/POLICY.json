@@ -1,0 +1,50 @@
+{
+  "by_skill": {
+    "grasp_lift_proxy": 60,
+    "transport_proxy": 60,
+    "handover_proxy": 68,
+    "release_proxy": 60,
+    "unknown": 68
+  },
+  "mean_budget": 64.27333333333333,
+  "loss": 0.9820740548319729,
+  "supported_skills": [
+    "grasp_lift_proxy",
+    "transport_proxy",
+    "release_proxy"
+  ],
+  "min_episodes": 12,
+  "min_tasks": 2,
+  "near_tie_fraction_of_fixed68": 0.01,
+  "max_fit_mean_budget": 68,
+  "metrics": [
+    "left_arm_rmse",
+    "right_arm_rmse",
+    "gripper_bit_disagreement",
+    "gripper_transition_time"
+  ],
+  "metric_scales": [
+    0.004482997095683816,
+    0.0044111915758617585,
+    1.0,
+    1.0
+  ],
+  "active_metrics": [
+    true,
+    true,
+    false,
+    false
+  ],
+  "baseline_loss": 1.0,
+  "cohort_sha256": "2749c135ffd54be9aea686528498b6b9db856015f50ef8cb02432a5dee09b1d5",
+  "scan_sha256": "b1ab6466ed149359c4885db02e60c579c9a3f97f630c63bf80a9eafcff56d4f5",
+  "selector_sha256": "93d5c2224c2317279ccc41b55c1a87672e37e2416d5a72fb377e719990b0ddea",
+  "skill_labels_sha256": "38665fbb97a4717f88b8eb4b375c97feece9903e1e4934226817f513e2db646b",
+  "schedule_masks": {
+    "60": "0ac7bf9fe0f88efefc4186a4f521f554748a1ad904a213171d4f573f91f51421",
+    "68": "6a223bee51d355d1ea5e9be3b58b3e90425ffe5fde90d885b9d6ba632138cc6a",
+    "97": "de04f9b909dbe685c08218e6dc819e788a802dc7d0e497c9bc1cef68bb11c1b3",
+    "150": "b5edc82069ed018f9b3597aa5da29c9be6dcc4822235421b30da9f5383de9260",
+    "300": "d2bb54059e83e4702d3de3ad14f7b0c6e8b20258ddbba5057506664cfff222e0"
+  }
+}

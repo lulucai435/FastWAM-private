@@ -1,0 +1,8 @@
+{
+  "job": "pt-w195hia2",
+  "state": "SUCCEEDED",
+  "resource_verified": true,
+  "output_root": "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1",
+  "observed_utc": "2026-11-25T04:23:47.365843+00:00",
+  "manifest_sha256": "7ad51e3cbbc3e64e96d9bdf1b4b80b05bc7cd010d9e9a840ab2145b4c62a92f3"
+}

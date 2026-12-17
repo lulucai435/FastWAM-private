@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "numpy": "1.26.4",
+  "numpy_path": "/data/code/FastWAM/data/robotwin_h64_assets/runtime_numpy126_v1/numpy/__init__.py",
+  "mplib": "0.2.1",
+  "box_float32_float64": true,
+  "physx_collision_world": true,
+  "torch_numpy_roundtrip": true,
+  "opencv_resize": true,
+  "h5py_roundtrip": true,
+  "full_robot_task_initialized": false,
+  "gpu_render_verified": false,
+  "policy_quality_verified": false
+}

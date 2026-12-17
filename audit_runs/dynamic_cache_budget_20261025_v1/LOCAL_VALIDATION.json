@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "DP agrees with exhaustive interval optimization",
+    "Probe prefix and per-layer budgets preserved at every budget",
+    "No completely skipped denoise step",
+    "Isotonic ties and extrapolation",
+    "Fitted models invariant to changing test labels",
+    "Routing uses predicted risk, accepts nonmonotonic risk, and falls back to Full"
+  ]
+}

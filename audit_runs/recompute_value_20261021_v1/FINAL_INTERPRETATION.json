@@ -1,0 +1,38 @@
+{
+  "conclusion": "No incremental world-feature benefit demonstrated by these probes and policy rules",
+  "heldout_task_prediction_wins_C_over_B": 0,
+  "heldout_task_count": 4,
+  "C_vs_B_log_prediction_mse_change": 0.45560679117682623,
+  "combined_heldout": [
+    {
+      "split": "heldout_tasks",
+      "group": "A",
+      "n": 24,
+      "mean": 0.007891977244677642,
+      "p90": 0.008653870970010757
+    },
+    {
+      "split": "heldout_tasks",
+      "group": "B",
+      "n": 24,
+      "mean": 0.011684312446353337,
+      "p90": 0.023153927177190774
+    },
+    {
+      "split": "heldout_tasks",
+      "group": "C",
+      "n": 24,
+      "mean": 0.011553550565925738,
+      "p90": 0.02302764263004064
+    }
+  ],
+  "limitations": [
+    "Historical inputs; held out only from this experiment fitting and selection",
+    "Predictive accuracy is not equivalent to combined scheduling quality",
+    "Combined rules are sequential train-median thresholds with forced 9/300 layer skips; no general optimality claim",
+    "Age-zero BF16 residual reconstruction has nonzero final error; about half held-out single-intervention errors are within 1.1 times this control",
+    "No SR or real latency measurement",
+    "Negative result applies to chosen features and predictor family, not all possible world-aware methods"
+  ],
+  "new_jobs_submitted": false
+}

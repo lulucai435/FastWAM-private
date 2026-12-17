@@ -1,0 +1,132 @@
+{
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "arms": [
+    "fixed97",
+    "acquire_once",
+    "fixed_plan4_once"
+  ],
+  "method": "search",
+  "seed_start": 2026111800,
+  "task_seed_starts": {
+    "handover_block": 2026111800,
+    "hanging_mug": 2026121800
+  },
+  "max_seed_candidates": 100,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "maximum_rollouts": 36,
+  "scenes_per_task": 6,
+  "first_plan_budget": 97,
+  "max_upgrades": 1,
+  "task_method_timeout_seconds": 21600,
+  "phase_timeout_seconds": 43200,
+  "selection": "First native-expert-admissible seed in each predeclared independent scene interval; no policy-outcome or trigger-time filtering",
+  "unknown": "97",
+  "stage_observation": "privileged current simulator state and own causal history; no world-feature predictor claim",
+  "timing": "Within-current-run paired controller+model timings; diagnostic observation and full rollout separate",
+  "missed_stage": "retain and report untriggered rollout; never replace scene or window",
+  "sources": {
+    "schedules": "audit_runs/low97_rescue_20261112_v2/SCHEDULES.json"
+  },
+  "stage_rules": {
+    "version": "stage_proxy_20261117_v1",
+    "near_object_m": 0.25,
+    "approach_progress_m": 0.01,
+    "lifted_above_initial_m": 0.02,
+    "transport_progress_m": 0.005,
+    "first_plan_budget": 97,
+    "low_budget": 97,
+    "high_budget": 165,
+    "max_upgrades": 1
+  },
+  "seed_stride": 100,
+  "fixed_plan_index0": 3,
+  "low_budget": 97,
+  "high_budget": 165,
+  "decision": "Frozen privileged acquire proxy; fixed plan_index0=3 independent of state; fixed97 baseline",
+  "design": "12 new position-band scenes, 3 budget policies, actual trigger-time variation measured not assumed",
+  "scene_bands_order": [
+    "near",
+    "far",
+    "middle",
+    "near",
+    "far",
+    "middle"
+  ],
+  "admission_limit": "100 candidates per scene, independent seed interval; unexpected errors stop, not reject",
+  "inference_value_goal": "Test state-timed versus fixed-position single upgrade at equal maximum incremental action compute (+68 calls)",
+  "estimand": "SR/rescues/harms on all canonical scenes and descriptive timing-mismatched subset; not deployment-ready WAM signal",
+  "frozen_rule_source": "audit_runs/skill_stage_budget_20261117_v1/stage_controller.py",
+  "position_bands": {
+    "handover_block": {
+      "near": [
+        [
+          -0.245,
+          -0.235
+        ],
+        [
+          0.005,
+          0.025
+        ]
+      ],
+      "middle": [
+        [
+          -0.17,
+          -0.15
+        ],
+        [
+          0.1,
+          0.13
+        ]
+      ],
+      "far": [
+        [
+          -0.065,
+          -0.055
+        ],
+        [
+          0.225,
+          0.245
+        ]
+      ]
+    },
+    "hanging_mug": {
+      "near": [
+        [
+          -0.245,
+          -0.235
+        ],
+        [
+          -0.049,
+          -0.039
+        ]
+      ],
+      "middle": [
+        [
+          -0.21,
+          -0.19
+        ],
+        [
+          -0.005,
+          0.005
+        ]
+      ],
+      "far": [
+        [
+          -0.16,
+          -0.151
+        ],
+        [
+          0.039,
+          0.049
+        ]
+      ]
+    }
+  }
+}

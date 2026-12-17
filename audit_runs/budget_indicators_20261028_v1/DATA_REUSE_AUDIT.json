@@ -1,0 +1,8 @@
+{
+  "checked_at": "2026-10-27T17:31:20.490900+00:00",
+  "correction": "The offset460 test episodes are reused from dynamic_cache_budget_20261025_v1; they are NOT globally fresh/blind test episodes. They remain disjoint from this run train20 and validation240.",
+  "earlier_cohort": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/COHORT.json",
+  "overlap_episodes": 12,
+  "runtime_or_selection_changed": false,
+  "interpretation": "Retrospective indicator screening on reused heldout episodes; no blind-validation claim. Sealed protocol/code preserved; this addendum corrects the fresh wording."
+}

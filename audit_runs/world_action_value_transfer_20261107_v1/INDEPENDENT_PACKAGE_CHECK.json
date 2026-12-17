@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "archive": "FastWAM_world_action_value_transfer_20261107_v1.tar.gz",
+  "bytes": 11815081,
+  "sha256": "016b4204e186fe3f1fa39dbecdc971943b8f8ecf7c9b57ee289ffd0c3a5a6460",
+  "frozen_manifest_entries_verified_from_tar": 141,
+  "package_records_verified": 506,
+  "unsafe_archive_members": 0,
+  "credential_configuration_paths": 0,
+  "scope": "Independent root-agent check of final immutable archive, contents and frozen source closure; no GPU execution."
+}

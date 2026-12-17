@@ -1,0 +1,15 @@
+# @package _global_
+
+defaults:
+  - robotwin_uncond_3cam_384_release_1e-4
+  - _self_
+
+# num_frames counts raw state steps: H+1, before video subsampling by four.
+# Inherit the released setup, including normalization, initialization and loss.
+data:
+  train:
+    num_frames: 65
+    skip_padding_as_possible: false
+  val:
+    num_frames: 65
+    skip_padding_as_possible: false

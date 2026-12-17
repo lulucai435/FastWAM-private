@@ -1,0 +1,20 @@
+{
+  "job_id": "pt-wiebllrm",
+  "job_uid": "692d9df8120543ba835ae8a6495874f7",
+  "platform_state": "SUCCEEDED",
+  "start_time": "2026-09-25T11:44:30Z",
+  "complete_time": "2026-09-25T12:10:30Z",
+  "runtime_seconds": 1560,
+  "current_retries": 0,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "cases_complete": 4,
+  "joint_prefills": 44,
+  "cached_action_probes": 12,
+  "completed_action_nfe": 560,
+  "environment_steps": 0,
+  "training_steps": 0,
+  "cpu_collection_verified": true,
+  "tensor_artifact_hashes_verified": 28,
+  "unique_upstream_root_cause_proven": false,
+  "recovery_data_merged": false
+}

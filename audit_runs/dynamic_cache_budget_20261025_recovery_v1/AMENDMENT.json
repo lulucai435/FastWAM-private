@@ -1,0 +1,16 @@
+{
+  "parent_job": "pt-88q9ivn7",
+  "parent_state": "FAILED",
+  "cause": "Undetermined: logs end during compile/warmup; no Python exception; platform worker Deleted",
+  "input_reuse": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs",
+  "data_sha256": "dfcb94615fbd52ee315ee3ab944f0b26f7f051f0d227bb751c0ff16cef669678",
+  "changes": [
+    "No dataset decode in GPU process",
+    "One action-budget graph per child process",
+    "TORCHINDUCTOR_COMPILE_THREADS=2",
+    "Verified completed phase checkpoints survive retries",
+    "Per-phase exit codes and cgroup memory telemetry"
+  ],
+  "timing_limitation": "Budgets measured in separate sequential processes on same GPU instead of interleaved. Candidate-only timings; no online selector speedup or SR claim.",
+  "method_unchanged": true
+}

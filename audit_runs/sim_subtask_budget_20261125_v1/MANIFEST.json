@@ -1,0 +1,30 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/analyze.py": "200b4736a0a009fc6f0a03c2d7fb863e27710d2ebed3328e489f2018fcb003c4",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/budget_router.py": "1a455fdacb326813f60ac93eba314ecb65b8e1e510225ff17099f6b74908f393",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/common.py": "02aa67b774e5a5bfff11155b44c49525df5e12a579bd7448806e5a6d57872f80",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/phase_controller.py": "a9568ceff13d122cb072b28f46c229c7cb619edc1ed597a41df416958ebfcfeb",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/runner.py": "54f474fdb97f3625154c65b149d03f5d0cc77dedc0907bc5c9f0d62d21e1a847",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/scene_admission.py": "7f16d4040b09bf79ac659f2d6c5c487cbbdd6a47c0f235ba6fe35461373b15c3",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/scene_perturbation.py": "6ec0577fe3738c793cd42e581a047db02cd6277495970739db5fbae8e7f052ed",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/scene_state.py": "34485880823b47fd76e4e222136eef1ccbbd5de098276a086928f69362696a53",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/sr_adapter.py": "bc6482ff28537a773e2c3ed5229fe00eeba6ffe0b9bd7fa877d718013d34b016",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/stage_controller.py": "9164a13f189fd5610446d0f93feda24fc817eaec97cdd2e649d5dfecadde65c8",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/stage_observer.py": "da69d368dbdf0c91cb357fca3776d8fd90180fd5beef80133e1431ed6c327645",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/submit.py": "09426d9a9557eb55c794c52a478935a4bcc45500d6b6905d4e7f128d7d04ba18",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/runtime_env_sco.sh": "c9820381ee3c39df3023886a598f68a2f2fd40241036fa467ba24dff1976d039",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/worker.sh": "005037fd65f6edda51ec8e5359dd130332fd5bdff2455922ee84db939c8ac9b0",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/CASES.json": "607e7d28e04640e8b46ea8bf347fce519e9e195267ce575694eb7f68ff1e2e29",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/PROTOCOL.json": "e9ac61e774d01ece3e28c4d273af888cf410c53534dbce40495015f609ad2ef3",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/SCHEDULES.json": "3e2b668233ca953b739656f5209d62937e2a400bed291c9c04c2b1d69851ac8b",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/robotwin_root/script/eval_policy.py": "3360293db8de8b5f36bbd58af3350f3002ea633a9d09956640956e39fe129978",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/robotwin_root/script/test_render.py": "8cee3e7082f6ffa225fb67af23e540c093254f9093488d4dae1ce395dad92c5f",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/jobs/0/plan.json": "5e22d6214a3cc20e6cd2eec2ecd452ec34689122289ef3b6d7c0c50512715dfa",
+    "/data/code/FastWAM/audit_runs/sim_subtask_budget_20261125_v1/jobs/RESOURCE_TEMPLATE.json": "0d5aa82e3d6aeb81c8789a4880fe391137670e3738a173ec1c480635e2a2e064",
+    "/data/code/FastWAM/audit_runs/within_task_state_timing_20261124_v1/MANIFEST.json": "56f2537746574b1406513fd5b1912d6c17bb130696295ee364268e8eb5f1a02c",
+    "/data/code/FastWAM/audit_runs/rgb_action_phase_20261125_v1/compare.py": "872988d1163098a5a21b0498c865d988517d8f91224c19313cbf9c68af3bcb65",
+    "/data/code/FastWAM/audit_runs/rgb_action_phase_20261125_v1/COHORT.json": "e0d72209fcb4c2e3262c06beab772d1f71f3d76b8b9b874bd5ac07f48447c457",
+    "/data/code/FastWAM/audit_runs/within_task_state_timing_20261124_v1/pairs/handover_block/0000.json": "9130372dd57d56818fb4c19c8d4b61f7e3627dd039085b2531c17f765e6adaf2",
+    "/data/code/FastWAM/audit_runs/within_task_state_timing_20261124_v1/pairs/hanging_mug/0000.json": "15713581a86be4c2a77fb17ae7d9230081b8dc2c556c841efb3771f9c06f7172"
+  }
+}

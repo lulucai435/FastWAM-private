@@ -1,0 +1,20 @@
+{
+  "harness_manifest_sha256": "76192916cff5614d60c3fbacf4e0e16c8e7a275b1d505dc1cd98f81f1d5719f1",
+  "failed_predecessor": "pt-z8rztyll",
+  "cause": "uv CLI absent in worker PATH",
+  "corrected_behavior": "Use existing project .venv Python if uv unavailable",
+  "checks": [
+    {
+      "name": "frozen input/source/v1 eager hashes",
+      "result": "108 states verified; pass"
+    },
+    {
+      "name": "fallback interpreter without uv in PATH",
+      "result": "torch, pytest, hydra and matplotlib import; 6 passed in 51.03s"
+    },
+    {
+      "name": "frozen syntax, manifest and same resource request",
+      "result": "pass"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "rows": 864,
+  "unique_rows": 864,
+  "rows_per_group": {
+    "60/Full": 72,
+    "60/Random": 72,
+    "60/A_shared": 72,
+    "60/A": 72,
+    "60/B_shared": 72,
+    "60/B": 72,
+    "30/Full": 72,
+    "30/Random": 72,
+    "30/A_shared": 72,
+    "30/A": 72,
+    "30/B_shared": 72,
+    "30/B": 72
+  },
+  "null_checks": 338,
+  "null_max_h32_rmse": 0.0,
+  "null_max_e24_abs": 0.0,
+  "real_qkv_checks": 72,
+  "source_files_verified": 106,
+  "source_mismatches": [],
+  "prototype_hash_matches": true,
+  "checkpoint_verified_on_worker": true,
+  "prediction_archives": 864,
+  "job": "pt-xqlp181h",
+  "sco_state_observed": "SUCCEEDED",
+  "complete_time": "2026-10-10T18:27:50+08:00",
+  "all_error_metrics_finite": true
+}

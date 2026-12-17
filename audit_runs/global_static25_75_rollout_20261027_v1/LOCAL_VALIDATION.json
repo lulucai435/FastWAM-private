@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "Existing global mask bank used unchanged:25=232 calls;75=97 calls",
+    "Unknown fixed method rejected rather than silently falling back to Full",
+    "Actual native evaluator replays both methods without expert admission",
+    "Failed native step-limit episodes counted and durable",
+    "Complete episodes skipped and incomplete episodes replay canonical scenes",
+    "Changed initial observations fail before execution",
+    "Missing canonical scenes fail; existing parent pairs never modified"
+  ],
+  "gpu_validation": "Existing deployment runtime reused; CUDA initialization, finite repeated-action equality and no steady-state compilation are worker gates"
+}

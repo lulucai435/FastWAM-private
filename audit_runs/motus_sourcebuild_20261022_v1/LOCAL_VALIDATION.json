@@ -1,0 +1,22 @@
+{
+  "python_syntax": "PASS",
+  "shell_syntax": "PASS",
+  "official_setup_entrypoint": "PASS: setup.py --name under forced-source-build configuration",
+  "source_sha256": "f03485c9a49a4d68d0733acdcad80ab0e72afa025a777fdc2966ceccf9d51765",
+  "local_environment": {
+    "torch": "2.7.1+cu128",
+    "python": "3.10.21",
+    "glibc": "2.31",
+    "gcc": "9.4.0",
+    "nvcc": "12.6.85",
+    "cpu_quota": 2,
+    "memory_gib": 8
+  },
+  "full_build": "Pending on SCO 8 CPU / 128 GiB worker",
+  "gpu_kernel_test": "Pending before model loading",
+  "source_modified": false,
+  "build_tools": {
+    "pip": "25.0.1",
+    "wheel": "0.45.1"
+  }
+}

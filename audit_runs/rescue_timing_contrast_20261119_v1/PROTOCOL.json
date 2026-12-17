@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "experiment": "rescue_timing_contrast_20261119_v1",
+  "status": "prepared_not_launched",
+  "purpose": "Complete within-scene contrasting labels for when a single97-to165 upgrade helps, is neutral, or harms",
+  "research_gap": "The current physical single-upgrade dataset contains20scenes but only2with different labels across tested positions; this experiment densifies same-scene timing comparisons",
+  "cohort": "Five explicitly selected, previously exposed development scenes; three earlier rescue scenes and two earlier harm scenes",
+  "selection_uses_prior_outcomes": true,
+  "prospective_new_scene_validation": false,
+  "independent_unit": "canonical_scene, not window or rollout; same task/scene IDs from different source batches are distinct",
+  "independent_scenes": 5,
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "grid": {
+    "plan_numbers1": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "start_indices0": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "upgrade_width": 1,
+    "upgraded_budget": 165,
+    "all_other_plans_budget": 97,
+    "cold_start_plan1_budget": 97,
+    "total_target_interventions": 35
+  },
+  "expected_new_count": 27,
+  "existing_count": 8,
+  "expected_rollouts": 27,
+  "maximum_new_rollouts": 27,
+  "existing_controls": 5,
+  "new_control_rollouts": 0,
+  "execution": {
+    "cases_source": "CASES.json.tasks contains only new GPU rollouts",
+    "reuse_source": "CASES.json.existing_interventions contains8verified completed identical-scene identical-single-upgrade trials",
+    "run_all_new_windows_even_after_success": true,
+    "early_stopping_on_outcome": false,
+    "new_native_expert_admission": false,
+    "replace_scene_after_policy_failure": false,
+    "unreached_window": "Record actual reachability and outcome; never fabricate an upgrade",
+    "resume": "Reuse completed valid episode files; preserve failed-attempt diagnostics; do not overwrite old source experiments"
+  },
+  "budget_identity": {
+    "low_name": "terminal_plain_b97",
+    "low_calls": 97,
+    "low_mask_sha256": "1cb29bfe1cec4bf24c0e7c4054b07ba4d5188a5b4524f94d013607944cd959ed",
+    "high_name": "global50",
+    "high_calls": 165,
+    "high_mask_sha256": "0ee838856939dce145f2acdf030a07fb728d74be12b9732c3bc06e1861bad684",
+    "incremental_calls_per_executed_upgrade": 68
+  },
+  "runtime_identity": {
+    "H": 32,
+    "N": 10,
+    "execute_actions_per_plan": 8,
+    "condition": "Keep source model checkpoint, sampler,precision and backend semantics; check paired prefixes, do not assume backend identity from GPU model alone"
+  },
+  "canonical_reconstruction": {
+    "pair_copy": "Copy source_pair byte-for-byte to local pair_path; retain its original episode_id and RNG snapshots",
+    "source_pair_sha_required": true,
+    "source_control_sha_required": true,
+    "position_perturbation": "For source pairs with perturbation/initial_perturbation, restore the original native_xy_bands_v1 setup hooks before canonical reset; source canonical file contents must remain unchanged",
+    "same_instruction_and_noise": true
+  },
+  "causal_integrity": {
+    "baseline": "Every source_control must have97budget at every plan",
+    "pre_upgrade": "All prior inputs, actions and physical observations match the all97control exactly",
+    "at_upgrade": "Current model input and physical observation match the all97control; action may first differ here",
+    "post_upgrade": "Actual closed-loop continuation with97; do not splice the original baseline trajectory",
+    "capture": "Save each plan input, action, hashes and stage observation, plus endpoint and native-success video"
+  },
+  "estimand": "For each tested p, final_success(single165_at_p_then97)-final_success(all97), in{-1,0,+1}",
+  "analysis": {
+    "complete_grid": "Report all35positions including8reused trials; split reused versus new provenance",
+    "within_scene": "Compare timing labels within each canonical scene first; preserve rescue/neutral/harm distinctions",
+    "signals": "Current pre-action state and previous planned actions only; the current165output and later outcomes are labels/diagnostics",
+    "uncertainty": "Group by canonical scene;35windows are not35independent initial scenes",
+    "no_counterfactual_splicing": "Multiple positive single-upgrade labels cannot be added to claim a multi-upgrade rollout SR",
+    "speed": "Report realized action-block calls; diagnostic I/O, simulator and model timing separately; no general speedup claim"
+  },
+  "limits": [
+    "Development cohort is selected on prior rescue/harm results; this is timing-label discovery, not new-scene SR validation.",
+    "Only p2..p8 single upgrades are tested; absence of rescue in this grid does not prove no useful upgrade elsewhere.",
+    "Full165 control is optional and absent for these sources; it is not required to estimate the single-upgrade versus all97 effect.",
+    "Simulator contact/position is privileged diagnostic state; do not call it a learned WAM signal.",
+    "Different plan numbers can succeed in the same scene; no uniqueness/optimality claim."
+  ],
+  "scene_summary": [
+    {
+      "cohort_id": 0,
+      "task": "hanging_mug",
+      "source_root": "skill_stage_budget_20261117_v1",
+      "source_canonical_scene_id": 1,
+      "scene_seed": 2026112701,
+      "source_fixed97_success": false,
+      "new_count": 6,
+      "existing_count": 1
+    },
+    {
+      "cohort_id": 1,
+      "task": "handover_block",
+      "source_root": "stage_timing_shift_20261118_v1",
+      "source_canonical_scene_id": 1,
+      "scene_seed": 2026111902,
+      "source_fixed97_success": false,
+      "new_count": 5,
+      "existing_count": 2
+    },
+    {
+      "cohort_id": 2,
+      "task": "hanging_mug",
+      "source_root": "stage_timing_shift_20261118_v1",
+      "source_canonical_scene_id": 3,
+      "scene_seed": 2026122100,
+      "source_fixed97_success": false,
+      "new_count": 5,
+      "existing_count": 2
+    },
+    {
+      "cohort_id": 3,
+      "task": "hanging_mug",
+      "source_root": "stage_timing_shift_20261118_v1",
+      "source_canonical_scene_id": 0,
+      "scene_seed": 2026121800,
+      "source_fixed97_success": true,
+      "new_count": 5,
+      "existing_count": 2
+    },
+    {
+      "cohort_id": 4,
+      "task": "hanging_mug",
+      "source_root": "stage_timing_shift_20261118_v1",
+      "source_canonical_scene_id": 5,
+      "scene_seed": 2026122300,
+      "source_fixed97_success": true,
+      "new_count": 6,
+      "existing_count": 1
+    }
+  ],
+  "maximum_rollouts": 27,
+  "task_method_timeout_seconds": 24000,
+  "phase_timeout_seconds": 42000,
+  "task_seed_starts": {
+    "handover_block": 2026111902,
+    "hanging_mug": 2026112701
+  },
+  "task_seed_starts_usage": "Compatibility field for runtime argument validation only; all actual resets use each frozen canonical scene_seed and RNG, never sample from these starts"
+}

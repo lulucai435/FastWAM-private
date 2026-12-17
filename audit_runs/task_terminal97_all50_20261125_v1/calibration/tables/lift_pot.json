@@ -1,0 +1,20 @@
+{
+  "task": "lift_pot",
+  "input_fingerprint": "acb1974110ea6fe66f3e0221f4be8732f2b1789c860fdeb23ce0fe88a4ea3360",
+  "state_receipts_sha256": "6b5c75c2fdea5506d89c9e00eaaf32cea11ba66e2bf4f7ca656407dd890537bc",
+  "inputs_manifest_sha256": "9578bc267e4bcd6a0cd8c3ffbcfd6d9168d760d652cfe939448076c282782acd",
+  "episodes": [
+    6057,
+    6141,
+    6163,
+    6223,
+    6246,
+    6297,
+    6444,
+    6522
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "64372cc5d341269424011c63c5a67a93b8a4268030078ef966480939114ff0dd",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

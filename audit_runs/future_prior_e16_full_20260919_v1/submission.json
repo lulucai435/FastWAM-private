@@ -1,0 +1,136 @@
+{
+  "job_id": "pt-zoi68f2m",
+  "display_name": "fastwam-future-prior-e16-full-0919-v1",
+  "created_at": "2026-09-19T22:49:42+08:00",
+  "observed_state": "INIT",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "source_snapshot": "/data/code/FastWAM/audit_runs/future_prior_e16_pilot_20260919_v1/source",
+  "source_sha256": "b037b438d6798b88fd7c9020a36e250981d13ba447c8c7f415dae46b512a0bf7",
+  "required_pilot_directory": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_pilot_v1",
+  "required_pilot_complete_sha256": "723b18ba776475886e108887652b089497cc3a87099db7869c861084afda5e72",
+  "passed_smoke_result_sha256": "7597125ec8f435420030d2d2e0efb746b9d856b438f5e2a3603ca49fee28682f",
+  "asset_manifest_sha256": "28a2fb1cd99822ff6a14b0e848cac57a17aa42cdd5cb99002c699c814ee7bc81",
+  "output_directory": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1",
+  "authorization": "AUTHORIZATION.md",
+  "execution_timeout_seconds": 14400,
+  "termination_grace_seconds": 30,
+  "automatic_retries": 0,
+  "planned_tasks": 12,
+  "planned_episodes": 36,
+  "preflight": {
+    "source_all_204_files_verified": true,
+    "protected_files_matching_gpu_validated_source": 69,
+    "pilot_artifacts_and_25_transitions_verified": true,
+    "task_file_sha256": "7a5e3d66db3409a134342dc54d47a576d9682be67eb6cb554fe373197c7f011b",
+    "asset_manifest_verified": true,
+    "no_duplicate_full_job": true,
+    "output_absent_before_submission": true,
+    "workspace_pool_association": "ACTIVE",
+    "pool_spot_idle_gpus_at_preflight": 11,
+    "member_numeric_quota": "Not exposed by workspace describe; normal ACP admission, no quota override"
+  },
+  "resolved_config_verified": true,
+  "worker_phase": "Pending",
+  "actual_gpu_model_verified": false,
+  "real_collection_progress_verified": false,
+  "experiment_B_complete": false,
+  "resolved_job": {
+    "subscription_name": "0197ee17-b6eb-7846-b2b4-a77c5f509b92",
+    "resource_group_name": "default",
+    "zone": "cn-sh-01z",
+    "workspace_name": "share-space-01e",
+    "name": "pt-zoi68f2m",
+    "uid": "8f21f878bd7b4267a7d6a4d2a39ee610",
+    "display_name": "fastwam-future-prior-e16-full-0919-v1",
+    "id": "/subscriptions/0197ee17-b6eb-7846-b2b4-a77c5f509b92/resourceGroups/default/zones/cn-sh-01z/workspaces/share-space-01e/trainingJobs/pt-zoi68f2m",
+    "ownership": {
+      "requestor_id": "",
+      "tenant_id": "0197ee17-b6eb-7846-b2b4-a77c5f509b92",
+      "user_id": "019bb190-a5dc-7d45-be4f-e7d616899101",
+      "user_name": "L202500128"
+    },
+    "framework": "PYTORCH",
+    "roles": [
+      {
+        "image_path": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+        "name": "Worker",
+        "resource_spec": [
+          {
+            "description": "1XN6lS-80GB",
+            "limits": {
+              "cpu": "22",
+              "device": "1",
+              "memory": "230",
+              "nvidia.com/gpu": "1"
+            },
+            "name": "N6lS.Iu.I10.1",
+            "replicas": 0,
+            "requests": {
+              "cpu": "22",
+              "device": "1",
+              "memory": "230",
+              "nvidia.com/gpu": "1"
+            }
+          }
+        ],
+        "startup_script": "bash /data/code/FastWAM/audit_runs/future_prior_e16_pilot_20260919_v1/source/scripts/run_future_prior_pipeline.sh /data/code/FastWAM/audit_runs/future_prior_e16_pilot_20260919_v1/source /data/code/FastWAM/audit_runs/fixed_n_closed_loop_20260917_assets /data/ckpt/FastWAM/audits/20260919_future_probe_validation_v2 /data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1 full /data/ckpt/FastWAM/audits/20260919_future_prior_e16_pilot_v1",
+        "total_replicas": 1
+      }
+    ],
+    "mount": [
+      {
+        "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+        "endpoint": "",
+        "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+        "mount_options": "",
+        "mount_path": "/data",
+        "name": "",
+        "region": "",
+        "subdir": "/L202500128",
+        "type": "PV_AFS",
+        "zone": "cn-sh-01e"
+      }
+    ],
+    "tensorboard": {
+      "log_path": ""
+    },
+    "scheduling": {
+      "priority": "NORMAL",
+      "quota_type": "SPOT",
+      "scoring_strategy": {
+        "type": "LEAST_ALLOCATED"
+      }
+    },
+    "resource_pool": {
+      "display_name": "computing_cluster_01e_02",
+      "name": "computing-cluster-01e-02",
+      "vpc_id": "01984147-90dc-76cb-8daa-b7dbf2d35ef1",
+      "zone": "cn-sh-01e"
+    },
+    "state": "INIT",
+    "root_mapping": false,
+    "fault_tolerance": {
+      "backoff_limit": 0,
+      "rules": []
+    },
+    "ssh": {
+      "auto_key_setup": false,
+      "config_mount_path": ""
+    },
+    "create_time": "2026-09-19T22:49:42+08:00",
+    "update_time": "2026-09-19T22:49:42.144134+08:00",
+    "fine_tuning_specs": "",
+    "async_checkpoint": {
+      "max_ckpt_rounds": 0
+    },
+    "lme": {
+      "current_retries": 0,
+      "enable_checker": false,
+      "enable_health_monitor": false,
+      "enable_warmingup": false,
+      "max_retries": 0
+    },
+    "AdditionalProperties": {}
+  }
+}

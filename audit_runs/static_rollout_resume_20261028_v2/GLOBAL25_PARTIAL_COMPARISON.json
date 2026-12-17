@@ -1,0 +1,25 @@
+{
+  "complete": false,
+  "paired_scenes_verified": true,
+  "video_hashes_verified": true,
+  "methods": {
+    "global25_cg": {
+      "n": 220,
+      "successes": 197,
+      "sr": 0.8954545454545455,
+      "mean_model_ms": 49.45394682674703
+    },
+    "global50_cg": {
+      "n": 220,
+      "successes": 198,
+      "sr": 0.9,
+      "mean_model_ms": 42.51398927208039
+    },
+    "full_cg": {
+      "n": 220,
+      "successes": 196,
+      "sr": 0.8909090909090909,
+      "mean_model_ms": 57.70526736741177
+    }
+  }
+}

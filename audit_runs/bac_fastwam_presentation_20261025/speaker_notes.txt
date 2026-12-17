@@ -1,0 +1,97 @@
+01. BAC × FastWAM
+本报告以 FastWAM 的实际实现和审计结果为主。Global50 是整层 residual ACS 适配，不等于原版 BAC 的完整逐项复现。报告把已有结果、限制和后续提案分开。
+
+02. 已建立一个可测量的缓存加速基线
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/REPORT.md
+1.37× 指 58.731/42.948。0.002904 是同状态同初始噪声下相对优化 Full 的前 8×14 动作 RMSE，先逐状态计算再取均值。动态预算尚未实现。
+
+03. FastWAM：一次世界表示，支持多步动作去噪
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/src/fastwam/models/wan22/fastwam.py
+视频 prefill 不等于完整未来视频生成。当前图像 VAE 和视频 prefill 每个 chunk 一次；动作各去噪步读取固定视频 KV。
+
+04. 缓存的是同层增量，不是整个去噪步
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+完整执行一个动作层后缓存 residual=输出−输入。复用时用当前输入+最近一次该层的 residual，省去该层 attention、cross-attention 和 FFN。动作 scheduler 的 10 次更新保留；不同层更新位置不同。下方为示意，不是实际调度。
+
+05. BAC 提供 ACS 与 BUA；Global50 采用整层 ACS
+https://arxiv.org/html/2506.13456v1
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+原版BAC以同任务不同episode的相似规律为依据，为给定任务推理前计算调度。预算S是预先指定的cache update次数，主实验报告S=7和S=10；ACS优化位置，BUA补充部分更新，因此最终计算量可能因任务或模块不同。Global50是我们采用的整层ACS适配，多个任务共享全局相似度统计，不使用BUA。另有完整子模块ACS+BUA移植实验，后页单独比较。
+
+06. 一张相似度表，可以生成多张预算调度表
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/protocol.py
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/global50.json
+36 个校准状态来自 12 个 RoboTwin 任务，每任务一个 episode 的前中后各一状态。对每个状态完整运行，收集每层各去噪步的 residual。平均的是 cosine 矩阵，而不是 residual。Global25、Global50 已测；其他预算是后续候选。
+
+07. ACS：固定更新次数，优化更新位置
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/protocol.py
+https://github.com/ky-ji/BAC/blob/main/BACInfer/analysis/optimal_cache_scheduler.py
+这里解释的是我们与官方代码采用的“区间起点作为缓存来源”的评分。给定每层更新次数 m，令 cost(a,b)=sum(S[a,j], j=a..b)。动态规划 D(m,t) 枚举最后一次更新位置 k，取 D(m−1,k−1)+cost(k,t) 的最大值。首步必须更新，回溯得到位置。示意位置 1,4,8 并非实际 Global50 的某一层。
+
+08. Global50 的真实调度：每步复用数量不同
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/global50.json
+Global50 的 50% 指首步以外 270 个可跳过层调用中的 135 个，全部 300 个调用的实际跳过比例为 45%。每层更新预算先确定，ACS 优化位置，再修复空步并保持各层预算。所有 10 个去噪步都有至少一层重算。
+
+09. 校准与评估：同任务，不同 episode
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+早期校准/验证/测试各36状态，共108。每个任务的3条episode分别用于cal/val/test，每条取前中后。最新409状态来自12条测试episode，间隔8帧取样。模型动作不在环境执行。409状态不是409个独立episode；重复计时也不是新增样本。未验证FastWAM新任务泛化。
+
+10. Global50：完整调用加速 1.37×
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/REPORT.md
+完整调用58.731→42.948ms；动作事件37.2487→21.0403ms。每状态三次计时中位数后对409状态求平均。排除加载、首次编译预热、仿真；模型调用包含动作返回CPU。独立event不能直接与wall各项相加。
+
+11. 完整 BAC 移植没有超过整层 Global50
+/data/code/FastWAM/audit_runs/full_bac_20261021_v1/attempts/bac_d43394a4-6dc9-4572-a52a-0a7da408b61e/REPORT.md
+本实验参考BAC v1与固定官方代码，使用多任务36状态全局校准，是FastWAM移植而非DP-T复现。RMSE针对整个32×14动作，基准native Eager Full。m7表示ACS每子模块初始更新7/10；k5为BUA选择5个上游模块，可能补充更新。各配置预算不匹配，不能据此宣称BAC机制本身更差。历史实验视频路径尚未采用最新全部优化。
+
+12. 动作 RMSE 的基准必须说清楚
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+/data/code/FastWAM/audit_runs/next_wam_20261022_v1/RESULTS.json
+最新RMSE先对每状态前8动作×14维计算RMSE，再对409状态取算术均值。优化Full本身相对EagerFull有编译数值差异。各RMSE不能线性相减。6个rollout是2任务×3方法×每任务每方法1episode，各方法2/2成功，不能称充分SR验证。
+
+13. 直接复用旧视频 K/V：只省几毫秒，偏差明显上升
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/REPORT.md
+启动时前两个chunk均刷新，然后按period刷新。p2实际219/409次刷新，所以不能严格按刷新比例50%计算总时间。当前VAE和显式proprio仍新鲜。跨chunk视频缓存按episode重置，动作residual仍每chunk清空。旧KV导致明显更大动作偏差；尚无学习式更新器或JEPA训练结果。
+
+14. 系统目标：为一次规划分配两类计算成本
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+已验证动作侧固定Global50加速；视频侧仅测直接旧KV复用和简单外推。JEPA式latent预测器可以作为候选世界更新器，但尚未训练，不能作为实验证明。现有交叉实验没有支持稳定的额外误差放大，不能声称两侧必须耦合。系统共同目标为闭环成功率与端到端延迟。
+
+15. 下一步：让每次规划选择不同缓存预算
+同一全局相似度表可离线生成多个预算调度。当前Global50每个chunk固定同表。未来可用一个低成本selector选择不同表，保持每个chunk动作residual重新建立。图中动态预算序列是示意，不是实际数据或按任务阶段的已验证结论。若用浅层探测，应把共同前缀与探测成本计入预算并生成兼容的剩余调度。
+
+16. 动态计算已有先例，需要明确我们的差异
+BAC: https://arxiv.org/html/2506.13456v1
+SAG: https://arxiv.org/html/2601.12894v1
+D3P: https://arxiv.org/abs/2508.06804
+DiCache: https://arxiv.org/abs/2508.17356
+SAG根据观测预测mask，其目标剪枝率固定；A.3在91%目标下报告实际偏离不超过1.6%。不能描述成完全固定mask，也不能描述成像25%/75%这样主动大范围分配预算。D3P用RL联合训练policy和adaptor改变去噪stride。DiCache为图像/视频扩散的浅层probe，未直接验证FastWAM。
+
+17. 先找能预测缓存敏感度的低成本信号
+DiCache: https://arxiv.org/abs/2508.17356
+TeaCache: https://arxiv.org/abs/2411.19108
+SAG: https://arxiv.org/html/2601.12894v1
+浅层probe可比较第1/2去噪步，但需要对共同计算前缀重新生成预算兼容的调度，并计入GPU同步/图切换等成本。视觉变化小不等于动作不敏感。已有recompute_value实验的特定视频统计特征未在4个heldout任务上稳定胜过action侧特征，不能把视频信号当作现成有效指标。误差预测器需离线Full标签，不在线额外跑Full。
+
+18. 下一步实验：先确认空间，再验证指标与闭环
+第一阶段离线oracle只用来判断各状态最合适预算是否有足够差异，不是可部署方法。候选包括Full/25/50及更激进65/75；更高预算必须实测。若只在Full/25/50切换，不能指望平均延迟优于始终Global50，除非测量证据显示其他因素。第二阶段episode与task分开测试，防止同轨迹泄漏；第三阶段比较同平均延迟或同SR的Pareto，增加同平均预算随机分配基线。误差阈值并不自动保证SR。
+
+19. 附录 A｜Motus 支持迁移，但结构与预算口径不同
+/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/RESULTS.json
+/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/PROTOCOL.json
+校准8任务24状态，评估12任务36状态，其中4任务12状态未参与缓存校准。未见任务不等于未见预训练任务。缓存joint attention三个分支各自gated residual以及video CA/FFN；action与understanding FFN仍算。无BUA、无闭环SR。全16×14动作RMSE对nativeFull，不能和FastWAM前8×14直接比较。
+
+20. 附录 B｜结果口径与实验来源
+最新方法说明：/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+最新REPORT：/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/REPORT.md
+完整BAC对照：/data/code/FastWAM/audit_runs/full_bac_20261021_v1/attempts/bac_d43394a4-6dc9-4572-a52a-0a7da408b61e/REPORT.md
+调度生成：/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/protocol.py
+调度mask：/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/global50.json
+闭环smoke：/data/code/FastWAM/audit_runs/next_wam_20261022_v1/RESULTS.json
+Motus：/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/RESULTS.json
+
+21. 附录 C｜阅读与复现入口
+主要参考BAC的2025年v1和本地固定官方代码。SAG、DiCache、D3P、TeaCache只作相关工作和候选指标参考，没有宣称它们已在FastWAM中复现。

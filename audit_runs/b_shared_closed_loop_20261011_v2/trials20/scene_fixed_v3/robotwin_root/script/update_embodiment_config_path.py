@@ -1,0 +1,1 @@
+../../../../robotwin_source/third_party/RoboTwin/script/update_embodiment_config_path.py

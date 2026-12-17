@@ -1,0 +1,18 @@
+{
+  "job_id": "pt-t41vs0gz",
+  "state_at_submission": "STARTING",
+  "display_name": "fastwam-head-aware-v3-gate-a-0928",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "gpus": 1,
+  "quota": "SPOT",
+  "retry_times": 0,
+  "mount_paths": [
+    "/data",
+    "/share"
+  ],
+  "startup_script": "bash /data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/frozen_v3/run_gate_a.sh",
+  "create_time": "2026-09-28T02:20:22+08:00"
+}

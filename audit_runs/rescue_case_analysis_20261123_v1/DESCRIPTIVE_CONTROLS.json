@@ -1,0 +1,1353 @@
+{
+  "protocol": "Actual saved paired actions, all available single upgrades from declared historical corpus. Repeated windows per scene are dependent; descriptive not population inference. No fitting, thresholds, AUC or model selection.",
+  "summary": {
+    "rescued": {
+      "interventions": 24,
+      "scenes": 10,
+      "joint_rms_deg_median": 0.13419402713004913,
+      "joint_rms_deg_min": 0.07767956148422613,
+      "joint_rms_deg_max": 0.19638699103780002,
+      "close_crossing_changed": 0
+    },
+    "unchanged": {
+      "interventions": 72,
+      "scenes": 24,
+      "joint_rms_deg_median": 0.14519327444845387,
+      "joint_rms_deg_min": 0.08503652135185528,
+      "joint_rms_deg_max": 0.24077310764324134,
+      "close_crossing_changed": 0
+    },
+    "regressed": {
+      "interventions": 10,
+      "scenes": 2,
+      "joint_rms_deg_median": 0.10960904837922703,
+      "joint_rms_deg_min": 0.07136440684311356,
+      "joint_rms_deg_max": 0.1609050197020181,
+      "close_crossing_changed": 0
+    }
+  },
+  "excluded": [
+    {
+      "scene": "click_alarmclock:669e2585f4c8f1e553975c148989d7f3a9327f794df58c391cb998a141c1b637",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "click_alarmclock:56e28cac79529dc2dedc42666eee3eedfdc537d92007c0b168852b5a4fe2d37a",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "open_laptop:f6fe662f94a0213926fea6a26513647df2e91400f5210813fb6651003b46b165",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "open_microwave:42e489c63a6e5537fa861eef08f2e08c33a9bcfe555febdb912d555cdf3d776b",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "open_microwave:b26d8a27246473f4683a572f3a63ef298abc6437782bfe08f739633e576d7dbe",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "put_bottles_dustbin:b016614cbaae637e396021e14b7f2222ee13c869c529937b0b61543f2b371c46",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "put_bottles_dustbin:2c44904fcf7597cfb07518a7208c0b159a97d7889159563a8bbfa0402d3d5218",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "put_bottles_dustbin:c38d09e2659381b595da1a3c8fa45dd5492fd125b919972152cb5d08d543e482",
+      "window": [
+        1
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+      "window": [
+        46
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+      "window": [
+        45
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+      "window": [
+        43
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+      "window": [
+        44
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+      "window": [
+        43
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+      "window": [
+        40
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+      "window": [
+        29
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+      "window": [
+        28
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+      "window": [
+        26
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "window": [
+        50
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "window": [
+        49
+      ],
+      "reason": "missing_saved_action_or_input"
+    },
+    {
+      "scene": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "window": [
+        47
+      ],
+      "reason": "missing_saved_action_or_input"
+    }
+  ],
+  "rows": [
+    {
+      "scene_key": "click_alarmclock:557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+      "task": "click_alarmclock",
+      "scene": 4,
+      "plan1": 1,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.15132945147999816,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "click_alarmclock:bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+      "task": "click_alarmclock",
+      "scene": 0,
+      "plan1": 1,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.18083766324275505,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 2,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.13404286006520041,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 3,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.11326514850154765,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 4,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.19638699103780002,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 5,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.16387320627910043,
+      "left_gripper_delta_pp": 0.539708137512207,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 6,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.17830528253973504,
+      "left_gripper_delta_pp": 0.41759610176086426,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 7,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.18954312423151723,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 8,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.14212439643179062,
+      "left_gripper_delta_pp": 0.539708137512207,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:071eb6e1d82a7594ab68b1673049033da10cb1b9bbc31f0fe98891a254afaa46",
+      "task": "handover_block",
+      "scene": 4,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1272129162758835,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:071eb6e1d82a7594ab68b1673049033da10cb1b9bbc31f0fe98891a254afaa46",
+      "task": "handover_block",
+      "scene": 4,
+      "plan1": 5,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1888035282924016,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.2151966094970703,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:748c796775fc8cc04878e5a93d7b244b6aa5b5a16f8eac14a047ca6b65709239",
+      "task": "handover_block",
+      "scene": 0,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17371368766553605,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:748c796775fc8cc04878e5a93d7b244b6aa5b5a16f8eac14a047ca6b65709239",
+      "task": "handover_block",
+      "scene": 0,
+      "plan1": 10,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1402620056987024,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:7b556e18adfec07cb9ae3ac061f714c69a9c1b0a150a918c6e72f06ee90ad3dd",
+      "task": "handover_block",
+      "scene": 5,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.12435379089854123,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:808921bfa4075f6f58a0bce93fa6014ba60dbb380670d01e5433b7989b217ee4",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1547546898395309,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.3618180751800537,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:808921bfa4075f6f58a0bce93fa6014ba60dbb380670d01e5433b7989b217ee4",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 11,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.13588617973004286,
+      "left_gripper_delta_pp": 0.359804998151958,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 1,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1578723012771478,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 6,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.16070291873271092,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.0,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 11,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.16798035201760528,
+      "left_gripper_delta_pp": 0.7196098566055298,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 16,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.18430032472314625,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.0,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 22,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17840900199966167,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 27,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.13935674092654138,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.3618180751800537,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 32,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1466549158058056,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 37,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.15079463242879834,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:9cebf9ba52ad9633a9d9f189a780f90264a9372cc1b718ed6d8a8ac0d27112e2",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 3,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17318874547946922,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:9cebf9ba52ad9633a9d9f189a780f90264a9372cc1b718ed6d8a8ac0d27112e2",
+      "task": "handover_block",
+      "scene": 3,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.20800149441052387,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.36182403564453125,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:a4282db7f11595607b3950a879c57440a16bc7a329fc02d4c5f1de62da7ce314",
+      "task": "handover_block",
+      "scene": 2,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17512986329271918,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:cebf84ed839acf5034b2e2ab0fd276ac4bd9b5bd1e96a7361c550a8457c307e2",
+      "task": "handover_block",
+      "scene": 0,
+      "plan1": 3,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17228765397897997,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.36182403564453125,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:cebf84ed839acf5034b2e2ab0fd276ac4bd9b5bd1e96a7361c550a8457c307e2",
+      "task": "handover_block",
+      "scene": 0,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.20379166781724076,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:d5c23e1c524f57b153a04642beae9f3cc33f114ae32a14bdc105cfd051db22c6",
+      "task": "handover_block",
+      "scene": 2,
+      "plan1": 3,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.15635293783554371,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:d5c23e1c524f57b153a04642beae9f3cc33f114ae32a14bdc105cfd051db22c6",
+      "task": "handover_block",
+      "scene": 2,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17306336372327596,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:d5c23e1c524f57b153a04642beae9f3cc33f114ae32a14bdc105cfd051db22c6",
+      "task": "handover_block",
+      "scene": 2,
+      "plan1": 10,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.10719244820637917,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:139278c17edec2e1ca657467ac4d23c7a81c25a82c4c4a6d4424439dfcd0bd0c",
+      "task": "hanging_mug",
+      "scene": 1,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.12306272532645117,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 1,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1408057064257727,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 7,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1336638089091092,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 12,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.14668382278968603,
+      "left_gripper_delta_pp": 0.27621688786894083,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 18,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1353457271223034,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 24,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.14544330512631765,
+      "left_gripper_delta_pp": 0.05779266357421875,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 30,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.20768155500443305,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.36182135809212923,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 35,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.2307994671289483,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.3618213813751936,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 41,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.24077310764324134,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 2,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.11660653344165268,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 3,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.08339141927595682,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 1,
+      "plan1": 4,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.12529715881468562,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 5,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1231510550168659,
+      "left_gripper_delta_pp": 0.05779266357421875,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 6,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.12370990885530767,
+      "left_gripper_delta_pp": 0.539708137512207,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 7,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.14833455371564822,
+      "left_gripper_delta_pp": 0.17990320920944214,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 8,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.12390444754544348,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 1,
+      "plan1": 10,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1316051061835226,
+      "left_gripper_delta_pp": 0.27621688786894083,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:33c0254ca268c2bd5fa3c871caec98c3419233937a6ff3de61e619bb5f6d7582",
+      "task": "hanging_mug",
+      "scene": 4,
+      "plan1": 2,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.0927829334868164,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:33c0254ca268c2bd5fa3c871caec98c3419233937a6ff3de61e619bb5f6d7582",
+      "task": "hanging_mug",
+      "scene": 4,
+      "plan1": 3,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.07136440684311356,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:33c0254ca268c2bd5fa3c871caec98c3419233937a6ff3de61e619bb5f6d7582",
+      "task": "hanging_mug",
+      "scene": 5,
+      "plan1": 4,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.11037509430473129,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:33c0254ca268c2bd5fa3c871caec98c3419233937a6ff3de61e619bb5f6d7582",
+      "task": "hanging_mug",
+      "scene": 4,
+      "plan1": 5,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.13033750883116138,
+      "left_gripper_delta_pp": 0.41759610176086426,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:33c0254ca268c2bd5fa3c871caec98c3419233937a6ff3de61e619bb5f6d7582",
+      "task": "hanging_mug",
+      "scene": 4,
+      "plan1": 6,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.12686460525441395,
+      "left_gripper_delta_pp": 0.8995175361633301,
+      "right_gripper_delta_pp": 0.36182403564453125,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:33c0254ca268c2bd5fa3c871caec98c3419233937a6ff3de61e619bb5f6d7582",
+      "task": "hanging_mug",
+      "scene": 4,
+      "plan1": 7,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.1609050197020181,
+      "left_gripper_delta_pp": 0.35980502143502235,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:33c0254ca268c2bd5fa3c871caec98c3419233937a6ff3de61e619bb5f6d7582",
+      "task": "hanging_mug",
+      "scene": 4,
+      "plan1": 8,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.12886460522849794,
+      "left_gripper_delta_pp": 0.27621688786894083,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:36f06d96d62855636589a66de5d41128c0c6f2e4567caa80835069e6cb507689",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1443517169370796,
+      "left_gripper_delta_pp": 0.05779266357421875,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:36f06d96d62855636589a66de5d41128c0c6f2e4567caa80835069e6cb507689",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 9,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.13555057183173397,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:4a3dad8fb8dc98f98f8b60d440e6e987d74f28b4d39ee4a1bdecb9f0d86002aa",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.11858257393968127,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:4a3dad8fb8dc98f98f8b60d440e6e987d74f28b4d39ee4a1bdecb9f0d86002aa",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 10,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1642148074720319,
+      "left_gripper_delta_pp": 0.27621688786894083,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:7c96e165f59302dec8dd8eba3361943405d47fcf07c67030de67d98d2cada2fd",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.0961498187560152,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:89693d8e04d05ece4ea9806e3a04fd2d7cc1a7cd9b8517bc803706aa5e6ba496",
+      "task": "hanging_mug",
+      "scene": 4,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.12664151105579274,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+      "task": "hanging_mug",
+      "scene": 8,
+      "plan1": 1,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.14254402370317254,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.0,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+      "task": "hanging_mug",
+      "scene": 8,
+      "plan1": 7,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.15915158074396116,
+      "left_gripper_delta_pp": 0.17990320920944214,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:9664670669984876dd00d80ee2d69a6cbbbe1ba45fbfccd82671f0450a9da50c",
+      "task": "hanging_mug",
+      "scene": 3,
+      "plan1": 2,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.10960168648405175,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:9664670669984876dd00d80ee2d69a6cbbbe1ba45fbfccd82671f0450a9da50c",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 3,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.10884300245372278,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:9664670669984876dd00d80ee2d69a6cbbbe1ba45fbfccd82671f0450a9da50c",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 4,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.10522805031941598,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:9664670669984876dd00d80ee2d69a6cbbbe1ba45fbfccd82671f0450a9da50c",
+      "task": "hanging_mug",
+      "scene": 3,
+      "plan1": 5,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.1282483871912699,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:9664670669984876dd00d80ee2d69a6cbbbe1ba45fbfccd82671f0450a9da50c",
+      "task": "hanging_mug",
+      "scene": 3,
+      "plan1": 6,
+      "outcome": "regressed",
+      "joint_rms_deg": 0.08959176540791348,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:9664670669984876dd00d80ee2d69a6cbbbe1ba45fbfccd82671f0450a9da50c",
+      "task": "hanging_mug",
+      "scene": 3,
+      "plan1": 7,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.11779079433999617,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.36182403564453125,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:9664670669984876dd00d80ee2d69a6cbbbe1ba45fbfccd82671f0450a9da50c",
+      "task": "hanging_mug",
+      "scene": 3,
+      "plan1": 8,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.09669594207200143,
+      "left_gripper_delta_pp": 0.27621688786894083,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 2,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.08503652135185528,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.2151966094970703,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "task": "hanging_mug",
+      "scene": 3,
+      "plan1": 3,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.09211701825473707,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "task": "hanging_mug",
+      "scene": 3,
+      "plan1": 4,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.07767956148422613,
+      "left_gripper_delta_pp": 0.23769140243530273,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 5,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.1204729367395205,
+      "left_gripper_delta_pp": 0.05779266357421875,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 6,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.08704730904953568,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 7,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.10970295896748572,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18090605735778809,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 8,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.09342526200799561,
+      "left_gripper_delta_pp": 0.3598049283027649,
+      "right_gripper_delta_pp": 0.36182403564453125,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "place_burger_fries:31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+      "task": "place_burger_fries",
+      "scene": 4,
+      "plan1": 1,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.15383276913131522,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "press_stapler:3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+      "task": "press_stapler",
+      "scene": 1,
+      "plan1": 1,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.16417268423357803,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "press_stapler:3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+      "task": "press_stapler",
+      "scene": 1,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1350558549781562,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "press_stapler:3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+      "task": "press_stapler",
+      "scene": 1,
+      "plan1": 8,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17216684961996503,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.0,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "press_stapler:3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+      "task": "press_stapler",
+      "scene": 1,
+      "plan1": 9,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1377971281348824,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.0,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "press_stapler:3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+      "task": "press_stapler",
+      "scene": 1,
+      "plan1": 10,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.130907930360799,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "press_stapler:3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+      "task": "press_stapler",
+      "scene": 1,
+      "plan1": 11,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.14494324377059006,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "press_stapler:3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+      "task": "press_stapler",
+      "scene": 1,
+      "plan1": 12,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.11731092691114335,
+      "left_gripper_delta_pp": 0.27621688786894083,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "press_stapler:3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+      "task": "press_stapler",
+      "scene": 1,
+      "plan1": 20,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.13748870896647275,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "put_bottles_dustbin:bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+      "task": "put_bottles_dustbin",
+      "scene": 4,
+      "plan1": 1,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.12104312133167944,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "stack_blocks_three:13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+      "task": "stack_blocks_three",
+      "scene": 9,
+      "plan1": 1,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.14334520362490674,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "turn_switch:967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+      "task": "turn_switch",
+      "scene": 0,
+      "plan1": 1,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.1734816917449365,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.3618210554122925,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "turn_switch:967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+      "task": "turn_switch",
+      "scene": 0,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.15341629136974264,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.1030265586450696,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "turn_switch:967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+      "task": "turn_switch",
+      "scene": 0,
+      "plan1": 5,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.1318157231921671,
+      "left_gripper_delta_pp": 0.05779266357421875,
+      "right_gripper_delta_pp": 0.1030265586450696,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "turn_switch:967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+      "task": "turn_switch",
+      "scene": 0,
+      "plan1": 6,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.15382313905392153,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.0,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "turn_switch:967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+      "task": "turn_switch",
+      "scene": 0,
+      "plan1": 7,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17232238393875632,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.7236427627503872,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "turn_switch:967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+      "task": "turn_switch",
+      "scene": 0,
+      "plan1": 8,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.14829266901156754,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.3618213813751936,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "turn_switch:967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+      "task": "turn_switch",
+      "scene": 0,
+      "plan1": 12,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.20145160824457786,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.1030265586450696,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "turn_switch:967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+      "task": "turn_switch",
+      "scene": 0,
+      "plan1": 20,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.15218034576075704,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.36182135809212923,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "handover_block:032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "task": "handover_block",
+      "scene": 1,
+      "plan1": 1,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.13434519419489782,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "task": "hanging_mug",
+      "scene": 0,
+      "plan1": 1,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.14178172134288955,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.03428459167480469,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 1,
+      "outcome": "rescued",
+      "joint_rms_deg": 0.10667179838723492,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+      "task": "hanging_mug",
+      "scene": 1,
+      "plan1": 37,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.22181356413959102,
+      "left_gripper_delta_pp": 0.3598034381866455,
+      "right_gripper_delta_pp": 0.0,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+      "task": "hanging_mug",
+      "scene": 1,
+      "plan1": 3,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.11537872388216984,
+      "left_gripper_delta_pp": 0.17990469932556152,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 38,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17879540847180306,
+      "left_gripper_delta_pp": 0.17989873886108398,
+      "right_gripper_delta_pp": 0.3618210554122925,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+      "task": "hanging_mug",
+      "scene": 2,
+      "plan1": 12,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.17726266223112003,
+      "left_gripper_delta_pp": 0.0,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+      "task": "hanging_mug",
+      "scene": 8,
+      "plan1": 16,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.12537822464852785,
+      "left_gripper_delta_pp": 2.518635243177414,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    },
+    {
+      "scene_key": "hanging_mug:1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan1": 4,
+      "outcome": "unchanged",
+      "joint_rms_deg": 0.10103557800304779,
+      "left_gripper_delta_pp": 0.05779266357421875,
+      "right_gripper_delta_pp": 0.18091201782226562,
+      "close_crossing_changed": false
+    }
+  ]
+}

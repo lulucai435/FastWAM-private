@@ -1,0 +1,1085 @@
+{
+  "episodes": [
+    {
+      "task_index": 0,
+      "task_block": 0,
+      "episode_index": 20,
+      "episode_length": 143,
+      "split": "train",
+      "frames": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000020.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000020.mp4"
+      ]
+    },
+    {
+      "task_index": 0,
+      "task_block": 0,
+      "episode_index": 240,
+      "episode_length": 135,
+      "split": "validation",
+      "frames": [
+        0,
+        8,
+        24,
+        32,
+        48,
+        56,
+        72,
+        80,
+        96,
+        104,
+        120,
+        128
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000240.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000240.mp4"
+      ]
+    },
+    {
+      "task_index": 0,
+      "task_block": 0,
+      "episode_index": 460,
+      "episode_length": 145,
+      "split": "test",
+      "frames": [
+        0,
+        16,
+        24,
+        40,
+        56,
+        64,
+        80,
+        88,
+        104,
+        120,
+        128,
+        144
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000460.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000460.mp4"
+      ]
+    },
+    {
+      "task_index": 1,
+      "task_block": 2,
+      "episode_index": 1020,
+      "episode_length": 108,
+      "split": "train",
+      "frames": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001020.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001020.mp4"
+      ]
+    },
+    {
+      "task_index": 1,
+      "task_block": 2,
+      "episode_index": 1240,
+      "episode_length": 448,
+      "split": "validation",
+      "frames": [
+        0,
+        40,
+        80,
+        120,
+        160,
+        200,
+        240,
+        280,
+        320,
+        360,
+        400,
+        440
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001240.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001240.mp4"
+      ]
+    },
+    {
+      "task_index": 1,
+      "task_block": 2,
+      "episode_index": 1460,
+      "episode_length": 452,
+      "split": "test",
+      "frames": [
+        0,
+        40,
+        80,
+        120,
+        160,
+        200,
+        248,
+        288,
+        328,
+        368,
+        408,
+        448
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001460.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001460.mp4"
+      ]
+    },
+    {
+      "task_index": 2,
+      "task_block": 3,
+      "episode_index": 1520,
+      "episode_length": 465,
+      "split": "train",
+      "frames": [
+        0,
+        24,
+        40,
+        64,
+        80,
+        104,
+        120,
+        144,
+        160,
+        184,
+        200,
+        224,
+        240,
+        264,
+        280,
+        304,
+        320,
+        344,
+        360,
+        384,
+        400,
+        424,
+        440,
+        464
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001520.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001520.mp4"
+      ]
+    },
+    {
+      "task_index": 2,
+      "task_block": 3,
+      "episode_index": 1740,
+      "episode_length": 467,
+      "split": "validation",
+      "frames": [
+        0,
+        40,
+        88,
+        128,
+        168,
+        208,
+        256,
+        296,
+        336,
+        376,
+        424,
+        464
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001740.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001740.mp4"
+      ]
+    },
+    {
+      "task_index": 2,
+      "task_block": 3,
+      "episode_index": 1960,
+      "episode_length": 463,
+      "split": "test",
+      "frames": [
+        0,
+        40,
+        80,
+        128,
+        168,
+        208,
+        248,
+        288,
+        328,
+        376,
+        416,
+        456
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001960.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001960.mp4"
+      ]
+    },
+    {
+      "task_index": 3,
+      "task_block": 5,
+      "episode_index": 2520,
+      "episode_length": 78,
+      "split": "train",
+      "frames": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002520.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002520.mp4"
+      ]
+    },
+    {
+      "task_index": 3,
+      "task_block": 5,
+      "episode_index": 2740,
+      "episode_length": 80,
+      "split": "validation",
+      "frames": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002740.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002740.mp4"
+      ]
+    },
+    {
+      "task_index": 3,
+      "task_block": 5,
+      "episode_index": 2960,
+      "episode_length": 76,
+      "split": "test",
+      "frames": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002960.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002960.mp4"
+      ]
+    },
+    {
+      "task_index": 4,
+      "task_block": 9,
+      "episode_index": 4520,
+      "episode_length": 281,
+      "split": "train",
+      "frames": [
+        0,
+        16,
+        24,
+        40,
+        48,
+        64,
+        72,
+        88,
+        96,
+        112,
+        120,
+        136,
+        144,
+        160,
+        168,
+        184,
+        192,
+        208,
+        216,
+        232,
+        240,
+        256,
+        264,
+        280
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004520.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004520.mp4"
+      ]
+    },
+    {
+      "task_index": 4,
+      "task_block": 9,
+      "episode_index": 4740,
+      "episode_length": 281,
+      "split": "validation",
+      "frames": [
+        0,
+        24,
+        48,
+        80,
+        104,
+        128,
+        152,
+        176,
+        200,
+        232,
+        256,
+        280
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004740.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004740.mp4"
+      ]
+    },
+    {
+      "task_index": 4,
+      "task_block": 9,
+      "episode_index": 4960,
+      "episode_length": 221,
+      "split": "test",
+      "frames": [
+        0,
+        16,
+        40,
+        56,
+        80,
+        96,
+        120,
+        136,
+        160,
+        176,
+        200,
+        216
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004960.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004960.mp4"
+      ]
+    },
+    {
+      "task_index": 5,
+      "task_block": 11,
+      "episode_index": 5520,
+      "episode_length": 343,
+      "split": "train",
+      "frames": [
+        0,
+        16,
+        32,
+        40,
+        56,
+        72,
+        88,
+        104,
+        120,
+        128,
+        144,
+        160,
+        176,
+        192,
+        208,
+        216,
+        232,
+        248,
+        264,
+        280,
+        296,
+        304,
+        320,
+        336
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005520.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005520.mp4"
+      ]
+    },
+    {
+      "task_index": 5,
+      "task_block": 11,
+      "episode_index": 5740,
+      "episode_length": 333,
+      "split": "validation",
+      "frames": [
+        0,
+        32,
+        56,
+        88,
+        120,
+        152,
+        176,
+        208,
+        240,
+        272,
+        296,
+        328
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005740.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005740.mp4"
+      ]
+    },
+    {
+      "task_index": 5,
+      "task_block": 11,
+      "episode_index": 5960,
+      "episode_length": 334,
+      "split": "test",
+      "frames": [
+        0,
+        32,
+        56,
+        88,
+        120,
+        152,
+        176,
+        208,
+        240,
+        272,
+        296,
+        328
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005960.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005960.mp4"
+      ]
+    },
+    {
+      "task_index": 6,
+      "task_block": 18,
+      "episode_index": 9020,
+      "episode_length": 227,
+      "split": "train",
+      "frames": [
+        0,
+        8,
+        16,
+        32,
+        40,
+        48,
+        56,
+        72,
+        80,
+        88,
+        96,
+        104,
+        120,
+        128,
+        136,
+        144,
+        152,
+        168,
+        176,
+        184,
+        192,
+        208,
+        216,
+        224
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009020.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009020.mp4"
+      ]
+    },
+    {
+      "task_index": 6,
+      "task_block": 18,
+      "episode_index": 9240,
+      "episode_length": 264,
+      "split": "validation",
+      "frames": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        136,
+        160,
+        184,
+        208,
+        232,
+        256
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009240.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009240.mp4"
+      ]
+    },
+    {
+      "task_index": 6,
+      "task_block": 18,
+      "episode_index": 9460,
+      "episode_length": 457,
+      "split": "test",
+      "frames": [
+        0,
+        40,
+        80,
+        128,
+        168,
+        208,
+        248,
+        288,
+        328,
+        376,
+        416,
+        456
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009460.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009460.mp4"
+      ]
+    },
+    {
+      "task_index": 7,
+      "task_block": 19,
+      "episode_index": 9520,
+      "episode_length": 564,
+      "split": "train",
+      "frames": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        144,
+        168,
+        192,
+        216,
+        240,
+        264,
+        296,
+        320,
+        344,
+        368,
+        392,
+        416,
+        440,
+        464,
+        488,
+        512,
+        536,
+        560
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009520.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009520.mp4"
+      ]
+    },
+    {
+      "task_index": 7,
+      "task_block": 19,
+      "episode_index": 9740,
+      "episode_length": 421,
+      "split": "validation",
+      "frames": [
+        0,
+        40,
+        72,
+        112,
+        152,
+        192,
+        224,
+        264,
+        304,
+        344,
+        376,
+        416
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009740.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009740.mp4"
+      ]
+    },
+    {
+      "task_index": 7,
+      "task_block": 19,
+      "episode_index": 9960,
+      "episode_length": 117,
+      "split": "test",
+      "frames": [
+        0,
+        8,
+        24,
+        32,
+        40,
+        48,
+        64,
+        72,
+        80,
+        88,
+        104,
+        112
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009960.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009960.mp4"
+      ]
+    },
+    {
+      "task_index": 8,
+      "task_block": 22,
+      "episode_index": 11020,
+      "episode_length": 148,
+      "split": "train",
+      "frames": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64,
+        72,
+        80,
+        88,
+        96,
+        104,
+        112,
+        120,
+        128,
+        136,
+        144
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011020.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011020.mp4"
+      ]
+    },
+    {
+      "task_index": 8,
+      "task_block": 22,
+      "episode_index": 11240,
+      "episode_length": 151,
+      "split": "validation",
+      "frames": [
+        0,
+        16,
+        24,
+        40,
+        56,
+        64,
+        80,
+        88,
+        104,
+        120,
+        128,
+        144
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011240.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011240.mp4"
+      ]
+    },
+    {
+      "task_index": 8,
+      "task_block": 22,
+      "episode_index": 11460,
+      "episode_length": 142,
+      "split": "test",
+      "frames": [
+        0,
+        16,
+        24,
+        40,
+        48,
+        64,
+        72,
+        88,
+        96,
+        112,
+        120,
+        136
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011460.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011460.mp4"
+      ]
+    },
+    {
+      "task_index": 9,
+      "task_block": 27,
+      "episode_index": 13520,
+      "episode_length": 242,
+      "split": "train",
+      "frames": [
+        0,
+        8,
+        24,
+        32,
+        40,
+        56,
+        64,
+        72,
+        80,
+        96,
+        104,
+        112,
+        128,
+        136,
+        144,
+        160,
+        168,
+        176,
+        184,
+        200,
+        208,
+        216,
+        232,
+        240
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013520.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013520.mp4"
+      ]
+    },
+    {
+      "task_index": 9,
+      "task_block": 27,
+      "episode_index": 13740,
+      "episode_length": 240,
+      "split": "validation",
+      "frames": [
+        0,
+        24,
+        40,
+        64,
+        88,
+        104,
+        128,
+        144,
+        168,
+        192,
+        208,
+        232
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013740.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013740.mp4"
+      ]
+    },
+    {
+      "task_index": 9,
+      "task_block": 27,
+      "episode_index": 13960,
+      "episode_length": 242,
+      "split": "test",
+      "frames": [
+        0,
+        24,
+        40,
+        64,
+        88,
+        112,
+        128,
+        152,
+        176,
+        200,
+        216,
+        240
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013960.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013960.mp4"
+      ]
+    },
+    {
+      "task_index": 10,
+      "task_block": 42,
+      "episode_index": 21020,
+      "episode_length": 531,
+      "split": "train",
+      "frames": [
+        0,
+        24,
+        48,
+        72,
+        88,
+        112,
+        136,
+        160,
+        184,
+        208,
+        232,
+        256,
+        272,
+        296,
+        320,
+        344,
+        368,
+        392,
+        416,
+        440,
+        456,
+        480,
+        504,
+        528
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021020.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021020.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021020.mp4"
+      ]
+    },
+    {
+      "task_index": 10,
+      "task_block": 42,
+      "episode_index": 21240,
+      "episode_length": 574,
+      "split": "validation",
+      "frames": [
+        0,
+        48,
+        104,
+        152,
+        208,
+        256,
+        312,
+        360,
+        416,
+        464,
+        520,
+        568
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021240.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021240.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021240.mp4"
+      ]
+    },
+    {
+      "task_index": 10,
+      "task_block": 42,
+      "episode_index": 21460,
+      "episode_length": 273,
+      "split": "test",
+      "frames": [
+        0,
+        24,
+        48,
+        72,
+        96,
+        120,
+        152,
+        176,
+        200,
+        224,
+        248,
+        272
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021460.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021460.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021460.mp4"
+      ]
+    },
+    {
+      "task_index": 11,
+      "task_block": 49,
+      "episode_index": 24520,
+      "episode_length": 475,
+      "split": "train",
+      "frames": [
+        0,
+        24,
+        40,
+        64,
+        80,
+        104,
+        120,
+        144,
+        168,
+        184,
+        208,
+        224,
+        248,
+        264,
+        288,
+        304,
+        328,
+        352,
+        368,
+        392,
+        408,
+        432,
+        448,
+        472
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024520.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024520.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024520.mp4"
+      ]
+    },
+    {
+      "task_index": 11,
+      "task_block": 49,
+      "episode_index": 24740,
+      "episode_length": 481,
+      "split": "validation",
+      "frames": [
+        0,
+        40,
+        88,
+        128,
+        176,
+        216,
+        264,
+        304,
+        352,
+        392,
+        440,
+        480
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024740.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024740.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024740.mp4"
+      ]
+    },
+    {
+      "task_index": 11,
+      "task_block": 49,
+      "episode_index": 24960,
+      "episode_length": 302,
+      "split": "test",
+      "frames": [
+        0,
+        24,
+        56,
+        80,
+        104,
+        136,
+        160,
+        192,
+        216,
+        240,
+        272,
+        296
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024960.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024960.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024960.mp4"
+      ]
+    }
+  ],
+  "groups": {
+    "development": 395,
+    "test": 142
+  }
+}

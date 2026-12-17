@@ -1,0 +1,1 @@
+{"passed": true, "groups": ["A", "B", "C", "C_shuffled", "oracle_cosine", "oracle_strong"], "training_rows": 384, "validation_rows": 384}

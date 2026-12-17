@@ -1,0 +1,34 @@
+{
+  "status": "CPU_PREPARATION_PASSED_NOT_GPU_COMPLETION",
+  "tests_passed": 31,
+  "tests_failed": 0,
+  "elapsed_seconds": 36.22,
+  "command": "PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 .venv/bin/python -m pytest tests/test_video_kv_reuse_audit.py tests/test_analyze_video_kv_reuse_audit.py -q",
+  "files": [
+    {
+      "path": "experiments/libero/video_kv_reuse_audit.py",
+      "sha256": "cae2322837e28f269fd4d16f085e00e10b9fa19e6bbd8bf856c55ceffecc2f3f"
+    },
+    {
+      "path": "experiments/libero/video_kv_reuse_runtime.py",
+      "sha256": "865c1b41f5b45dee2e451b5c93040b565e9adba9a33274967ccbe65bfd4d5015"
+    },
+    {
+      "path": "experiments/libero/analyze_video_kv_reuse_audit.py",
+      "sha256": "868aeda8a64f99fba28fa14f0cb6cb876638a94e2a1a838d38edddb7d98ca44a"
+    },
+    {
+      "path": "tests/test_video_kv_reuse_audit.py",
+      "sha256": "6025b3ada4f3dc440e7c759d69e2a81293fda856708c5097a68dc39c79e5e738"
+    },
+    {
+      "path": "tests/test_analyze_video_kv_reuse_audit.py",
+      "sha256": "095bf4bea1cf966e78e00fbd99621e5dba11b4f434e6a3a20d82952f7b54ae98"
+    }
+  ],
+  "gpu_job_submitted": false,
+  "new_environment_episodes": 0,
+  "interpretation_confirmation": "pending",
+  "resource_authorization": "not_requested_for_an_exact_new_job_yet",
+  "scope": "Complete 522-transition offline mechanism audit remains required; no scientific GPU result exists."
+}

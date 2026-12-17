@@ -1,0 +1,4 @@
+libero_spatial,0
+libero_object,0
+libero_goal,0
+libero_10,0

@@ -1,0 +1,40 @@
+{
+  "objective": "Find cheap predictors of cache-induced RMSE8; measure exact matched-compute oracle headroom first",
+  "scope": "Offline same-input/noise, normalized first8actions vs eager Full; no SR or deployment speed claim",
+  "split_offsets": {
+    "train": 20,
+    "validation": 240,
+    "test": 460
+  },
+  "budgets": [
+    0,
+    25,
+    40,
+    50,
+    60,
+    65,
+    70,
+    75
+  ],
+  "refit_acs": false,
+  "seed": 20261028,
+  "training": "Frozen FastWAM; train-only preprocessing, ridge candidates .1/1/10/100; validation selects regularization and cost penalty",
+  "world": "Current video K/V at layers2/14/29 compressed with deterministic signed channel groups,4 token bins; train PCA32 + proprio; independent world-only and fusion controls",
+  "sensitivity": "36 train states (3 evenly spaced per task); central finite differences at step1,layers0/1/2,8channel groups. 2% hidden RMS Rademacher perturbations; action RMSE per actual BF16 input perturbation RMS. Train-only median group gains weight early residual/hidden drift. No online perturbations/Jacobians.",
+  "action": "Clean-action estimates x-sigma*v after first2 FULL steps; all candidate suffixes share those2steps. Modified masks and actual layer counts reported.",
+  "midpoint": "Common Global50 prefix through step3, force first3layers at steps3&4; decide suffix at step4layer2. Actual switched runs preserve prefix cache; no splicing outcomes of independent budgets.",
+  "evaluation": "Online lambda frozen on validation targeting165/192/232 calls; report actual heldout costs, tails, budget histogram, same-histogram random500 controls, task bootstrap. Exact integer DP oracle for meanRMSE and pooledMSE at3costs; batch allocation labeled retrospective, not online.",
+  "overhead": "GPU feature extraction synchronized diagnostic timings and CPU router timings separately; forced full/probe layers included. Eager diagnostics do not establish Compile+CUDA Graph end-to-end speed.",
+  "literature": {
+    "SAG": "https://arxiv.org/abs/2601.12894",
+    "SenCache": "https://arxiv.org/abs/2602.24208",
+    "DVAC": "https://arxiv.org/abs/2606.03847",
+    "DiCache": "https://arxiv.org/abs/2508.17356"
+  },
+  "adaptations": "Signals inspired by these works; not full reproductions. Group sensitivities are local directional estimates, not rigorous error bounds. Early2 variance is not DVAC tail variance.",
+  "limitations": [
+    "Seen tasks/unseen episodes; one episode per task in each split",
+    "Calibration small; no SR conclusions",
+    "No Full outputs or future features used in deployed selector inputs"
+  ]
+}

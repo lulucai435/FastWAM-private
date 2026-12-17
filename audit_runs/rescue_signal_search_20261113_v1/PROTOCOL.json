@@ -1,0 +1,16 @@
+{
+  "objective": "Iterative search for budget-specific world-action signals",
+  "online_candidates": [
+    "prefix_fresh_minus_cached_residual",
+    "world_alignment_and_localization",
+    "schedule_specific_cache_age_exposure"
+  ],
+  "diagnostic_only": "Completed97/165 actions may be used only after FEATURES are saved, in separate DIAGNOSTIC files",
+  "compute": "One short offline replay batch on all paired states; no new simulator rollouts",
+  "labels": "Use rescue/harm/tie to design new candidates; avoid repeated large-scale confirmation of weak proxies",
+  "positive_and_harmful_costs": "Report separately; shared trajectories do not make independent samples",
+  "n_states": 42,
+  "max_gpu_seconds": 1800,
+  "static_resume_root": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1",
+  "static_after_attempt": "local_after_signal_search_20261113_01"
+}

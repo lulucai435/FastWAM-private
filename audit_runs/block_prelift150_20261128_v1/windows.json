@@ -1,0 +1,151 @@
+{
+  "task": "handover_block",
+  "default_budget": 97,
+  "one_based": true,
+  "event_definition": "First pre-plan observation with left gripper contact, no table contact, and object center >= 0.02 m above initial height.",
+  "excluded_no_lift": [
+    4
+  ],
+  "interventions": [
+    {
+      "scene": 1,
+      "baseline_case_id": 0,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0000.json",
+      "baseline_sha256": "f11f165c3b25078bb2f3d1459bd36c0494cac2ab5f9381a836768365bbba28b4",
+      "baseline_success": false,
+      "seed": 2081124100,
+      "event": 11,
+      "plans150": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "scene": 2,
+      "baseline_case_id": 4,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0004.json",
+      "baseline_sha256": "5fa5369e03855c5f29d3107cff79b5221540f87959a98cb04ccc5d9c12ebfbf4",
+      "baseline_success": true,
+      "seed": 2081124200,
+      "event": 10,
+      "plans150": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "scene": 3,
+      "baseline_case_id": 8,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0008.json",
+      "baseline_sha256": "9ad7f4731ecc5038ccc49199250e2f24022d8489c3b6e54a32e5b018a4a5d351",
+      "baseline_success": true,
+      "seed": 2081124302,
+      "event": 10,
+      "plans150": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "scene": 5,
+      "baseline_case_id": 16,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0016.json",
+      "baseline_sha256": "fb13a8337f29ce4ce1a0364e1f986b53240f12341a2a002e49f364f1c698dc6f",
+      "baseline_success": true,
+      "seed": 2081124500,
+      "event": 10,
+      "plans150": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "scene": 6,
+      "baseline_case_id": 20,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0020.json",
+      "baseline_sha256": "3d7431d8fb09a4a26fe7d5b273630f9dc918d6d027d069a2eabfc9c649287300",
+      "baseline_success": true,
+      "seed": 2081124602,
+      "event": 10,
+      "plans150": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "scene": 7,
+      "baseline_case_id": 24,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0024.json",
+      "baseline_sha256": "60e8741fa49058e155924cb1ee1b1cc84afcabdad11e198504573454aac42dfc",
+      "baseline_success": true,
+      "seed": 2081124700,
+      "event": 11,
+      "plans150": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "scene": 8,
+      "baseline_case_id": 28,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0028.json",
+      "baseline_sha256": "5460982e5d14cd046817a2026dc60c86c2bc824319477690dc7ad680d717f74a",
+      "baseline_success": true,
+      "seed": 2081124800,
+      "event": 10,
+      "plans150": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "scene": 9,
+      "baseline_case_id": 32,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0032.json",
+      "baseline_sha256": "3020dc3e74c59ac0a18b1d6ee76e86c8170f8854553c0a124f6359c54a7a89ed",
+      "baseline_success": true,
+      "seed": 2081124903,
+      "event": 10,
+      "plans150": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "scene": 10,
+      "baseline_case_id": 36,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0036.json",
+      "baseline_sha256": "9e3dff59d8d44f8961745660026831c2a3bcb2f84e2c81d4381222c58034a1fe",
+      "baseline_success": true,
+      "seed": 2081125001,
+      "event": 11,
+      "plans150": [
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "scene": 11,
+      "baseline_case_id": 40,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/handover_block/search/episodes/0040.json",
+      "baseline_sha256": "8fffd6d2d9f01949d6b8afc59351824b57e3cfb756c6ffe5801dfb6af0193abc",
+      "baseline_success": true,
+      "seed": 2081125100,
+      "event": 10,
+      "plans150": [
+        7,
+        8,
+        9
+      ]
+    }
+  ]
+}

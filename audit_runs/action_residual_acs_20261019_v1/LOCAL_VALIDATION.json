@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-10-19T10:21:36.053356+00:00",
+  "status": "passed",
+  "unit_tests": 16,
+  "test_seconds": 9.478,
+  "synthetic_report": "negative candidate path, six measured groups, 1080 wall samples and 432 coarse samples; synthetic data deleted after test",
+  "source_hashes": 82,
+  "experiment_files": 21,
+  "input_hashes": 108,
+  "bash_syntax": "passed",
+  "gpu_execution": "not_yet_submitted",
+  "limitations": "CPU tests do not validate CUDA compilation, graph capture, BF16 model numerics, performance or task success"
+}

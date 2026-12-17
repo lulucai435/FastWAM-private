@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "scope": "CPU BF16 toy, not yet GPU model equality",
+  "implemented_by": "denoise_probe",
+  "test_file": "cpu_probe_check.py",
+  "test_sha256": "c75ad1e7522b509bf74643d30b16c438a4cb5fc3b96611a7efd1a39e177743f5",
+  "checks": [
+    "native prediction exact",
+    "30 native action blocks; no readout blocks",
+    "input tensors unchanged",
+    "three hooks restored on normal exit and exception",
+    "masked world tokens exactly zero",
+    "world weights sum to mean world mass",
+    "conditional normalize before head/query averaging",
+    "boolean/additive/head-specific masks"
+  ],
+  "conditionalization_order_counterexample_max_abs": 0.0242,
+  "gpu_preflight": {
+    "available": true,
+    "name": "NVIDIA H100 80GB HBM3",
+    "uuid": "GPU-e677893b-2133-25b1-4deb-0d80ffe6a39c",
+    "torch": "2.7.1+cu128",
+    "cudnn": 90701
+  },
+  "timestamp": 1794594438.8926868,
+  "analysis_toy": {
+    "status": "passed",
+    "reported_by": "denoise_analysis",
+    "checks": [
+      "2 state firstplan/history fixture",
+      "36 complete control rows",
+      "uniform attention makes weighted=uniform and local alignment zero within1e-14",
+      "32x3 shuffle band shape",
+      "firstplan history absent"
+    ]
+  }
+}

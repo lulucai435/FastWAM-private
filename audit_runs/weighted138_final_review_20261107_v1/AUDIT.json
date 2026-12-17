@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "scope": "Final receipt SHA256 and independent CSV summary/pair recomputation; no redundant raw-video hashing",
+  "source_sha256": {
+    "audit_runs/weighted138_sr_20261104_v1/results/COMPLETE.json": "fbf82852820cb9dc4951e4f747decaa42a5af47941baf615fce00d426e3678f7",
+    "audit_runs/weighted138_sr_20261104_v1/results/RESULTS.json": "10b7a1fae90234d920658ff3149f47d005978f97a32bc8c132ceb564a0704fbd",
+    "audit_runs/weighted138_sr_20261104_v1/results/REPORT_ZH.md": "80932cb772344d9e875210e3e45dbb844c5f3b6ed2ff48e213095822d1b28249",
+    "audit_runs/weighted138_sr_20261104_v1/results/EPISODES.csv": "3a649bd47ab7c8836dfc5cccb8dd5beb242721d12c3d35043f9577aef2af3ced",
+    "audit_runs/weighted138_sr_20261104_v1/results/PROVENANCE.json": "dd97bc78c52f505eea514c45fc904d8b72399744c6a93c7373a17ecf4053ca77"
+  },
+  "methods": {
+    "qfixed_weighted_b138_cg": {
+      "n": 120,
+      "successes": 104
+    },
+    "exchange1_cg": {
+      "n": 120,
+      "successes": 104
+    },
+    "global50_cg": {
+      "n": 120,
+      "successes": 108
+    }
+  },
+  "comparisons": [
+    {
+      "comparator": "exchange1_cg",
+      "n": 120,
+      "candidate_only_success": 2,
+      "comparator_only_success": 2,
+      "both_success": 102,
+      "both_failure": 14,
+      "pair_sha256_mismatch": 0,
+      "sr_difference_pp": 0.0,
+      "recorded_ci95_pp": [
+        -5.833333333333333,
+        5.0
+      ],
+      "uncertainty_scope": "Tasks, then paired episodes independently within each sampled task"
+    },
+    {
+      "comparator": "global50_cg",
+      "n": 120,
+      "candidate_only_success": 2,
+      "comparator_only_success": 6,
+      "both_success": 102,
+      "both_failure": 10,
+      "pair_sha256_mismatch": 0,
+      "sr_difference_pp": -3.3333333333333335,
+      "recorded_ci95_pp": [
+        -11.666666666666668,
+        3.3333333333333335
+      ],
+      "uncertainty_scope": "Tasks, then paired episodes independently within each sampled task"
+    }
+  ],
+  "all120_pairs_complete": true,
+  "conclusion": "No observed SR advantage over exchange138; point estimate below global50. Intervals cross zero, not evidence of equivalence or noninferiority. Exposed developmental static-schedule screen, not dynamic-budget or unseen-task validation."
+}

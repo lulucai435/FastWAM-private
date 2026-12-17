@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "objective": "Current absolute Video-DiT and first sigma=1 Action-DiT features to unchanged Experiment-C N* at delta=.01",
+  "base_commit": "7faa71108368fbb3b6885649f112af607427a2d4",
+  "gpu_job": {
+    "name": "pt-cim5pn1e",
+    "state": "SUCCEEDED",
+    "workspace": "share-space-01e",
+    "profile": "loop",
+    "resource_pool": "computing-cluster-01e-02",
+    "worker_spec": "N6lS.Iu.I10.1",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+    "started_at": "2026-09-13T10:24:34Z",
+    "completed_at": "2026-09-13T10:30:17Z"
+  },
+  "inputs": {
+    "pilot": "/data/ckpt/FastWAM/audits/20260912_034314/audit",
+    "expansion": "/data/ckpt/FastWAM/audits/20260912_followup_v1/expansion",
+    "label_csv": "/data/code/FastWAM/audit_runs/followup_20260912_v1/analysis/C_per_state.csv",
+    "label_csv_sha256": "ed35b4b406fc84febdb5f3013252e4849ef349626299d5c988f44f5bd6f4b49d",
+    "video_features": "/data/ckpt/FastWAM/audits/20260913_feature_nstar_v3",
+    "video_raw_marker_sha256": "b1810b593fe12e8a8806dbc919f3283b7340e6b08324ed69c111474dcbfb781a"
+  },
+  "raw_action_features": {
+    "root": "/data/ckpt/FastWAM/audits/20260913_current_action_nstar_v1",
+    "states": 295,
+    "raw_marker_sha256": "0fdeb3d1c1e037512f57dbf1c35b58dec71fe6f42680750c666a2f5d45fce6f8",
+    "source_manifest_sha256": "2c62ffc371641ba0122e8405dc9c0d16fb1c9badd7269ebaeed72b3e865f94bc",
+    "source_content_sha256": "80524c77b71083a01a50829a52fbc9497d26ffdcdf7e2a9f911c9d61f6a4b2f7"
+  },
+  "analysis": {
+    "root": "/data/code/FastWAM/audit_runs/current_action_nstar_20260913_v1/analysis",
+    "source_manifest_sha256": "07dc243b0c236c846ccef1a25767a43486a68fbc713b67546fa918b7975bb726",
+    "source_content_sha256": "7401fd72ae0025abfa106ac5c25b907f7934e4a3e9f04b110ec083352a408948",
+    "summary_sha256": "ba68971ab4a78d41e35c49a00c789dae8f99d3222581e80d169b66a9dabbe1e2",
+    "verification_sha256": "b7c4f1634780f8af0bf00896bf7bd76985b21a07a6b52c5b271d636a4f70790e",
+    "artifact_manifest_sha256": "9fdc5d45a8cd021122d819c89bede05c6e5a3f610d59932666095f0cf98ab8f0",
+    "artifact_content_sha256": "d293ea34f94f07ecf45337c3e8df3878b23fd473b210b80c7c4232e3fa1c6ccb"
+  },
+  "commands": {
+    "gpu": "timeout 3600 bash /data/code/FastWAM/audit_runs/current_action_nstar_20260913_v1/source/scripts/run_current_action_nstar_audit.sh /data/code/FastWAM/audit_runs/current_action_nstar_20260913_v1/source /data/ckpt/FastWAM/audits/20260913_current_action_nstar_v1 /data/ckpt/FastWAM/audits/20260912_034314/audit /data/ckpt/FastWAM/audits/20260912_followup_v1/expansion /data/code/FastWAM/audit_runs/followup_20260912_v1/analysis/C_per_state.csv /data/ckpt/FastWAM/audits/20260913_feature_nstar_v3",
+    "analysis": ".venv/bin/python experiments/libero/analyze_current_action_nstar_audit.py --action-features /data/ckpt/FastWAM/audits/20260913_current_action_nstar_v1 --video-features /data/ckpt/FastWAM/audits/20260913_feature_nstar_v3 --output audit_runs/current_action_nstar_20260913_v1/analysis",
+    "verify": ".venv/bin/python experiments/libero/verify_current_action_nstar_audit.py --action-features /data/ckpt/FastWAM/audits/20260913_current_action_nstar_v1 --video-features /data/ckpt/FastWAM/audits/20260913_feature_nstar_v3 --labels audit_runs/followup_20260912_v1/analysis/C_per_state.csv --analysis audit_runs/current_action_nstar_20260913_v1/analysis",
+    "tests": ".venv/bin/python -m pytest tests/test_current_action_nstar_audit.py tests/test_feature_nstar_audit.py -q"
+  },
+  "tests": "15 passed in 28.97s",
+  "policy_changes": false,
+  "oracle_rerun": false,
+  "adaptive_sampler_implemented": false
+}

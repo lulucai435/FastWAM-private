@@ -1,0 +1,1 @@
+../../../../robotwin_source/third_party/RoboTwin/envs/dump_bin_bigbin.py

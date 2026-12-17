@@ -1,0 +1,20 @@
+{
+  "task": "click_bell",
+  "input_fingerprint": "28935937afadf280875a20f50f69e2fafcf36d1062663528d953e8db7fe1f6c9",
+  "state_receipts_sha256": "bfc03495a144ba49185ee86777cd050c3118336a054a4ccc79f4dede254b03dd",
+  "inputs_manifest_sha256": "441ad2c0656373935bc18e39604fb9cbefcc43a1d793550d98089789ee70a428",
+  "episodes": [
+    2786,
+    2960,
+    2966,
+    3013,
+    3024,
+    3105,
+    3259,
+    3299
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "68b1707d163a84f9a5229506e06cc8b419136df8868168f40f0d308a300df04c",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

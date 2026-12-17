@@ -1,0 +1,6 @@
+{
+  "submission_approved": true,
+  "user_message": "提交V2",
+  "plan_sha256": "6da7ff7c6f6123a8307f0064f25d3d7bc2935fd13b5653b4d88a728bf05a8079",
+  "scope": "Exactly one create attempt for fastwam-robotwin-render-diag-v2-spot; one GPU Spot, 900-second worker bound, process-local libffi preload and explicit NVIDIA ICD, diagnostics only; no automatic retry or policy evaluation."
+}

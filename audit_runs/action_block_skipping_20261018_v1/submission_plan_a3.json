@@ -1,0 +1,58 @@
+{
+  "workspace_name": "share-space-01e",
+  "resource_pool": {
+    "display_name": "computing_cluster_01e",
+    "name": "computing-cluster-01e",
+    "vpc_id": "01984147-90dc-76cb-8daa-b7dbf2d35ef1",
+    "zone": "cn-sh-01e"
+  },
+  "mount": [
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/data",
+      "name": "",
+      "region": "",
+      "subdir": "/L202500128",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    },
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/share",
+      "name": "",
+      "region": "",
+      "subdir": "/share-folder",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    }
+  ],
+  "scheduling": {
+    "priority": "NORMAL",
+    "quota_type": "SPOT",
+    "scoring_strategy": {
+      "type": "LEAST_ALLOCATED"
+    }
+  },
+  "profile": "loop",
+  "worker_spec": "N6lS.Iu.I10.1.8c128g",
+  "workers": 1,
+  "gpus": 1,
+  "cpu": 8,
+  "memory_gib": 128,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "max_running_seconds": 10800,
+  "retries": 0,
+  "attempt": "a3",
+  "status": "prepared_pending_replacement_authorization",
+  "command": "timeout --signal=TERM --kill-after=60s 10800 bash /data/code/FastWAM/audit_runs/action_block_skipping_20261018_v1/worker.sh a3",
+  "revision": "Reduce CPU/memory request following scheduler nodeSpec quota failures; worker and benchmark code unchanged",
+  "replaces_job": "pt-gzkxjcbl",
+  "replacement_order": "After explicit approval: recheck current a2; stop it; verify terminal state; check no duplicate; submit a3 once",
+  "measurement_caveat": "All methods rerun on the same new worker; compare historical305.457ms with changed CPU/memory allocation disclosed. Scheduling and128GiB runtime fit are not guaranteed."
+}

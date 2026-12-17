@@ -1,0 +1,20 @@
+{
+  "task": "stamp_seal",
+  "input_fingerprint": "c7d80fe45227a536c1df4e9ea5a02fe6325d3220ac729c077d0223a965e4ca25",
+  "state_receipts_sha256": "de76fc060a870de262401ccf95986e6516d5a1d622088f2a0927181c28d47437",
+  "inputs_manifest_sha256": "75bd22bd26426bdae92e4bf14caee81cd5ae43d6711683d0e669c61cc839cfe2",
+  "episodes": [
+    26549,
+    26594,
+    26669,
+    26690,
+    26795,
+    26902,
+    26903,
+    26919
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "9d9ffdd75e9085e36416abed8d714288dc11ea5b54cf5220893d9af982a1c107",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

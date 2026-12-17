@@ -1,0 +1,9 @@
+{
+  "recorded_utc": "2026-11-09T16:57:41.019390+00:00",
+  "status": "superseded_by_dynamic_budget_work",
+  "reason": "User confirmed next focus is world-action per-inference budgets; complete identical static SR already exists in SCO run. Local replica interrupted again after environment replacement; no local experiment process was present at dynamic launch.",
+  "replacement_root": "/data/code/FastWAM/audit_runs/world_action_dynamic_20261110_v1",
+  "complete_static_results": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/results/REPORT_ZH.md",
+  "resume_static_replica_automatically": false,
+  "existing_results_preserved": true
+}

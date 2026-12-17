@@ -1,0 +1,86 @@
+01. 让每次规划只花必要的计算
+主线：功能定义→核心要求→方法流程→真实可视化→下一步。已有：Global50稳态加速与离线一致性。拟议：状态感知预算选择。闭环SR未充分验证。
+Source: 实验截止 2026-10-24 · 版本 v2 · 2026-10-25
+
+02. 先定义加速对象：一次规划，不是一整条轨迹
+一次policy调用产生32×14动作chunk；主要离线误差比较前8×14。轨迹需要多次规划不是WAM独有。图是功能示意，不是预测视频或GT轨迹。
+Source: 结构示意；10 步 × 30 层来自本次 FastWAM 配置。
+
+03. 一个成立的方案，需要同时通过三项检查
+质量需要区分与Full的一致性和任务成功；端到端需含selector/probe/图切换；泛化需episode/task隔离。6个rollout不等于大规模SR验证。
+Source: 依据：本项目审计协议、最新结果与小规模闭环 smoke test。
+
+04. FastWAM：先计算世界条件，再反复去噪动作
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/src/fastwam/models/wan22/fastwam.py
+视频一次prefill；动作循环10步。默认没有future_video_noise，不宣称生成完整未来视频。
+Source: 代码：fastwam.py / infer_action；本实验默认当前帧路径。
+
+05. 复用同层 residual，保留每一步去噪更新
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/runtime.py
+整层含混合video/action attention、context cross-attention、FFN。复用时x=x+cache[layer]。cache每chunk置None，首步全算；每步scheduler仍执行。以下两行是机制示意。
+Source: 代码：runtime.py / ActionLoop.make_step、ActionLoop.__call__。
+
+06. 36 个校准状态，得到一张全局相似度统计
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration
+36状态=12任务×每任务1个episode的前/中/后状态。每状态有30×10×10相似度。右图由这36个矩阵用float64取均值得到，第1层范围约0.772–1.000。
+Source: 真实数据：36 个 similarities.npz；右图为第 1 层的全局平均，色标 0.75–1.00。
+
+07. ACS：预算确定“算几次”，动态规划确定“在哪算”
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/protocol.py
+https://github.com/ky-ji/BAC/blob/main/BACInfer/analysis/optimal_cache_scheduler.py
+区间分数C(a,b)=sum_j S[a,j]；DP对最后区间起点枚举。逐层预算固定；空步修复保持预算。此图示例允许3次更新，起点为1,4,8。
+Source: 算法：本地 protocol.py 与 BAC 官方调度代码；以下为机制示意，不是实际 Global50。
+
+08. Global50 的真实执行表，不是每步各跳过一半
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/global50.json
+135/270可跳过调用复用；占总300调用45%。每层允许更新次数可不同。右侧条形是mask每行True数。
+Source: 真实数据：global50.json；10 × 30 mask；绿色重算，浅蓝复用。
+
+09. 离线动作一致性，与闭环成功率分开评价
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+同12任务不同episode，不代表FastWAM未见任务泛化。记录轨迹提供输入，Full提供动作比较基准；不是相对GT动作RMSE。闭环2任务×3方法×1episode=6rollout均成功，样本不足。
+Source: RoboTwin：校准 / 验证 / 早期测试各 36 状态；最新离线回放 409 状态。
+
+10. 在优化后的 Full 上，Global50 仍带来 1.37× 加速
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/RESULTS.json
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+主图58.7306/50.936/42.948ms。paired optimizedFull RMSE Global25 .00235999、Global50 .0029044832。event动作37.25→21.04ms是独立插桩，不与wall直接相加。
+Source: 最新 409 状态；延迟为每状态 3 次计时中位数后取均值；动作 RMSE 对优化 Full。
+
+11. 更细的缓存粒度，没有自动换来更低延迟
+/data/code/FastWAM/audit_runs/full_bac_20261021_v1/attempts/bac_d43394a4-6dc9-4572-a52a-0a7da408b61e/REPORT.md
+Full92.7564/.0036303；whole50 76.1065/.0039834；ACS m7k0 83.3111/.0038142；ACS+BUA m7k5 82.7043/.0038646。历史视频路径未采用最新全部优化，所以不与58.73跨批比较。
+Source: 历史同批实验 full_bac_20261021_v1；全 32 × 14 动作 RMSE 对原生 Eager Full。
+
+12. 旧视频 K/V 复用：省时有限，动作偏差明显上升
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/REPORT.md
+启动前2chunk刷新，因此p2实际219/409次刷新。当前VAE与显式proprio新鲜。p1/p2/p3/p4延迟42.948/39.860/38.794/38.266；RMSE8 .003565/.045453/.076943/.097371。无JEPA训练结果。
+Source: 最新交叉实验：动作固定 Global50；p 表示视频刷新周期；误差对原生 Full。
+
+13. 拟议系统：状态决定预算，ACS 决定执行位置
+世界条件可作为selector输入，使世界表示与动作计算选择通过同一动作质量目标联系。Full仅用于离线生成监督标签，在线不额外完整跑一遍。若在第2步浅层probe后选择，则需统一计算前缀并重生成兼容suffix调度，计入probe与图切换成本。视频轻量更新器和JEPA尚未训练。
+Source: 方法提案示意：尚未实现动态选择器；75% 为后续候选档位。
+
+14. 候选指标应预测“预算造成的偏差”，而不是抽象难度
+DiCache https://arxiv.org/abs/2508.17356；TeaCache https://arxiv.org/abs/2411.19108；SAG https://arxiv.org/abs/2601.12894。此前recompute_value实验的特定视频统计未在4个heldout任务上稳定优于action侧特征；不是世界特征都无效的结论。视觉变化小不代表精细接触不敏感。
+Source: 候选设计借鉴 DiCache / TeaCache / SAG；当前没有 FastWAM 动态预算实验结果。
+
+15. 下一步先验证收益空间，再验证指标与闭环
+Oracle只作离线上限，不能部署。预算含Full/25/50及更激进65/75；若只选Full/25/50，不能期待比始终Global50更快。按episode隔离，增加heldout任务；闭环评估含selector/probe同步开销和图切换。匹配平均预算随机分配是必要对照。
+Source: 研究计划；不是已提交的新实验。
+
+16. 附录 A｜与 BAC、SAG 等工作的准确关系
+BAC https://arxiv.org/abs/2506.13456：每任务离线调度，ACS+BUA，预算指定。SAG https://arxiv.org/html/2601.12894v1：观测预测mask，固定目标剪枝率；A.3以91%为目标报告偏离不超过1.6%。D3P https://arxiv.org/abs/2508.06804：RL根据观测与去噪动作选择stride。DiCache https://arxiv.org/abs/2508.17356：浅层probe在线决定缓存。
+Source: 原论文与官方代码；来源链接见讲者备注、references.txt。
+
+17. 附录 B｜Motus 验证了另一种结构上的缓存机会
+/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/RESULTS.json
+8任务校准，12任务测试，其中4任务12状态未参与缓存校准。combined_acs_m5 no_decode 1047.135ms vs native no_decode1506.686ms=1.4389x；unseen meanRMSE .041707 全16×14。不是预训练未见任务。ACS无BUA，动作FFN仍新算。
+Source: motus_bac_20261023_v1：24 校准状态 / 36 测试状态；未进行闭环 SR。
+
+18. 附录 C｜证据与口径索引
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/RESULTS.json
+/data/code/FastWAM/audit_runs/full_bac_20261021_v1/attempts/bac_d43394a4-6dc9-4572-a52a-0a7da408b61e/REPORT.md
+/data/code/FastWAM/audit_runs/next_wam_20261022_v1/RESULTS.json
+Source: 完整路径、指标定义与来源保存于 speaker_notes.txt、evidence_manifest.json。

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export DIFFSYNTH_MODEL_BASE_PATH=/share/L202500128/ckpt/MemoryWAM/models
+export FASTWAM_ACTION_BACKBONE=/share/L202500128/ckpt/MemoryWAM/formal_prep_1e235d2/ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt
+export FASTWAM_ROBOTWIN_DATA=/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0
+export FASTWAM_ROBOTWIN_INIT_CHECKPOINT=/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384.pt
+export FASTWAM_ROBOTWIN_STATS=/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384_dataset_stats.json
+export H64_EVAL_EXTRA_DEPS=/data/code/FastWAM/data/robotwin_h64_assets/runtime_extra_deps_v1
+export H64_EVAL_EXTRA_RECORD_SHA256=432af7cddaba98010c3b19641aab752aa6b80827488dccc86ffe8ab52016b6bf
+export H64_EVAL_OUTPUT=/data/code/FastWAM/audit_runs/robotwin_h64/gpu_eval_preflight_v5_spot
+export H64_EVAL_OVERLAY=/data/code/FastWAM/data/robotwin_h64_assets/runtime_deps_v1
+export H64_EVAL_SOURCE=/data/code/FastWAM/audit_runs/robotwin_h64/eval_source_v4
+export H64_EVAL_SOURCE_CONTENT_SHA256=bcc30d5a26c905f30c533ef04b17174596b8a39120f645423776921e3fde6648
+export H64_INIT_CHECKPOINT_SHA256=776475b22566a791854ecf31cf3b50f25e7d8d94c343132ec16eb94994aa9e63
+export H64_PREFLIGHT_OUTPUT=/data/code/FastWAM/audit_runs/robotwin_h64/gpu_eval_preflight_v5_spot
+export H64_SOURCE_ARCHIVE=/data/code/FastWAM/audit_runs/robotwin_h64/eval_preflight_driver_v3.tar.gz
+export H64_SOURCE_SHA256=1f60b77bd927a67b1ee80c0313d69c20c3d0db62b62d9d0e99f2ff8c159c6474
+export H64_TRAIN_OUTPUT=/data/code/FastWAM/audit_runs/robotwin_h64/gpu_finetune_stage1_v1_spot
+export NVIDIA_DRIVER_CAPABILITIES=all
+exec bash /data/code/FastWAM/audit_runs/robotwin_h64/eval_preflight_driver_v3/scripts/robotwin_h64_eval_preflight_worker.sh

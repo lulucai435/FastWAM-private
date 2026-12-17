@@ -1,0 +1,6 @@
+{
+  "submission_approved": true,
+  "user_message": "提交",
+  "plan_sha256": "e3a4210e4ac486a8b6d0ef338018823ab15232e1c325abb4ad44c241cb275e26",
+  "scope": "Exactly one create attempt for fastwam-robotwin-render-diag-v1-spot; one GPU Spot, 900-second worker bound, diagnostics only; no automatic retry or policy evaluation."
+}

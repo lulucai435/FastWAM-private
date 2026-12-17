@@ -1,0 +1,17 @@
+{
+  "stage": "fixed_local_feedback_descriptive_analysis",
+  "frozen_unix": 1794845237.7829409,
+  "data_results_read_before_seal": false,
+  "files": {
+    "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/analyze.py": "dbe12a66cb394a29fab62bef44f9b6006caaaaa863f0a5c9ade878e9ebc675f4",
+    "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/test_analyze.py": "02bfb728aad3c433dd1c1398d57c1aa8f28e54bad732ff1d3b67269cfb179f52",
+    "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/PROTOCOL.json": "eb36812a528309df86a51d52e801c566a6db24d6c78651419b147daa2165816e",
+    "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/SOURCE_CASES.json": "8feb631e9387095b85d95cb92a7dc0140fcaf40a9582b04eafc8cdaff40b0c8a",
+    "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/telemetry.py": "bbc5c5aebc661dc5422ea01fc0c8a1c14429c8819f56d5a5af3332f1b74bacca",
+    "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/collect.py": "16b00289e615a36be6be20ca0776aee221214cd17fcb561d19ddc15fd6912b71",
+    "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/replay_support.py": "bb2bf7a72387f01d611a279694b29ef2d8e5109710bfd88d9aa91eaa28c7db50",
+    "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/MANIFEST.json": "a002db00c7e8d3ba299aa54978cec7d374376debdc1bfd1607f67afa639ceed8"
+  },
+  "no_historical_outcome_labels_used": true,
+  "rules": "Strict observed prestate/repeated trace consistency; raw continuous/event summaries; no training/quality threshold search"
+}

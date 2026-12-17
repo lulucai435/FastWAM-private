@@ -1,0 +1,8 @@
+v3 narrative: BAC original policy setting and ACS/BUA -> FastWAM transfer questions -> shared calibration and whole-layer adaptation -> measured evidence -> dynamic per-planning-call budget.
+
+Attribution: ACS and BUA are BAC components. The original paper uses task-specific calibration and emphasizes within-task episode similarity; it does not prove that cross-task calibration is impossible.
+Implemented adaptation: pooled similarity statistics from 36 states across 12 tasks; whole-layer residual scheduling with ACS, without BUA in Global50; fixed schedules with Compile/CUDA Graph.
+Evidence: 409 offline states from other episodes of the same 12 tasks; optimized Full 58.73 ms, Global50 42.95 ms; paired mean first-8x14 action RMSE 0.002904.
+Not established: superiority to task-specific tables; matched-cost superiority to submodule BAC; unseen-task FastWAM performance; large-scale closed-loop success preservation.
+Proposed next step: observation/world-state or shallow-probe features select a budget from a precomputed schedule bank. First quantify the oracle upper bound, then train/design the selector and evaluate net latency and SR.
+Terminology: BAC's components are ACS and BUA. The user's AUC term was queried; AUC is not described as a prerequisite because no such requirement was found in the paper.

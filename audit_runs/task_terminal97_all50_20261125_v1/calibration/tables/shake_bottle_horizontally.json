@@ -1,0 +1,20 @@
+{
+  "task": "shake_bottle_horizontally",
+  "input_fingerprint": "2c24c652ec8156cc0b40ec4dc904f276b2cfafae2413b7c16bb1107f53e14038",
+  "state_receipts_sha256": "34316aeaec337a5eb1b66105bb34bde20182a577cad1febf8e51240ae4db42cb",
+  "inputs_manifest_sha256": "96db6d6c5cee59363980d979ce1fbb110f42df1864a3cb4737c402ec9e2b2abd",
+  "episodes": [
+    23676,
+    23693,
+    23776,
+    23831,
+    23850,
+    23895,
+    23943,
+    23982
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "fc973601da33c8aa5c371055cb06db099c3ce5f60a4581351cca79f80a5831d8",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

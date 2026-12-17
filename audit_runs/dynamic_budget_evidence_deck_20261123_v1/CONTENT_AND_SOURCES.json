@@ -1,0 +1,50 @@
+[
+  {
+    "page": 1,
+    "title": "① 原目标是逐 plan 分配预算；先验证“局部加算能否救回”",
+    "source": "plan1_value_discovery_20261122_v2/COHORT.json；rescue_case_analysis_20261123_v1/REPORT_ZH.md",
+    "notes": "本PPT为已有证据总结，不训练分类器、不新跑GPU实验。97/165均指动作block fresh调用数，不等于含世界侧固定开销的端到端时延；闭环终止时刻还会影响总耗时。首plan从1起算，scene从0起算。"
+  },
+  {
+    "page": 2,
+    "title": "② 每任务相似度与首 plan 救回：能看到对应关系，但不是一条规律",
+    "source": "full_trajectory_similarity_20261121_v1/raw_table_comparison/ALL_PLANS_RAW_SIMILARITY.csv；COHORT.json",
+    "notes": "表为任务层面描述性并列，不做救回标签训练或阈值拟合。相似度全程均值是该任务一条轨迹的plan均值，不是多场景任务总体平均。原失败场景：t3 0/1/4/6；t4 3；t5 1/2/8/9；t6 5；t7 5/7；t9 4；t10 0/4/6/9；t11 9。"
+  },
+  {
+    "page": 3,
+    "title": "③ 原始相似度：首次 plan 普遍低于第二次，但并非总是最低",
+    "source": "raw_table_comparison/ALL_PLANS_RAW_SIMILARITY.csv；all_plans_similarity.png",
+    "notes": "原始相似度图完整嵌入。离线每8帧采样，统一seed42，Full300残差构造表。不能将这里的输入30映射成另一个闭环失败scene的plan30。"
+  },
+  {
+    "page": 4,
+    "title": "④ 固定 97 score：同一执行表在不同状态上的匹配程度",
+    "source": "score97_plot/all_tasks_score97.png；PLANS.csv；RAW_VS_SCORE_CORRELATION.json",
+    "notes": "完整嵌入用户指定Image #2。使用旧固定97（有每去噪步至少1层刷新约束），不是最新去覆盖约束执行表。原始相似度与score相关性不能证明因果。"
+  },
+  {
+    "page": 5,
+    "title": "⑤ 首 plan 改为 165：score 上升，但不能据此解释救回",
+    "source": "score97_plot/all_tasks_first165_then97.png；FIRST165_THEN97.json",
+    "notes": "完整嵌入用户指定Image #1。Full-path相似度表对两张固定执行表计分；不声称165动作实际残差路径与Full完全一致。首点增益是离线近似得分，不等价SR或动作改善。"
+  },
+  {
+    "page": 6,
+    "title": "⑥ Task 5：从低谷、下降起点到平稳段，闭环干预大多未救回",
+    "source": "mug_similarity_rescue_20261122_v1；mug_similarity_onset_20261122_v1；mug_fixed_p12_14_20261122_v1/results",
+    "notes": "低谷20条不含4条固定97复现。起点/平稳24项中scene8 onset_single p26复用先前ordinary_single，所以共23条新运行。统一p12–14共4项，其中scene2复用发现样本，其余3条新运行。不能把这些计数当独立场景数或总体SR。"
+  },
+  {
+    "page": 7,
+    "title": "⑦ 同一 task、不同 scene、不同窗口：预算收益没有简单单调性",
+    "source": "mug_similarity_onset_20261122_v1/results/REPORT_ZH.md；rescue_case_analysis_20261123_v1/WINDOW_EXTENSION_CONTRASTS.json",
+    "notes": "全97失败900动作、113plans；成功317动作40plans，3高37低，总fresh4084。这里只使用案例已记录值，不新增实验、不用标签拟合分类器。两分支前缀动作hash已在WINDOW_EXTENSION_CONTRASTS核对。"
+  },
+  {
+    "page": 8,
+    "title": "⑧ 目前得到的是局部救回证据，尚缺可靠的在线预算依据",
+    "source": "本页综合前述数据；完整文件与SHA256见 CONTENT_AND_SOURCES.json / SOURCE_PINS.json",
+    "notes": "本稿保留用户探索脉络，但把观测与机制猜测明确分开。未把原102成功与新7救回拼接成动态策略总体实测成功率。"
+  }
+]

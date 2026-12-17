@@ -1,0 +1,37 @@
+{
+  "jobs": {
+    "0": {
+      "shard": 0,
+      "job": "pt-zsxljg2t",
+      "state": "SUCCEEDED",
+      "resource_verified": true,
+      "observed_update_time": "2026-11-05T15:16:43.874459+08:00",
+      "operation": "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1",
+      "operation_attempt": 1,
+      "attempt_directory": "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard0/attempt1",
+      "status_reconciled_source": "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/platform/pt-zsxljg2t.json"
+    },
+    "1": {
+      "shard": 1,
+      "job": "pt-8k5d3ygn",
+      "state": "SUCCEEDED",
+      "resource_verified": true,
+      "observed_update_time": "2026-11-07T03:48:42.936518+08:00",
+      "operation": "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/recovery_20261107_v1",
+      "operation_attempt": 1,
+      "attempt_directory": "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/recovery_20261107_v1/shard1/attempt1"
+    },
+    "2": {
+      "shard": 2,
+      "job": "pt-cj60vdz3",
+      "state": "SUCCEEDED",
+      "resource_verified": true,
+      "observed_update_time": "2026-11-05T16:43:41.449828+08:00",
+      "operation": "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1",
+      "operation_attempt": 1,
+      "attempt_directory": "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard2/attempt1",
+      "status_reconciled_source": "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/platform/pt-cj60vdz3.json"
+    }
+  },
+  "complete": true
+}

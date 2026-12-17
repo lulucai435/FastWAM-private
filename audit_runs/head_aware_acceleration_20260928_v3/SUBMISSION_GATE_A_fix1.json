@@ -1,0 +1,16 @@
+{
+  "job_id": "pt-aydp5z74",
+  "state_at_submission": "STARTING",
+  "previous_failed_job": "pt-t41vs0gz",
+  "correction": "Add missing current training_initialization.py to pinned source snapshot before profiling",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "gpus": 1,
+  "quota": "SPOT",
+  "retry_times": 0,
+  "output": "/data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/results_v3",
+  "startup_script": "bash /data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/frozen_v3_fix1/run_gate_a.sh",
+  "create_time": "2026-09-28T02:25:47+08:00"
+}

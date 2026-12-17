@@ -1,0 +1,9 @@
+{
+  "cohort": "All 11 fixed97 hanging_mug scenes in phase_budget_closed_loop_20261125_v1; no outcome-based selection",
+  "event": "First original pre-inference physics snapshot with right_gripper in object contact roles, table absent, and mug center >= 0.02 m above its initial height.",
+  "cosine": "Full300 raw mean over 30 layers and 45 distinct denoising step pairs, with fixed noise seed 42. Offline readout only.",
+  "valley_global": "Minimum over entire original episode, including stalls; report successful and failed episodes separately.",
+  "valley_pickup_region": "Minimum over the same absolute window P24..P36 for every event-positive episode, independent of that episode's event time. Compare minimum to event, list offsets, tie resolved by first plan.",
+  "tracking": "Within P24..P36 compare the event time with valley position across scenes. Report Spearman and leave-one-episode-out median absolute-plan versus median event-relative lag prediction. Event absent excluded from alignment only.",
+  "local_contrast": "For each aligned episode compare mean cosine at offsets -1,0,+1 to mean over offsets -5,-4,-3,+3,+4,+5. Every episode equal weight. Timing resolution is eight control steps."
+}

@@ -1,0 +1,69 @@
+{
+  "state_ids": [
+    0,
+    1,
+    2,
+    9,
+    10,
+    11,
+    18,
+    19,
+    20,
+    27,
+    28,
+    29,
+    36,
+    37,
+    38,
+    45,
+    46,
+    47,
+    54,
+    55,
+    56,
+    63,
+    64,
+    65,
+    72,
+    73,
+    74,
+    81,
+    82,
+    83,
+    90,
+    91,
+    92,
+    99,
+    100,
+    101
+  ],
+  "states": 36,
+  "validation": {
+    "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_capture_v3": {
+      "validated_states": 1,
+      "baseline_parity": "bitwise",
+      "max_decomposition_relative_error": 1.5840309686154797e-07,
+      "validation_scope": "completion, log, NPZ headers, and tiny projection error arrays; full arrays checked on SCO"
+    },
+    "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s0": {
+      "validated_states": 11,
+      "baseline_parity": "bitwise",
+      "max_decomposition_relative_error": 1.701424565681009e-07,
+      "validation_scope": "completion, log, NPZ headers, and tiny projection error arrays; full arrays checked on SCO"
+    },
+    "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s1": {
+      "validated_states": 12,
+      "baseline_parity": "bitwise",
+      "max_decomposition_relative_error": 1.9365106140867283e-07,
+      "validation_scope": "completion, log, NPZ headers, and tiny projection error arrays; full arrays checked on SCO"
+    },
+    "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s2": {
+      "validated_states": 12,
+      "baseline_parity": "bitwise",
+      "max_decomposition_relative_error": 1.7547529296280118e-07,
+      "validation_scope": "completion, log, NPZ headers, and tiny projection error arrays; full arrays checked on SCO"
+    }
+  },
+  "full_array_analysis_pending": false,
+  "analysis_job": "pt-trbfcpzk"
+}

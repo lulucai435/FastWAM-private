@@ -1,0 +1,47 @@
+{
+  "complete": false,
+  "completed_rollouts": 389,
+  "target_rollouts": 960,
+  "fully_paired_tasks": [
+    {
+      "task": "beat_block_hammer",
+      "episodes_per_method": 20,
+      "successes": {
+        "full_cg": 20,
+        "global50_cg": 20,
+        "dynamic_005": 20,
+        "dynamic_003": 20
+      }
+    },
+    {
+      "task": "blocks_ranking_rgb",
+      "episodes_per_method": 20,
+      "successes": {
+        "full_cg": 20,
+        "global50_cg": 20,
+        "dynamic_005": 20,
+        "dynamic_003": 20
+      }
+    },
+    {
+      "task": "click_alarmclock",
+      "episodes_per_method": 20,
+      "successes": {
+        "full_cg": 13,
+        "global50_cg": 13,
+        "dynamic_005": 13,
+        "dynamic_003": 14
+      }
+    },
+    {
+      "task": "hanging_mug",
+      "episodes_per_method": 20,
+      "successes": {
+        "full_cg": 11,
+        "global50_cg": 12,
+        "dynamic_005": 10,
+        "dynamic_003": 11
+      }
+    }
+  ]
+}

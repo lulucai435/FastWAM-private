@@ -1,0 +1,682 @@
+{
+  "tasks": {
+    "turn_switch": [
+      {
+        "task": "turn_switch",
+        "case_id": 0,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p05_n1",
+        "start": 4,
+        "width": 1,
+        "window_plan_numbers1": [
+          5
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 1,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p06_n1",
+        "start": 5,
+        "width": 1,
+        "window_plan_numbers1": [
+          6
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 2,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p07_n1",
+        "start": 6,
+        "width": 1,
+        "window_plan_numbers1": [
+          7
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 3,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p04_n1",
+        "start": 3,
+        "width": 1,
+        "window_plan_numbers1": [
+          4
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 4,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p08_n1",
+        "start": 7,
+        "width": 1,
+        "window_plan_numbers1": [
+          8
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 5,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p05_n2",
+        "start": 4,
+        "width": 2,
+        "window_plan_numbers1": [
+          5,
+          6
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 6,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p05_n4",
+        "start": 4,
+        "width": 4,
+        "window_plan_numbers1": [
+          5,
+          6,
+          7,
+          8
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 7,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p06_n2",
+        "start": 5,
+        "width": 2,
+        "window_plan_numbers1": [
+          6,
+          7
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 8,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p06_n4",
+        "start": 5,
+        "width": 4,
+        "window_plan_numbers1": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 9,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p12_n1",
+        "start": 11,
+        "width": 1,
+        "window_plan_numbers1": [
+          12
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 10,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p20_n1",
+        "start": 19,
+        "width": 1,
+        "window_plan_numbers1": [
+          20
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 11,
+        "scene_id": 0,
+        "scene_seed": 2026210000,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p01_n1",
+        "start": 0,
+        "width": 1,
+        "window_plan_numbers1": [
+          1
+        ],
+        "control_index": 0,
+        "source_control_case_id": 0,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json",
+        "pair_sha256": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+        "selection": "selected_source97_failure; source165_also_failure"
+      }
+    ],
+    "press_stapler": [
+      {
+        "task": "press_stapler",
+        "case_id": 0,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p08_n1",
+        "start": 7,
+        "width": 1,
+        "window_plan_numbers1": [
+          8
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 1,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p09_n1",
+        "start": 8,
+        "width": 1,
+        "window_plan_numbers1": [
+          9
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 2,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p10_n1",
+        "start": 9,
+        "width": 1,
+        "window_plan_numbers1": [
+          10
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 3,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p11_n1",
+        "start": 10,
+        "width": 1,
+        "window_plan_numbers1": [
+          11
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 4,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p12_n1",
+        "start": 11,
+        "width": 1,
+        "window_plan_numbers1": [
+          12
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 5,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p08_n2",
+        "start": 7,
+        "width": 2,
+        "window_plan_numbers1": [
+          8,
+          9
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 6,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p08_n4",
+        "start": 7,
+        "width": 4,
+        "window_plan_numbers1": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 7,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p10_n2",
+        "start": 9,
+        "width": 2,
+        "window_plan_numbers1": [
+          10,
+          11
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 8,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p10_n4",
+        "start": 9,
+        "width": 4,
+        "window_plan_numbers1": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 9,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p04_n1",
+        "start": 3,
+        "width": 1,
+        "window_plan_numbers1": [
+          4
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 10,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p20_n1",
+        "start": 19,
+        "width": 1,
+        "window_plan_numbers1": [
+          20
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 11,
+        "scene_id": 1,
+        "scene_seed": 2026230100,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p01_n1",
+        "start": 0,
+        "width": 1,
+        "window_plan_numbers1": [
+          1
+        ],
+        "control_index": 2,
+        "source_control_case_id": 2,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "source_high": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json",
+        "pair_sha256": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+        "selection": "selected_source97_failure; source165_also_failure"
+      }
+    ]
+  },
+  "source_files": {
+    "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5",
+    "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f",
+    "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/turn_switch/0000.json": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+    "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/pairs/turn_switch/0000.json": "967890d8f1da960b82d19f760e087bbe097f07a1d237b2a94c61ace3fbc5fbca",
+    "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc",
+    "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c",
+    "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/pairs/press_stapler/0001.json": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778",
+    "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/pairs/press_stapler/0001.json": "3b7f31b415589baf09ebae5c99fdf4116db6340a5c1a08e22545fa39edfd9778"
+  }
+}

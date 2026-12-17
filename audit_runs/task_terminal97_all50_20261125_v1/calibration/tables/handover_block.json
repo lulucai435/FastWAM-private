@@ -1,0 +1,20 @@
+{
+  "task": "handover_block",
+  "input_fingerprint": "c39bd01546b3ba2ab07917444fead777b6d95042ec0f7591a1c64489a8e50796",
+  "state_receipts_sha256": "9ce7a9606852a445976b180e9bacd980768a93aa94c4ed315df2d93da124d348",
+  "inputs_manifest_sha256": "12f7818d080a4f9dfd83357a338d4455272fe2efea933be886fdbed95aadfe0f",
+  "episodes": [
+    4509,
+    4668,
+    4669,
+    4805,
+    4888,
+    4891,
+    4906,
+    4919
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "1b3420ceecfc37e142dd7253c0b029cf5c611c5d910043d15913192bf8fdecc7",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

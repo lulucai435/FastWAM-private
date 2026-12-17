@@ -1,0 +1,53 @@
+{
+  "checked_at": "2026-10-25T15:37:30.915260+00:00",
+  "jobs": {
+    "development": {
+      "job": "pt-i14mdxb0",
+      "state": "SUCCEEDED",
+      "progress": {
+        "stage": "budget_75",
+        "pid": 223326,
+        "elapsed_seconds": 451,
+        "memory.current": "30788460544",
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "result": {
+        "status": "selector_ready",
+        "selector": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/selector/SELECTOR.json"
+      },
+      "tail": [
+        "FIXED_PROGRESS development budget_75 840 945",
+        "FIXED_PROGRESS development budget_75 880 945",
+        "HEARTBEAT development budget_75 {'stage': 'budget_75', 'pid': 223326, 'elapsed_seconds': 451, 'memory.current': '30788460544', 'memory.events': 'low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0'}",
+        "FIXED_PROGRESS development budget_75 920 945",
+        "FIXED_COMPLETE development budget_75 945",
+        "SELECTOR_FROZEN ridge 0.05229742683766284"
+      ]
+    },
+    "test": {
+      "job": "pt-419807fj",
+      "state": "SUCCEEDED",
+      "progress": {
+        "stage": "online",
+        "pid": 811918,
+        "elapsed_seconds": 1652,
+        "memory.current": "33170100224",
+        "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0"
+      },
+      "result": {
+        "status": "complete",
+        "report": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/results/REPORT.md"
+      },
+      "tail": [
+        "HEARTBEAT test online {'stage': 'online', 'pid': 811918, 'elapsed_seconds': 1592, 'memory.current': '33169969152', 'memory.events': 'low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0'}",
+        "HEARTBEAT test online {'stage': 'online', 'pid': 811918, 'elapsed_seconds': 1622, 'memory.current': '33169473536', 'memory.events': 'low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0'}",
+        "HEARTBEAT test online {'stage': 'online', 'pid': 811918, 'elapsed_seconds': 1652, 'memory.current': '33170100224', 'memory.events': 'low 0\\nhigh 0\\nmax 0\\noom 0\\noom_kill 0\\noom_group_kill 0'}",
+        "ONLINE_RANDOM_COMPLETE 0.01",
+        "ONLINE_COMPLETE 1404",
+        "EXPERIMENT_COMPLETE /data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/results/REPORT.md"
+      ]
+    }
+  },
+  "selector_ready": true,
+  "experiment_complete": true
+}

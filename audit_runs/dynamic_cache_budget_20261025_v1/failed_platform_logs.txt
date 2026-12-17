@@ -1,0 +1,3 @@
+
+level=info msg="job pt-88q9ivn7 scheduled successfully"
+level=error msg="job execution has failed"

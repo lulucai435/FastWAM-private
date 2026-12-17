@@ -1,0 +1,1 @@
+level=error msg="Exit code [70], REQUEST_SERVER_FAILED, failed to create training job body: the format of env [NVIDIA_DRIVER_CAPABILITIES=all] is invalid"

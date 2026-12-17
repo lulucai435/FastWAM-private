@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-11-03T16:16:05.536000+00:00",
+  "scope": "Numpy-only final input, true-task split, schedule, and archived-action compatibility. No fresh GPU inference or SR validation.",
+  "counts": {
+    "total": 170,
+    "development": 146,
+    "train": 96,
+    "validation": 48,
+    "test": 24,
+    "test_unseen_phase": 24,
+    "reproduction_gates": 2,
+    "development_tasks": 16,
+    "test_tasks": 6,
+    "development_episodes": 48,
+    "test_episodes": 12,
+    "arms": 11,
+    "new_decoded_observations": 24,
+    "reused_observations": 146,
+    "verified_pin_files": 351
+  },
+  "checks": {
+    "load_rows_both_stages": true,
+    "all_input_hashes": true,
+    "all_input_shapes_dtypes_finite_range": true,
+    "corrected_task_identity_matches_instruction_audit": true,
+    "task_names_not_legacy_blocks": true,
+    "test_tasks_absent_from_historical_method_development": true,
+    "no_episode_or_observation_overlap_between_train_validation_and_test": true,
+    "expected_frame_counts_per_task_episode": true,
+    "all_cpu_receipt_rows_and_source_config_hashes": true,
+    "test_split_alias_routes_to_test_unseen_phase": true,
+    "load_arms": true,
+    "common_prefix_protected": true,
+    "archive_alias_explicit_and_input_identity_preserved": true,
+    "old_archive_actions_compatible": true
+  },
+  "no_torch_import": true,
+  "identity": {
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/COHORT.json": "25de09e8d1204203f4092212f1a75f33c3681f376bfdcee81e282b98bc9b4599",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/INPUT_SOURCE_PINS.json": "d4464662713c7768fda17e064950a13ffa05793ba2c248c227fb80f61af7af08",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/TASK_IDENTITY_AUDIT.json": "fd69ba27740010cd54ffd0f7539974a634f6acc5fad7d3d3d094766fab0dd97e",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/SCHEDULES.json": "9d3fffac1fc8b45d0387231272de8b6d33efefe1d14320bd4c15315b920fad38",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/collect.py": "859286917414aeae169338f091b07eb4076257965e1839f7d3acf3c566b474fe",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/runtime_features.py": "00b5269d6cb6600cf33bffaea7f03939e4966249a9970caf4070c1c860f0b95b",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/budget_selectors.py": "ac44b4ce725aa3a2431c443da499cf944a9490dc43ea3721152353653fe33348",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/evaluate.py": "be6de9af29a8446cd916fe8edcff6601851c8eb771d66cabfd2ee515da6e32dc",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/pipeline.py": "d7b9da2ec9a1d5762fb3f43d2530069f48f67073139f40b0d6ba897830be85e6",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/worker.sh": "ecdc89be79080cdf762fdf437b5f4e26b7107536b8557e68dbd2a24c9db8d7e6"
+  },
+  "arm_calls": {
+    "full": 300,
+    "global50": 165,
+    "global60": 138,
+    "exchange1": 138,
+    "qfixed_weighted_b124": 124,
+    "qfixed_weighted_b138": 138,
+    "g50_qfixed_weighted_b165": 165,
+    "g50_exchange1_plain": 165,
+    "g50_exchange1_weighted": 165,
+    "g50_restore1_plain": 166,
+    "g50_restore1_weighted": 166
+  },
+  "gate_results": [
+    {
+      "id": 168,
+      "archive_id": 18,
+      "task_name": "adjust_bottle",
+      "episode_index": 240,
+      "frame_index": 0,
+      "archive_identity_alias": {
+        "id": {
+          "current": 168,
+          "archived": 18
+        },
+        "task_index": {
+          "current": 0,
+          "archived": 0
+        }
+      },
+      "archive_receipt_sha256": "bcb388ab9ad3f5cb267b07deefbc16ef279728b3b301138cd860978d1211b29a",
+      "actions_finite": true,
+      "archived_full_equals_reference": true
+    },
+    {
+      "id": 169,
+      "archive_id": 0,
+      "task_name": "adjust_bottle",
+      "episode_index": 460,
+      "frame_index": 0,
+      "archive_identity_alias": {
+        "id": {
+          "current": 169,
+          "archived": 0
+        },
+        "task_index": {
+          "current": 0,
+          "archived": 0
+        }
+      },
+      "archive_receipt_sha256": "1ae8f5ac613ba4e5d238c638bdcfc18ab78fd50792af63be21056bb5e5820055",
+      "actions_finite": true,
+      "archived_full_equals_reference": true
+    }
+  ],
+  "limitations": [
+    "Task novelty concerns checked method-development/calibration inputs, not pretraining.",
+    "Reused development observation contents remain unchanged; historical metadata aliases are retained separately.",
+    "The final GPU job must still pass native Full, exact split-continuation, frozen-selector replay and actual-call gates."
+  ]
+}

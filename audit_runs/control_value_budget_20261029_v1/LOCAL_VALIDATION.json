@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "Python source AST parse",
+    "Actual allocator oracle vs brute-force and direct-gain label tests",
+    "Episode-disjoint semantic folds and causal feature transform tests",
+    "Functional derivative units, BF16 distortion and quadratic agreement tests",
+    "Durable receipt idempotence and corruption rejection",
+    "worker bash syntax"
+  ],
+  "gpu_forward_checks": "Worker performs native Full/observer/archive/cached-prefix parity and A-B-A gates before accepting collected states; local GPU forwarding not claimed."
+}

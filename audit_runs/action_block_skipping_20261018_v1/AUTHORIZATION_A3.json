@@ -1,0 +1,13 @@
+{
+  "user_instruction": "ok，提交 1 GPU＋8 核＋128 GiB 的替代规格",
+  "authorized_actions": [
+    "stop queued pt-gzkxjcbl",
+    "submit exactly one a3 replacement"
+  ],
+  "job_id": "pt-ggup14eq",
+  "gpu": 1,
+  "cpu": 8,
+  "memory_gib": 128,
+  "max_running_seconds": 10800,
+  "automatic_retries": 0
+}

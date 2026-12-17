@@ -1,0 +1,1 @@
+../../../../robotwin_source/third_party/RoboTwin/script/_download_assets.sh

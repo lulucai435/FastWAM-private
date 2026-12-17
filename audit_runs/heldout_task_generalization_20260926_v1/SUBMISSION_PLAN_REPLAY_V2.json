@@ -1,0 +1,49 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "gpus": 1,
+  "quota": "SPOT",
+  "priority": "NORMAL",
+  "mounts": [
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/L202500128",
+      "mount_path": "/data"
+    },
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/share-folder",
+      "mount_path": "/share"
+    }
+  ],
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "authorized": true,
+  "display_name": "fastwam-heldout-task-replay-0926-v2",
+  "command": "bash /data/code/FastWAM/audit_runs/heldout_task_generalization_20260926_v1/frozen_v2/run_replay.sh",
+  "output": "/data/ckpt/FastWAM/audits/20260926_heldout_task_generalization_replay_v2",
+  "timeout_seconds": 14400,
+  "kill_grace_seconds": 30,
+  "retries": 0,
+  "tasks": 28,
+  "episodes": 84,
+  "initial_states_per_task": [
+    0,
+    1,
+    2
+  ],
+  "training_steps": 0,
+  "action_nfe_total": 31750,
+  "harness_content_sha256": "f1d5a7677760d4d687375df58c2b947c3508f47576655387f1cd8711f4d1a4b5",
+  "harness_manifest_sha256": "a756ec9c45e0d646a95aab17fdddacac126246f7c40e387c0d944501016d9686",
+  "source_of_resource_settings": "Prior verified 01e single-GPU SPOT jobs; recheck before submission",
+  "mode": "offline_replay_only",
+  "original_job": "pt-ygmo479i",
+  "states": 856,
+  "transitions": 772,
+  "measured_calls": 3172,
+  "warmup_calls": 3,
+  "environment_steps": 0
+}

@@ -1,0 +1,15 @@
+{
+  "cpu_synthetic_tests": 14,
+  "cpu_synthetic_tests_passed": true,
+  "supplement_candidates": 32,
+  "supplement_source_audit_passed": true,
+  "independent_reviews": [
+    "source-label-and-scene-split",
+    "full-kernel-and-swap-algebra"
+  ],
+  "collector_sha256": "771388d6049c18ba6155230b2f783ef3faa76919e3ad7f98223816d487be1864",
+  "analysis_sha256": "75f593a894d54e4bf3f3493a8c6593762602a48f02f217e6d9822e7ac9d0c64b",
+  "cuda_and_conv2d_passed": true,
+  "matching_cudnn": 90701,
+  "environment_retry": "local_20261116_02"
+}

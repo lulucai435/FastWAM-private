@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "提交",
+  "scope": "One explicitly authorized retry of the unchanged v3 one-GPU finite preflight after previous exit70 and no-job queries. No further automatic retries.",
+  "plan_file": "audit_runs/robotwin_h64/PREFLIGHT_PLAN_V3_RETRY1.json",
+  "plan_sha256": "fe64363410dc68587dd72b652eca2d480b2afa9468339949ff9216a8b1f29709",
+  "submission_attempt_limit": 1
+}

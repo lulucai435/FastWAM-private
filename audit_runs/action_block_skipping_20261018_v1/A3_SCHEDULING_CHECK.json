@@ -1,0 +1,28 @@
+{
+  "job_id": "pt-ggup14eq",
+  "state": "STARTING",
+  "allocated_replicas": 0,
+  "worker_phase": "Pending",
+  "worker_name": "pt-d2e59a7f25fb4711a96a6f301f2170fa-worker-0",
+  "mount_configuration_unchanged": true,
+  "pvc_bound_status": "not exposed by CLI",
+  "reported_user_events": [
+    {
+      "code": 5501,
+      "message": "pod has unbound immediate PersistentVolumeClaims",
+      "relative_order": "earlier"
+    },
+    {
+      "code": 4200,
+      "message": "insufficient resource: nvidia.com/gpu 1",
+      "relative_order": "3 seconds later"
+    }
+  ],
+  "matching_nodes": 23,
+  "total_nodes": 25,
+  "cordoned_nodes": 2,
+  "pool_spot_idle_gpu": 38,
+  "pool_spot_idle_cpu": 202,
+  "pool_spot_idle_memory_gib": 8755,
+  "conclusion": "GPU scheduling shortage reported for the eligible allocation; pool aggregate idle count does not establish per-node allocatability. PVC warning could be transient but Bound state is unverified. No job changes."
+}

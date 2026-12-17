@@ -1,0 +1,26 @@
+{
+  "source_manifest_sha256": "1b03a45fd271c8d8c8e3284b1ef0c798c72c70d6c9025d1daac9cf487aff920b",
+  "files": {
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/adjust_bottle/0006.json": "5581cd41c67a1d2e0579a4c2788c7c621b24cf0424da550b0bf100ccd1c7a212",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/adjust_bottle/0007.json": "25c72818b9132a0b13fb9d9fce35e2de22dda99cd8de5a7fff5fe3196939e320",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/adjust_bottle/0008.json": "770679bce3765d7e5c2e5441f0474cf55f4b944e2f72c9df884d12ca545c8549",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/adjust_bottle/0009.json": "fb771e5044ef5aa1e6b4156786aaefbe0330bd0e65633879650a30374e295127",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/adjust_bottle/0010.json": "1432481febd3cf0ccf5a7039d3ed8cc3d965ac3e2c692248501fb5bb8aec9a39",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/click_alarmclock/0006.json": "b452c37b9f3651a20a9458413fc5cf5123f6333ecef6622f4ddb1bdcb81b948a",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/click_alarmclock/0007.json": "c9c9a5de82f8abdb56b96d66ef6eb97b8486597bfecd008479ea523f8305e09d",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/click_alarmclock/0008.json": "497c1c9eeea30484f15a70baec3309e1d9e305c350d6508fc91684d72cacc6f9",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/click_alarmclock/0009.json": "d6f7fad2c37bda5cc0ba7b5ede0ac29cf7ddeb58b72b598659f8e4b911f323d5",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/click_alarmclock/0010.json": "7473e0293bc29c51a1a403b33d1dcedc4816934d6cd609815c6e45bd7df2550f",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/open_laptop/0006.json": "12db018050a9d77fd6962bb6c14281a402fb630ca103600e2fa176ca05251c2f",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/open_laptop/0007.json": "b02d6c7fb0de778f9e940ae5d2a4c6f35b801556d817ea2006dfe74be2a36f77",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/open_laptop/0008.json": "889ed7cc01e5314f921f511e8b32e1f6b906703958160b0edd8f8ea46e03e802",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/open_laptop/0009.json": "d0ccfc15843b482dd5f552fccc210955f04d8232ca60fc8ff8f1b4bc1d80dfbb",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/open_laptop/0010.json": "5078766834a045adbd61fac7a0bd068f93ee1b2c0432d03f26529edf3050435e",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/place_burger_fries/0006.json": "155152e1bcbd68634b36d9de81b5d24d0460f2b26fe5e3a0d04d0b30fd3304f7",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/place_burger_fries/0007.json": "f9add056cd9bb9de4a6ea4ebdb55577ea248dbb7b91799280caa5c26d07da38d",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/place_burger_fries/0008.json": "583b2749f10da6d6dff5af050ea46957fde362253874f34455291ccabb54ecce",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/place_burger_fries/0009.json": "e5fa35e5e3b1a97e9429af96340ea7ffb5bee509b128917d60e76f1b3fe28d25",
+    "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1/pairs/place_burger_fries/0010.json": "65a013379efddc2042f9870ad4626212bf4c01f9a9843cfbcfce67a14775704a"
+  },
+  "policy_records_absent_at_setup": true
+}

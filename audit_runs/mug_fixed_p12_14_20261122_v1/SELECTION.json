@@ -1,0 +1,5 @@
+{
+  "rule": "All4scenes: plan12,13,14 use165; all other plans97",
+  "source": "User-requested follow-up to scene2 rescue; fixed window across initial scenes",
+  "selected_after_scene2_result": true
+}

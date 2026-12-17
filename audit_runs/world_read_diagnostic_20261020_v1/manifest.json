@@ -1,0 +1,29 @@
+{
+  "files": {
+    "attention_probe.py": "f204448cd84478c923b5723f6aec5449a1b086b090df226fc88595571c9d3f23",
+    "probe_runtime.py": "873d7dc50bb97ebca06209368c1f78950163cdcd54ebe080b62f066f54e73cea",
+    "run_diagnostic.py": "3390838ff4a1770bc035f362e3247730543dc9822a12991e2201897385083982",
+    "report.py": "04f0b6d6fa3bc1e5d009d4d0dd29667aabb32d95b6788ccf59f16292140de64b",
+    "test_probe.py": "52c6ede3d4571f53dbf661c05fd689b117101fa5cf94de57ca2f1a2714e2d315",
+    "worker.sh": "6d2ed48df40dbf5a220ef624633eaa89b2313938c208886e55edba0828a922df",
+    "prepare.py": "933022df946429ab0622a4bc7dfb5ba6ef2cf383482a3dcaf26fd2aecf1d3017",
+    "submit.py": "e4aefeab6620f8970e47289617a3e5cb1454ff1f7514f04e2bfe386f518033da",
+    "protocol.json": "bbd4554b8e33048bd39aab4e9450fe2040b5cdc0c3a9d6cc2f026e471576a3cd",
+    "inputs.json": "59de513431acec425c4914fc4706546080640782cc0b979feb4dd078ed1b7eb8",
+    "global_50.json": "3a92f3a0de01810b1ff1b1dea27d635330d1b7226d789c3e4b34a02e92bd75bc",
+    "README.md": "fe9a2a4c1ab19eb865a806544c6a2c4c42423238e3a04882b79d371fd3127881",
+    "submission_plan.json": "90dd8465e5a0b32553292a0906d5bdcf506156bbfef2abba6dbceb38b5367013"
+  },
+  "base_root": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1",
+  "base_files": {
+    "model_io.py": "2a5ac3df02692470783c20b7f9d8837e0cc955d6dd34ff6fc4e57bfc05cc2ba0",
+    "protocol.py": "9342742eaae8dc98de1bfc52a251dec352ddf25ac93841b27611477560b13677",
+    "legacy_runtime.py": "22490349ca573707ec700d49659942a2bbca5ea31b63acf29b023ca4d0375f38",
+    "runtime.py": "651bc39479c8b18dc51e979e69be88bdbe38588f97fd7cba69ebb22ab581d2f3",
+    "source_manifest.json": "83b4d7a759d19c64dd2408d00077b0426237817442f429db8cf5a919cc70456b",
+    "experiment_manifest.json": "40458147a98eeba70a569ce2b28f4dd3748129e175647c0ef2b1aaaa218a90f5",
+    "BASE_EXECUTION_MANIFEST.json": "89ffbb13247115f02e347e121cd71a2433b0f5d31d6c6fe9d00962d564afc99d",
+    "INPUTS.json": "eb29ecc1a145a5cefbc48d88fcccf4b347af7b6a432987d389ddf3becfe7f965",
+    "skip_schedule.json": "a29a4d065521151f8c6ee66211fcbad6df1d5ffe4daab999378968c9cf21575c"
+  }
+}

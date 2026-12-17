@@ -1,0 +1,166 @@
+{
+  "tasks": {
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "case_id": 0,
+        "scene_id": 0,
+        "scene_seed": 2026111700,
+        "kind": "fixed_plan",
+        "name": "fixed_plan4_once",
+        "arm": "fixed_plan4_once",
+        "control_index": 0,
+        "source_acquire_index": 1,
+        "pair_sha256": "748c796775fc8cc04878e5a93d7b244b6aa5b5a16f8eac14a047ca6b65709239",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0000.json",
+          "sha256": "4fb347eb0b2bca24403a489d07e82fef0677484d1d585df49171fa1b92e862cf"
+        },
+        "source_acquire": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0001.json",
+          "sha256": "aa64c3165b80c34a7af1734f5113ab5a19feac07eab7314c59fad7278c6218ca"
+        },
+        "source_acquire_trigger_plan": 3,
+        "same_schedule_as_acquire": true
+      },
+      {
+        "task": "handover_block",
+        "case_id": 1,
+        "scene_id": 1,
+        "scene_seed": 2026111701,
+        "kind": "fixed_plan",
+        "name": "fixed_plan4_once",
+        "arm": "fixed_plan4_once",
+        "control_index": 3,
+        "source_acquire_index": 4,
+        "pair_sha256": "808921bfa4075f6f58a0bce93fa6014ba60dbb380670d01e5433b7989b217ee4",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0003.json",
+          "sha256": "40816c55540fc20ff81e9ff14d561ef03aae3261b8132b17e6cced66fedd240a"
+        },
+        "source_acquire": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0004.json",
+          "sha256": "4f5812cb0b95ce47b7bcf832de463b2b7dc927109560c0c48b379268879aa95e"
+        },
+        "source_acquire_trigger_plan": 3,
+        "same_schedule_as_acquire": true
+      },
+      {
+        "task": "handover_block",
+        "case_id": 2,
+        "scene_id": 2,
+        "scene_seed": 2026111702,
+        "kind": "fixed_plan",
+        "name": "fixed_plan4_once",
+        "arm": "fixed_plan4_once",
+        "control_index": 6,
+        "source_acquire_index": 7,
+        "pair_sha256": "d5c23e1c524f57b153a04642beae9f3cc33f114ae32a14bdc105cfd051db22c6",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0006.json",
+          "sha256": "9097c78661315d2f5a786702215f0744a6d8b7c268ce513bfd35ff5915263fa8"
+        },
+        "source_acquire": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0007.json",
+          "sha256": "0c5ad978f955a65aca1a9ba7d78034a364ebfbdc7eeeb71009f7fcf4332aeb38"
+        },
+        "source_acquire_trigger_plan": 2,
+        "same_schedule_as_acquire": false
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "case_id": 0,
+        "scene_id": 0,
+        "scene_seed": 2026112700,
+        "kind": "fixed_plan",
+        "name": "fixed_plan4_once",
+        "arm": "fixed_plan4_once",
+        "control_index": 0,
+        "source_acquire_index": 1,
+        "pair_sha256": "36f06d96d62855636589a66de5d41128c0c6f2e4567caa80835069e6cb507689",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0000.json",
+          "sha256": "eda4b17bb46c06056bbaed7e6e73bbaf6023c46352760035f7a2986064055fc5"
+        },
+        "source_acquire": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0001.json",
+          "sha256": "708b2ac7115fa7686a95eb7736426392a487281b46c881c4f8514236e31b4ffe"
+        },
+        "source_acquire_trigger_plan": 3,
+        "same_schedule_as_acquire": true
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 1,
+        "scene_id": 1,
+        "scene_seed": 2026112701,
+        "kind": "fixed_plan",
+        "name": "fixed_plan4_once",
+        "arm": "fixed_plan4_once",
+        "control_index": 3,
+        "source_acquire_index": 4,
+        "pair_sha256": "23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0003.json",
+          "sha256": "b43d5c940368dd4ec0d8cd5cfd2133f1c7d6be5df6ba3cf2ec4050af26d3646b"
+        },
+        "source_acquire": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0004.json",
+          "sha256": "26181eec1a4aa85ac611d3e5275228cdb199d8a9d3dbf1d18412f5af846853a2"
+        },
+        "source_acquire_trigger_plan": 3,
+        "same_schedule_as_acquire": true
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 2,
+        "scene_id": 2,
+        "scene_seed": 2026112702,
+        "kind": "fixed_plan",
+        "name": "fixed_plan4_once",
+        "arm": "fixed_plan4_once",
+        "control_index": 6,
+        "source_acquire_index": 7,
+        "pair_sha256": "4a3dad8fb8dc98f98f8b60d440e6e987d74f28b4d39ee4a1bdecb9f0d86002aa",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0006.json",
+          "sha256": "b8d671ed84bda17bb89c7e3640cdaf1d376e251079d14dc5af7bee4174f6ad0b"
+        },
+        "source_acquire": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0007.json",
+          "sha256": "97724c3b3d6a69e9fee56a26bddb62bfccfdd5c543892dc3dfc51150e425c735"
+        },
+        "source_acquire_trigger_plan": 3,
+        "same_schedule_as_acquire": true
+      }
+    ]
+  },
+  "source_files": {
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0000.json": "4fb347eb0b2bca24403a489d07e82fef0677484d1d585df49171fa1b92e862cf",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0001.json": "aa64c3165b80c34a7af1734f5113ab5a19feac07eab7314c59fad7278c6218ca",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/handover_block/0000.json": "748c796775fc8cc04878e5a93d7b244b6aa5b5a16f8eac14a047ca6b65709239",
+    "/data/code/FastWAM/audit_runs/fixed_plan4_control_20261118_v1/pairs/handover_block/0000.json": "748c796775fc8cc04878e5a93d7b244b6aa5b5a16f8eac14a047ca6b65709239",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0003.json": "40816c55540fc20ff81e9ff14d561ef03aae3261b8132b17e6cced66fedd240a",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0004.json": "4f5812cb0b95ce47b7bcf832de463b2b7dc927109560c0c48b379268879aa95e",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/handover_block/0001.json": "808921bfa4075f6f58a0bce93fa6014ba60dbb380670d01e5433b7989b217ee4",
+    "/data/code/FastWAM/audit_runs/fixed_plan4_control_20261118_v1/pairs/handover_block/0001.json": "808921bfa4075f6f58a0bce93fa6014ba60dbb380670d01e5433b7989b217ee4",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0006.json": "9097c78661315d2f5a786702215f0744a6d8b7c268ce513bfd35ff5915263fa8",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/handover_block/search/episodes/0007.json": "0c5ad978f955a65aca1a9ba7d78034a364ebfbdc7eeeb71009f7fcf4332aeb38",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/handover_block/0002.json": "d5c23e1c524f57b153a04642beae9f3cc33f114ae32a14bdc105cfd051db22c6",
+    "/data/code/FastWAM/audit_runs/fixed_plan4_control_20261118_v1/pairs/handover_block/0002.json": "d5c23e1c524f57b153a04642beae9f3cc33f114ae32a14bdc105cfd051db22c6",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0000.json": "eda4b17bb46c06056bbaed7e6e73bbaf6023c46352760035f7a2986064055fc5",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0001.json": "708b2ac7115fa7686a95eb7736426392a487281b46c881c4f8514236e31b4ffe",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/hanging_mug/0000.json": "36f06d96d62855636589a66de5d41128c0c6f2e4567caa80835069e6cb507689",
+    "/data/code/FastWAM/audit_runs/fixed_plan4_control_20261118_v1/pairs/hanging_mug/0000.json": "36f06d96d62855636589a66de5d41128c0c6f2e4567caa80835069e6cb507689",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0003.json": "b43d5c940368dd4ec0d8cd5cfd2133f1c7d6be5df6ba3cf2ec4050af26d3646b",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0004.json": "26181eec1a4aa85ac611d3e5275228cdb199d8a9d3dbf1d18412f5af846853a2",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/hanging_mug/0001.json": "23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+    "/data/code/FastWAM/audit_runs/fixed_plan4_control_20261118_v1/pairs/hanging_mug/0001.json": "23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0006.json": "b8d671ed84bda17bb89c7e3640cdaf1d376e251079d14dc5af7bee4174f6ad0b",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0007.json": "97724c3b3d6a69e9fee56a26bddb62bfccfdd5c543892dc3dfc51150e425c735",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/hanging_mug/0002.json": "4a3dad8fb8dc98f98f8b60d440e6e987d74f28b4d39ee4a1bdecb9f0d86002aa",
+    "/data/code/FastWAM/audit_runs/fixed_plan4_control_20261118_v1/pairs/hanging_mug/0002.json": "4a3dad8fb8dc98f98f8b60d440e6e987d74f28b4d39ee4a1bdecb9f0d86002aa"
+  }
+}

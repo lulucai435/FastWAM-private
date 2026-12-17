@@ -1,0 +1,40 @@
+{
+  "purpose": "Discover initial-plan signals of upgrade value on original120 scenes",
+  "groups": {
+    "rescued": 7,
+    "not_rescued": 11,
+    "sufficient97": 102
+  },
+  "action_policy": "Frozen97/165; original Full300 diagnostic; current initial inputs and seed42",
+  "early_features": [
+    "native firststep world/action attention:30 action blocks, extra readout math",
+    "firststep velocity/action estimate:30 blocks",
+    "residual change at step2 first3layers:33 blocks"
+  ],
+  "diagnostic_features": [
+    "all30x10x10 Full-path cosine tables",
+    "fresh vs reused residual relative error under97mask",
+    "same-state97/165 actions vsFull",
+    "low97 first8action and late attention patterns"
+  ],
+  "causal_limits": "Full residual tables and completed candidate differences are expensive diagnostics. Early action estimates are provisional normalized model-space predictions. Attention is a latent image-read pattern, not verified object pose/contact geometry.",
+  "evaluate": [
+    "all120:7rescue vs113not-selected-benefit",
+    "failed18:7rescue vs11unrescued",
+    "positive-task40:7rescue vs33others"
+  ],
+  "validation": [
+    "leave-one-scene-out",
+    "leave-one-task-out"
+  ],
+  "models": [
+    "task_only",
+    "fixed PCA4 class-balanced L2 logistic for each family",
+    "task_plus_family logistic",
+    "train-only best scalar screening for early and diagnostic families",
+    "train-only PCA4 kmeans3 cluster gate on world_action"
+  ],
+  "selection": "Report all fixed families; global scalar rankings descriptive only; screen scalar and determine orientation only within training fold; no tuning on held-out labels",
+  "outcomes": "Classification and mechanism diagnostics only; no new simulator SR.102 successes have unknown first-upgrade outcomes, cannot estimate harm or deployedSR.",
+  "exclusions": "No additional3 rescue scenes mixed into this primary cohort. No future rollout states enter features."
+}

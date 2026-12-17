@@ -1,0 +1,8 @@
+{
+  "new_B_distances": 36,
+  "source_target_hashes_verified": 72,
+  "maximum_absolute_error": 0.0,
+  "score_sha256": "36e22651a25f106c4a246a5f6f59f2a64598d4ed3cfbce5cd74fc2dcb10d7b68",
+  "review_sha256": "990f4ac1de413cd7daa5075dddbad1159ad5e19fd88a15d3beb6eae3c1f64514",
+  "numerical_overlap_replay_checks": 0
+}

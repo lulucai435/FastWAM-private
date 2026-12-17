@@ -1,0 +1,14 @@
+BAC x FastWAM v2 — 2026-10-25
+18-page Chinese meeting presentation, with 3 standalone English paper figures.
+
+Story: function definition -> requirements -> implementation and ACS -> measured evidence -> proposed dynamic budget system -> next experiments.
+Real data, code-derived schematics, and unvalidated proposals are labeled separately. Source paths and metric definitions are included in slide notes, speaker_notes.txt and evidence_manifest.json.
+
+Files:
+BAC_FastWAM_v2.pdf: browse this first; rendered from the editable PPTX by LibreOffice.
+BAC_FastWAM_v2.pptx: editable native shapes, text and connectors.
+BAC_FastWAM_v2_paper_figures.zip: three SVG/PDF/PNG figures, editable figure PPTX, numerical data, captions and evidence manifest.
+
+Validation: 18 main pages + 3 figure pages rendered and visually inspected. No layout precheck failures; PDF text and key numerical labels checked. Source and preserved v1 file hashes unchanged during finalization.
+
+Skill availability: /public/home/lulucai/.agents/skills/research-paper-writing/SKILL.md was not available in this environment. The user's six-step SOP was followed; no claim is made that the missing skill was read.

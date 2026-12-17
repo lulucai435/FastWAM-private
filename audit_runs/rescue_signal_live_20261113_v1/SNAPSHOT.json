@@ -1,0 +1,282 @@
+{
+  "states": 39,
+  "completed_rollouts": 71,
+  "sources": [
+    {
+      "source": "low97_rescue_20261112_v2",
+      "rollouts": 58,
+      "states": 30
+    },
+    {
+      "source": "rescue_signal_guards_20261112_v1",
+      "rollouts": 13,
+      "states": 9
+    }
+  ],
+  "files": {
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/MANIFEST.json": "3b6b209db3031972cee8d3aefed403751b5edb77ac4ea1cd95dfc9ab80668c07",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0000.json": "a5b948b1f59635289adc8a02480191ed456355cce72af16faf3ea90d904bfdc0",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0001.json": "a74889ce7325e8eb0b810a1552ec0a196ce2b9714e5099f67d0656e909a4fdcf",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0002.json": "8e800a65f49a98d8f2ec69876e8e713c498a9e07f912047ef8fb04cec3ce3e56",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0021.json": "9c7f626b642715a218f8d9186bd0a2752edbcf92ec567efb151939e43704fb8d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0022.json": "f55769cce5b92754f87d390fe4cf522f0594eb0cc7f5c5ffcf36d1a121a1b89b",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0023.json": "49099a174a489f1aa92ea05a344728ef1ce57bdea462b4438b459e64211c078d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0000.json": "5e7c540ae822a0c7756242043d3075025abf900a2186ff10dcf44f0a19c0105c",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0001.json": "f554911cc59a04ac008389d2a87e6b2f8c14afdd64314887ac34569bc03eb351",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0002.json": "cc8152493bf28a21a7ddfbe75ea71407b471bead734fe3d5b57fb54f43ec7ff6",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0003.json": "b2440a90e185e2f1a01c404985687ac735c4435a593bd7a6450cbe31ee332632",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0004.json": "a25aa37be37bcbf624092d11048b768b8d1931648c983c4f2a7ee278d9303eb7",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0005.json": "e87a349dae21b2908e9f84078d7a59e7fc530637ac96128cba0bb241305975c3",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0006.json": "8700add4f3cc4e73edde07a0e74ccc1e45973fe052988940eef21dce3f352949",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0007.json": "58d6e6af788996ba3edd5edf311ddd497b8d5b3dfd29411fafc00c3f0846cf39",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0008.json": "b8cc3fafb47569212fd0504e4449189f103ab172960babdef067c35393b59d50",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0009.json": "3df809ec316b750daca457f49535998cb14d0bc05e0a57ccb806b3672084831f",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0010.json": "02a864c29bbcfca3dffec5b433f17fc86465604bd5a093c417c690965d97ce0c",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0000.json": "cfe16b306053117e0379854d744b82500ed96e173b296a41c41f5d7f768de55f",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0001.json": "1bbdce94b3bc880ba59e509243855e6eaa39a1a9454db237d0176e58d68e92b6",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0002.json": "cb8d51ef8f4d752608f28ea5b8288a04cc76a06f3ef6342040eb557e2435378b",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0003.json": "17c093e729fdee44c92d7525f68c935f270d6616b63a57c4efde0fa2256f9d75",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json": "c976809a83804788adbc49264696307443612ef5170f2c8c8e184a4682d6844b",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0023.json": "dc51742d64b457683b0571c0db9f8c7ec7744535dbc4df6a80679acf7f915c1e",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0024.json": "623b7363bf5c2ad26506da228dc3a3435610355a2daa728ece45a453aa9474e8",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0025.json": "be870dbdb94d015bd9fb463fb1bfceec80c2f58d699356abb3e4e3bcac72e947",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0026.json": "3aac44b158b10d3a7909797484a4de3168cf3808db84d5622fd712813e0ffea3",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0027.json": "8daa3705ffa0d055988f5932b6d54208d91edf656c0df28cde37488243d02208",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0028.json": "24a2c9ad644c594677ca345dd6c30dcb6cc87a24ea6e9e8f73923aebc4f1979d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0029.json": "36efbbbd4b4f3e12a73bf181d2317b6842c03a477e459d57e0f18d017d07d050",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0030.json": "2ae0fda642c216c69a2ce03d4ac26c62aa8c1cba9003bc4d63b0deba1bf03355",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0031.json": "bdd8aa65505cc0e214099ed59aa1de2bff67ec64bf5e28065da1a9827f72bb4d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0032.json": "6e452f913b87a0431411d6966e29a7a3e57db8b7af93a8232f037dd2b97f491e",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0033.json": "012e4451825d75b45883f450f15bb241b939cebc40d7a80e131742704848404f",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0034.json": "a65cf7e761a5a85fcc02edc02ef9c17eae3b6e1764bde97c639c7ecfea64be32",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0035.json": "c61df3aaae95d2b0f5b60aaff903cee74003f1696c540b4a206d4c6913e69cff",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0036.json": "4b6d06bf62442a4e387d55f4f902c88c477aee09363969fd01fcd9322546ac38",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0037.json": "c1fe052677a085c47702c3f94d36ff35fb65782ffe3dd827c20c1d44a2c0dec0",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0038.json": "3c2b1b018046e81a393d4d66991fc62b6bdfe3b2cac7b68d7fff985511af04d2",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0039.json": "c8720c3cec742276cf96448a022382d5dcc396cfc1cc5b5f5a7cc5a34c25337b",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0040.json": "d1e4ae1b896a349c01e83f9810df0d91f07003e558c6bf99ebe1a917f3ff89a0",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0041.json": "78dd5d2a670d796cd8da51819cc4513b3600b87f0ee11959384a3465bc2e379d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0042.json": "15bdfdc16800e7aace6f48379711ab6b7e67e4f6e206461ffa01edf5c84fb659",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0043.json": "ea641a489b1f47d86117ae0f4c2d178d3574a797fe83639a529a45749338fb4c",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0044.json": "b8c02db4e0a12f26615144ec02f8d184da825a299c2f9536472df6f87a77e936",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0045.json": "379767cc05f70ee5f064725fa835d52a9407350d86ca0ba5607ef15641dc690a",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0046.json": "801d397addccb888b69da2319caf02499cc730ff6411d893bd939f1c4f1ba63a",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0047.json": "5943157c40c9c0daf7596feb266ea5da53b084e119f6fb8b69fd8da96fe323f3",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0048.json": "3a487117b3a51c958b1cb678a25fbbfd4e473b9c70220df055aba2ad851baba6",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0049.json": "42d4cee850d05500046088dc1a50bef60decc406b4247b1e373383de5504de49",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0050.json": "27bd310cef7726813050a9e6763f3b7c04391529fd8d29d2fbeda14c070075ad",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0051.json": "40a9fcbc79e74ebb22aef4ee19c6e28372366e31bea890d32f36cce3bbec8cc2",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0052.json": "083efaf2276989a4dbd4dbb81f5cd07b98c9ea682c4956a408341c603256d17e",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0053.json": "50011fe2d81eb434dc29f21bf70878e1dd59fde4c0dd1bfce3d75ca2bf6e887d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0054.json": "034133b5197a1b01095eca153d19df0ac9fa6b1e752aee6939b004347fdb8177",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0055.json": "0241f5b34764002d567f2cff02d58a7cdf8b29bf6b075515ba2ec434b1c268fa",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/episodes/0000.json": "bae7748c3d122b9312abb9728628d7978bb26993fc4d2f7b5655884221688999",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/episodes/0001.json": "e0ad0c48c5331a0c3fd4204a9c060583b1b237552acb27b74201768c08373faf",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/episodes/0002.json": "6a8451a9b37fb8e25615497b901533eb0a60cb20aae3308085d179384b49a0a6",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/inputs/0000/0000.npz": "d3d66d4c503830e19c7f680f454b0e09fe4bfd991935174d542c8ce3cb90c323",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/inputs/0021/0000.npz": "66174c20d7789ef0e4888196d950831ee8b48ddecce84ef5b2e1a659f2490190",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0000.npz": "7419a404056adff106aef0b1c70bf1d8bdc7a31b40925310ff1953d15a14d3c6",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0005.npz": "e43c084d30ab4253b22ba159f282019fe550af7d2fd7b32cdbbe53d040c45615",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0004.npz": "b099b02a34b3d4b1e72662905f5af0358ae716567d298b894a59d15dcfbd6a7a",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0010.npz": "a0efbddd90fedaff6831108c6963763bba283a8d7b9c07d15c65ae536cc44f5a",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0009.npz": "1ce85b91f8cee142f19cf16f26a96172af78debe8a53dc23956802a298475493",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0015.npz": "2c32f7e143f3d3ce0aaeae2e3670a580d329773f25a4946da15c4b01195da80d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0014.npz": "35098d41c992b5823644bd2d42998416ee5b456e8df4afa7276c747ccdf7f302",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0021.npz": "89fef4beba66a1409948f05b1b0dd65935c30b61f73537d3e1920766448727ea",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0020.npz": "e9d8370886eff1dda1fcea4b7090bd8c51831792661a08b83aeda352b1ea4e55",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0026.npz": "b3f15e01339341aed6be1752de8113183438ce7876346ad65252a3290ab03165",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0025.npz": "4a85eff2fa69c76ed1e150d75bde54de5e8ebe3853c2d6c13e45d645f580b80d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0031.npz": "e818ed1d30635266353fa4016f49be265bfc9deff62705ce0e63f5abfc930363",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0030.npz": "d77b617cc6f753ffb27f6cb3b7520717791a8f710238ea458e83ea4ac60ad2c9",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0036.npz": "211f03651a439061358d0adbad125404314c1584c615c25c18829b86166cbdee",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0000/0035.npz": "b3522db067e4caf192fa7e14662c9e3f28fa540d207d69fe6471a267523d9493",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0002/0001.npz": "e40890120478d53a9feb17849c8aaa93ae71779f9f3eccf2d77b14e99da6c9c5",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/inputs/0002/0000.npz": "2d69e627fd3086c422fc978dd51f839c43c386dec03aa89427255c403ed2ccb2",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0000/0000.npz": "01901b0f07041ab9762784eba5efffa3cdc1b576eb8fe9731b90340924859793",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0000/0006.npz": "2a35a617895e1c0221dd727e8691b09ba536f694941834c1fa2adcce335b6308",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0000/0005.npz": "120f48367d7a0c2bfa2b0dfc509471ef6ad4cfd49281f0cec6c5fd317074b462",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0000.npz": "c60aea2e9db00abfeb6f17bdded0578a36116bcb0d8842ec6677b6d649449870",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0006.npz": "65d692d89047d3473dea8fc381b377aad1891b68b9c282e1b2112da6a4eaf0de",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0005.npz": "98cb515dbe75789241e014bae33560029f4b0c2ddbc861f8251ff265fcfe29a1",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0011.npz": "404e91d8f12397869030511dad9670aaf6b212e41c882f4d37d80dc6d338eba0",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0010.npz": "34246273830e60c6db1f659e39780c7273ad9a228a2dd44e218db1d115b5be4c",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0017.npz": "5a10cb0f1ee6d2569ae303b72b5b0962ab289783a1035940167b4b6782c287ff",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0016.npz": "5e366dcae25ec8f7137c5810fde553aa5e96b407399ac476bfe3315d5e52de25",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0023.npz": "eb29ae782cc081b9bcaba348ac1387f8c0b929a6ee1bbffc9d4c20263399a470",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0022.npz": "b8179ee3d0ebc1e6712ab4ceb20f503a2cd48439a3dab38895aed80ae7851389",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0029.npz": "13b911f2d0b77b1369203a6cc102a73d2bfdc261548f63cab19ccd81d42751f1",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0028.npz": "82279d5b005b2e57a7806b77b31fdd9267ab7556d025b1f9e096fe5b6c9473f8",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0034.npz": "2b37d3f4decb72d87d3b0fc864028a4ff1f05e5ff8b87520df0b8c76c3d50fe5",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0033.npz": "e79f642f9697cd398c9f64e5dafffd3f4735fb47336b734e0bbb9ca8b5d6611a",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0040.npz": "f4a61cdca4665177701cafc20206143c702000040cc5951defab2acf59a29734",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0022/0039.npz": "3c40de31be31c451cfc251b56a930ccef03657da216cc67c688570aa216ccd28",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0024/0001.npz": "f59116bba3aebbebc5945b610e79cdf05f393d0e25897d19a15b6167a2d8e624",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0024/0000.npz": "f84c66e0eaf42b9cdc99a247bd723261ed93620c010e0a7378f445bbe1dfd830",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0025/0007.npz": "401786195ab9c2d890a50c4fbdcfa12f47b8d62e8be34d95881c5b220f2d095f",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0025/0006.npz": "551115f76be7a9b2bbd0d1acaa4476fb3ec9f2ebfe8655cefe6273765add4c16",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0026/0012.npz": "6ddcd596ff3f1800feecb00e690ce6d1b8148ed92f72aa857f42626ca2761f5a",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0026/0011.npz": "4f86ae8f179a0a3d1184f8121006fc66d948d976baf53765ae6009ef30f38ac3",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0027/0018.npz": "62ce00b286f3059575fd508c176933982bd066354c81437e7b7a5ccf28ff3dcf",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0027/0017.npz": "b8b46ae2ec90842e749c9f6d7806acff45c026255f1c09d51fecf4b8b2be6abd",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0028/0024.npz": "6f0aa62428eb8bfebd12b6f23de51155f2bac31da1feb831a3eaf0bd159c6603",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0028/0023.npz": "d80bdc9c43fdab3586755478600d160272937d75127bb47ce60b36a276962809",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0029/0030.npz": "679c19816aff2f5c83432ad636c322091740389ed2cbad1b83ea1036e8ca199c",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0029/0029.npz": "b43f1c908bb53ed0c392f51e32fd48514b764b7758eb58268db93913869bbdcc",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0030/0035.npz": "05cd45f40f72ca7b095ba17da1dc01fea08bdf20c5c0779ec867012c6ed7bcdd",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0030/0034.npz": "fd1f04ee77b3b5f44e0d91068fdb510d7b977ca533d2501088b3dd4c346ae314",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0031/0041.npz": "cc52943f2bd1371a1257d8b6817f0af1d9d770e340c751a14744ac5c8eeb3f45",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/inputs/0031/0040.npz": "255d836fc81040eaefc4a018ef2c2c6d449f9cc92da8660d5eeb01f59c65ed8f",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/inputs/0000/0000.npz": "eca7cff7f8c95d22657db2d9c3ad8e0125284bb627c270d7a0130c1039fd5cc7",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/MANIFEST.json": "485fe2134bdd92f9c0ea39094a2d8a1ebcfd9af2d479677a6a2ec3a9b87bc3b9",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0000.json": "0b02fbe76035c3200ac7393920de5c13a208d2502a0673e6239c3c30d980d2a4",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0001.json": "8b84e8c4106d9cee9e557452bce50c9e50393f29f7e839c26b2cc7f9cb899bef",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0002.json": "11e4e1062ab5cb826427342dc4c4188404fe7f1edf562c66212d2707b8a2a40a",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0003.json": "8e80d519d0da856223b1985dee159a645a94a1df733c2d82c1d698c43218dd89",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0004.json": "9ec24b1c57523c24a006e70a9fd5c6e4f560053526efc6c623b1c06f9f3099b6",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0005.json": "c58ddfe4b4f327c602d137fc21908f458779629d38fdfd75319e27fa51bbb694",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0006.json": "9a03dbad38d2511e5bc39c9246cea611f67beb07c6709c4e6e035aca520024c7",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0007.json": "76dda3b639f0926014a17c250d1e3b701b05d303662b354cdc633cfae0369e5e",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0008.json": "a5fc84a6be732b8ce9d4a8ce3750f630190df667857edcd3dddb1055f3090ce8",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0009.json": "e29c7075bc15e418acc904837f229377ce16b1600285bd9e4860da3ef0f5defd",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0010.json": "3b74e1076291a5f842d963c012ea339dccb3038d8f7f49caff2a7f4f6de5c129",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0011.json": "1627d3ea863859e76c7a22631e111ad094c862fb72843f1ae7f19c9b9bc1d1eb",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0012.json": "04c5315b06672f236cb6940b18d0f7330aec833532190e9fda44509b42f14369",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0000/0000.npz": "ee9e352d18972f12ec817bb7615b843ea4d653b59c67b63db78ba356dd07bad7",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0000/0001.npz": "281111b8db81c4fe3d697ba5a6ef0ce01afc48d3aa431e9f729458438299360a",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0000/0010.npz": "23390ecb32e5c1dbeae49188d1399dc4dee0730d1d00e9cbb054a18483cdc999",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0000/0009.npz": "3d7ffef55ed6571a7927305a1017648785036ecc7ab804c571f7351ebf0f429b",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0000/0020.npz": "ebfcddc0d28f55bc9a09f3507da9707e09d165b9922da476f79a0225210823e2",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0000/0019.npz": "676e22736ce871e7a91cedb656f3b77df0cf2d2d144d4e82d9c2823f38a5919e",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0000/0029.npz": "8d1a2bf1bf5dc1e2b3a9d36c523342485fc782959788696798d32442b6327cf2",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0000/0028.npz": "d498218a9d83561e3ed4d7037118f2e78e2c7ee6f96170151ac18589faa6c77a",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0007/0000.npz": "835f50dbb8fa392229237ac4ad52fd6e77eb6421fb251b8af2c0cade8c0217f3",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0007/0001.npz": "9ba3be8383e66091e2d71e125a836680e384ecda81e191bd7aa9387bfa925554",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0007/0010.npz": "905f499254026b4176f81cfd5b0acd968b2a6eea26bed1f6d0ba9475989fab3f",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0007/0009.npz": "36fcba1954d342108cb691184ea063bc7e4266624b47887398260075169330b8",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0007/0021.npz": "e6f26d5d79951808648eab9c93b05a7c9eadda29675bab716dc005ede0f48261",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/inputs/0007/0020.npz": "617c1ceb3f305335cc352704bb41e2f4bb4268abd3d04e43bdf7d15b9accaaa9"
+  },
+  "groups": [
+    "click_alarmclock/0",
+    "click_alarmclock/4",
+    "handover_block/3",
+    "hanging_mug/0",
+    "hanging_mug/3",
+    "hanging_mug/8",
+    "hanging_mug/9",
+    "place_burger_fries/4"
+  ],
+  "positive": 5,
+  "ties": 28,
+  "harmful": 6,
+  "new_states": 19,
+  "new_positive": 0,
+  "new_harmful": 6,
+  "reused_features": [
+    {
+      "state_id": "click_alarmclock_0000_p0000_5688e32fe30a4c49c5a6",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/click_alarmclock_0000_p0000_5688e32fe30a4c49c5a6",
+      "receipt_sha256": "ae3bf9eaa4e497b45d29a84ccf850939f33e26f1abdc33f1634ac41a046ab5a1"
+    },
+    {
+      "state_id": "click_alarmclock_0004_p0000_8f89de3d9035540d6bed",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/click_alarmclock_0004_p0000_8f89de3d9035540d6bed",
+      "receipt_sha256": "2c37db07be46359ca8d2ad5b9f36dfd31cabe1b5bb678586342eaa0bbd66d12d"
+    },
+    {
+      "state_id": "handover_block_0003_p0000_6390c29103bfd694a71f",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0000_6390c29103bfd694a71f",
+      "receipt_sha256": "fcba1ade36ca5b962155d7ebccb574f58bc38264e02a6964bb9d8c5fcbf0dd4d"
+    },
+    {
+      "state_id": "handover_block_0003_p0005_e0124d318ee8b5b82865",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0005_e0124d318ee8b5b82865",
+      "receipt_sha256": "735210bc67c105fdcd883d0fa42129076abcb6d44e5773180a2cb0422b5bb344"
+    },
+    {
+      "state_id": "handover_block_0003_p0010_794c1ef45002ed3fbfb5",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0010_794c1ef45002ed3fbfb5",
+      "receipt_sha256": "735b593cc02339ce391747ad5cf44c4e49ca199abdc6aa3e1079afe2a48698e1"
+    },
+    {
+      "state_id": "handover_block_0003_p0015_e5463a0d590257822ff9",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0015_e5463a0d590257822ff9",
+      "receipt_sha256": "9392363aa8558a2c25eee266b5387ea1dcbd5316dcd4ff98174fd48f21f6a83d"
+    },
+    {
+      "state_id": "handover_block_0003_p0021_0cd764b922074451d3ef",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0021_0cd764b922074451d3ef",
+      "receipt_sha256": "d09aba5f6dc36af80e3bb1884bc397c42456cddfa6594929234b201a9f14fd85"
+    },
+    {
+      "state_id": "handover_block_0003_p0026_14d5d7137a8b6225b38b",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0026_14d5d7137a8b6225b38b",
+      "receipt_sha256": "2d8335ce6ae98067fdff82c90aa779ef046440a1b7cfe0267158c2df6caa52d9"
+    },
+    {
+      "state_id": "handover_block_0003_p0031_1e1af1d21277e20167da",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0031_1e1af1d21277e20167da",
+      "receipt_sha256": "1d4cb1a517ee065effc2922e7064c521198de22b0b3ee4bdb60bb7ca3b46f9ca"
+    },
+    {
+      "state_id": "handover_block_0003_p0036_d22b6d35a3bbaf1a239f",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0036_d22b6d35a3bbaf1a239f",
+      "receipt_sha256": "90b4661ec52b0e7a4e4b75da8e8e5151b2e477d52aa4e9dc195ca12693d6f0f6"
+    },
+    {
+      "state_id": "handover_block_0003_p0001_17e4c5a03b2322d9de46",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/handover_block_0003_p0001_17e4c5a03b2322d9de46",
+      "receipt_sha256": "29307ab981e31303e9b3bde484141263cf7bfe7a2b5c6e2aa85999a3cf71e4bd"
+    },
+    {
+      "state_id": "hanging_mug_0008_p0000_55f657ae7f30b7ef46ec",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/hanging_mug_0008_p0000_55f657ae7f30b7ef46ec",
+      "receipt_sha256": "df252adfbb7e06231e786c89a1fe2d2159529ee03e351e1a55825955ea50cef0"
+    },
+    {
+      "state_id": "hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb",
+      "receipt_sha256": "3caedb6232e1024a7340f5d25e71802639e0f6c9f6ccddc1b03c45df27017954"
+    },
+    {
+      "state_id": "hanging_mug_0009_p0000_a7a463a1c11f926f5771",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/hanging_mug_0009_p0000_a7a463a1c11f926f5771",
+      "receipt_sha256": "50a3a166fa26ce973643780cea6ac4f8d6c8b632974706fe091dfcf21588fd89"
+    },
+    {
+      "state_id": "hanging_mug_0009_p0006_ec77de6b4baacb148dbf",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/hanging_mug_0009_p0006_ec77de6b4baacb148dbf",
+      "receipt_sha256": "fd9c3e936455e4e6e8a1dd33ed789220f438090550f71bd72778ea41a345b23a"
+    },
+    {
+      "state_id": "hanging_mug_0009_p0011_d4d28ade14649f8b8f90",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/hanging_mug_0009_p0011_d4d28ade14649f8b8f90",
+      "receipt_sha256": "eb5f2ed19f1095cf736f2113ddfe2a29449000db740177b827b658f912f2c604"
+    },
+    {
+      "state_id": "hanging_mug_0009_p0017_afec1920fc7ad7e8bbec",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/hanging_mug_0009_p0017_afec1920fc7ad7e8bbec",
+      "receipt_sha256": "64f543d6e4229d20d54d29f2999d9223b73399d65d0097b7ba725b6551ae98cc"
+    },
+    {
+      "state_id": "hanging_mug_0009_p0023_d4691604d885ec0e99a3",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/hanging_mug_0009_p0023_d4691604d885ec0e99a3",
+      "receipt_sha256": "680d0531871699a4cc35c155c2e2fb1864ba1967cedc9a97c0048d9317c008d7"
+    },
+    {
+      "state_id": "hanging_mug_0009_p0029_0dffa8abceff20d4ab67",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/hanging_mug_0009_p0029_0dffa8abceff20d4ab67",
+      "receipt_sha256": "8737574f06d7ab1ce2dcd234e36647185d619dd8522cb237f35e37a6951a04ab"
+    },
+    {
+      "state_id": "place_burger_fries_0004_p0000_f87053bfab996e3e51cb",
+      "origin": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/features/place_burger_fries_0004_p0000_f87053bfab996e3e51cb",
+      "receipt_sha256": "fd5e0fad5e93ab5c908c41dc073e7a1fe13d0b3318e556f0a3dbb26c150392c8"
+    }
+  ],
+  "discovery_snapshot_sha256": "fdfe6283c2eadcfbbbc4630cbb2b165f48029c63f57898cd58738376239aa7c0",
+  "frozen_rules_sha256": "0f4fb67e16215ccf8a1af7da23588dc0607ba0b15273d9d0e789ac52c2d4eb12",
+  "snapshot_unix": 1794505907.1341028,
+  "retrospective": true,
+  "independent_rollout_sr": false
+}

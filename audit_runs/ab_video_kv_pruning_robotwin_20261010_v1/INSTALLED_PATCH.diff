@@ -1,0 +1,54 @@
+--- /data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/worktree/src/fastwam/models/wan22/mot.py.pre_ab_bak
++++ /data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/worktree/src/fastwam/models/wan22/mot.py
+@@ -664,13 +664,26 @@
+                 freqs=action_freqs,
+                 t_mod=action_t_mod,
+             )
+-            mixed = flash_attention(
+-                q=q_action,
+-                k=torch.cat([video_cache_k[layer_idx], k_action], dim=1),
+-                v=torch.cat([video_cache_v[layer_idx], v_action], dim=1),
+-                num_heads=self.num_heads,
+-                ctx_mask=action_attention_mask.to(device=q_action.device),
+-            )
++            # A/B experimental hook: observation-specific masks computed once after prefill.
++            # Leave original full attention untouched when no selector is attached.
++            _collector = getattr(self, "_ab_query_collector", None)
++            if _collector is not None:
++                _collector.add(layer_idx, q_action)  # dense calibration only
++            _selector = getattr(self, "_ab_selector", None)
++            if _selector is None:
++                mixed = flash_attention(
++                    q=q_action,
++                    k=torch.cat([video_cache_k[layer_idx], k_action], dim=1),
++                    v=torch.cat([video_cache_v[layer_idx], v_action], dim=1),
++                    num_heads=self.num_heads,
++                    ctx_mask=action_attention_mask.to(device=q_action.device),
++                )
++            else:
++                mixed = _selector.attend(
++                    layer_idx, q_action, k_action, v_action,
++                    video_cache_k[layer_idx], video_cache_v[layer_idx],
++                    action_attention_mask,
++                )
+             x = self._apply_expert_post_block_tensor(
+                 block=block,
+                 residual_x=residual_x,
+--- /data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/worktree/src/fastwam/models/wan22/fastwam.py.pre_ab_bak
++++ /data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/worktree/src/fastwam/models/wan22/fastwam.py
+@@ -1284,6 +1284,15 @@
+             # Inductor reduce-overhead may return graph-owned buffers that are overwritten on replay.
+             video_cache_k = [cache.clone() for cache in video_cache_k]
+             video_cache_v = [cache.clone() for cache in video_cache_v]
++
++        # Experiment-only A/B selector: prefill remains FULL; select Video K/V once.
++        _ab_selector = getattr(self.mot, "_ab_selector", None)
++        _ab_collector = getattr(self.mot, "_ab_query_collector", None)
++        if _ab_selector is not None or _ab_collector is not None:
++            if compile_action_infer:
++                raise RuntimeError("A/B diagnostic requires compile_action_infer=False")
++            if _ab_selector is not None:
++                _ab_selector.prepare(video_cache_k, video_cache_v)
+ 
+         future_video_cache = None
+         if future_video_noise is not None:

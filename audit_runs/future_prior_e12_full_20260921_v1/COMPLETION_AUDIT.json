@@ -1,0 +1,25 @@
+{
+  "completion_audit_passed": true,
+  "requirements": {
+    "exact_E12_protocol": "RESULTS.md sections 2\u20133; frozen source; runtime.json; all raw N10/probe traces",
+    "released_weight_decoder_temporal_indexing": "residuals/DECODER_INDEXING.json; measured 1+4 output chunks",
+    "matched_36_episode_success": "35/36; 36 original initial-state vectors and instructions matched to E16; one failure retained",
+    "K4_and_full20_labels": "All 436 raw labels independently recomputed; transitions_mean4.csv",
+    "four_seed_four_residual_signals": "1,744 seed rows; R4/R8/R12 and their arithmetic mean recomputed from saved aligned representations; all M4 CSV means verified",
+    "pooled_per_task_task_demeaned_statistics": "All eight metric groups independently recomputed; report sections 4\u20135",
+    "fixed_threshold_AUROC_AP_class_fraction": "Independent pairwise AUROC and tie-group AP; 381 reliable/55 stale; no threshold fit",
+    "probe_seed_stability": "All single-seed metrics, six seed-pair correlations and seed-versus-M4 correlations verified",
+    "observation_drift_baseline": "All four timestamp drifts in both representations independently verified",
+    "actual_global_and_within_task_mismatch": "All 32+32 saved derangements per representation checked; every used pair directly recomputed",
+    "plots": "All 12 saved figures visually inspected; four temporal signals and primary per-task panels for both representations",
+    "no_adaptive_interventions": "Frozen policy/probe source gate; normal raw actions and executed prefixes; no learned gate/prior/sigma/N intervention",
+    "Experiment_B_preserved": "Nine prior worker artifact hashes and prior reviewed English report unchanged",
+    "decision": "Modest causal signal with heterogeneity; next separately authorized work is reuse/refinement/regeneration, not residual-only sweeps or dynamic N",
+    "verification_limit": "CPU review did not rerun GPU decoder/encoder; frozen code/assets plus measured runtime trace establish provenance"
+  },
+  "report_links_checked": 38,
+  "English_report_checked": true,
+  "primary_and_per_task_values_checked": true,
+  "report_sha256": "053ffa4ac12ffd3247cb14755330529c1e0e1dfeaf535dbf016943050bd803ee",
+  "experiment_C0_complete": true
+}

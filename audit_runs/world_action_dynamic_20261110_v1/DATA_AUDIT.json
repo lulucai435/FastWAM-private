@@ -1,0 +1,167 @@
+{
+  "recorded_utc": "2026-11-08T08:38:14.429042+00:00",
+  "status": "read_only_metadata_and_selected_input_hash_audit_passed",
+  "source_pins": {
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/COHORT.json": "25de09e8d1204203f4092212f1a75f33c3681f376bfdcee81e282b98bc9b4599",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/development_dataset/DATASET.json": "7e2ad78b38a3293eb01675a3f14ce0143d87c0c0bc8dd64746fb25bac725c395",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/TASK_IDENTITY_AUDIT.json": "fd69ba27740010cd54ffd0f7539974a634f6acc5fad7d3d3d094766fab0dd97e",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/TASK_EXPOSURE_CHECK.json": "d77e7d8c449428f45cc0601a04be3d117a2e8fd074699dd591124457209bc5f7"
+  },
+  "selected_states": 144,
+  "splits": {
+    "train": {
+      "states": 96,
+      "tasks": 16,
+      "episodes": 32,
+      "states_per_episode": 3,
+      "source_split_counts": {
+        "train": 27,
+        "test": 63,
+        "validation": 6
+      },
+      "task_episodes": {
+        "adjust_bottle": [
+          20,
+          100
+        ],
+        "blocks_ranking_rgb": [
+          1100,
+          1240
+        ],
+        "blocks_ranking_size": [
+          1740,
+          1820
+        ],
+        "click_alarmclock": [
+          2520,
+          2600
+        ],
+        "click_bell": [
+          2820,
+          2900
+        ],
+        "handover_block": [
+          4520,
+          4600
+        ],
+        "hanging_mug": [
+          5520,
+          5600
+        ],
+        "open_laptop": [
+          9020,
+          9100
+        ],
+        "open_microwave": [
+          9400,
+          9460
+        ],
+        "pick_diverse_bottles": [
+          9900,
+          9960
+        ],
+        "place_a2b_left": [
+          11020,
+          11100
+        ],
+        "place_burger_fries": [
+          13520,
+          13600
+        ],
+        "place_can_basket": [
+          13820,
+          13900
+        ],
+        "put_bottles_dustbin": [
+          21020,
+          21100
+        ],
+        "stack_blocks_three": [
+          24520,
+          24600
+        ],
+        "stack_blocks_two": [
+          24820,
+          24900
+        ]
+      }
+    },
+    "validation": {
+      "states": 48,
+      "tasks": 16,
+      "episodes": 16,
+      "states_per_episode": 3,
+      "source_split_counts": {
+        "validation": 27,
+        "test": 21
+      },
+      "task_episodes": {
+        "adjust_bottle": [
+          240
+        ],
+        "blocks_ranking_rgb": [
+          1320
+        ],
+        "blocks_ranking_size": [
+          1900
+        ],
+        "click_alarmclock": [
+          2740
+        ],
+        "click_bell": [
+          2960
+        ],
+        "handover_block": [
+          4740
+        ],
+        "hanging_mug": [
+          5740
+        ],
+        "open_laptop": [
+          9240
+        ],
+        "open_microwave": [
+          9480
+        ],
+        "pick_diverse_bottles": [
+          9980
+        ],
+        "place_a2b_left": [
+          11240
+        ],
+        "place_burger_fries": [
+          13740
+        ],
+        "place_can_basket": [
+          13960
+        ],
+        "put_bottles_dustbin": [
+          21240
+        ],
+        "stack_blocks_three": [
+          24740
+        ],
+        "stack_blocks_two": [
+          24960
+        ]
+      }
+    }
+  },
+  "train_validation_intersections": {
+    "episode_index": 0,
+    "file": 0,
+    "observation_sha256": 0,
+    "initial_noise_seed": 0
+  },
+  "original_input_hashes_verified": 144,
+  "original_noise_preserved": true,
+  "task_identity": "Audited task_index/task_name, never legacy_task_index or arithmetic500 groups",
+  "development_metadata_matches_cohort_exactly": true,
+  "all_states_historically_exposed": true,
+  "historical_source_test_rows": {
+    "train": 63,
+    "validation": 21
+  },
+  "current_test_npz_or_labels_read": false,
+  "limit": "Sparse historical states from exposed episodes; not fresh episodes, unseen tasks, continuous rollout or SR evidence"
+}

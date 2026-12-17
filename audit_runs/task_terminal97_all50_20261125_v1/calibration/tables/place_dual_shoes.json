@@ -1,0 +1,20 @@
+{
+  "task": "place_dual_shoes",
+  "input_fingerprint": "d5d1dafe70f247a1cf1d3de5ddfaf5e367bd33e68301f3637fccfa0b326deaab",
+  "state_receipts_sha256": "7e54272c1b556adecb342af9288decd5a61bb6eaba7129cb3724c7688d6661f0",
+  "inputs_manifest_sha256": "5f5cc0f706026597ebb660f0375f09197e546d1a9c8c72a7952426875aec2cc0",
+  "episodes": [
+    15460,
+    15495,
+    15574,
+    15624,
+    15790,
+    15825,
+    15859,
+    15920
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "3a6116b9b48158ac4fa935bc23926a5480921d959630bd7e4203e23042617b5e",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

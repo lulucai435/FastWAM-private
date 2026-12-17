@@ -1,0 +1,9 @@
+{
+  "original_job": "pt-q5j0ybuo",
+  "job": "pt-t7ga2ihb",
+  "state": "FAILED",
+  "configuration_verified": true,
+  "dependency_import_in_target_image": "FAILED: target glibc 2.31, wheel requires GLIBC_2.32",
+  "gpu_preflight": "FlashAttention import failed before kernel test; Torch CUDA and H100 detection passed",
+  "inference_results_available": false
+}

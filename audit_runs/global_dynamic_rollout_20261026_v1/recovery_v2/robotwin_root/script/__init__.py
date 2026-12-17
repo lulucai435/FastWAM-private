@@ -1,0 +1,1 @@
+../../../robotwin_root/script/__init__.py

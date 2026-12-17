@@ -1,0 +1,90 @@
+{
+  "tasks": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_laptop",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "methods": [
+    "qfixed_weighted_b124_cg",
+    "terminal_plain_b97_cg"
+  ],
+  "comparison_methods": [
+    "qfixed_weighted_b124_cg",
+    "terminal_plain_b97_cg",
+    "exchange1_cg",
+    "global50_cg"
+  ],
+  "episodes_per_task_method": 10,
+  "episode_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "expected_rollouts": 240,
+  "reused_control_records": 240,
+  "shards": 1,
+  "shard_tasks": {
+    "0": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "blocks_ranking_rgb",
+      "click_alarmclock",
+      "handover_block",
+      "hanging_mug",
+      "open_laptop",
+      "open_microwave",
+      "place_a2b_left",
+      "place_burger_fries",
+      "put_bottles_dustbin",
+      "stack_blocks_three"
+    ]
+  },
+  "condition": "demo_clean",
+  "instruction_type": "unseen",
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "action_calls": {
+    "qfixed_weighted_b124": 124,
+    "terminal_plain_b97": 97
+  },
+  "authorization": "User 2026-11-09: ok，启动实验. Local single-GPU execution; no SCO submission.",
+  "selection": "Frozen prior selected weighted124 and terminal97; canonical IDs0..9 in all12 existing tasks. No outcome-based replacement or search.",
+  "candidate_source": "/data/code/FastWAM/audit_runs/corrected_budget_frontier_20261108_v1/SCHEDULES.json",
+  "candidate_source_sha256": "e1bf1499e7e8e94cbdb77fe7e8bdc9e8726b15e127a2dcf5b4625bd36ac3ce6f",
+  "pairing": "Exact historical camera/proprio/actor hashes, instruction, canonical seed and rollout RNG checked before executing policy actions.",
+  "baseline_reuse": "Same240 previously audited exchange1/global50 records; old loader verifies records/runtime/video before paired SR reporting. Different-device rollout timing is not a controlled speedup.",
+  "execution": "Copy of the successful weighted138 SR evaluator/adapter; only fixed schedule selection changes. Whole-loop compile+CUDA Graph and fresh compiled video prefill every plan.",
+  "pre_action_checks": "Each initial scene must match canonical hashes. Each new prompt performs same-mask eager/compiled comparison, actual call counting and exact compiled replay before an action is returned. Existing19-arm quality/graph checks and successful non-MIG renderer preflight supply development evidence; no duplicate model-only preflight rollout.",
+  "render_env": "/data/code/FastWAM/data/robotwin_h64_assets/nvidia_graphics_580_95_05_local_v1/env.sh",
+  "task_method_timeout_seconds": 7200,
+  "max_running_seconds": 43200,
+  "automatic_platform_retries": 0,
+  "max_gpu_workers": 1,
+  "cpu_per_worker": 8,
+  "memory_gib_per_worker": 128,
+  "missing": "Infrastructure/initialization errors stop execution, remain missing and are not scored as failure. Resume checks only completed original canonical episodes.",
+  "limitations": [
+    "Exploratory static SR on seen tasks/scenes, not a fresh blind test or a dynamic controller.",
+    "Paired intervals do not establish noninferiority without a margin.",
+    "OldMIG latency results are not transplanted to this fullH100 SR run."
+  ]
+}

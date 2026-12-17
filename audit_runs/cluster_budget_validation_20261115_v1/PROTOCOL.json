@@ -1,0 +1,51 @@
+{
+  "objective": "Prospective new-scene rollout pilot of a frozen per-inference world-action cluster budget gate",
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "scene_ids": [
+    20,
+    21,
+    22
+  ],
+  "arms": [
+    "fixed97",
+    "cold97",
+    "fixed165",
+    "random",
+    "cluster"
+  ],
+  "seed_start": 7300000,
+  "max_seed_candidates": 100,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "task_timeout_seconds": 14400,
+  "admission_timeout_seconds": 3600,
+  "phase_timeout_seconds": 43200,
+  "maximum_rollouts": 30,
+  "admission": "First3 native-expert-executable new seeds per task in increasing order, exclude all known seeds. Freeze all6 pairs before any learned-policy outcome. Never replace scenes based on policy success.",
+  "training": "Frozen full32 history-world-action feature fit,681dimensions excluding nuisance controls; original PCA3,k3,20starts,seed20261115,threshold0.5; no refitting from new scenes",
+  "cold_start": "cluster/random/cold97 always165 at firstplan because no history; fixed97 always97. cold97 isolates the contribution of later adaptive decisions.",
+  "cluster": "At each history plan, native current video QKV plus cached previousplan QKV and first30 native action blocks define frozen features. Assign nearest training cluster and use weighted score>=0.5 to choose165 else97. No suffix labels.",
+  "random": "First165 then causal SHA256(task|scene_seed|plan_index|20261115) uniform draw <11/32 selects165. Target probability comes from full32 fitted training high fraction; not exact closed-loop cost matching.",
+  "action_compute": "All arms same eager ACS implementation; exactly30 shared first-step fresh blocks plus67 or135, never repeatprefix; completeblock budget97 or165; masks unchanged",
+  "latency": "Measured infer_action through CPU action return, including current observation prefill, capture, readout, transfer, CPU projection/decision and action suffix. Diagnostic serialization separately timed; warmup excluded. No compiled speed claim.",
+  "main_contrasts": [
+    "cluster vs cold97 for value of subsequent per-plan selection",
+    "cluster vs fixed165(global50) for SR/actual planning latency/calls",
+    "cluster vs fixed97 for full low-budget baseline",
+    "cluster vs fixedtrainingrate random for signal-specific allocation"
+  ],
+  "analysis": "All30 prescribed rollouts retained; no outcome-based early stop. Per-scene paired success matrix, total/mean actual blockcalls, highplan fraction, per-plan latency distributions, totalplanning time, runlengths and score traces. Completedscene summaries emitted as each5arm block finishes.",
+  "limitations": [
+    "Only6 new scenes in2 tasks: pilot, not statistically decisive full benchmark",
+    "Development trained with only2history rescue examples; no new-label tuning this run",
+    "Cold-start165 is a fixed fallback, not a learned world-signal decision",
+    "Inference overhead may erase block savings; measure it",
+    "Whole-rollout outcome does not label each individual upgrade; no per-plan benefit claims without follow-up intervention"
+  ]
+}

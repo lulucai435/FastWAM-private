@@ -1,0 +1,7 @@
+{
+  "ast": "PASS",
+  "processor": "PASS",
+  "imports": "PASS with CPU-only current_device stub; real CUDA import gate pending",
+  "gpu_forward_run": false,
+  "common_config_matches_official_yaml": true
+}

@@ -1,0 +1,72 @@
+{
+  "quality_states": [
+    "train:0",
+    "train:1",
+    "train:2",
+    "train:6",
+    "train:7",
+    "train:8",
+    "train:12",
+    "train:13",
+    "train:14",
+    "train:18",
+    "train:19",
+    "train:20",
+    "train:24",
+    "train:25",
+    "train:26",
+    "train:30",
+    "train:31",
+    "train:32",
+    "train:36",
+    "train:37",
+    "train:38",
+    "train:42",
+    "train:43",
+    "train:44"
+  ],
+  "timing_state_ids": [
+    "train:0",
+    "train:6",
+    "train:12",
+    "train:18",
+    "train:24",
+    "train:30",
+    "train:36",
+    "train:42"
+  ],
+  "arms": 4,
+  "anchors": [
+    "full",
+    "global50"
+  ],
+  "batches": [
+    [
+      "full",
+      "global50",
+      "terminal_plain_b97",
+      "terminal97_no_prefix"
+    ]
+  ],
+  "timing": {
+    "rounds": 7,
+    "warmup": 2,
+    "action_repeats": 3,
+    "arm_order": "Seeded randomized interleaving within each batch; global50 and Full repeated in every batch",
+    "action": "Whole compiled CUDA-graphed action denoising loop",
+    "whole": "Decoded CPU observations staged to GPU through native world prefill and CPU action return",
+    "excludes": [
+      "Disk decoding",
+      "Model loading",
+      "Compilation",
+      "Initial graph capture",
+      "Simulator"
+    ],
+    "upstream_compiled": false,
+    "batch_comparison": "Report raw milliseconds and paired same-batch ratios to global50; inspect anchor drift across batches"
+  },
+  "protocol_sha256": "3a4af415c84f8603d76cb9902b08404639920bab007b9a64557da93c33ab6b78",
+  "cohort_sha256": "1419c5a7e522f45242913311c456f4a93a4e83644cc70100b9d19bde304fbaf0",
+  "schedules_sha256": "08e921396c921ca1a14f62dafbd7215421117e2d5d39f6150d1a5832e1a3fd98",
+  "run_experiment_sha256": "0b04ef2db8e9d92791d4a23296d72e8c600b938ee29b86d87554182b7e93adc1"
+}

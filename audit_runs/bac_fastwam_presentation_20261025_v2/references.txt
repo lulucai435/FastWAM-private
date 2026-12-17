@@ -1,0 +1,6 @@
+BAC: https://arxiv.org/abs/2506.13456
+BAC code: https://github.com/ky-ji/BAC
+SAG: https://arxiv.org/abs/2601.12894
+DiCache: https://arxiv.org/abs/2508.17356
+D3P: https://arxiv.org/abs/2508.06804
+TeaCache: https://arxiv.org/abs/2411.19108

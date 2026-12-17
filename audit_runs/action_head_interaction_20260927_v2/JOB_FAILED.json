@@ -1,0 +1,9 @@
+{
+  "job_id": "pt-z8rztyll",
+  "state": "FAILED",
+  "failure_stage": "worker startup before GPU preflight or v2 result creation",
+  "cause": "uv: command not found in worker PATH",
+  "worker_log": "WORKER_pt-z8rztyll.log",
+  "results_v2_created": false,
+  "remediation": "frozen_v2_fix1 uses existing project .venv Python when uv CLI is absent"
+}

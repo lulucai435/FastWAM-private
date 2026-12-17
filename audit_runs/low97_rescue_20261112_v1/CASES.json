@@ -1,0 +1,5293 @@
+{
+  "tasks": {
+    "click_alarmclock": [
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 0,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 1,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 2,
+        "kind": "window",
+        "start": 0,
+        "width": 1,
+        "name": "boost_p000_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 3,
+        "kind": "window",
+        "start": 1,
+        "width": 1,
+        "name": "boost_p001_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 4,
+        "kind": "window",
+        "start": 2,
+        "width": 1,
+        "name": "boost_p002_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 5,
+        "kind": "window",
+        "start": 3,
+        "width": 1,
+        "name": "boost_p003_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 6,
+        "kind": "window",
+        "start": 4,
+        "width": 1,
+        "name": "boost_p004_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 7,
+        "kind": "window",
+        "start": 5,
+        "width": 1,
+        "name": "boost_p005_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 8,
+        "kind": "window",
+        "start": 6,
+        "width": 1,
+        "name": "boost_p006_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 9,
+        "kind": "window",
+        "start": 7,
+        "width": 1,
+        "name": "boost_p007_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 10,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 11,
+        "kind": "window",
+        "start": 1,
+        "width": 2,
+        "name": "boost_p001_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 12,
+        "kind": "window",
+        "start": 2,
+        "width": 2,
+        "name": "boost_p002_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 13,
+        "kind": "window",
+        "start": 3,
+        "width": 2,
+        "name": "boost_p003_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 14,
+        "kind": "window",
+        "start": 4,
+        "width": 2,
+        "name": "boost_p004_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 15,
+        "kind": "window",
+        "start": 5,
+        "width": 2,
+        "name": "boost_p005_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 16,
+        "kind": "window",
+        "start": 6,
+        "width": 2,
+        "name": "boost_p006_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 17,
+        "kind": "window",
+        "start": 0,
+        "width": 4,
+        "name": "boost_p000_n4"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 18,
+        "kind": "window",
+        "start": 1,
+        "width": 4,
+        "name": "boost_p001_n4"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 19,
+        "kind": "window",
+        "start": 2,
+        "width": 4,
+        "name": "boost_p002_n4"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 0,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json",
+        "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 7
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 20,
+        "kind": "window",
+        "start": 3,
+        "width": 4,
+        "name": "boost_p003_n4"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 21,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 22,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 23,
+        "kind": "window",
+        "start": 0,
+        "width": 1,
+        "name": "boost_p000_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 24,
+        "kind": "window",
+        "start": 1,
+        "width": 1,
+        "name": "boost_p001_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 25,
+        "kind": "window",
+        "start": 2,
+        "width": 1,
+        "name": "boost_p002_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 26,
+        "kind": "window",
+        "start": 3,
+        "width": 1,
+        "name": "boost_p003_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 27,
+        "kind": "window",
+        "start": 4,
+        "width": 1,
+        "name": "boost_p004_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 28,
+        "kind": "window",
+        "start": 5,
+        "width": 1,
+        "name": "boost_p005_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 29,
+        "kind": "window",
+        "start": 6,
+        "width": 1,
+        "name": "boost_p006_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 30,
+        "kind": "window",
+        "start": 7,
+        "width": 1,
+        "name": "boost_p007_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 31,
+        "kind": "window",
+        "start": 8,
+        "width": 1,
+        "name": "boost_p008_n1"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 32,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 33,
+        "kind": "window",
+        "start": 1,
+        "width": 2,
+        "name": "boost_p001_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 34,
+        "kind": "window",
+        "start": 2,
+        "width": 2,
+        "name": "boost_p002_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 35,
+        "kind": "window",
+        "start": 3,
+        "width": 2,
+        "name": "boost_p003_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 36,
+        "kind": "window",
+        "start": 4,
+        "width": 2,
+        "name": "boost_p004_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 37,
+        "kind": "window",
+        "start": 5,
+        "width": 2,
+        "name": "boost_p005_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 38,
+        "kind": "window",
+        "start": 6,
+        "width": 2,
+        "name": "boost_p006_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 39,
+        "kind": "window",
+        "start": 7,
+        "width": 2,
+        "name": "boost_p007_n2"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 40,
+        "kind": "window",
+        "start": 0,
+        "width": 4,
+        "name": "boost_p000_n4"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 41,
+        "kind": "window",
+        "start": 1,
+        "width": 4,
+        "name": "boost_p001_n4"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 42,
+        "kind": "window",
+        "start": 3,
+        "width": 4,
+        "name": "boost_p003_n4"
+      },
+      {
+        "task": "click_alarmclock",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json",
+        "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 50,
+          "165": 8
+        },
+        "control_indices": [
+          21,
+          22
+        ],
+        "case_id": 43,
+        "kind": "window",
+        "start": 4,
+        "width": 4,
+        "name": "boost_p004_n4"
+      }
+    ],
+    "place_burger_fries": [
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 0,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 1,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 2,
+        "kind": "window",
+        "start": 0,
+        "width": 1,
+        "name": "boost_p000_n1"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 3,
+        "kind": "window",
+        "start": 4,
+        "width": 1,
+        "name": "boost_p004_n1"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 4,
+        "kind": "window",
+        "start": 7,
+        "width": 1,
+        "name": "boost_p007_n1"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 5,
+        "kind": "window",
+        "start": 11,
+        "width": 1,
+        "name": "boost_p011_n1"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 6,
+        "kind": "window",
+        "start": 14,
+        "width": 1,
+        "name": "boost_p014_n1"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 7,
+        "kind": "window",
+        "start": 18,
+        "width": 1,
+        "name": "boost_p018_n1"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 8,
+        "kind": "window",
+        "start": 21,
+        "width": 1,
+        "name": "boost_p021_n1"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 9,
+        "kind": "window",
+        "start": 25,
+        "width": 1,
+        "name": "boost_p025_n1"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 10,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 11,
+        "kind": "window",
+        "start": 4,
+        "width": 2,
+        "name": "boost_p004_n2"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 12,
+        "kind": "window",
+        "start": 7,
+        "width": 2,
+        "name": "boost_p007_n2"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 13,
+        "kind": "window",
+        "start": 11,
+        "width": 2,
+        "name": "boost_p011_n2"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 14,
+        "kind": "window",
+        "start": 14,
+        "width": 2,
+        "name": "boost_p014_n2"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 15,
+        "kind": "window",
+        "start": 18,
+        "width": 2,
+        "name": "boost_p018_n2"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 16,
+        "kind": "window",
+        "start": 21,
+        "width": 2,
+        "name": "boost_p021_n2"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 17,
+        "kind": "window",
+        "start": 25,
+        "width": 2,
+        "name": "boost_p025_n2"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 18,
+        "kind": "window",
+        "start": 0,
+        "width": 4,
+        "name": "boost_p000_n4"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 19,
+        "kind": "window",
+        "start": 7,
+        "width": 4,
+        "name": "boost_p007_n4"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 20,
+        "kind": "window",
+        "start": 15,
+        "width": 4,
+        "name": "boost_p015_n4"
+      },
+      {
+        "task": "place_burger_fries",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json",
+        "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 63,
+          "165": 26
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 21,
+        "kind": "window",
+        "start": 22,
+        "width": 4,
+        "name": "boost_p022_n4"
+      }
+    ],
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 0,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 1,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 2,
+        "kind": "window",
+        "start": 0,
+        "width": 1,
+        "name": "boost_p000_n1"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 3,
+        "kind": "window",
+        "start": 5,
+        "width": 1,
+        "name": "boost_p005_n1"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 4,
+        "kind": "window",
+        "start": 10,
+        "width": 1,
+        "name": "boost_p010_n1"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 5,
+        "kind": "window",
+        "start": 15,
+        "width": 1,
+        "name": "boost_p015_n1"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 6,
+        "kind": "window",
+        "start": 21,
+        "width": 1,
+        "name": "boost_p021_n1"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 7,
+        "kind": "window",
+        "start": 26,
+        "width": 1,
+        "name": "boost_p026_n1"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 8,
+        "kind": "window",
+        "start": 31,
+        "width": 1,
+        "name": "boost_p031_n1"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 9,
+        "kind": "window",
+        "start": 36,
+        "width": 1,
+        "name": "boost_p036_n1"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 10,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 11,
+        "kind": "window",
+        "start": 5,
+        "width": 2,
+        "name": "boost_p005_n2"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 12,
+        "kind": "window",
+        "start": 10,
+        "width": 2,
+        "name": "boost_p010_n2"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 13,
+        "kind": "window",
+        "start": 15,
+        "width": 2,
+        "name": "boost_p015_n2"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 14,
+        "kind": "window",
+        "start": 21,
+        "width": 2,
+        "name": "boost_p021_n2"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 15,
+        "kind": "window",
+        "start": 26,
+        "width": 2,
+        "name": "boost_p026_n2"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 16,
+        "kind": "window",
+        "start": 31,
+        "width": 2,
+        "name": "boost_p031_n2"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 17,
+        "kind": "window",
+        "start": 36,
+        "width": 2,
+        "name": "boost_p036_n2"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 18,
+        "kind": "window",
+        "start": 0,
+        "width": 4,
+        "name": "boost_p000_n4"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 19,
+        "kind": "window",
+        "start": 11,
+        "width": 4,
+        "name": "boost_p011_n4"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 20,
+        "kind": "window",
+        "start": 22,
+        "width": 4,
+        "name": "boost_p022_n4"
+      },
+      {
+        "task": "handover_block",
+        "scene_id": 3,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json",
+        "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 100,
+          "165": 37
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 21,
+        "kind": "window",
+        "start": 33,
+        "width": 4,
+        "name": "boost_p033_n4"
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 0,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 1,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 2,
+        "kind": "window",
+        "start": 0,
+        "width": 1,
+        "name": "boost_p000_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 3,
+        "kind": "window",
+        "start": 6,
+        "width": 1,
+        "name": "boost_p006_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 4,
+        "kind": "window",
+        "start": 11,
+        "width": 1,
+        "name": "boost_p011_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 5,
+        "kind": "window",
+        "start": 17,
+        "width": 1,
+        "name": "boost_p017_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 6,
+        "kind": "window",
+        "start": 23,
+        "width": 1,
+        "name": "boost_p023_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 7,
+        "kind": "window",
+        "start": 29,
+        "width": 1,
+        "name": "boost_p029_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 8,
+        "kind": "window",
+        "start": 34,
+        "width": 1,
+        "name": "boost_p034_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 9,
+        "kind": "window",
+        "start": 40,
+        "width": 1,
+        "name": "boost_p040_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 10,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 11,
+        "kind": "window",
+        "start": 6,
+        "width": 2,
+        "name": "boost_p006_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 12,
+        "kind": "window",
+        "start": 11,
+        "width": 2,
+        "name": "boost_p011_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 13,
+        "kind": "window",
+        "start": 17,
+        "width": 2,
+        "name": "boost_p017_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 14,
+        "kind": "window",
+        "start": 23,
+        "width": 2,
+        "name": "boost_p023_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 15,
+        "kind": "window",
+        "start": 29,
+        "width": 2,
+        "name": "boost_p029_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 16,
+        "kind": "window",
+        "start": 34,
+        "width": 2,
+        "name": "boost_p034_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 17,
+        "kind": "window",
+        "start": 40,
+        "width": 2,
+        "name": "boost_p040_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 18,
+        "kind": "window",
+        "start": 0,
+        "width": 4,
+        "name": "boost_p000_n4"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 19,
+        "kind": "window",
+        "start": 12,
+        "width": 4,
+        "name": "boost_p012_n4"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 20,
+        "kind": "window",
+        "start": 25,
+        "width": 4,
+        "name": "boost_p025_n4"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 21,
+        "kind": "window",
+        "start": 37,
+        "width": 4,
+        "name": "boost_p037_n4"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 22,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 23,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 24,
+        "kind": "window",
+        "start": 0,
+        "width": 1,
+        "name": "boost_p000_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 25,
+        "kind": "window",
+        "start": 6,
+        "width": 1,
+        "name": "boost_p006_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 26,
+        "kind": "window",
+        "start": 11,
+        "width": 1,
+        "name": "boost_p011_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 27,
+        "kind": "window",
+        "start": 17,
+        "width": 1,
+        "name": "boost_p017_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 28,
+        "kind": "window",
+        "start": 23,
+        "width": 1,
+        "name": "boost_p023_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 29,
+        "kind": "window",
+        "start": 29,
+        "width": 1,
+        "name": "boost_p029_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 30,
+        "kind": "window",
+        "start": 34,
+        "width": 1,
+        "name": "boost_p034_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 31,
+        "kind": "window",
+        "start": 40,
+        "width": 1,
+        "name": "boost_p040_n1"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 32,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 33,
+        "kind": "window",
+        "start": 6,
+        "width": 2,
+        "name": "boost_p006_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 34,
+        "kind": "window",
+        "start": 11,
+        "width": 2,
+        "name": "boost_p011_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 35,
+        "kind": "window",
+        "start": 17,
+        "width": 2,
+        "name": "boost_p017_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 36,
+        "kind": "window",
+        "start": 23,
+        "width": 2,
+        "name": "boost_p023_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 37,
+        "kind": "window",
+        "start": 29,
+        "width": 2,
+        "name": "boost_p029_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 38,
+        "kind": "window",
+        "start": 34,
+        "width": 2,
+        "name": "boost_p034_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 39,
+        "kind": "window",
+        "start": 40,
+        "width": 2,
+        "name": "boost_p040_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 40,
+        "kind": "window",
+        "start": 0,
+        "width": 4,
+        "name": "boost_p000_n4"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 41,
+        "kind": "window",
+        "start": 12,
+        "width": 4,
+        "name": "boost_p012_n4"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 42,
+        "kind": "window",
+        "start": 25,
+        "width": 4,
+        "name": "boost_p025_n4"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 113,
+          "165": 41
+        },
+        "control_indices": [
+          22,
+          23
+        ],
+        "case_id": 43,
+        "kind": "window",
+        "start": 37,
+        "width": 4,
+        "name": "boost_p037_n4"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 0,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0000.json",
+        "pair_sha256": "bf8dbb735c698098df8a629d08b67e6be39818ca7abc4ed2dada69e3ec6f6c65",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 40,
+          "165": 113
+        },
+        "control_indices": [
+          44,
+          45
+        ],
+        "case_id": 44,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 0,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0000.json",
+        "pair_sha256": "bf8dbb735c698098df8a629d08b67e6be39818ca7abc4ed2dada69e3ec6f6c65",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 40,
+          "165": 113
+        },
+        "control_indices": [
+          44,
+          45
+        ],
+        "case_id": 45,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 0,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0000.json",
+        "pair_sha256": "bf8dbb735c698098df8a629d08b67e6be39818ca7abc4ed2dada69e3ec6f6c65",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 40,
+          "165": 113
+        },
+        "control_indices": [
+          44,
+          45
+        ],
+        "case_id": 46,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 0,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0000.json",
+        "pair_sha256": "bf8dbb735c698098df8a629d08b67e6be39818ca7abc4ed2dada69e3ec6f6c65",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 40,
+          "165": 113
+        },
+        "control_indices": [
+          44,
+          45
+        ],
+        "case_id": 47,
+        "kind": "window",
+        "start": 10,
+        "width": 2,
+        "name": "boost_p010_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 0,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0000.json",
+        "pair_sha256": "bf8dbb735c698098df8a629d08b67e6be39818ca7abc4ed2dada69e3ec6f6c65",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 40,
+          "165": 113
+        },
+        "control_indices": [
+          44,
+          45
+        ],
+        "case_id": 48,
+        "kind": "window",
+        "start": 19,
+        "width": 2,
+        "name": "boost_p019_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 0,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0000.json",
+        "pair_sha256": "bf8dbb735c698098df8a629d08b67e6be39818ca7abc4ed2dada69e3ec6f6c65",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0000.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0000.json"
+        },
+        "historical_plans": {
+          "97": 40,
+          "165": 113
+        },
+        "control_indices": [
+          44,
+          45
+        ],
+        "case_id": 49,
+        "kind": "window",
+        "start": 28,
+        "width": 2,
+        "name": "boost_p028_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 3,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0003.json",
+        "pair_sha256": "77572d2d5a4c7b3972f40ad0fba271ec06126fbcc487e99374c95cfc3820d40d",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 43,
+          "165": 113
+        },
+        "control_indices": [
+          50,
+          51
+        ],
+        "case_id": 50,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 3,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0003.json",
+        "pair_sha256": "77572d2d5a4c7b3972f40ad0fba271ec06126fbcc487e99374c95cfc3820d40d",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 43,
+          "165": 113
+        },
+        "control_indices": [
+          50,
+          51
+        ],
+        "case_id": 51,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 3,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0003.json",
+        "pair_sha256": "77572d2d5a4c7b3972f40ad0fba271ec06126fbcc487e99374c95cfc3820d40d",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 43,
+          "165": 113
+        },
+        "control_indices": [
+          50,
+          51
+        ],
+        "case_id": 52,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 3,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0003.json",
+        "pair_sha256": "77572d2d5a4c7b3972f40ad0fba271ec06126fbcc487e99374c95cfc3820d40d",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 43,
+          "165": 113
+        },
+        "control_indices": [
+          50,
+          51
+        ],
+        "case_id": 53,
+        "kind": "window",
+        "start": 10,
+        "width": 2,
+        "name": "boost_p010_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 3,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0003.json",
+        "pair_sha256": "77572d2d5a4c7b3972f40ad0fba271ec06126fbcc487e99374c95cfc3820d40d",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 43,
+          "165": 113
+        },
+        "control_indices": [
+          50,
+          51
+        ],
+        "case_id": 54,
+        "kind": "window",
+        "start": 20,
+        "width": 2,
+        "name": "boost_p020_n2"
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 3,
+        "group": "low_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0003.json",
+        "pair_sha256": "77572d2d5a4c7b3972f40ad0fba271ec06126fbcc487e99374c95cfc3820d40d",
+        "historical_successes": [
+          true,
+          false
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0003.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0003.json"
+        },
+        "historical_plans": {
+          "97": 43,
+          "165": 113
+        },
+        "control_indices": [
+          50,
+          51
+        ],
+        "case_id": 55,
+        "kind": "window",
+        "start": 31,
+        "width": 2,
+        "name": "boost_p031_n2"
+      }
+    ],
+    "put_bottles_dustbin": [
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 0,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 1,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 2,
+        "kind": "window",
+        "start": 0,
+        "width": 1,
+        "name": "boost_p000_n1"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 3,
+        "kind": "window",
+        "start": 12,
+        "width": 1,
+        "name": "boost_p012_n1"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 4,
+        "kind": "window",
+        "start": 24,
+        "width": 1,
+        "name": "boost_p024_n1"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 5,
+        "kind": "window",
+        "start": 36,
+        "width": 1,
+        "name": "boost_p036_n1"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 6,
+        "kind": "window",
+        "start": 49,
+        "width": 1,
+        "name": "boost_p049_n1"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 7,
+        "kind": "window",
+        "start": 61,
+        "width": 1,
+        "name": "boost_p061_n1"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 8,
+        "kind": "window",
+        "start": 73,
+        "width": 1,
+        "name": "boost_p073_n1"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 9,
+        "kind": "window",
+        "start": 85,
+        "width": 1,
+        "name": "boost_p085_n1"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 10,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 11,
+        "kind": "window",
+        "start": 12,
+        "width": 2,
+        "name": "boost_p012_n2"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 12,
+        "kind": "window",
+        "start": 24,
+        "width": 2,
+        "name": "boost_p024_n2"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 13,
+        "kind": "window",
+        "start": 36,
+        "width": 2,
+        "name": "boost_p036_n2"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 14,
+        "kind": "window",
+        "start": 49,
+        "width": 2,
+        "name": "boost_p049_n2"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 15,
+        "kind": "window",
+        "start": 61,
+        "width": 2,
+        "name": "boost_p061_n2"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 16,
+        "kind": "window",
+        "start": 73,
+        "width": 2,
+        "name": "boost_p073_n2"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 17,
+        "kind": "window",
+        "start": 85,
+        "width": 2,
+        "name": "boost_p085_n2"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 18,
+        "kind": "window",
+        "start": 0,
+        "width": 4,
+        "name": "boost_p000_n4"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 19,
+        "kind": "window",
+        "start": 27,
+        "width": 4,
+        "name": "boost_p027_n4"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 20,
+        "kind": "window",
+        "start": 55,
+        "width": 4,
+        "name": "boost_p055_n4"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "scene_id": 4,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json",
+        "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json"
+        },
+        "historical_plans": {
+          "97": 213,
+          "165": 86
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 21,
+        "kind": "window",
+        "start": 82,
+        "width": 4,
+        "name": "boost_p082_n4"
+      }
+    ],
+    "stack_blocks_three": [
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 0,
+        "kind": "fixed",
+        "budget": 97,
+        "name": "fixed97"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 1,
+        "kind": "fixed",
+        "budget": 165,
+        "name": "fixed165"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 2,
+        "kind": "window",
+        "start": 0,
+        "width": 1,
+        "name": "boost_p000_n1"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 3,
+        "kind": "window",
+        "start": 7,
+        "width": 1,
+        "name": "boost_p007_n1"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 4,
+        "kind": "window",
+        "start": 15,
+        "width": 1,
+        "name": "boost_p015_n1"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 5,
+        "kind": "window",
+        "start": 22,
+        "width": 1,
+        "name": "boost_p022_n1"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 6,
+        "kind": "window",
+        "start": 30,
+        "width": 1,
+        "name": "boost_p030_n1"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 7,
+        "kind": "window",
+        "start": 37,
+        "width": 1,
+        "name": "boost_p037_n1"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 8,
+        "kind": "window",
+        "start": 45,
+        "width": 1,
+        "name": "boost_p045_n1"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 9,
+        "kind": "window",
+        "start": 52,
+        "width": 1,
+        "name": "boost_p052_n1"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 10,
+        "kind": "window",
+        "start": 0,
+        "width": 2,
+        "name": "boost_p000_n2"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 11,
+        "kind": "window",
+        "start": 7,
+        "width": 2,
+        "name": "boost_p007_n2"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 12,
+        "kind": "window",
+        "start": 15,
+        "width": 2,
+        "name": "boost_p015_n2"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 13,
+        "kind": "window",
+        "start": 22,
+        "width": 2,
+        "name": "boost_p022_n2"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 14,
+        "kind": "window",
+        "start": 30,
+        "width": 2,
+        "name": "boost_p030_n2"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 15,
+        "kind": "window",
+        "start": 37,
+        "width": 2,
+        "name": "boost_p037_n2"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 16,
+        "kind": "window",
+        "start": 45,
+        "width": 2,
+        "name": "boost_p045_n2"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 17,
+        "kind": "window",
+        "start": 52,
+        "width": 2,
+        "name": "boost_p052_n2"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 18,
+        "kind": "window",
+        "start": 0,
+        "width": 4,
+        "name": "boost_p000_n4"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 19,
+        "kind": "window",
+        "start": 16,
+        "width": 4,
+        "name": "boost_p016_n4"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 20,
+        "kind": "window",
+        "start": 33,
+        "width": 4,
+        "name": "boost_p033_n4"
+      },
+      {
+        "task": "stack_blocks_three",
+        "scene_id": 9,
+        "group": "high_only",
+        "pair_path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json",
+        "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+        "historical_successes": [
+          false,
+          true
+        ],
+        "historical_records": {
+          "97": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json",
+          "165": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json"
+        },
+        "historical_plans": {
+          "97": 150,
+          "165": 53
+        },
+        "control_indices": [
+          0,
+          1
+        ],
+        "case_id": 21,
+        "kind": "window",
+        "start": 49,
+        "width": 4,
+        "name": "boost_p049_n4"
+      }
+    ]
+  },
+  "source_files": {
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0000.json": "a3adb9b119da89a8d88daa9a78cd4295a57c809fdc9a9edc7d85b14caca0f845",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0000.json": "65d2ee5a7159e8c43b4700360cf928ee40072dabfae007902c3f6f446c11e9d7",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/click_alarmclock/global50_cg/episodes/0004.json": "5c698a52c69a8a24fdf7bd70064b6880dfcfba63809fb2ea9f43fa07070033b1",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/click_alarmclock/terminal_plain_b97_cg/episodes/0004.json": "91722160ecf65b28dcfa6df3ca02c765b30b74ac258079bacfb982b3849ecd21",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/episodes/0004.json": "a3b5c4401efae08eb73261ff6ef2d99938ac1a036d2e17ef9150868ad57afa8a",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/place_burger_fries/terminal_plain_b97_cg/episodes/0004.json": "2fde331c94e8e82a21de1ee3ffbc2115df3d9f5506da400fd27a93cc20f2854d",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/handover_block/0003.json": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/handover_block/global50_cg/episodes/0003.json": "b8611b056473eca496306753cab03b9f7aed1d9165aa1474809a9879fcdf9699",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/handover_block/terminal_plain_b97_cg/episodes/0003.json": "b9e5508e75ae36379326c832136689c8c59b83fbbe7640e81a4e3da643dde9c8",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json": "f9fb99599140370334b164d6a9fd2e6d31a110f0d2067328a2863fd577032e99",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json": "17c47033c6c3e357463813682ee333acb8671a6541e94f4db198d142da6fe7f7",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json": "e40079154570ba185441da6c42d5e4ee0a22f9460dc9efc0a8f09e4215ce15af",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json": "629f4c09a54fdfa227c249274243c1ec28fe29e8369f8d1548412a7aafa5810d",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0000.json": "bf8dbb735c698098df8a629d08b67e6be39818ca7abc4ed2dada69e3ec6f6c65",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0000.json": "ce08130e45553141532b4d16b52cca08ae91bcaab43cdaeda0895df112d1a8e2",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0000.json": "fc49f9a21937956d4c613984d8907ec462415715e72ddcb7f9e58f4b939beef6",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0003.json": "77572d2d5a4c7b3972f40ad0fba271ec06126fbcc487e99374c95cfc3820d40d",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0003.json": "0b15c68c0839e76fd7a807a973867bf3a47f0644b5b434e70e34221874791e0a",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0003.json": "28ce8fca1d985ecc91dec7e9301385130753fb5a20df09e818fed64644470b70",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/put_bottles_dustbin/0004.json": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0004.json": "b6c6526d60f6ec7c7fd1515d498fa030f462a85798ce2d8bb76bbbd939dc326f",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/put_bottles_dustbin/terminal_plain_b97_cg/episodes/0004.json": "6d91177674235a8f292590f1147c7f5a0fa93faf6230a4063cc7dc18aa56d670",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/stack_blocks_three/0009.json": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/stack_blocks_three/global50_cg/episodes/0009.json": "ae1e69178a9a602d7c90ddd745055951a06be95e382209f675d7688e7921acda",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1/runs/stack_blocks_three/terminal_plain_b97_cg/episodes/0009.json": "3b7a45e687195860b128b5a54969a28de7473b12a968f6edac91ddb77cd1bb87"
+  },
+  "selection": "All8 high-only and2 low-only paired discrepancies; no success-filtered new outcomes"
+}

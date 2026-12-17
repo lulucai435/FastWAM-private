@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "masks_and_prefix_accounting": true,
+  "frozen_controller_math": true,
+  "cost_only_threshold_edges": true,
+  "canonical_scenes": 20,
+  "single_chosen_suffix": true,
+  "actual_GPU_gates": "Collector and per-prompt rollout warmup count executed layers and verify backend/replay"
+}

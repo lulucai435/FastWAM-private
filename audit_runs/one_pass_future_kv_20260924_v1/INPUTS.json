@@ -1,0 +1,50 @@
+{
+  "replay_manifest": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/BASELINE_REPLAY_INPUTS.json",
+  "replay_sha256": "1204963f494864a1b50cacea65d2ce0145de56e3d9a9e1245d6e568d9e433b6b",
+  "states": [
+    {
+      "key": [
+        "libero_10",
+        0,
+        0,
+        0
+      ],
+      "observation_file": "replay_observations/0000.npz",
+      "observation_sha256": "ec37bda8a6d05e9a537a3bbd57d4c7359790f3a9bbfedbe6346d93074f1f33c1",
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket"
+    },
+    {
+      "key": [
+        "libero_goal",
+        0,
+        0,
+        0
+      ],
+      "observation_file": "replay_observations/0270.npz",
+      "observation_sha256": "40acde63a70e211c5b2919def609c972ce38a97805c824a38927ba8a1f4f59f7",
+      "instruction": "open the middle drawer of the cabinet"
+    },
+    {
+      "key": [
+        "libero_object",
+        0,
+        0,
+        0
+      ],
+      "observation_file": "replay_observations/0360.npz",
+      "observation_sha256": "50adb940da3fb873661b770462f4d66b9ce26401632ab2bd8483bd50565900e1",
+      "instruction": "pick up the alphabet soup and place it in the basket"
+    },
+    {
+      "key": [
+        "libero_spatial",
+        0,
+        0,
+        0
+      ],
+      "observation_file": "replay_observations/0471.npz",
+      "observation_sha256": "9be4d12a592fbc4277219c9e266f061576462bfd698a187d5fc34a1d00dcece6",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate"
+    }
+  ]
+}

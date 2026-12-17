@@ -1,0 +1,1 @@
+../../../robotwin_root/script/collect_data.py

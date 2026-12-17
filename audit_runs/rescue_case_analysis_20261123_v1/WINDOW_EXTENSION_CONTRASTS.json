@@ -1,0 +1,259 @@
+[
+  {
+    "id": "R13",
+    "success_window": [
+      12,
+      13,
+      14
+    ],
+    "failed_extended_window": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "same_actions_through_plan": 14,
+    "first_budget_difference_plan": 15,
+    "first_action_difference_plan": 15,
+    "first_input_difference_plan": 16,
+    "success_path": "/data/code/FastWAM/audit_runs/mug_similarity_onset_20261122_v1/runs/hanging_mug/search/episodes/0010.json",
+    "failed_path": "/data/code/FastWAM/audit_runs/mug_similarity_onset_20261122_v1/runs/hanging_mug/search/episodes/0011.json",
+    "same_state_additional_upgrade_metrics": {
+      "joint_rms_deg": 0.11235626576331581,
+      "joint_max_abs_deg": 0.36020774168378217,
+      "normalized_rmse8": 0.006314389596174256,
+      "active_arm_by_low_command_motion": "left",
+      "active_arm_delta_energy_share": 0.5710713676523183,
+      "sides": {
+        "left": {
+          "joint_rms_deg": 0.12007635263292918,
+          "joint_max_abs_deg": 0.35250606306435806,
+          "commanded_motion_rms_deg": 1.1763867371560837,
+          "signed_mean_joint_delta_deg": [
+            -0.044699746136325325,
+            0.05658470217897064,
+            0.04406325788304476,
+            0.0,
+            -0.010141016648470651,
+            0.0392253495165601
+          ],
+          "delta_cosine_with_original_motion": -0.1581678212699243,
+          "delta_projection_relative_to_original_motion": -0.01614453349576454,
+          "orthogonal_delta_energy_fraction": 0.9749829403147253,
+          "gripper_max_delta_percentage_points": 1.439221203327179,
+          "gripper_signed_mean_delta_percentage_points": -0.787073653191328,
+          "low_gripper_first8": [
+            0.0,
+            0.0,
+            0.009958269074559212,
+            0.049536820501089096,
+            0.11430171877145767,
+            0.18626272678375244,
+            0.25282666087150574,
+            0.32118961215019226
+          ],
+          "high_gripper_first8": [
+            0.0,
+            0.0,
+            0.006360218860208988,
+            0.0423407182097435,
+            0.09990952163934708,
+            0.1754685789346695,
+            0.23843444883823395,
+            0.3085964322090149
+          ],
+          "first8_gripper_command_range_low": [
+            0.0,
+            0.32118961215019226
+          ],
+          "first8_gripper_command_range_high": [
+            0.0,
+            0.3085964322090149
+          ],
+          "close_crossing_action_number1_low8": [],
+          "close_crossing_action_number1_high8": [],
+          "close_crossing_action_number1_low32": [],
+          "close_crossing_action_number1_high32": []
+        },
+        "right": {
+          "joint_rms_deg": 0.10406502991363696,
+          "joint_max_abs_deg": 0.36020774168378217,
+          "commanded_motion_rms_deg": 0.16262728451589029,
+          "signed_mean_joint_delta_deg": [
+            0.020325881744040927,
+            0.0,
+            0.04502596437541946,
+            0.020181935007024913,
+            0.013346594013418228,
+            -0.022774619620829543
+          ],
+          "delta_cosine_with_original_motion": -0.2099599001117903,
+          "delta_projection_relative_to_original_motion": -0.13435312131564722,
+          "orthogonal_delta_energy_fraction": 0.9559168403450471,
+          "gripper_max_delta_percentage_points": 0.18091201782226562,
+          "gripper_signed_mean_delta_percentage_points": -0.022614002227783203,
+          "low_gripper_first8": [
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252
+          ],
+          "high_gripper_first8": [
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.999657154083252,
+            0.9978480339050293,
+            0.999657154083252
+          ],
+          "first8_gripper_command_range_low": [
+            0.999657154083252,
+            0.999657154083252
+          ],
+          "first8_gripper_command_range_high": [
+            0.9978480339050293,
+            0.999657154083252
+          ],
+          "close_crossing_action_number1_low8": [],
+          "close_crossing_action_number1_high8": [],
+          "close_crossing_action_number1_low32": [],
+          "close_crossing_action_number1_high32": []
+        }
+      }
+    }
+  },
+  {
+    "id": "R11",
+    "success_window": [
+      5
+    ],
+    "failed_extended_window": [
+      5,
+      6
+    ],
+    "same_actions_through_plan": 5,
+    "first_budget_difference_plan": 6,
+    "first_action_difference_plan": 6,
+    "first_input_difference_plan": 7,
+    "success_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+    "failed_path": "/data/code/FastWAM/audit_runs/new_task_rescue_search_20261119_v1/runs/turn_switch/search/episodes/0005.json",
+    "same_state_additional_upgrade_metrics": {
+      "joint_rms_deg": 0.19393024271387735,
+      "joint_max_abs_deg": 0.9053513928821221,
+      "normalized_rmse8": 0.00449581592047513,
+      "active_arm_by_low_command_motion": "right",
+      "active_arm_delta_energy_share": 0.5357064857117838,
+      "sides": {
+        "left": {
+          "joint_rms_deg": 0.1868774276101746,
+          "joint_max_abs_deg": 0.9053513928821221,
+          "commanded_motion_rms_deg": 0.2784663122683209,
+          "signed_mean_joint_delta_deg": [
+            0.022349833047522992,
+            0.11316892411026526,
+            -0.08812672253939448,
+            -0.03917808347358549,
+            0.010141018315997303,
+            -0.05148355805506942
+          ],
+          "delta_cosine_with_original_motion": -0.2274815351100092,
+          "delta_projection_relative_to_original_motion": -0.15266178434255195,
+          "orthogonal_delta_energy_fraction": 0.9482521511839934,
+          "gripper_max_delta_percentage_points": 0.0,
+          "gripper_signed_mean_delta_percentage_points": 0.0,
+          "low_gripper_first8": [
+            0.9994220733642578,
+            1.0,
+            0.9994220733642578,
+            0.9994220733642578,
+            0.9994220733642578,
+            0.997623085975647,
+            0.9958240389823914,
+            0.9958240389823914
+          ],
+          "high_gripper_first8": [
+            0.9994220733642578,
+            1.0,
+            0.9994220733642578,
+            0.9994220733642578,
+            0.9994220733642578,
+            0.997623085975647,
+            0.9958240389823914,
+            0.9958240389823914
+          ],
+          "first8_gripper_command_range_low": [
+            0.9958240389823914,
+            1.0
+          ],
+          "first8_gripper_command_range_high": [
+            0.9958240389823914,
+            1.0
+          ],
+          "close_crossing_action_number1_low8": [],
+          "close_crossing_action_number1_high8": [],
+          "close_crossing_action_number1_low32": [],
+          "close_crossing_action_number1_high32": []
+        },
+        "right": {
+          "joint_rms_deg": 0.20073541074740828,
+          "joint_max_abs_deg": 0.6458217067813856,
+          "commanded_motion_rms_deg": 8.489102299458963,
+          "signed_mean_joint_delta_deg": [
+            0.030488683794467543,
+            0.08595110051544046,
+            0.07879605047302897,
+            0.24218314004301963,
+            0.10677207842657808,
+            -0.010122086885907666
+          ],
+          "delta_cosine_with_original_motion": 0.4982987803364363,
+          "delta_projection_relative_to_original_motion": 0.01178289609634485,
+          "orthogonal_delta_energy_fraction": 0.75169832551522,
+          "gripper_max_delta_percentage_points": 0.36182135809212923,
+          "gripper_signed_mean_delta_percentage_points": 0.0,
+          "low_gripper_first8": [
+            0.001030265586450696,
+            0.001030265586450696,
+            0.001030265586450696,
+            0.001030265586450696,
+            0.001030265586450696,
+            0.004648479167371988,
+            0.001030265586450696,
+            0.001030265586450696
+          ],
+          "high_gripper_first8": [
+            0.001030265586450696,
+            0.001030265586450696,
+            0.001030265586450696,
+            0.001030265586450696,
+            0.001030265586450696,
+            0.001030265586450696,
+            0.004648479167371988,
+            0.001030265586450696
+          ],
+          "first8_gripper_command_range_low": [
+            0.001030265586450696,
+            0.004648479167371988
+          ],
+          "first8_gripper_command_range_high": [
+            0.001030265586450696,
+            0.004648479167371988
+          ],
+          "close_crossing_action_number1_low8": [],
+          "close_crossing_action_number1_high8": [],
+          "close_crossing_action_number1_low32": [],
+          "close_crossing_action_number1_high32": []
+        }
+      }
+    }
+  }
+]

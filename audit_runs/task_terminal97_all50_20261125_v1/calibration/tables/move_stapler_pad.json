@@ -1,0 +1,20 @@
+{
+  "task": "move_stapler_pad",
+  "input_fingerprint": "7156b2033fcfb7a058a7ddca9006980db80a57ef0f712aed53fd195e524cd250",
+  "state_receipts_sha256": "f9152737cad05c28f22d8b5954dc5b5ec8dfdcf930d53ed36fdb2795d9666dd4",
+  "inputs_manifest_sha256": "cde7841a59505ad2ce9cefeacf7d918cace1ffe059d9ac118fb82ec021dece17",
+  "episodes": [
+    8309,
+    8389,
+    8527,
+    8593,
+    8672,
+    8699,
+    8732,
+    8741
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "24c283c96b88b7fb9d9a3045a1e4f8ea8e286e8909bfd9c5892c40a6c573d629",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

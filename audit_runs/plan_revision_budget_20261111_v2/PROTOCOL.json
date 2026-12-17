@@ -1,0 +1,66 @@
+{
+  "tasks": [
+    "adjust_bottle",
+    "click_alarmclock",
+    "open_laptop",
+    "place_burger_fries"
+  ],
+  "methods": [
+    "revision",
+    "baseline",
+    "random",
+    "fixed97",
+    "fixed138",
+    "fixed165"
+  ],
+  "phase_scene_ids": {
+    "pilot": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "expected_rollouts": 120,
+  "episodes_per_task_method": 5,
+  "seed_start": 6300000,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "low": 97,
+  "high": 165,
+  "target_mean_calls": 138,
+  "train_scene_ids": [
+    0,
+    1,
+    2
+  ],
+  "development_scene_ids": [
+    3
+  ],
+  "alpha": 100,
+  "first_plan_budget": 165,
+  "selector": "baseline41 plus4 plan-revision summaries; fixed train-only threshold; previous chosen action overlap8:16",
+  "label": "executed8 max per-token RMS distance of97 from165; difficulty proxy only",
+  "threshold": "Episode/task balanced training cost nearest138; no future plan scores at inference",
+  "random": "Independent SHA256(task,scene,seed) RNG; training target high probability with first165 accounted; report actual cost drift",
+  "phase_timeout_seconds": 43200,
+  "task_method_timeout_seconds": 7200,
+  "scope": "4task20scene exploratory closed-loop pilot; all6 arms after numerical checks regardless of proxy direction",
+  "authorization": "User: 改进ACS已有效，还差逐inference动态预算；你去做后面的事吧",
+  "limitations": [
+    "16 development trajectories used repeatedly; this is not an independent signal confirmation.",
+    "Offline replay fixes teacher observations but commits each selected action to history; it is not a simulator rollout.",
+    "20 held-aside initialized scenes were never policy-evaluated in the temporal experiment; all tasks are seen.",
+    "Random and candidate have matched training target cost, not guaranteed realized closed-loop cost.",
+    "No claim that individual budget increases always improve actions or SR."
+  ],
+  "static_resume_root": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1",
+  "static_batch_attempt": "local_after_revision_20261111_01",
+  "static_launch_path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/jobs/0/attempts/local_after_revision_20261111_01/RESUME_LAUNCH.json",
+  "static_min_completed": 212,
+  "static_after_attempt": "local_after_revision_v2_20261111_01"
+}

@@ -1,0 +1,107 @@
+{
+  "subscription_name": "0197ee17-b6eb-7846-b2b4-a77c5f509b92",
+  "resource_group_name": "default",
+  "zone": "cn-sh-01z",
+  "workspace_name": "share-space-01e",
+  "name": "pt-trbfcpzk",
+  "uid": "9be825872a17429c9930cd33d0ab0c6d",
+  "display_name": "fastwam-robotwin-head-redundancy-phase-a-analysis-v2-cpu-spot",
+  "id": "/subscriptions/0197ee17-b6eb-7846-b2b4-a77c5f509b92/resourceGroups/default/zones/cn-sh-01z/workspaces/share-space-01e/trainingJobs/pt-trbfcpzk",
+  "ownership": {
+    "requestor_id": "",
+    "tenant_id": "0197ee17-b6eb-7846-b2b4-a77c5f509b92",
+    "user_id": "019bb190-a5dc-7d45-be4f-e7d616899101",
+    "user_name": "L202500128"
+  },
+  "framework": "PYTORCH",
+  "roles": [
+    {
+      "image_path": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+      "name": "Worker",
+      "resource_spec": [
+        {
+          "description": "0XN6lS-80GB",
+          "limits": {
+            "cpu": "8",
+            "memory": "32"
+          },
+          "name": "N6lS.Iu.I10.8c32g",
+          "replicas": 1,
+          "requests": {
+            "cpu": "8",
+            "memory": "31"
+          }
+        }
+      ],
+      "startup_script": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/analysis_source_v2/worker_diversity_analysis.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/diversity /data/code/FastWAM/audit_runs/head_redundancy_audit/pair_selection_v1 /data/code/FastWAM/audit_runs/head_redundancy_audit/plots /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_capture_v3 /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s0 /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s1 /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s2",
+      "total_replicas": 1
+    }
+  ],
+  "mount": [
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/data",
+      "name": "",
+      "region": "",
+      "subdir": "/L202500128",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    },
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/share",
+      "name": "",
+      "region": "",
+      "subdir": "/share-folder",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    }
+  ],
+  "tensorboard": {
+    "log_path": ""
+  },
+  "scheduling": {
+    "priority": "NORMAL",
+    "quota_type": "SPOT",
+    "scoring_strategy": {
+      "type": "LEAST_ALLOCATED"
+    }
+  },
+  "resource_pool": {
+    "display_name": "computing_cluster_01e",
+    "name": "computing-cluster-01e",
+    "vpc_id": "01984147-90dc-76cb-8daa-b7dbf2d35ef1",
+    "zone": "cn-sh-01e"
+  },
+  "state": "RUNNING",
+  "root_mapping": false,
+  "fault_tolerance": {
+    "backoff_limit": 0,
+    "rules": []
+  },
+  "ssh": {
+    "auto_key_setup": false,
+    "config_mount_path": ""
+  },
+  "create_time": "2026-10-09T15:29:17+08:00",
+  "start_time": "2026-10-09T07:29:25Z",
+  "update_time": "2026-10-09T15:29:25.721458+08:00",
+  "fine_tuning_specs": "",
+  "async_checkpoint": {
+    "max_ckpt_rounds": 0
+  },
+  "lme": {
+    "current_retries": 0,
+    "enable_checker": false,
+    "enable_health_monitor": false,
+    "enable_warmingup": false,
+    "max_retries": 0
+  },
+  "AdditionalProperties": {}
+}

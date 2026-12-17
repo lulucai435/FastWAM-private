@@ -1,0 +1,1 @@
+../../../../robotwin_source/third_party/RoboTwin/envs/beat_block_hammer.py

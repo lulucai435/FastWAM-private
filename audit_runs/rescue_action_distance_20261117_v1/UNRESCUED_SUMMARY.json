@@ -1,0 +1,536 @@
+{
+  "source_sha256": "51c7cac484b0bcc811008d3b1a053ccb2a8c3485521b545f158c344054429bbe",
+  "unrescued_paired_points": 25,
+  "unrescued_initial_scenes": 3,
+  "unrescued_all97_prefix_points": 17,
+  "unrescued_prior165_prefix_points": 8,
+  "by_outcome": {
+    "rescue": {
+      "states": 7,
+      "normalized_rmse8": {
+        "median": 0.003276789741320602,
+        "minimum": 0.002883547805424247,
+        "maximum": 0.0039018879104204787
+      },
+      "joint_rmse8_deg": {
+        "median": 0.1524019604037699,
+        "minimum": 0.12104312133167944,
+        "maximum": 0.18083766324275505
+      },
+      "joint_maxabs8_deg": {
+        "median": 0.4584029701426754,
+        "minimum": 0.4584029701426754,
+        "maximum": 0.9053513928821221
+      },
+      "gripper_maxabs8_clipped": {
+        "median": 0.0017990469932556152,
+        "minimum": 0.0017989873886108398,
+        "maximum": 0.003598034381866455
+      }
+    },
+    "harm": {
+      "states": 7,
+      "normalized_rmse8": {
+        "median": 0.0031872977024284444,
+        "minimum": 0.0026193358626014616,
+        "maximum": 0.0052968630141529745
+      },
+      "joint_rmse8_deg": {
+        "median": 0.12798710266774818,
+        "minimum": 0.10222955201898355,
+        "maximum": 0.15759820620456555
+      },
+      "joint_maxabs8_deg": {
+        "median": 0.4584029701426754,
+        "minimum": 0.3525068901575779,
+        "maximum": 0.6458217067813856
+      },
+      "gripper_maxabs8_clipped": {
+        "median": 0.0018091201782226562,
+        "minimum": 0.001030265586450696,
+        "maximum": 0.0036182403564453125
+      }
+    },
+    "both_fail": {
+      "states": 25,
+      "normalized_rmse8": {
+        "median": 0.0038085713927342875,
+        "minimum": 0.0026608608201841456,
+        "maximum": 0.011952231415615765
+      },
+      "joint_rmse8_deg": {
+        "median": 0.15562067768409402,
+        "minimum": 0.1028961137435907,
+        "maximum": 0.3264434604509597
+      },
+      "joint_maxabs8_deg": {
+        "median": 0.6268474412670902,
+        "minimum": 0.4584029701426754,
+        "maximum": 1.2916434135627712
+      },
+      "gripper_maxabs8_clipped": {
+        "median": 0.0027621688786894083,
+        "minimum": 0.0,
+        "maximum": 0.007196098566055298
+      }
+    },
+    "both_succeed": {
+      "states": 3,
+      "normalized_rmse8": {
+        "median": 0.0030819516369374094,
+        "minimum": 0.0023485225949598696,
+        "maximum": 0.003268333495632807
+      },
+      "joint_rmse8_deg": {
+        "median": 0.13448600017259163,
+        "minimum": 0.0892833989675063,
+        "maximum": 0.14176393888399302
+      },
+      "joint_maxabs8_deg": {
+        "median": 0.4584029701426754,
+        "minimum": 0.36020774168378217,
+        "maximum": 0.9168059402853508
+      },
+      "gripper_maxabs8_clipped": {
+        "median": 0.003598034381866455,
+        "minimum": 0.003598034381866455,
+        "maximum": 0.003598034381866455
+      }
+    }
+  },
+  "first_plan_unrescued": [
+    {
+      "state_id": "handover_block_0003_p0000_6390c29103bfd694a71f",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.003971659166951079,
+      "joint_rmse8_deg": 0.1578723012771478,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "hanging_mug_0008_p0000_55f657ae7f30b7ef46ec",
+      "task": "hanging_mug",
+      "scene": 8,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.002914388766189776,
+      "joint_rmse8_deg": 0.14254402370317254,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0017989873886108398
+    },
+    {
+      "state_id": "hanging_mug_0009_p0000_a7a463a1c11f926f5771",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0032988035931433694,
+      "joint_rmse8_deg": 0.1408057064257727,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.003598034381866455
+    }
+  ],
+  "first_plan_rescued": [
+    {
+      "state_id": "click_alarmclock_0000_p0000_5688e32fe30a4c49c5a6",
+      "task": "click_alarmclock",
+      "scene": 0,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "rescue",
+      "normalized_rmse8": 0.0035523449711247863,
+      "joint_rmse8_deg": 0.18083766324275505,
+      "joint_maxabs8_deg": 0.9053513928821221,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "click_alarmclock_0004_p0000_8f89de3d9035540d6bed",
+      "task": "click_alarmclock",
+      "scene": 4,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "rescue",
+      "normalized_rmse8": 0.0031624053975392186,
+      "joint_rmse8_deg": 0.15132945147999816,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0017989873886108398
+    },
+    {
+      "state_id": "place_burger_fries_0004_p0000_f87053bfab996e3e51cb",
+      "task": "place_burger_fries",
+      "scene": 4,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "rescue",
+      "normalized_rmse8": 0.003187214216141941,
+      "joint_rmse8_deg": 0.15383276913131522,
+      "joint_maxabs8_deg": 0.4584030235035283,
+      "gripper_maxabs8_clipped": 0.0017990469932556152
+    },
+    {
+      "state_id": "put_bottles_dustbin_0004_p0000_25213828dd0ab150e756",
+      "task": "put_bottles_dustbin",
+      "scene": 4,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "rescue",
+      "normalized_rmse8": 0.003276789741320602,
+      "joint_rmse8_deg": 0.12104312133167944,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0017990469932556152
+    },
+    {
+      "state_id": "stack_blocks_three_0009_p0000_b65253d0c45d4649dd35",
+      "task": "stack_blocks_three",
+      "scene": 9,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "rescue",
+      "normalized_rmse8": 0.002883547805424247,
+      "joint_rmse8_deg": 0.14334520362490674,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0017990469932556152
+    }
+  ],
+  "unrescued_rows": [
+    {
+      "state_id": "handover_block_0003_p0000_6390c29103bfd694a71f",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.003971659166951079,
+      "joint_rmse8_deg": 0.1578723012771478,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "handover_block_0003_p0005_e0124d318ee8b5b82865",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 6,
+      "plan_index0": 5,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0049965819528588785,
+      "joint_rmse8_deg": 0.16070291873271092,
+      "joint_maxabs8_deg": 0.5192173203260293,
+      "gripper_maxabs8_clipped": 0.003598034381866455
+    },
+    {
+      "state_id": "handover_block_0003_p0010_794c1ef45002ed3fbfb5",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 11,
+      "plan_index0": 10,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.004360246890490973,
+      "joint_rmse8_deg": 0.16798035201760528,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.007196098566055298
+    },
+    {
+      "state_id": "handover_block_0003_p0015_e5463a0d590257822ff9",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 16,
+      "plan_index0": 15,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.004335030911395593,
+      "joint_rmse8_deg": 0.18430032472314625,
+      "joint_maxabs8_deg": 0.7050121261287161,
+      "gripper_maxabs8_clipped": 0.0
+    },
+    {
+      "state_id": "handover_block_0003_p0021_0cd764b922074451d3ef",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 22,
+      "plan_index0": 21,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.005445289894802978,
+      "joint_rmse8_deg": 0.17840900199966167,
+      "joint_maxabs8_deg": 0.6268491488143827,
+      "gripper_maxabs8_clipped": 0.0003428459167480469
+    },
+    {
+      "state_id": "handover_block_0003_p0026_14d5d7137a8b6225b38b",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 27,
+      "plan_index0": 26,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0038149937105796576,
+      "joint_rmse8_deg": 0.13935674092654138,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.003618180751800537
+    },
+    {
+      "state_id": "handover_block_0003_p0031_1e1af1d21277e20167da",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 32,
+      "plan_index0": 31,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0033932786694018256,
+      "joint_rmse8_deg": 0.1466549158058056,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "handover_block_0003_p0036_d22b6d35a3bbaf1a239f",
+      "task": "handover_block",
+      "scene": 3,
+      "plan_number1": 37,
+      "plan_index0": 36,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.003456367139474481,
+      "joint_rmse8_deg": 0.15079463242879834,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "hanging_mug_0008_p0000_55f657ae7f30b7ef46ec",
+      "task": "hanging_mug",
+      "scene": 8,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.002914388766189776,
+      "joint_rmse8_deg": 0.14254402370317254,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0017989873886108398
+    },
+    {
+      "state_id": "hanging_mug_0009_p0000_a7a463a1c11f926f5771",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 1,
+      "plan_index0": 0,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0032988035931433694,
+      "joint_rmse8_deg": 0.1408057064257727,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.003598034381866455
+    },
+    {
+      "state_id": "hanging_mug_0009_p0006_ec77de6b4baacb148dbf",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 7,
+      "plan_index0": 6,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.002868002960075862,
+      "joint_rmse8_deg": 0.1336638089091092,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "hanging_mug_0009_p0011_d4d28ade14649f8b8f90",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 12,
+      "plan_index0": 11,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.003766983266643188,
+      "joint_rmse8_deg": 0.14668382278968603,
+      "joint_maxabs8_deg": 0.6268474412670902,
+      "gripper_maxabs8_clipped": 0.0027621688786894083
+    },
+    {
+      "state_id": "hanging_mug_0009_p0017_afec1920fc7ad7e8bbec",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 18,
+      "plan_index0": 17,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0032171292821060052,
+      "joint_rmse8_deg": 0.1353457271223034,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.003598034381866455
+    },
+    {
+      "state_id": "hanging_mug_0009_p0023_d4691604d885ec0e99a3",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 24,
+      "plan_index0": 23,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.003367459527376397,
+      "joint_rmse8_deg": 0.14544330512631765,
+      "joint_maxabs8_deg": 0.4584149763345758,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "hanging_mug_0009_p0029_0dffa8abceff20d4ab67",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 30,
+      "plan_index0": 29,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.006242488707176412,
+      "joint_rmse8_deg": 0.20768155500443305,
+      "joint_maxabs8_deg": 0.8880065543716977,
+      "gripper_maxabs8_clipped": 0.0036182135809212923
+    },
+    {
+      "state_id": "hanging_mug_0009_p0034_cb13cd0f51cb83ed22d5",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 35,
+      "plan_index0": 34,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.00974077059156495,
+      "joint_rmse8_deg": 0.2307994671289483,
+      "joint_maxabs8_deg": 0.8541817500545021,
+      "gripper_maxabs8_clipped": 0.003618213813751936
+    },
+    {
+      "state_id": "hanging_mug_0009_p0040_27252c2417a1427f6b00",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 41,
+      "plan_index0": 40,
+      "prefix_contains165": false,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.00566411511626962,
+      "joint_rmse8_deg": 0.24077310764324134,
+      "joint_maxabs8_deg": 1.2916434135627712,
+      "gripper_maxabs8_clipped": 0.003598034381866455
+    },
+    {
+      "state_id": "hanging_mug_0009_p0001_0e9a955cd0226f148cfe",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 2,
+      "plan_index0": 1,
+      "prefix_contains165": true,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0026608608201841456,
+      "joint_rmse8_deg": 0.1028961137435907,
+      "joint_maxabs8_deg": 0.4584029701426754,
+      "gripper_maxabs8_clipped": 0.003598034381866455
+    },
+    {
+      "state_id": "hanging_mug_0009_p0007_1d12006647f5c343a3c6",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 8,
+      "plan_index0": 7,
+      "prefix_contains165": true,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0036335146645842813,
+      "joint_rmse8_deg": 0.1560162074140294,
+      "joint_maxabs8_deg": 0.6268542714562603,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "hanging_mug_0009_p0012_815f097f10a900c646e4",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 13,
+      "plan_index0": 12,
+      "prefix_contains165": true,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0038085713927342875,
+      "joint_rmse8_deg": 0.15562067768409402,
+      "joint_maxabs8_deg": 0.7204154566871378,
+      "gripper_maxabs8_clipped": 0.0036182403564453125
+    },
+    {
+      "state_id": "hanging_mug_0009_p0018_f2fd443c4e249bc52120",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 19,
+      "plan_index0": 18,
+      "prefix_contains165": true,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.003373144073436441,
+      "joint_rmse8_deg": 0.13029124810656753,
+      "joint_maxabs8_deg": 0.6268474412670902,
+      "gripper_maxabs8_clipped": 0.003598034381866455
+    },
+    {
+      "state_id": "hanging_mug_0009_p0024_591aa2be398e56d312eb",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 25,
+      "plan_index0": 24,
+      "prefix_contains165": true,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0037875533996299614,
+      "joint_rmse8_deg": 0.18226694179103084,
+      "joint_maxabs8_deg": 0.6876088041235237,
+      "gripper_maxabs8_clipped": 0.0018091201782226562
+    },
+    {
+      "state_id": "hanging_mug_0009_p0030_4fe0357889311bb80fff",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 31,
+      "plan_index0": 30,
+      "prefix_contains165": true,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.0038676397326159583,
+      "joint_rmse8_deg": 0.14013895809012775,
+      "joint_maxabs8_deg": 0.6876019739343536,
+      "gripper_maxabs8_clipped": 0.003598034381866455
+    },
+    {
+      "state_id": "hanging_mug_0009_p0035_d927240f774b95783727",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 36,
+      "plan_index0": 35,
+      "prefix_contains165": true,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.011952231415615765,
+      "joint_rmse8_deg": 0.2892530927797541,
+      "joint_maxabs8_deg": 0.9762047871240724,
+      "gripper_maxabs8_clipped": 0.001030265586450696
+    },
+    {
+      "state_id": "hanging_mug_0009_p0041_2836bdca95ca5833381d",
+      "task": "hanging_mug",
+      "scene": 9,
+      "plan_number1": 42,
+      "plan_index0": 41,
+      "prefix_contains165": true,
+      "outcome": "both_fail",
+      "normalized_rmse8": 0.009378895631394782,
+      "joint_rmse8_deg": 0.3264434604509597,
+      "joint_maxabs8_deg": 1.2916434135627712,
+      "gripper_maxabs8_clipped": 0.0017989873886108398
+    }
+  ]
+}

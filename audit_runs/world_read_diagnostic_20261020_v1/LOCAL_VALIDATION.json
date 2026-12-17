@@ -1,0 +1,12 @@
+{
+  "manifest_sha": "47b5aa20b6fa37f0e23dfcb837f843340b1e90802b80930a784721b9a98fc225",
+  "passed": true,
+  "attention_math_tests": 6,
+  "static_parse": true,
+  "worker_shell_parse": true,
+  "import_check": true,
+  "upstream_hashes": true,
+  "global_mask_verified": true,
+  "gpu_runtime": "pending ACP worker",
+  "time": 1792512221.8106542
+}

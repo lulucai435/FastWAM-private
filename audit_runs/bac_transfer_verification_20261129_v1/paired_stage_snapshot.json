@@ -1,0 +1,161 @@
+{
+  "as_of_utc": "2026-11-29T12:12:50.904676+00:00",
+  "source": "audit_runs/acs50_joint_20261129_v1/progress/STATUS.json",
+  "arms": {
+    "full300": {
+      "completed": 385,
+      "successful": 349,
+      "sr": 0.9064935064935065,
+      "historical": 30,
+      "newly_scored": 355,
+      "numerical_fallback": 0,
+      "fallback_successful": 0,
+      "standard_backend_timing": {
+        "episodes": 385,
+        "plans": 10649,
+        "model_selector_ms_per_plan": 343.68675567926164,
+        "model_selector_s_per_rollout": 9.506286392801186,
+        "rollout_wall_s_mean": 95.75851872107619
+      },
+      "fallback_timing": {
+        "episodes": 0,
+        "plans": 0,
+        "model_selector_ms_per_plan": null,
+        "model_selector_s_per_rollout": null,
+        "rollout_wall_s_mean": null
+      },
+      "block_calls_per_plan": null,
+      "submodule_calls_per_plan": 900.0
+    },
+    "shared97": {
+      "completed": 500,
+      "successful": 454,
+      "sr": 0.908,
+      "historical": 499,
+      "newly_scored": 1,
+      "numerical_fallback": 0,
+      "fallback_successful": 0,
+      "standard_backend_timing": {
+        "episodes": 500,
+        "plans": 14893,
+        "model_selector_ms_per_plan": 34.13217726944556,
+        "model_selector_s_per_rollout": 1.0166610321477056,
+        "rollout_wall_s_mean": 105.05983462985978
+      },
+      "fallback_timing": {
+        "episodes": 0,
+        "plans": 0,
+        "model_selector_ms_per_plan": null,
+        "model_selector_s_per_rollout": null,
+        "rollout_wall_s_mean": null
+      },
+      "block_calls_per_plan": 97.0,
+      "submodule_calls_per_plan": null
+    },
+    "bac75": {
+      "completed": 239,
+      "successful": 8,
+      "sr": 0.03347280334728033,
+      "historical": 51,
+      "newly_scored": 188,
+      "numerical_fallback": 0,
+      "fallback_successful": 0,
+      "standard_backend_timing": {
+        "episodes": 239,
+        "plans": 17460,
+        "model_selector_ms_per_plan": 34.17745150408611,
+        "model_selector_s_per_rollout": 2.4968129843570854,
+        "rollout_wall_s_mean": 259.6826278256646
+      },
+      "fallback_timing": {
+        "episodes": 0,
+        "plans": 0,
+        "model_selector_ms_per_plan": null,
+        "model_selector_s_per_rollout": null,
+        "rollout_wall_s_mean": null
+      },
+      "block_calls_per_plan": null,
+      "submodule_calls_per_plan": 309.6593928980527
+    }
+  },
+  "pairwise": {
+    "full300__shared97": {
+      "scenes": 385,
+      "a": "full300",
+      "b": "shared97",
+      "a_only": 18,
+      "b_only": 18,
+      "a_success": 349,
+      "b_success": 349,
+      "sr_difference_a_minus_b": 0.0,
+      "matched_standard_backend_timing": {
+        "full300": {
+          "episodes": 385,
+          "plans": 10649,
+          "model_selector_ms_per_plan": 343.68675567926164,
+          "model_selector_s_per_rollout": 9.506286392801186,
+          "rollout_wall_s_mean": 95.75851872107619
+        },
+        "shared97": {
+          "episodes": 385,
+          "plans": 10835,
+          "model_selector_ms_per_plan": 34.16479449473359,
+          "model_selector_s_per_rollout": 0.9614949307803596,
+          "rollout_wall_s_mean": 101.67277112135832
+        }
+      }
+    },
+    "full300__bac75": {
+      "scenes": 239,
+      "a": "full300",
+      "b": "bac75",
+      "a_only": 209,
+      "b_only": 1,
+      "a_success": 216,
+      "b_success": 8,
+      "sr_difference_a_minus_b": 0.8702928870292888,
+      "matched_standard_backend_timing": {
+        "full300": {
+          "episodes": 239,
+          "plans": 6824,
+          "model_selector_ms_per_plan": 339.0006377123698,
+          "model_selector_s_per_rollout": 9.679248333678709,
+          "rollout_wall_s_mean": 96.961840437468
+        },
+        "bac75": {
+          "episodes": 239,
+          "plans": 17460,
+          "model_selector_ms_per_plan": 34.17745150408611,
+          "model_selector_s_per_rollout": 2.4968129843570854,
+          "rollout_wall_s_mean": 259.6826278256646
+        }
+      }
+    },
+    "bac75__shared97": {
+      "scenes": 239,
+      "a": "bac75",
+      "b": "shared97",
+      "a_only": 0,
+      "b_only": 211,
+      "a_success": 8,
+      "b_success": 219,
+      "sr_difference_a_minus_b": -0.8828451882845189,
+      "matched_standard_backend_timing": {
+        "bac75": {
+          "episodes": 239,
+          "plans": 17460,
+          "model_selector_ms_per_plan": 34.17745150408611,
+          "model_selector_s_per_rollout": 2.4968129843570854,
+          "rollout_wall_s_mean": 259.6826278256646
+        },
+        "shared97": {
+          "episodes": 239,
+          "plans": 6725,
+          "model_selector_ms_per_plan": 34.39944200605486,
+          "model_selector_s_per_rollout": 0.9679340899193262,
+          "rollout_wall_s_mean": 101.91573269342591
+        }
+      }
+    }
+  }
+}

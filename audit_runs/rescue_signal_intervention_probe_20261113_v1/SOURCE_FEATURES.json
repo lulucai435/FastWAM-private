@@ -1,0 +1,28 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/handover_block_0003_p0005_e0124d318ee8b5b82865/FEATURES.npz": "22ab738306c68f18f1d71b8a5079173e3e69a7322f9cc4e89c084c4d39157749",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/handover_block_0003_p0005_e0124d318ee8b5b82865/FEATURES.npz": "33c550280879cc9bf292208ccc8b7240011f97ece9774a1657848c206d382e2c",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/handover_block_0003_p0021_0cd764b922074451d3ef/FEATURES.npz": "bf0201b4e352cf902876299217c48df33e95b5f49ac45f3303058d8ba9347b09",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/handover_block_0003_p0021_0cd764b922074451d3ef/FEATURES.npz": "b1f985d17b40671142f30ab4c3fa2a60d30dafb711079b077241e49e23736048",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/handover_block_0003_p0001_17e4c5a03b2322d9de46/FEATURES.npz": "8bb628892a3c30b2eb6a6a5e1accc3278d4d1295c25cdb0d08df5695d9cba569",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/handover_block_0003_p0001_17e4c5a03b2322d9de46/FEATURES.npz": "e6a0c0e8a17468b5586404258c09fe2b95cdf95f1b906b0ebb4e504e0e886617",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb/FEATURES.npz": "f602be633bf741d470a7cec886c7f5fd46f0e5246c1adf76c075807fa01ada33",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb/FEATURES.npz": "9a8c81b15e707a748fb03d5073d3ac74e3812ec737e02a3f8e44337a3a2f64b4",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0009_p0006_ec77de6b4baacb148dbf/FEATURES.npz": "4c9ad41bf4b599f2ba222b2a9baeb972444e5a2cc4690226b9248ac27ac4a4d5",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0009_p0006_ec77de6b4baacb148dbf/FEATURES.npz": "c922a2a2e199a3320ce6b8fb944aa4109ebeb11eacdfc67c60fb6fc79a1fad55",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0009_p0007_1d12006647f5c343a3c6/FEATURES.npz": "a2a49f2b329a20f6e9153066b54e5f70fe6feab9452bea6eeb1ee8e5c14affc7",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0009_p0007_1d12006647f5c343a3c6/FEATURES.npz": "1f8b6ac18ca4fc171a6c7c6888a37042db96ff41be052cf968a0f17cfe02dc1d",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0000_p0010_3980cc3ac26eb6255c3f/FEATURES.npz": "5639996ac1cbdf1acdf61e1cd70234048ec41e7da60a10fd0a10bea4f078c486",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0000_p0010_3980cc3ac26eb6255c3f/FEATURES.npz": "a84f575a83d875f40a965db0d479289ecebe38d893305fe1337405da900b5341",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0000_p0020_7704e0ac16cc59419cbd/FEATURES.npz": "0e46b24c9d2583c9bad99306e32d9d1c41c7cfc7a1f513a369f3cfe6c0b79981",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0000_p0020_7704e0ac16cc59419cbd/FEATURES.npz": "62f6936215c40395d909e137cd78f6a9197640254366facc234f19a323d9e194",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0000_p0029_a68b27f6e30ac3a0aa58/FEATURES.npz": "e68758e9c0ffcc9d4ec954fec1c5d0dab21901b87ba43ea1fb09a5ba6fbe9faf",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0000_p0029_a68b27f6e30ac3a0aa58/FEATURES.npz": "71a6cf5e72eabe591f175cc97cc088e52841361199fea12f0526b2fe5bcbbffe",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0003_p0010_31eeae9a93254e190f94/FEATURES.npz": "dc738bf80c8bef2bf586ce11383354e136e6131f1501f924e5843dd6526e516c",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0003_p0010_31eeae9a93254e190f94/FEATURES.npz": "e21e6890e8722ac3895f1aed31caf5e0c2949d6932623e9db9e0dcd25bf05723",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0003_p0021_31cfdc343c7476bff1aa/FEATURES.npz": "edc8a9a56cbd22f3477b2f3657327a340f6cc9211d17c1084ddbeba4268e9e82",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0003_p0021_31cfdc343c7476bff1aa/FEATURES.npz": "3bd6a71e953d40456dbb27bd139ddff017c7cb68517bdb2851c89241ea42a535",
+    "/data/code/FastWAM/audit_runs/rescue_signal_spatial_probe_20261113_v1/features/hanging_mug_0003_p0032_416a5204608105893c7d/FEATURES.npz": "1b593a3aacc7e2f997b35d897879c546235a2b8b164d8885bee036bd0a5c0a60",
+    "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/features/hanging_mug_0003_p0032_416a5204608105893c7d/FEATURES.npz": "bd7f3497713d87a535e6c5abd21a7845bfa17858302fd15fc9146cc394d5719a"
+  }
+}

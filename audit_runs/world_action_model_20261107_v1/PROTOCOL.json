@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "objective": "Whole-model error and latency feasibility screen for actual world-read caching",
+  "scope": "Eight fixed exposed development observations, no new predictor and no simulator SR",
+  "arms": [
+    "native_full",
+    "no_mask_full",
+    "worldcache2_terminal",
+    "worldcache4_terminal",
+    "global50",
+    "exchange138"
+  ],
+  "gate_arm": "fresh_split",
+  "refresh_steps": {
+    "worldcache2_terminal": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      9
+    ],
+    "worldcache4_terminal": [
+      0,
+      4,
+      8,
+      9
+    ]
+  },
+  "terminal_anchor": "Final step9 remains fresh in every layer; differs from earlier synthetic microbenchmark",
+  "expected_counts": {
+    "worldcache2_terminal": {
+      "block": 300,
+      "world": 180,
+      "action": 300,
+      "world_cache_hit": 120
+    },
+    "worldcache4_terminal": {
+      "block": 300,
+      "world": 120,
+      "action": 300,
+      "world_cache_hit": 180
+    }
+  },
+  "numeric_gate": {
+    "rmse32_max": 0.02,
+    "max_abs_max": 0.25,
+    "scope": "Inherited eager/compiled backend and mathematically equivalent implementation gates; not an approval threshold for approximate cache quality"
+  },
+  "timing": {
+    "rounds": 7,
+    "warmup": 2,
+    "action_repeats": 3,
+    "arm_order": "Seeded interleaving across rounds, record realized order",
+    "action": "Compiled action-step functions captured as whole action-loop CUDA Graph, including graph input copies",
+    "whole": "Decoded CPU observation staging + native infer_action upstream (video/context prefill) + compiled graph action + CPU action return",
+    "excludes": "Disk NPZ decoding, model loading, initial compilation/capture and simulator",
+    "upstream_compiled": false,
+    "prompt_cache": "No extra prompt cache introduced"
+  },
+  "quality": {
+    "reference": "Same-state same-noise compiled+CUDA Graph native_full",
+    "outputs": [
+      "RMSE first8 actions",
+      "RMSE all32 actions",
+      "maximum absolute action deviation",
+      "native eager/compiled numeric floor"
+    ]
+  },
+  "checks": [
+    "Every action mask entry must be visible before no-mask paths",
+    "Native input buffers immutable after candidates",
+    "World caches reset each planning invocation",
+    "Actual eager branch counters match refresh positions",
+    "CUDA Graph output matches same compiled loop before capture",
+    "No new graph capture during steady-state timing"
+  ],
+  "resource": {
+    "gpus": 1,
+    "cpu": 8,
+    "memory_gib": 128,
+    "max_running_seconds": 10800,
+    "platform_retries": 0
+  },
+  "decision": "Only expand if world cache retains useful action-loop/whole-wall gains versus no-mask full and a plausible quality/time tradeoff relative to same-device global50/exchange. No novelty or SR claim from eight states.",
+  "predeclared_design_sha256": "aaccf5753191dc9e8f64c8435c66c7430347ee1945a6eb37d61be79b62a30278",
+  "baseline_scope": "no_mask_full only removes the all-True mixed action/world self-attention mask. Context cross-attention follows the unchanged native path; not a claim of globally optimal exact implementation."
+}

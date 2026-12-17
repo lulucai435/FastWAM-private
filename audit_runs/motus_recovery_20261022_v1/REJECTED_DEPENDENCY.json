@@ -1,0 +1,6 @@
+{
+  "version": "2.8.3",
+  "wheel_sha256": "ce91e246f21d61ad66b1a7555340dbaa28e4aa86edcf00c18f0837422939b529",
+  "reason": "Local import requires GLIBC_2.32; not used for recovery",
+  "path": "flash_deps"
+}

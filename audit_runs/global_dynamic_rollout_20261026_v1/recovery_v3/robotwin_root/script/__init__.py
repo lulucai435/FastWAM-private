@@ -1,0 +1,1 @@
+../../../../next_wam_20261022_v1/fastwam_source/third_party/RoboTwin/script/__init__.py

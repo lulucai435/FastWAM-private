@@ -1,0 +1,1570 @@
+[
+  {
+    "episode_index": 436,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 473,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 163,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 233,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 290,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 127,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 487,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 18,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 269,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 205,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 93,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 346,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 248,
+    "old_label": "adjust_bottle",
+    "native_task": "adjust_bottle",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 1395,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1064,
+    "old_label": "beat_block_hammer",
+    "native_task": "beat_block_hammer",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 1154,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1487,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1323,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1233,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1435,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1388,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1028,
+    "old_label": "beat_block_hammer",
+    "native_task": "beat_block_hammer",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 1449,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1316,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1465,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1439,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1328,
+    "old_label": "beat_block_hammer",
+    "native_task": "blocks_ranking_rgb",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1891,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1661,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1946,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1831,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1941,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1884,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 1523,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 1512,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_rgb",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 1819,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1647,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_rgb",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 1972,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1875,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1839,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 1792,
+    "old_label": "blocks_ranking_rgb",
+    "native_task": "blocks_ranking_size",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 2591,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 2821,
+    "old_label": "click_alarmclock",
+    "native_task": "click_bell",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 2543,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 2625,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 2643,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 2724,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 2845,
+    "old_label": "click_alarmclock",
+    "native_task": "click_bell",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 2669,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 2903,
+    "old_label": "click_alarmclock",
+    "native_task": "click_bell",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 2691,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 2692,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 2861,
+    "old_label": "click_alarmclock",
+    "native_task": "click_bell",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 2639,
+    "old_label": "click_alarmclock",
+    "native_task": "click_alarmclock",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 2889,
+    "old_label": "click_alarmclock",
+    "native_task": "click_bell",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 4805,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4906,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4669,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4509,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4919,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4888,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4891,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4668,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 4831,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 4818,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 4877,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 4727,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 4702,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 4738,
+    "old_label": "handover_block",
+    "native_task": "handover_block",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 5562,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 5864,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 5729,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 5578,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 5618,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 5714,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 5726,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 5603,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 5807,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 5526,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 5815,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 5971,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 5977,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 5952,
+    "old_label": "hanging_mug",
+    "native_task": "hanging_mug",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9381,
+    "old_label": "open_laptop",
+    "native_task": "open_microwave",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 9334,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9103,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9157,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9253,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9037,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9064,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9062,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9278,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9348,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9208,
+    "old_label": "open_laptop",
+    "native_task": "open_laptop",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9461,
+    "old_label": "open_laptop",
+    "native_task": "open_microwave",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 9357,
+    "old_label": "open_laptop",
+    "native_task": "open_microwave",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 9433,
+    "old_label": "open_laptop",
+    "native_task": "open_microwave",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 9973,
+    "old_label": "open_microwave",
+    "native_task": "pick_diverse_bottles",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 9778,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9596,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9799,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9912,
+    "old_label": "open_microwave",
+    "native_task": "pick_diverse_bottles",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 9663,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9791,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9860,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 9837,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9728,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9603,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9741,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9805,
+    "old_label": "open_microwave",
+    "native_task": "open_microwave",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 9974,
+    "old_label": "open_microwave",
+    "native_task": "pick_diverse_bottles",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 11147,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 11015,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 11361,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 11009,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 11092,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 11038,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 11499,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 11162,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 11059,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 11402,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 11130,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 11442,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 11266,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 11497,
+    "old_label": "place_a2b_left",
+    "native_task": "place_a2b_left",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 13689,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 13640,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 13917,
+    "old_label": "place_burger_fries",
+    "native_task": "place_can_basket",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 13713,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 13716,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 13897,
+    "old_label": "place_burger_fries",
+    "native_task": "place_can_basket",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 13536,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 13623,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 13857,
+    "old_label": "place_burger_fries",
+    "native_task": "place_can_basket",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 13627,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 13685,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 13968,
+    "old_label": "place_burger_fries",
+    "native_task": "place_can_basket",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 13711,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 13732,
+    "old_label": "place_burger_fries",
+    "native_task": "place_burger_fries",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 21249,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 21389,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 21364,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 21315,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 21031,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 21026,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 21422,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 21394,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 21283,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 21059,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 21303,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 21324,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 21087,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 21398,
+    "old_label": "put_bottles_dustbin",
+    "native_task": "put_bottles_dustbin",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 24867,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_two",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 24615,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 24748,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 24643,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 24802,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_two",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 24669,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 24555,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 24502,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 24719,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 24844,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_two",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 24972,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_two",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 24811,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_two",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 24624,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 24629,
+    "old_label": "stack_blocks_three",
+    "native_task": "stack_blocks_three",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 8098,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 8026,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 8163,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 8289,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_stapler_pad",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 8025,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 8312,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_stapler_pad",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 8019,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 8012,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 8003,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 8296,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_stapler_pad",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 8247,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 8253,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_stapler_pad",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 8281,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_stapler_pad",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 8054,
+    "old_label": "move_playingcard_away",
+    "native_task": "move_playingcard_away",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 20519,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 20901,
+    "old_label": "press_stapler",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 20924,
+    "old_label": "press_stapler",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 20954,
+    "old_label": "press_stapler",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 20832,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 20899,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 20972,
+    "old_label": "press_stapler",
+    "native_task": "put_bottles_dustbin",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 20516,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 20825,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 20653,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 20600,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 20642,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 20806,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 20683,
+    "old_label": "press_stapler",
+    "native_task": "press_stapler",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 26795,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 26690,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 26989,
+    "old_label": "stamp_seal",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": false
+  },
+  {
+    "episode_index": 26669,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 26919,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 26902,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 26549,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 26903,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 26518,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 26997,
+    "old_label": "stamp_seal",
+    "native_task": "turn_switch",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 26860,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 26993,
+    "old_label": "stamp_seal",
+    "native_task": "turn_switch",
+    "split": "validation",
+    "reused": false
+  },
+  {
+    "episode_index": 26600,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 26739,
+    "old_label": "stamp_seal",
+    "native_task": "stamp_seal",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 27196,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 27342,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 27082,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 27437,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 27105,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 27272,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 27428,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 27306,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "calibration",
+    "reused": true
+  },
+  {
+    "episode_index": 27166,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 27370,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 27213,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 27288,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 27419,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "validation",
+    "reused": true
+  },
+  {
+    "episode_index": 27436,
+    "old_label": "turn_switch",
+    "native_task": "turn_switch",
+    "split": "validation",
+    "reused": true
+  }
+]

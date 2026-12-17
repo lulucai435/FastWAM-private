@@ -1,0 +1,29 @@
+{
+  "objective": "Make the same single-candidate quality function learn within-state outcome contrasts with an explicit scale-controlled pair loss",
+  "scope": "CPU-only offline development using the same source actions/features/labels as v3; no new GPU inference or rollout",
+  "source_candidates": {"matched_states": 42, "paired_candidates": 84, "ordinary97_candidates": 32, "augmented_candidates": 116, "discordant_pairs": 14},
+  "unchanged": ["Actual source97/source165 labels with fixed97 continuation", "Full v3 feature kernel and numerical Gram cutoff", "Scene-group LOSO", "Quality BCE scene-equal weights", "L2=0.1", "Independent paid ranker from v2/v3", "Primary quality threshold0.5", "97 low and232 paid-pair costs"],
+  "new_objective": {
+    "formula": "scene_weighted_BCE(z,y) + scene_weighted_pair_BCE((z_high-z_low)/tau,y_high) + 0.5*0.1*||beta_without_intercept||^2",
+    "pair_coefficient": 1.0,
+    "pairs": "Only training-scene source pairs with different observed outcomes; no ordinary samples enter pair term",
+    "pair_weights": "Equal total weight per scene among its discordant training pairs, normalized to sum1",
+    "variants": {"raw_pair": "tau=1, diagnostic control", "rms_pair": "tau=sqrt(sum_i pair_weight_i*||X_high-X_low||^2), primary; X is the retained v3 Gram feature map without intercept"},
+    "zero_rule": "No discordant pairs or all retained differences with RMS<=1e-12: explicitly fall back to BCE; individual zero-difference pairs remain constant losses when global RMS is nonzero",
+    "scaling_scope": "Fit tau only from training-scene pairs, never held-out candidates, labels or predictions",
+    "prediction": "q(s,a)=sigmoid(raw single-candidate logit); normalized pair logits are not quality scores and never become an online pre-acquisition feature"
+  },
+  "families": ["phase_action", "prefix_action", "world_action"],
+  "datasets": ["paired_only", "augmented"],
+  "thresholds": {"primary": 0.5, "descriptive_only": [0.25, 0.75]},
+  "checks": ["Analytic gradient versus finite differences", "lambda0 recovers v3 BCE", "Test high action/label cannot affect q97", "Scene isolation across paired and ordinary data", "Pair ordering symmetry", "Zero-pair/zero-difference fallback", "Independent ranker unchanged", "Raw and normalized margins reported separately"],
+  "metrics": ["All/history rescue harm and net", "All acquisitions and action blocks", "Shared quality versus frozen paid-ranker accuracy", "Raw q/logit candidate differences", "Normalized pair margins as diagnostics only", "Training pair/BCE gradient norms", "Training pair distance before/after numerical Gram truncation", "Low-quality Brier versus training prior", "CPU head latency"],
+  "rollout_entry": {
+    "reported_primary": "augmented/world_action/rms_pair",
+    "candidate_priority": ["world_action/rms_pair", "prefix_action/rms_pair", "phase_action/rms_pair"],
+    "required": ["augmented data", "threshold0.5", "all-state net rescue>0", "subsequent-plan net rescue>0", "saved-state mean blocks<165"],
+    "excluded_from_selection": ["raw_pair control", "paired_only data", "descriptive thresholds"],
+    "interpretation": "Exploratory shortlist; only a separately frozen fresh-scene rollout can validate actual SR and latency"
+  },
+  "limitations": ["Few repeatedly used development scenes", "Pair scaling does not guarantee large raw quality separation or calibrated absolute scores", "Labels include subsequent fixed97 execution", "No final-success labels can be relabelled as local action quality", "No test165 information available before payment"]
+}

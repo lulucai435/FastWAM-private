@@ -1,0 +1,27 @@
+{
+  "status": "verified_from_original_records_and_replay_observations",
+  "tasks": 12,
+  "episodes": 36,
+  "plans": 558,
+  "consecutive_e10_transitions": 522,
+  "failed_episodes": [["libero_10", 1, 2]],
+  "failed_episode_transitions_retained": 69,
+  "new_environment_episodes": 0,
+  "gpu_job_submitted": false,
+  "baseline_inputs_sha256": "e0544dd3a56f7d4452a7a57182389a8afffaff6bbd0d47f1ca336e36bb2d788a",
+  "replay_inputs_sha256": "1204963f494864a1b50cacea65d2ce0145de56e3d9a9e1245d6e568d9e433b6b",
+  "source_directory": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1",
+  "checks": [
+    "Every observation file matches its pinned SHA256",
+    "All 36 original episode files match their pinned SHA256",
+    "Success labels, initial states, H32/E10 and original plan counts match",
+    "No duplicate or missing plan indices",
+    "All pairs are within episode and separated by exactly 10 environment steps",
+    "Wrong-KV donors are fixed before inference and come from distinct tasks"
+  ],
+  "reproduction": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m pytest tests/test_video_kv_reuse_audit.py -q",
+  "pending": [
+    "Freeze the final implementation and obtain authorization for exact GPU resources",
+    "Run and validate the complete released-model offline experiment"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "prepared": true,
+  "submitted": false,
+  "gpu_executed": false,
+  "source_files_verified": 174,
+  "source_sha256": "ca66b3052f13c28c27f9636d00da2dbaa84dae3ed9500df9cdf32be48b52eed3",
+  "matched_inputs_sha256": "05d16e742e6f9006025ebe072f99d29afd4dfa7091aea33866efdc25b76b7649",
+  "timing_sha256": "e7e838905a3764343d1b40e5b8d91acafecc50aa6eb9d799158a57a4451e05e7",
+  "pending": [
+    "execution horizon confirmation",
+    "exact-target GPU authorization",
+    "rollout harness implementation and tests",
+    "72 complete episodes",
+    "final report"
+  ]
+}

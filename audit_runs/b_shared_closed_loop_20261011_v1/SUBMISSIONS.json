@@ -1,0 +1,52 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "jobs": {
+    "libero_smoke_v1": {
+      "job_id": "pt-21ey3atb",
+      "state_observed": "QUEUEING",
+      "created_at": "2026-10-11T00:35:48+08:00"
+    },
+    "robotwin_smoke_v1": {
+      "job_id": "pt-g4a44pak",
+      "state_observed": "QUEUEING",
+      "created_at": "2026-10-11T00:36:04+08:00"
+    },
+    "report_checks_v1": {
+      "job_id": "pt-r9cvcmr2",
+      "state_observed": "SUCCEEDED",
+      "synthetic_checks": 10,
+      "real_rollout_evidence": false
+    },
+    "report_checks_v2": {
+      "job_id": "pt-maicbo63",
+      "state_observed": "SUCCEEDED",
+      "synthetic_checks": 15,
+      "real_rollout_evidence": false
+    }
+  },
+  "verified": {
+    "command": true,
+    "worker_spec": "N6lS.Iu.I10.1",
+    "workers_each": 1,
+    "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+    "mounts": [
+      {
+        "type": "PV_AFS",
+        "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+        "subdir": "/L202500128",
+        "path": "/data"
+      },
+      {
+        "type": "PV_AFS",
+        "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+        "subdir": "/share-folder",
+        "path": "/share"
+      }
+    ],
+    "NVIDIA_DRIVER_CAPABILITIES": "all",
+    "quota": "SPOT",
+    "retries": 0
+  },
+  "create_request_note": "First LIBERO create was rejected by local request-body validation for --env KEY=VALUE; no job was created. Correct --env KEY:VALUE format then succeeded."
+}

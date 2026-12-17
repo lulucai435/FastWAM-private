@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "Actual cached action loop unchanged by observer at all4 budgets; expected call counts",
+    "Budget-invariant prefix; exactly one patch site; interventions do not change earlier prefix",
+    "Stream-only patch leaves that layer cached residual unchanged",
+    "Per-token energy matching and BF16 finite rounding handling",
+    "Official BSF/SAE forward, backward, optimization and weights-only reload equivalence",
+    "Dual ridge agrees with primal solve",
+    "Router feature API ignores all completed actions and future activations",
+    "Train/validation/test episode isolation and fresh offset400 heldout"
+  ],
+  "gpu_gates": "Worker CUDA check plus same-input observer/native/archived-backend comparisons; no GPU locally"
+}

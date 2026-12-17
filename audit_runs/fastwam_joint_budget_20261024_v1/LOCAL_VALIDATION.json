@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "runs": [
+    {
+      "command": [
+        "/data/code/FastWAM/.venv/bin/python",
+        "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/test_joint.py"
+      ],
+      "returncode": 0,
+      "output": "test_additive_aligned_errors_are_not_nonlinear_interaction (__main__.JointTests) ... ok\ntest_fresh_mode_and_period_rates (__main__.JointTests) ... ok\ntest_graph_alias_ownership_and_causal_skip (__main__.JointTests) ... ok\ntest_true_interaction_and_first8_scope (__main__.JointTests) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.074s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/data/code/FastWAM/.venv/bin/python",
+        "-c",
+        "import run_experiment; print(\"IMPORT_OK\")"
+      ],
+      "returncode": 0,
+      "output": "IMPORT_OK\n"
+    },
+    {
+      "command": [
+        "bash",
+        "-n",
+        "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/worker.sh"
+      ],
+      "returncode": 0,
+      "output": ""
+    }
+  ],
+  "action_skipped_invocations": {
+    "25": 68,
+    "50": 135
+  },
+  "held_out_episodes_verified": true,
+  "gpu_tests_pending": true,
+  "code_hashes": {
+    "analyze.py": "9adb836fe752f74c8564f88f355d9e52cefee52fe944141efef362fe88e43acd",
+    "job_support.py": "11458ce6099c26cfce762e16dfc4a1d7296ee9901338c8022e053a2198e0a839",
+    "joint_runtime.py": "af2593a8430b2dd1118e330b266fbb7e937c67fe75ddc8a19f046dbdb0f3daa5",
+    "prepare.py": "da25f47abcda5edaf13471da732e67221cdd241eca29ccce7e687037ad34dbeb",
+    "run_experiment.py": "660bcaca7b962b58c941863cee73d912883d650b5bef4309506240dbfc07b237",
+    "status.py": "c3d33c66e1ee1dbd4853a95d1c79ea7b1a287c03bc0a46a604cb545aa3400bff",
+    "submit.py": "7d4b6b68a546cb056f969fdfde720cdcb0a83ec196b94c54ce21d17507acc80d",
+    "test_joint.py": "a21c12bad60751b62bb6946d7176905cfa5ba9bf0e36d4dd07209d1b7a523d77",
+    "validate.py": "07bbddf23e46bf8e42b776a2e2baf357baa7658681c86238ff648a5fb9fba18a"
+  }
+}

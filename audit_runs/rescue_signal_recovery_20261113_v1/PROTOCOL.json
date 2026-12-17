@@ -1,0 +1,13 @@
+{
+  "reason": "Both previous rescue worker and confirmation queue absent; GPU inventory changed, interruption cause not recorded",
+  "order": [
+    "14 sealed single-plan guards",
+    "frozen-rule confirmation on newly completed rescue states",
+    "frozen-rule confirmation on guard states",
+    "resume remaining rescue tasks; original static handover preserved"
+  ],
+  "existing_saved_rollouts": 58,
+  "current_gpu_uuid": "GPU-564d879e-4c67-6424-d8b0-67636e3adb45",
+  "frozen_rules_unchanged": true,
+  "generated_unix": 1794501532.4329216
+}

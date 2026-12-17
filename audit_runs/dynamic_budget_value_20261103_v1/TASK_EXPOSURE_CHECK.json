@@ -1,0 +1,63 @@
+{
+  "calibration_task_names": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_laptop",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "sr_task_names": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_laptop",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "sr_tasks_equal_true_calibration_tasks": true,
+  "prior_screen_mislabeled_states": [
+    {
+      "id": 3,
+      "episode_index": 1137,
+      "frame_index": 296,
+      "legacy_task_index": 1,
+      "legacy_task_block": 2,
+      "task_index": 2,
+      "task_name": "blocks_ranking_rgb",
+      "legacy_assumed_task_name": "beat_block_hammer"
+    }
+  ],
+  "prior_screen_count": 24,
+  "prior_screen_true_task_names": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_laptop",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "impact": "SR counts and explicit simulator task identities are unchanged. Prior screen statewise RMSE is unchanged; legacy task-group statistics require corrected grouping.",
+  "source_pins": {
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/TASK_IDENTITY_AUDIT.json": "fd69ba27740010cd54ffd0f7539974a634f6acc5fad7d3d3d094766fab0dd97e",
+    "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261030_v2/results/RESULTS.json": "d65b77574195d279a9ee938bc195b778eac9554bd45de1512955312ea0af1d7e"
+  }
+}

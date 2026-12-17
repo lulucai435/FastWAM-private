@@ -1,0 +1,703 @@
+{
+  "rows": [
+    {
+      "task": "handover_block",
+      "scene": 3,
+      "group": "handover_block/3",
+      "index": 5,
+      "extra_high_steps": [
+        5
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0000.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0003.json",
+      "low_total_calls": 9700,
+      "high_total_calls": 9768,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "handover_block_0003_p0005_e0124d318ee8b5b82865"
+    },
+    {
+      "task": "handover_block",
+      "scene": 3,
+      "group": "handover_block/3",
+      "index": 21,
+      "extra_high_steps": [
+        21
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0000.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0006.json",
+      "low_total_calls": 9700,
+      "high_total_calls": 9768,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "handover_block_0003_p0021_0cd764b922074451d3ef"
+    },
+    {
+      "task": "handover_block",
+      "scene": 3,
+      "group": "handover_block/3",
+      "index": 1,
+      "extra_high_steps": [
+        1
+      ],
+      "delta_sr": 1,
+      "low_success": false,
+      "high_success": true,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0002.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0010.json",
+      "low_total_calls": 9768,
+      "high_total_calls": 3628,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "handover_block_0003_p0001_17e4c5a03b2322d9de46"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 8,
+      "group": "hanging_mug/8",
+      "index": 6,
+      "extra_high_steps": [
+        6
+      ],
+      "delta_sr": 1,
+      "low_success": false,
+      "high_success": true,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0000.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0003.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 3948,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 6,
+      "extra_high_steps": [
+        6
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0025.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11029,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0009_p0006_ec77de6b4baacb148dbf"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 7,
+      "extra_high_steps": [
+        7
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0025.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0033.json",
+      "low_total_calls": 11029,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0009_p0007_1d12006647f5c343a3c6"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 0,
+      "group": "hanging_mug/0",
+      "index": 10,
+      "extra_high_steps": [
+        10
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0000.json",
+      "high_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0004.json",
+      "low_total_calls": 3880,
+      "high_total_calls": 11029,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0000_p0010_3980cc3ac26eb6255c3f"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 0,
+      "group": "hanging_mug/0",
+      "index": 20,
+      "extra_high_steps": [
+        20
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0000.json",
+      "high_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0005.json",
+      "low_total_calls": 3880,
+      "high_total_calls": 11029,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0000_p0020_7704e0ac16cc59419cbd"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 0,
+      "group": "hanging_mug/0",
+      "index": 29,
+      "extra_high_steps": [
+        29
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0000.json",
+      "high_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0006.json",
+      "low_total_calls": 3880,
+      "high_total_calls": 11029,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0000_p0029_a68b27f6e30ac3a0aa58"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 3,
+      "group": "hanging_mug/3",
+      "index": 10,
+      "extra_high_steps": [
+        10
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0007.json",
+      "high_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0011.json",
+      "low_total_calls": 4171,
+      "high_total_calls": 11029,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0003_p0010_31eeae9a93254e190f94"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 3,
+      "group": "hanging_mug/3",
+      "index": 21,
+      "extra_high_steps": [
+        21
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0007.json",
+      "high_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0012.json",
+      "low_total_calls": 4171,
+      "high_total_calls": 11029,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0003_p0021_31cfdc343c7476bff1aa"
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 3,
+      "group": "hanging_mug/3",
+      "index": 32,
+      "extra_high_steps": [
+        32
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0007.json",
+      "high_file": "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0013.json",
+      "low_total_calls": 4171,
+      "high_total_calls": 11029,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true,
+      "state_id": "hanging_mug_0003_p0032_416a5204608105893c7d"
+    }
+  ],
+  "window_rows": [
+    {
+      "task": "handover_block",
+      "scene": 3,
+      "group": "handover_block/3",
+      "index": 0,
+      "extra_high_steps": [
+        0,
+        1
+      ],
+      "delta_sr": 1,
+      "low_success": false,
+      "high_success": true,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0000.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0010.json",
+      "low_total_calls": 9700,
+      "high_total_calls": 3628,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 0,
+      "group": "hanging_mug/0",
+      "index": 0,
+      "extra_high_steps": [
+        0,
+        1
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0044.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0046.json",
+      "low_total_calls": 3880,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 0,
+      "group": "hanging_mug/0",
+      "index": 10,
+      "extra_high_steps": [
+        10,
+        11
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0044.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0047.json",
+      "low_total_calls": 3880,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 0,
+      "group": "hanging_mug/0",
+      "index": 19,
+      "extra_high_steps": [
+        19,
+        20
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0044.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0048.json",
+      "low_total_calls": 3880,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 0,
+      "group": "hanging_mug/0",
+      "index": 28,
+      "extra_high_steps": [
+        28,
+        29
+      ],
+      "delta_sr": 0,
+      "low_success": true,
+      "high_success": true,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0044.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0049.json",
+      "low_total_calls": 3880,
+      "high_total_calls": 4016,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 3,
+      "group": "hanging_mug/3",
+      "index": 0,
+      "extra_high_steps": [
+        0,
+        1
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0050.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0052.json",
+      "low_total_calls": 4171,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 3,
+      "group": "hanging_mug/3",
+      "index": 10,
+      "extra_high_steps": [
+        10,
+        11
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0050.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0053.json",
+      "low_total_calls": 4171,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 3,
+      "group": "hanging_mug/3",
+      "index": 20,
+      "extra_high_steps": [
+        20,
+        21
+      ],
+      "delta_sr": 0,
+      "low_success": true,
+      "high_success": true,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0050.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0054.json",
+      "low_total_calls": 4171,
+      "high_total_calls": 4501,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 3,
+      "group": "hanging_mug/3",
+      "index": 31,
+      "extra_high_steps": [
+        31,
+        32
+      ],
+      "delta_sr": -1,
+      "low_success": true,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0050.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0055.json",
+      "low_total_calls": 4171,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 0,
+      "extra_high_steps": [
+        0,
+        1
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0032.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 6,
+      "extra_high_steps": [
+        6,
+        7
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0033.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 11,
+      "extra_high_steps": [
+        11,
+        12
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0034.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 17,
+      "extra_high_steps": [
+        17,
+        18
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0035.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 23,
+      "extra_high_steps": [
+        23,
+        24
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0036.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 29,
+      "extra_high_steps": [
+        29,
+        30
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0037.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 34,
+      "extra_high_steps": [
+        34,
+        35
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0038.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 40,
+      "extra_high_steps": [
+        40,
+        41
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0039.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11097,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 0,
+      "extra_high_steps": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0040.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11233,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 12,
+      "extra_high_steps": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0041.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11233,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 25,
+      "extra_high_steps": [
+        25,
+        26,
+        27,
+        28
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0042.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11233,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 37,
+      "extra_high_steps": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0043.json",
+      "low_total_calls": 10961,
+      "high_total_calls": 11233,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 1,
+      "extra_high_steps": [
+        1,
+        2,
+        3
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0024.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0040.json",
+      "low_total_calls": 11029,
+      "high_total_calls": 11233,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 37,
+      "extra_high_steps": [
+        37,
+        38,
+        39
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0031.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0043.json",
+      "low_total_calls": 11029,
+      "high_total_calls": 11233,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    },
+    {
+      "task": "hanging_mug",
+      "scene": 9,
+      "group": "hanging_mug/9",
+      "index": 2,
+      "extra_high_steps": [
+        2,
+        3
+      ],
+      "delta_sr": 0,
+      "low_success": false,
+      "high_success": false,
+      "low_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0032.json",
+      "high_file": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0040.json",
+      "low_total_calls": 11097,
+      "high_total_calls": 11233,
+      "current_inputs_equal": true,
+      "preceding_inputs_actions_budgets_equal": true
+    }
+  ],
+  "target": "Observed single-plan97->165 final success difference",
+  "selection_note": "12 outcome-informed mechanism states selected from the earlier 42-state development snapshot; source metadata retained below",
+  "selected_count": 12
+}

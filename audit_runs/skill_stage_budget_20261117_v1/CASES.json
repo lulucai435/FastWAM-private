@@ -1,0 +1,171 @@
+{
+  "tasks": {
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "stage",
+        "arm": "fixed97",
+        "name": "fixed97",
+        "control_index": 0
+      },
+      {
+        "task": "handover_block",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "stage",
+        "arm": "acquire_once",
+        "name": "acquire_once",
+        "control_index": 0
+      },
+      {
+        "task": "handover_block",
+        "case_id": 2,
+        "scene_id": 0,
+        "kind": "stage",
+        "arm": "transport_once",
+        "name": "transport_once",
+        "control_index": 0
+      },
+      {
+        "task": "handover_block",
+        "case_id": 3,
+        "scene_id": 1,
+        "kind": "stage",
+        "arm": "fixed97",
+        "name": "fixed97",
+        "control_index": 3
+      },
+      {
+        "task": "handover_block",
+        "case_id": 4,
+        "scene_id": 1,
+        "kind": "stage",
+        "arm": "acquire_once",
+        "name": "acquire_once",
+        "control_index": 3
+      },
+      {
+        "task": "handover_block",
+        "case_id": 5,
+        "scene_id": 1,
+        "kind": "stage",
+        "arm": "transport_once",
+        "name": "transport_once",
+        "control_index": 3
+      },
+      {
+        "task": "handover_block",
+        "case_id": 6,
+        "scene_id": 2,
+        "kind": "stage",
+        "arm": "fixed97",
+        "name": "fixed97",
+        "control_index": 6
+      },
+      {
+        "task": "handover_block",
+        "case_id": 7,
+        "scene_id": 2,
+        "kind": "stage",
+        "arm": "acquire_once",
+        "name": "acquire_once",
+        "control_index": 6
+      },
+      {
+        "task": "handover_block",
+        "case_id": 8,
+        "scene_id": 2,
+        "kind": "stage",
+        "arm": "transport_once",
+        "name": "transport_once",
+        "control_index": 6
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "stage",
+        "arm": "fixed97",
+        "name": "fixed97",
+        "control_index": 0
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "stage",
+        "arm": "acquire_once",
+        "name": "acquire_once",
+        "control_index": 0
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 2,
+        "scene_id": 0,
+        "kind": "stage",
+        "arm": "transport_once",
+        "name": "transport_once",
+        "control_index": 0
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 3,
+        "scene_id": 1,
+        "kind": "stage",
+        "arm": "fixed97",
+        "name": "fixed97",
+        "control_index": 3
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 4,
+        "scene_id": 1,
+        "kind": "stage",
+        "arm": "acquire_once",
+        "name": "acquire_once",
+        "control_index": 3
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 5,
+        "scene_id": 1,
+        "kind": "stage",
+        "arm": "transport_once",
+        "name": "transport_once",
+        "control_index": 3
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 6,
+        "scene_id": 2,
+        "kind": "stage",
+        "arm": "fixed97",
+        "name": "fixed97",
+        "control_index": 6
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 7,
+        "scene_id": 2,
+        "kind": "stage",
+        "arm": "acquire_once",
+        "name": "acquire_once",
+        "control_index": 6
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 8,
+        "scene_id": 2,
+        "kind": "stage",
+        "arm": "transport_once",
+        "name": "transport_once",
+        "control_index": 6
+      }
+    ]
+  },
+  "selection": "All three arms for first three expert-admissible new seeds per task; no policy outcome selection"
+}

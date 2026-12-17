@@ -1,0 +1,19 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers_per_job": 1,
+  "jobs": 2,
+  "gpus_per_job": 1,
+  "cpu_per_job": 22,
+  "memory_gib_per_job": 230,
+  "quota_type": "spot",
+  "priority": "NORMAL",
+  "timeout_seconds_per_job": 14400,
+  "fault_tolerance": false,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "mounts": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "code_sha": "0a5c32d33b0f1ec735a9ec47f748984f99057127da7a842d7404b4143fa9977c",
+  "authorization": "Explicit user handoff requires implementation AND execution, smoke then full SCO evaluation, fixed methods and no recalibration. This bounded first submission executes numerical controls plus real-environment smoke only; complete evaluation remains required."
+}

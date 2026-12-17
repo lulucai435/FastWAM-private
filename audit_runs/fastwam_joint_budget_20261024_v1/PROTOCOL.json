@@ -1,0 +1,59 @@
+{
+  "experiment": "FastWAM video/action factorial coupling",
+  "date": "2026-10-24",
+  "action_modes": [
+    "full",
+    "global25",
+    "global50"
+  ],
+  "video_periods": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "repetitions": 3,
+  "states": 409,
+  "tasks": 12,
+  "episodes": 12,
+  "stride": 8,
+  "action_horizon": 32,
+  "denoising_steps": 10,
+  "sigma_shift": 5.0,
+  "precision": "bfloat16",
+  "baseline": "Compile+CUDA Graph action/video plus exact prompt cache",
+  "native_reference": "Identical image/proprio/prompt/noise native eager Full, computed independently in all three jobs",
+  "error_scope": "Raw action deviation from same-input Full, not ground truth. Primary first8, secondary all32.",
+  "video_policy": "Hold last truly refreshed owned K/V; two initial fresh calls then index % period == 0. Reset at each episode.",
+  "video_scope": "Skip video DiT prefill only; current VAE, explicit action proprio and text conditioning remain current",
+  "action_scope": "Fixed previously calibrated whole-layer ACS masks; local residual cache resets every chunk",
+  "cache_copy_cost": "Graph-owned video output cloned on refresh for periods > 1, included in measured wall",
+  "timing": "3 repeats; per-state median then mean. Includes refresh/bootstrap, excludes compile/warmup, input decoding/H2D and diagnostics. Separate instrumented pass measures VAE, video prepare/prefill, action.",
+  "gates": [
+    "Pinned source/weights/data/schedules",
+    "H100 single GPU and cuDNN90701",
+    "Same-schedule eager/compiled output tolerance RMSE32<=0.02 maxabs<=0.25 on 12 anchors",
+    "Changed image/proprio/noise input freshness",
+    "Exact repeated inputs and exact refresh replay",
+    "Exact text cache equivalence",
+    "No measured recompilation/new captures",
+    "Exact cross-job native reference agreement"
+  ],
+  "analysis": {
+    "interaction": "I = y(video stale,BAC) - y(video stale,Full) - y(video fresh,BAC) + y(video fresh,Full)",
+    "distinguish_error_alignment": true,
+    "paired_by": "state and noise",
+    "uncertainty": "5000 episode-level bootstrap resamples; descriptive 12 episodes, not 409 independent episodes",
+    "comparisons": "12 static operating points, per-task errors, reuse-only interaction by cache age",
+    "features": "24x20 pooled image L1 and current normalized proprio RMS against last refreshed state, diagnostic only"
+  },
+  "limitations": [
+    "Offline recorded demonstration transitions, no SR",
+    "Tasks were used in previous calibration; only episodes held out",
+    "No selector fitted, no test-derived deployable thresholds, no JEPA training",
+    "Nonzero interaction is not proof that adaptive scheduling helps",
+    "Held K/V also contains old implicit proprio/context",
+    "Three independent same-spec GPU workers; same-job fresh-normalized latency supplements absolute cross-worker comparison"
+  ],
+  "next_gate": "Use coupling magnitude, state variation and actual remaining video cost to decide whether to fit a joint selector on separate calibration episodes, then test SR"
+}

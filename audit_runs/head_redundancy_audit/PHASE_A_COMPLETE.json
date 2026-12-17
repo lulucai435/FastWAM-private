@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "states": 36,
+  "tasks": 12,
+  "layers": 12,
+  "same_layer_pairs": 3312,
+  "frozen_candidate_pairs": 67,
+  "random_control_alternatives_per_candidate": 24,
+  "single_edges_to_screen": 421,
+  "candidate_pairs_sha256": "8651bc3f5b7c8c045b29d683b6a437f74e13d786ceeef5f4eff65b166f48be4b",
+  "control_pool_sha256": "dc487e4a5bed27776f60a0a1ad4632f3a6d1d3460fc39ba33acd15cd3a64c61d",
+  "analysis_job": "pt-trbfcpzk",
+  "causal_redundancy_tested": false
+}

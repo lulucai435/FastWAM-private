@@ -1,0 +1,20 @@
+{
+  "job_id": "pt-rgbfwnnu",
+  "observed_at_utc": "2026-09-24 18:00:52 UTC",
+  "worker_phase": "Running",
+  "job_describe_state": "QUEUEING",
+  "status_discrepancy": "Worker API and AFS runtime artifacts show execution while job describe is stale.",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "preflight_passed": true,
+  "method": "baseline",
+  "execution_horizon": 16,
+  "action_horizon": 32,
+  "action_n": 10,
+  "sigma_shift": 5,
+  "emulate_precision_casts": false,
+  "completed_episodes_at_check": 0,
+  "phase": "initial compile/warmup",
+  "runtime_artifact": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/runtime.json"
+}

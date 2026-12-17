@@ -1,0 +1,11 @@
+# Explicit keep25 extension; keep49 retained
+
+The user explicitly requested completing keep25 and keep49 after reviewing keep49/74 results. This supersedes the original adaptive stop rule for this extension only. It is a post-result requested extension, not a preregistered independent validation. No new state/task holdout claim.
+
+keep49 has already completed on pt-f2wtjydi with 72 states x 6 methods. Reuse its verified per-state results and summaries, without rerunning or selecting a subset. Run keep25 once for the identical 72 reused episode holdout states, six methods, same checkpoint, observations, prompts, proprioception, H32/N10/E10, scheduler and initial noise. Full keeps all98 Video keys; Random/A_shared/A/B_shared/B keep25, retaining all32 Action Q/K/V. No other budgets or automatic gate.
+
+Reuse the exact original prototypes (SHA256 5e02236f94ded45d3cba100c2d9ef1f943bcaf8ec3f34e60c49b17fd6afa1033), originally calibrated on36 episode0 states BEFORE previous testing. No recalibration, alpha change, prototype count change or use of current Action Q for selection. Same alpha=.5,4 prototypes,random seed73519. Full video prefill and fixed within-replay masks remain unchanged.
+
+Use the already patched, immutable experimental worktree from ab_video_kv_pruning_20261010_v1. No model or production edits. This extension changes orchestration only: load original calibration artifacts, fixed keep25 loop, reuse keep49 summaries, and save combined CSV. All original numerical/shape/mask controls remain, including real QKV compact/dense masking at keep25, full-selector versus eager, archived-eager baseline, and separate warmed CUDA-synchronized timing. Original tolerances are unchanged. See ORIGINAL_PROTOCOL.md for definitions and controls; its retention stop rule is superseded here.
+
+All unit tests, inference and statistical computation run on one SCO GPU worker with a2-hour timeout, no retries. 510 new model calls maximum (72 x7 plus6 timed repeats). New results are432 rows, combined requested-budget CSV864 rows. Failures and range diagnostics are explicit. No training, Video prefill change, camera routing, dynamic query selection, RoboTwin, closed-loop SR or sparse kernels. No causal redundancy or wall-clock speedup claims.

@@ -1,0 +1,23 @@
+{
+  "date": "2026-10-25",
+  "objective": "One shared similarity table, a cached ACS schedule bank, and one task-independent risk indicator selecting the budget of each planning call",
+  "tasks": "All12 existing RoboTwin tasks; no task-specific similarity, selector, or thresholds",
+  "similarity_calibration": "36 archived states:12tasks x early/middle/late from episode offset20; equal-state mean, hence equal task weight",
+  "episode_splits": {"train": [20], "validation": [240], "test": [100,320,480]},
+  "sampling": "Every8 frames, all phases; test36episodes, all disjoint from calibration/train/validation and previous test offset460",
+  "budget_grid": [0,25,40,50,60,65,70,75],
+  "budget_definition": "Percent of270 eligible layer calls after first30 mandatory calls; report exact realized counts",
+  "acs": "Exact interval dynamic programming per layer, fixed counts, mandatory step0 all30 and step1 first3, minimum-loss repair to prohibit completely skipped step",
+  "indicator": "Current-chunk shallow hidden/residual changes at step0 versus step1; scalar relative L1 baseline and19feature ridge challenger, select one on validation only. No taskID, frame/phase, GT actions, future state or full output as online input.",
+  "selector": "Predict log RMSE8 for each budget against same-input/noise Full from the SAME segmented runtime, ensuring training/deployment numerical consistency. Choose least layer calls satisfying tolerance. Empirical90percentile validation underprediction margin; no formal safety guarantee.",
+  "tolerances": [0.003,0.005,0.01],
+  "ridge_alphas": [0.1,1,10,100],
+  "online_runtime": "Shared first-step+shallow second-step CUDA Graph; copy19scalar features toCPU once, select cached suffix graph, continue from saved latent and residual state without recomputing prefix. Count transfer, decision, graph boundaries and all video/action work in wall time.",
+  "static_baselines": "Forced fixed budget on identical segmented runtime for all8budgets; additionally unsplit Compile+CUDA Graph Full/25/50 without probe overhead as efficient controls. Measure numerical difference between full backends and do not confuse it with cache error. Separate process per budget; same hardware verified per job",
+  "online_controls": ["Exact selected-suffix replay", "Same-prefix eager vs compiled feature/output checks", "Full forced split-vs-unsplit error check", "Alternating budgets and changed inputs do not leak graph/cache state", "No compilation or new capture during timing", "Same-budget random assignment preserving exact histogram, with the same online selector work charged"],
+  "timing": "3repetitions per method/state; per-state median. Excludes input decoding/H2D and compile/warmup; includes native infer_action through CPU action return. Different budget processes may have temporal drift; report actual layer calls and matched controls.",
+  "quality": "Mean/P90/P99 RMSE8, RMSE32,maxabs, threshold exceedance, per-task/per-episode summaries; task/episode-cluster uncertainty; reference is Full, not expert",
+  "data_use": "Models and thresholds fitted only on development; frozen before evaluation on test; no unseen-task claim because all12tasks participate in calibration",
+  "checkpointing": "Prepared inputs and each budget's completed shard have verified receipts; worker stages in separate processes and compile_threads2",
+  "limitations": ["Offline recorded observations, no closed-loop SR in this expanded system benchmark", "Historical task identities and backbone, new disjoint test episodes", "RMSE threshold is not task-success guarantee", "19feature GPU reductions and CPU transfer must be included in online timing", "Shared similarity table contains residual similarities, not residual tensor contents"]
+}

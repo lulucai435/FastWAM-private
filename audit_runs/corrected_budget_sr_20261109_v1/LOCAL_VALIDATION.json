@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "scenes": 120,
+  "new_rollouts": 240,
+  "schedules": [
+    {
+      "method": "qfixed_weighted_b124_cg",
+      "arm": "qfixed_weighted_b124",
+      "budget": "qfixed_weighted_b124",
+      "layer_calls": 124,
+      "mask_sha256": "d023160ccd134ee8fc51edd4b9642c916a269da941d62d8a8faf68471a80eb9d",
+      "schedules_sha256": "e1bf1499e7e8e94cbdb77fe7e8bdc9e8726b15e127a2dcf5b4625bd36ac3ce6f"
+    },
+    {
+      "method": "terminal_plain_b97_cg",
+      "arm": "terminal_plain_b97",
+      "budget": "terminal_plain_b97",
+      "layer_calls": 97,
+      "mask_sha256": "1cb29bfe1cec4bf24c0e7c4054b07ba4d5188a5b4524f94d013607944cd959ed",
+      "schedules_sha256": "e1bf1499e7e8e94cbdb77fe7e8bdc9e8726b15e127a2dcf5b4625bd36ac3ce6f"
+    }
+  ],
+  "original_evaluator_unchanged": true,
+  "syntax_checked": true,
+  "deferred_checks": "Actual scene hashes and backend gates before first action; historical record/runtime/video hashes at paired analysis."
+}

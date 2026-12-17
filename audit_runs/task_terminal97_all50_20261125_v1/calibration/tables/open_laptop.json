@@ -1,0 +1,20 @@
+{
+  "task": "open_laptop",
+  "input_fingerprint": "a340f513ae746940cb1906f7893a021295f27cc65816e6d33475a9b74edf2d7c",
+  "state_receipts_sha256": "925a1ade74191e90b6835e66db3ff35a5d1905f81e6dfe385d489bc86c40d6f0",
+  "inputs_manifest_sha256": "522fe376901d197b158d807bbc18b8570b70094c236f6d5c150fc9736af0e58f",
+  "episodes": [
+    9033,
+    9037,
+    9062,
+    9064,
+    9103,
+    9157,
+    9253,
+    9334
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "af6abef0bec0d91a4bf329b50c88938471e7846f1f91e09bd99720d426cec774",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

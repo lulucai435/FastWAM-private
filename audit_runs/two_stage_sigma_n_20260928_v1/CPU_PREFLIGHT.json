@@ -1,0 +1,214 @@
+{
+  "passed": true,
+  "phase": "A",
+  "gpu_used": false,
+  "model_weights_loaded": false,
+  "tests": [
+    {
+      "command": [
+        "/data/code/FastWAM/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1/prepared_v1",
+        "-p",
+        "test_*.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.255s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/data/code/FastWAM/.venv/bin/python",
+        "/data/code/FastWAM/audit_runs/prior_guided_compute_20260927_v1/frozen_v1/test_model_prior.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 1.141s\n\nOK\n"
+    },
+    {
+      "command": [
+        "bash",
+        "-n",
+        "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1/prepared_v1/run_a.sh"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "examples": [
+    {
+      "start_sigma": 1.0,
+      "N": 2,
+      "timesteps": [
+        1000.0,
+        832.0
+      ],
+      "sigmas_from_quantized_t": [
+        1.0,
+        0.8320000171661377
+      ],
+      "deltas": [
+        -0.1669921875,
+        -0.83203125
+      ],
+      "ideal_terminal_sigma": 0.0,
+      "note": "Actual pinned constructor on CPU, BF16; GPU trace still pending"
+    },
+    {
+      "start_sigma": 1.0,
+      "N": 4,
+      "timesteps": [
+        1000.0,
+        936.0,
+        832.0,
+        624.0
+      ],
+      "sigmas_from_quantized_t": [
+        1.0,
+        0.9359999895095825,
+        0.8320000171661377,
+        0.6240000128746033
+      ],
+      "deltas": [
+        -0.0625,
+        -0.10400390625,
+        -0.2080078125,
+        -0.625
+      ],
+      "ideal_terminal_sigma": 0.0,
+      "note": "Actual pinned constructor on CPU, BF16; GPU trace still pending"
+    },
+    {
+      "start_sigma": 1.0,
+      "N": 10,
+      "timesteps": [
+        1000.0,
+        980.0,
+        952.0,
+        920.0,
+        884.0,
+        832.0,
+        768.0,
+        680.0,
+        556.0,
+        358.0
+      ],
+      "sigmas_from_quantized_t": [
+        1.0,
+        0.9800000190734863,
+        0.9520000219345093,
+        0.9200000166893005,
+        0.8840000033378601,
+        0.8320000171661377,
+        0.7680000066757202,
+        0.6800000071525574,
+        0.5559999942779541,
+        0.3580000102519989
+      ],
+      "deltas": [
+        -0.021728515625,
+        -0.02587890625,
+        -0.03125,
+        -0.038818359375,
+        -0.049072265625,
+        -0.06396484375,
+        -0.08740234375,
+        -0.1259765625,
+        -0.1982421875,
+        -0.357421875
+      ],
+      "ideal_terminal_sigma": 0.0,
+      "note": "Actual pinned constructor on CPU, BF16; GPU trace still pending"
+    },
+    {
+      "start_sigma": 0.4,
+      "N": 2,
+      "timesteps": [
+        400.0,
+        238.0
+      ],
+      "sigmas_from_quantized_t": [
+        0.4000000059604645,
+        0.23800000548362732
+      ],
+      "deltas": [
+        -0.162109375,
+        -0.23828125
+      ],
+      "ideal_terminal_sigma": 0.0,
+      "note": "Actual pinned constructor on CPU, BF16; GPU trace still pending"
+    },
+    {
+      "start_sigma": 0.4,
+      "N": 4,
+      "timesteps": [
+        400.0,
+        326.0,
+        238.0,
+        132.0
+      ],
+      "sigmas_from_quantized_t": [
+        0.4000000059604645,
+        0.32600000500679016,
+        0.23800000548362732,
+        0.13199999928474426
+      ],
+      "deltas": [
+        -0.07373046875,
+        -0.087890625,
+        -0.1064453125,
+        -0.1318359375
+      ],
+      "ideal_terminal_sigma": 0.0,
+      "note": "Actual pinned constructor on CPU, BF16; GPU trace still pending"
+    },
+    {
+      "start_sigma": 0.4,
+      "N": 10,
+      "timesteps": [
+        400.0,
+        372.0,
+        342.0,
+        310.0,
+        276.0,
+        238.0,
+        198.0,
+        155.0,
+        107.5,
+        56.25
+      ],
+      "sigmas_from_quantized_t": [
+        0.4000000059604645,
+        0.3720000088214874,
+        0.34200000762939453,
+        0.3100000023841858,
+        0.2759999930858612,
+        0.23800000548362732,
+        0.1979999989271164,
+        0.1550000011920929,
+        0.10750000178813934,
+        0.05624999850988388
+      ],
+      "deltas": [
+        -0.028076171875,
+        -0.030029296875,
+        -0.0322265625,
+        -0.034423828125,
+        -0.037109375,
+        -0.0400390625,
+        -0.04345703125,
+        -0.047119140625,
+        -0.05126953125,
+        -0.05615234375
+      ],
+      "ideal_terminal_sigma": 0.0,
+      "note": "Actual pinned constructor on CPU, BF16; GPU trace still pending"
+    }
+  ],
+  "plan_sha256": "467ca8a51194e33182261658bbdad20d015077657829b9c3729e52d053b07dbb",
+  "source_manifest_sha256": "d57bcf718bc1df5aadf1faa1be254d1a930469ecd448a735032e7fb5ae17ca59"
+}

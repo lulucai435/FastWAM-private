@@ -1,0 +1,14 @@
+{
+  "manifest_sha256": "ea2c2650a71a850911b853befdce4f807b18573a3100bcd1e4740ce8cebf34c5",
+  "manifest_verified": true,
+  "worker_imports_passed": true,
+  "local_validation_passed": true,
+  "independent_review_passed": true,
+  "gpu_preflight": "Will run inside allocated worker before accepting results",
+  "source_and_dependency_files": 3101,
+  "authorization": "User: 提交啊",
+  "lanes": [
+    "readout",
+    "functional"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "job_id": "pt-wiebllrm",
+  "job_uid": "692d9df8120543ba835ae8a6495874f7",
+  "verification_method": "Direct review of exact-job SCO describe JSON against SUBMISSION_PLAN.json after submission",
+  "state_at_verification": "QUEUEING",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "pool_display_name": "computing_cluster_01e",
+  "quota_type": "SPOT",
+  "priority": "NORMAL",
+  "spec": "N6lS.Iu.I10.1",
+  "workers_requested": 1,
+  "gpus_per_worker_requested": 1,
+  "scheduled_spec_replicas_at_verification": 0,
+  "cpu": "22",
+  "memory_GiB": "230",
+  "image_verified": true,
+  "command_verified": true,
+  "launcher_timeout_seconds": 3600,
+  "launcher_kill_grace_seconds": 30,
+  "fault_tolerance_backoff_limit": 0,
+  "lme_max_retries": 0,
+  "current_retries": 0,
+  "mounts": [
+    {"id": "01995896-d54c-7816-90b3-0ce73bce9936", "subdir": "/L202500128", "mount_path": "/data", "type": "PV_AFS", "zone": "cn-sh-01e"},
+    {"id": "01995896-d54c-7816-90b3-0ce73bce9936", "subdir": "/share-folder", "mount_path": "/share", "type": "PV_AFS", "zone": "cn-sh-01e"}
+  ],
+  "cpu_preflight": "DIAGNOSTIC_PREFLIGHT_PASS",
+  "shell_syntax_passed": true,
+  "hardware_note": "Actual GPU and runtime startup remain unverified while queued. Requested resources are not evidence of completed computation."
+}

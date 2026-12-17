@@ -1,0 +1,48 @@
+{
+  "objective": "Same-layer current-versus-previous world matching preference of actual budget branch action states",
+  "n_states": 12,
+  "development_counts": {
+    "rescue": 2,
+    "harm": 6,
+    "tie": 4
+  },
+  "additional_simulator_rollouts": 0,
+  "full_budget_suffixes": 0,
+  "common_prefix_full_blocks": 33,
+  "additional_branch_full_blocks": 2,
+  "native_budget_first_fork": {
+    "step_zero_based": 2,
+    "layers": {
+      "97": 7,
+      "165": 29
+    }
+  },
+  "query_readout": {
+    "step_zero_based": 3,
+    "layer_zero_based": 0,
+    "queries": 8,
+    "heads": "all 24"
+  },
+  "world_key_layer_zero_based": 0,
+  "world_reference": "Immediate previous plan observation of same rollout; no future frame",
+  "regions": [
+    "all",
+    "head",
+    "left",
+    "right"
+  ],
+  "scores": [
+    "native-input scaled dot-product logits",
+    "cosine-normalized Q and K"
+  ],
+  "direction": "M_b=logmeanexp(current-world logits)-logmeanexp(previous-world logits); score=M165-M97; average all queries and heads",
+  "calibration": [
+    "identical current/history key gives exact zero margins",
+    "swapping current/previous reverses sign",
+    "record native Q difference, Q/K norms and cosine content change",
+    "float64 readout diagnostic for small score cancellation"
+  ],
+  "precision_diagnostic": "Same native Q/K, float64 QK and logmeanexp only; no alternate label-fitted candidate",
+  "limits": "No retrieval/success training; attention matching preference is an exploratory hypothesis, not calibrated likelihood or value",
+  "max_gpu_seconds": 1200
+}

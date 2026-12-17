@@ -1,0 +1,23 @@
+{
+  "job_id": "pt-rt34m55o",
+  "observed_at": "2026-09-19T18:31:25+08:00",
+  "runtime_artifact": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_pilot_v1/runtime.json",
+  "actual_gpu_model_verified": true,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu_count": 1,
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "torch_gpu_free_bytes": 84465221632,
+  "torch_gpu_total_bytes": 85017624576,
+  "nvidia_smi_total_mib": 81559,
+  "nvidia_smi_free_mib": 80553,
+  "worker_implementation_gate_passed": true,
+  "worker_released_asset_hashes_passed": true,
+  "stage": "normal_full_policy_collection",
+  "stage_status": "running",
+  "manager_config_written": true,
+  "real_rollout_step_advancement_verified": false,
+  "analysis_results_available": false,
+  "experiment_B_complete": false,
+  "log_observation_note": "Two bounded SCO log readers yielded only scheduling output and ended by timeout; this was not interpreted as a job failure. Hardware/stage evidence was read directly from the worker's AFS runtime artifact."
+}

@@ -1,0 +1,36 @@
+{
+  "experiment": "mug_similarity_rescue_20261122_v1",
+  "tasks": [
+    "hanging_mug"
+  ],
+  "phases": [
+    "controls",
+    "scan",
+    "interventions"
+  ],
+  "task_seed_starts": {
+    "hanging_mug": 4300003
+  },
+  "maximum_rollouts": 24,
+  "selection": {
+    "metric": "mean raw residual cosine, 30 layers x45 unique off-diagonal denoise pairs",
+    "exclude_first_plans": 2,
+    "quantile": 0.2,
+    "valley": "Earliest local minimum at or below bottom20% of plans3..N-1; fallback global minimum within plans3..N-1. Ties choose earlier.",
+    "ordinary": "Nearest center with similarity >= median(plans3..N-1), nonoverlapping 3plan window; prefer same trajectory third; fallback other thirds; fallback highest similarity among disjoint centers.",
+    "arms": [
+      "valley_single",
+      "before_valley_single",
+      "ordinary_single",
+      "valley_three",
+      "ordinary_three"
+    ],
+    "three": "center-1,center,center+1",
+    "interpretation": "Offline retrospective diagnostic: full baseline trajectory and Full300 residuals required. Not a causal deployable gate. No outcome-based window changes."
+  },
+  "policy": "97 everywhere except declared windows165",
+  "stopping": "All20 interventions regardless of success; exclude scene if current fixed97 control does not reproduce historical failed trajectory; no substitution",
+  "pairing": "Frozen scene/RNG/instruction; identical input+action hashes at every preintervention plan and identical input at intervention start",
+  "task_method_timeout_seconds": 24000,
+  "phase_timeout_seconds": 85000
+}

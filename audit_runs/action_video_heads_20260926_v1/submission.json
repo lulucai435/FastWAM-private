@@ -1,0 +1,17 @@
+{
+  "job_id": "pt-u1xqij30",
+  "display_name": "fastwam-action-video-heads-0926-v1",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "output": "/data/code/FastWAM/audit_runs/action_video_heads_20260926_v1/results_v1",
+  "submitted_at_utc": "2026-09-26T08:14:03.800102+00:00",
+  "configuration_verified": true,
+  "state": "SUCCEEDED",
+  "mounts_verified": true,
+  "retries_verified": 0,
+  "runtime_hardware_verified": true,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu_memory_mib": 81559,
+  "torch_cuda_available": true,
+  "scientific_preflight_verified": true
+}

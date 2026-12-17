@@ -1,0 +1,84 @@
+{
+  "status": "deferred_for_signal_discovery_no_gpu_submitted",
+  "objective": "Per-plan difficulty-conditioned budgets on corrected ACS; evaluate complete-rollout success and deployment latency",
+  "tasks": [
+    "adjust_bottle",
+    "click_alarmclock",
+    "open_laptop",
+    "place_burger_fries"
+  ],
+  "new_scenes_per_task": 5,
+  "candidate_seed_start": 7400000,
+  "budgets": [
+    97,
+    138,
+    165
+  ],
+  "masks": [
+    "terminal97",
+    "exchange138",
+    "global50"
+  ],
+  "prefix_calls": 33,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "policy_seed": 42,
+  "methods": [
+    "fixed97",
+    "fixed138",
+    "fixed165",
+    "random_seed11",
+    "random_seed29",
+    "random_seed47",
+    "baseline_plan",
+    "world_action_plan",
+    "world_action_episode",
+    "reference_plan"
+  ],
+  "expected_pilot_rollouts": 200,
+  "target_mean_calls": 138,
+  "approximate_cost_match_tolerance_calls": 1.0,
+  "strict_realized_cost_matching_claim": false,
+  "reference_distance": "max over first8 executed tokens of normalized14dim RMS difference to same-prefix165 action",
+  "reference_actual_calls_per_valid_plan": 334,
+  "reference_is_deployable": false,
+  "reference_is_true_sr_upper_bound": false,
+  "baseline_features": 41,
+  "world_action_features": 49,
+  "new_signal": "8 separate projected_and_gated current_query world_read temporal changes normalized by current per_token residual; no averaging across executed tokens",
+  "model": "same ridge family for log(d97+1e-6) and log(d138+1e-6), alpha selected from0.1/1/10/100 on grouped training episodes only",
+  "development_source": "world_action_temporal_20261110_v1/data",
+  "train_scene_ids": [
+    0,
+    1,
+    2
+  ],
+  "calibration_scene_ids": [
+    3
+  ],
+  "read_old_confirmation_or_pilot_labels": false,
+  "freeze_before_pilot_sr": [
+    "models",
+    "thresholds",
+    "random_probabilities",
+    "scenes",
+    "mask_hashes",
+    "runtime_code"
+  ],
+  "single_plan_sr_effect_is_required_gate": false,
+  "offline_rmse_win_is_required_gate": false,
+  "formal_followup_is_automatic": false,
+  "proposed_formal_scenes": 240,
+  "proposed_formal_rollouts": 1440,
+  "proposed_sr_noninferiority_margin_pp": 3.0,
+  "proposed_plan_latency_reduction_percent": 5.0,
+  "pilot_estimated_single_gpu_hours": [
+    6,
+    8
+  ],
+  "training_weighting": "equal task then equal episode; all plans of an episode remain in same fold",
+  "diagnostic_return_is_not_deployment_timing": true,
+  "active_priority": "world_action_signal_discovery_20261111_v1",
+  "reason": "User directs actual signal development before another largeSR matrix"
+}

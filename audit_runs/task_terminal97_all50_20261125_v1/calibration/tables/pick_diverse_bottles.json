@@ -1,0 +1,20 @@
+{
+  "task": "pick_diverse_bottles",
+  "input_fingerprint": "cd97fcf68145c0527748d3769cec0e570fe60cc93583990739d4f2ea59d7113d",
+  "state_receipts_sha256": "aa002efbc16641f2ccd0b2e1cdeefefaf34b1f4d4d3beb6cdd199707d9cfd8a9",
+  "inputs_manifest_sha256": "eb27600d033ecccfbdb2024ca5732a7ad803817b97fec60b934cb13f613e7b09",
+  "episodes": [
+    10114,
+    10213,
+    10214,
+    10305,
+    10308,
+    10347,
+    10400,
+    10405
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "444a0b2143ab129ccd87b78c45c44952d9921b3e2f8a1d5062ff265a25442acf",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

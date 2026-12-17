@@ -1,0 +1,44 @@
+{
+  "objective": "Late low97 step6 refresh correction as an inference-level escalation signal",
+  "n_states": 12,
+  "development_counts": {
+    "rescue": 2,
+    "harm": 6,
+    "tie": 4
+  },
+  "new_rollouts": 0,
+  "common_prefix_fresh": 33,
+  "low_steps_executed_after_prefix": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "additional_path_fresh": 28,
+  "decision_total_fresh": 61,
+  "measurement_step_zero_based": 6,
+  "actual_refresh_layers": 22,
+  "counterfactual": "Same step6 input, same preparation and original caches, all30 residuals reused followed by action head; no fresh block",
+  "primary_score": "RMS(clean_refreshed-clean_cached) overfirst8tokens andall14 normalizedactioncoordinates; largerhypothesizedneedsmorecompute",
+  "auxiliary_scope": "first2 tokens fixed; no selection byoutcome",
+  "clean_formula": "sameinput.float-sigma6*prediction.float; same sigma in both branches",
+  "native_scheduler_delta": "diagnostic only; primary clean correction is not multiplied by integration delta",
+  "full_suffix_features": false,
+  "continuation_checks": {
+    "low36": "continue original low97 fromstep6; compare original common33 suffix97 with64fresh",
+    "high132": "restore pristinecommon33 and run original high165 remaining132; compare original suffix165"
+  },
+  "actual_offline_fresh_per_state": 425,
+  "online_no_escalation_fresh": 97,
+  "online_escalation_fresh": 193,
+  "online_mean_fresh": "97+96*q, before readout/head/state-copy costs",
+  "analysis": "CPUfloat64 from presuffix features only; no threshold/sign fitting; fixed12 developmentstates",
+  "limitations": [
+    "Magnitude of late refresh correction is not signed benefit",
+    "Current-world conditioned overall correction is not isolated visual contribution",
+    "No deployed speed or SR claim",
+    "Futurebudget selection must account for discarded low-path compute and actualtime"
+  ],
+  "max_gpu_seconds": 1200
+}

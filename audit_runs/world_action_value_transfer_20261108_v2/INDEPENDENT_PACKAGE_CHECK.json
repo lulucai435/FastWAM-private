@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "checked_utc": "2026-11-08T06:57:19.786284+00:00",
+  "archive": "FastWAM_world_action_value_transfer_20261108_v2.tar.gz",
+  "archive_size": 11821133,
+  "archive_sha256": "2be9cbe9f79d05f19ce75ab68506d05a5d409c47abc76568cab7ce3149e64831",
+  "files": 515,
+  "manifest_dependencies": 150,
+  "actual_archive_file_hashes_verified": true,
+  "paths_and_secret_filename_scan": "passed",
+  "gpu_validation": "pending"
+}

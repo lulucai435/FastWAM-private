@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "checks": {
+    "cpu_runtime_and_real_evaluator_tests": {
+      "passed": true,
+      "tests": 5,
+      "command": "python -m unittest discover -s audit_runs/cache_repair_rollout_20261029_v1 -p test_repair.py -v"
+    },
+    "analysis_self_test": {
+      "passed": true,
+      "command": "python audit_runs/cache_repair_rollout_20261029_v1/analyze.py --self-test"
+    },
+    "shell_syntax": {
+      "passed": true,
+      "files": [
+        "worker.sh",
+        "baseline_worker.sh"
+      ]
+    },
+    "python_ast": {
+      "passed": true,
+      "scope": "all root Python source files"
+    },
+    "protocol_and_masks": {
+      "passed": true,
+      "calls": {
+        "restore1_cg": 139,
+        "exchange1_cg": 138
+      },
+      "mask_changes": {
+        "restore1_cg": [
+          [
+            9,
+            2,
+            false
+          ]
+        ],
+        "exchange1_cg": [
+          [
+            9,
+            2,
+            false
+          ],
+          [
+            4,
+            29,
+            true
+          ]
+        ]
+      }
+    },
+    "canonical_pair_identity": {
+      "passed": true,
+      "count": 240
+    },
+    "independent_audit": {
+      "passed": true,
+      "scope": "legacy recovery chain, masks, runtime, paired scene replay, baseline continuation; no model/pairing blockers"
+    },
+    "process_group_cleanup": {
+      "passed": true,
+      "executor": "independent audit agent",
+      "cases": [
+        "TERM-resistant descendant killed",
+        "launcher SIGTERM unwinds finally, clears evaluator group and reaches failure handler"
+      ]
+    }
+  },
+  "gpu_validation": "Deferred to each worker: H100/cuDNN checks, actual eager call counts, same-mask eager-vs-CG numeric gate and repeated-CG exactness before any scored action"
+}

@@ -1,0 +1,20 @@
+{
+  "task": "place_object_stand",
+  "input_fingerprint": "22667099a1da89f04769d3c2e63b64e1c2c17d85cbb4feaba731b305b969db19",
+  "state_receipts_sha256": "eccc44151752d98c44d42e29e52e98af8bb2e713578d85d4ff61066ae12c1757",
+  "inputs_manifest_sha256": "afde31ea0f0459ad33736ef25620ac3908feb53e73e48ac6bc12d321c2692242",
+  "episodes": [
+    18702,
+    18771,
+    18889,
+    18906,
+    18971,
+    18981,
+    18985,
+    19118
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "056bb88d00dbc3a5eabd533bd75d6613d52b6b48f6c59db972bc5ad7ebc1bd22",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

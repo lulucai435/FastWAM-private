@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-11-03T17:23:36.551938+00:00",
+  "tests": 26,
+  "syntax_passed": true,
+  "shards": 3,
+  "new_rollouts": 120,
+  "reused_control_records": 240,
+  "source_files": {
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/LOCAL_TESTS.log": "02ec96ee0b9824beb496199b557fabfe116b6c7f71c0d9f468bb032002c6836c",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/BASELINE_REUSE_AUDIT.json": "4417bcb37c547ae48851ca43002a0f2b614ff5ca9928cd8796a2d1255a66552f",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/PROTOCOL.json": "dbe8c96a19edba05091ce76c2e30d3f0d9c6ba43bcf71303f668fba1f079da43",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/SCHEDULES.json": "31582c686f542f4c44509be9afe57c5ef98b90f5694e9570fc97f8a9d57084a7",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/CANONICAL_SCENES.json": "fd2f6907ea2d105ecc3625c7a96d8ad22f9fb5147d56483172db450b219f400a"
+  },
+  "gpu_validated": false,
+  "remaining": "Two real-scene GPU probes must pass before any scored rollout or release of shards1/2."
+}

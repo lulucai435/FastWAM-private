@@ -1,0 +1,31 @@
+{
+  "objective": "Find causal pre-budget signals for observed single-plan rescue benefit",
+  "source": "low97_rescue_20261112_v2",
+  "target": "high_success - low_success; current labels are selected-scene retrospective outcomes",
+  "feature_boundary": "current observation/proprio and previously executed plans; common33 denoising prefix; no completed current97/165 output",
+  "runtime": "eager offline feature extraction, tolerant numeric replay gate RMSE<=0.02/maxabs<=0.25, not deployment performance",
+  "evaluation": [
+    "leave-one-scene-out",
+    "leave-one-task-out"
+  ],
+  "alpha": 10.0,
+  "weighting": "equal total weight per training scene",
+  "families": [
+    "time_history",
+    "action_history",
+    "early_action",
+    "world_scalar",
+    "world_embedding"
+  ],
+  "world_hypothesis": "world dependence and change resolved through action directions add rescue information over action/position controls",
+  "no_unobserved_negative_labels": true,
+  "no_random_plan_split": true,
+  "caveats": [
+    "very few rescued states",
+    "outcome selected scenes",
+    "early stop makes candidate position sampling biased",
+    "no new-policy SR claim",
+    "no harmful single-plan examples yet"
+  ],
+  "rescue_resume_attempt": "local_resume_after_signal_20261112_01"
+}

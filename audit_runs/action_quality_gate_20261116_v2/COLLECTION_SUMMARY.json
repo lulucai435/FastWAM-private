@@ -1,0 +1,13 @@
+{
+  "states": 32,
+  "scene_groups": 10,
+  "source_exact_count": 20,
+  "source_nonexact_count": 12,
+  "source_max_rmse": 0.006006926154939987,
+  "native_reference_checks": 1,
+  "fresh_calls_per_state": 97,
+  "new_rollouts": 0,
+  "source_labels_preserved": true,
+  "collection_elapsed_s": 195,
+  "worker_exit_code": 0
+}

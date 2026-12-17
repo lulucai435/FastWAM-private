@@ -1,0 +1,92 @@
+{
+  "tasks": [
+    "adjust_bottle",
+    "click_alarmclock",
+    "open_laptop",
+    "place_burger_fries"
+  ],
+  "methods": [
+    "world_action",
+    "random",
+    "baseline",
+    "motion",
+    "fixed97",
+    "fixed165"
+  ],
+  "comparison_methods": [
+    "world_action",
+    "random",
+    "baseline",
+    "motion",
+    "fixed97",
+    "fixed165"
+  ],
+  "episodes_per_task_method": 5,
+  "episode_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "expected_rollouts": 120,
+  "reused_control_records": 0,
+  "shards": 1,
+  "shard_tasks": {
+    "0": [
+      "adjust_bottle",
+      "click_alarmclock",
+      "open_laptop",
+      "place_burger_fries"
+    ]
+  },
+  "condition": "demo_clean",
+  "instruction_type": "unseen",
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "action_calls": {
+    "terminal97": 97,
+    "global50": 165
+  },
+  "authorization": "User2026-11-10: 对的，去做 — world-action per-inference dynamic budget",
+  "selection": "Same four pilot tasks as weighted138 original shard0; all first5 canonical IDs, declared before new gain labels; exposed developmental pilot",
+  "candidate_source": "/data/code/FastWAM/audit_runs/corrected_budget_frontier_20261108_v1/SCHEDULES.json",
+  "pairing": "Exact historical camera/proprio/actor hashes, instruction, canonical seed and rollout RNG checked before executing policy actions.",
+  "baseline_reuse": "None for primary SR comparison; rerun fixed low/high through identical split backend",
+  "execution": "One shared33-call prefix, causal score, exactly one64/132-call suffix on every plan; fixed policies use same split backend",
+  "pre_action_checks": "Each initial scene must match canonical hashes. Each new prompt performs same-mask eager/compiled comparison, actual call counting and exact compiled replay before an action is returned. Existing19-arm quality/graph checks and successful non-MIG renderer preflight supply development evidence; no duplicate model-only preflight rollout.",
+  "render_env": "/data/code/FastWAM/data/robotwin_h64_assets/nvidia_graphics_580_95_05_local_v1/env.sh",
+  "task_method_timeout_seconds": 5400,
+  "max_running_seconds": 43200,
+  "automatic_platform_retries": 0,
+  "max_gpu_workers": 1,
+  "cpu_per_worker": 8,
+  "memory_gib_per_worker": 128,
+  "missing": "Infrastructure/initialization errors stop execution, remain missing and are not scored as failure. Resume checks only completed original canonical episodes.",
+  "limitations": [
+    "Developmental4task5scene pilot, not unseen-task or blind confirmation.",
+    "RMSE gain is a training proxy, not observed SR value.",
+    "Same rollout length is not assumed; count actual layer calls, selector overhead and total plan latency.",
+    "A priori target cost is not guaranteed realized equal cost; report drift."
+  ],
+  "dynamic_budget": true,
+  "local_equivalent": null,
+  "signal": "Prespecified signed-gain ridge: input+prefix+coarse action controls plus one interaction-drift scalar; baseline/motion/random controls",
+  "fit": "144 historical development states,96train48validation; train-task nestedCV; validation scores calibrate target138 without validation gain; new97/165 labels on same compiled backend",
+  "closed_loop_methods": [
+    "world_action",
+    "random",
+    "baseline",
+    "motion",
+    "fixed97",
+    "fixed165"
+  ],
+  "closed_loop_low": "terminal97",
+  "closed_loop_high": "global50",
+  "target_mean_calls": 138,
+  "online_budget": "Frozen thresholds; actual costs may drift. Report actual counts. Offline same-histogram random is exact cost-matched; online comparisons with mismatched realized costs are not evidence of equal-cost advantage.",
+  "primary": "world_action versus baseline and random; motion-only is a simple control; all six arms run regardless of offline positive/negative result after implementation gates pass"
+}

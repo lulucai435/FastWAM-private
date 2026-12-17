@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "states": 72,
+  "single": 540,
+  "combined": 720,
+  "source_and_outputs_verified": true,
+  "all_native_checks_exact": true,
+  "max_reconstruction_relative_l2": 0.0019606209825724363,
+  "state_compute_seconds": 864.470566034317,
+  "heldout_comparisons": [
+    {
+      "schedule": "fixed50",
+      "reference": "action_fresh_alpha",
+      "video_partition_mean": 0.005382288984643917,
+      "reference_mean": 0.014370026092769371,
+      "state_wins": 36,
+      "task_wins": 12
+    },
+    {
+      "schedule": "fixed50",
+      "reference": "attention",
+      "video_partition_mean": 0.005382288984643917,
+      "reference_mean": 0.02035121086777912,
+      "state_wins": 36,
+      "task_wins": 12
+    },
+    {
+      "schedule": "fixed50",
+      "reference": "layer",
+      "video_partition_mean": 0.005382288984643917,
+      "reference_mean": 0.10448278093503581,
+      "state_wins": 36,
+      "task_wins": 12
+    },
+    {
+      "schedule": "global50",
+      "reference": "action_fresh_alpha",
+      "video_partition_mean": 0.002511511569739216,
+      "reference_mean": 0.0025985051405667844,
+      "state_wins": 22,
+      "task_wins": 9
+    },
+    {
+      "schedule": "global50",
+      "reference": "attention",
+      "video_partition_mean": 0.002511511569739216,
+      "reference_mean": 0.0026217725729414574,
+      "state_wins": 24,
+      "task_wins": 7
+    },
+    {
+      "schedule": "global50",
+      "reference": "layer",
+      "video_partition_mean": 0.002511511569739216,
+      "reference_mean": 0.0031863306066952646,
+      "state_wins": 35,
+      "task_wins": 12
+    }
+  ]
+}

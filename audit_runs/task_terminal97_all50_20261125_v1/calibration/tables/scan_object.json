@@ -1,0 +1,20 @@
+{
+  "task": "scan_object",
+  "input_fingerprint": "19cd5e0173038329d4e5d25284ed847354f7217609e629f1e4cd26c5d6ad3d77",
+  "state_receipts_sha256": "c9551c7fc51427f8930b2b74e0b9e5fc7797562879d6c0806d4dd4a5ae18c57b",
+  "inputs_manifest_sha256": "348b7a7a4f7578126fd9d501b11a64fcbcecb65339e38d7400bb92e25391e6c8",
+  "episodes": [
+    22589,
+    22732,
+    22757,
+    22767,
+    22894,
+    22976,
+    23073,
+    23079
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "415dfc91c8e17c837099a1fd1214e3f9e09af439cfcef270d59ec97bab889d1b",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

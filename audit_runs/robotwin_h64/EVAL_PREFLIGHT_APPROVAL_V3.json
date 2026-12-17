@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "ok，先看看eval效果吧那就",
+  "scope": "One corrected evaluation preflight after pt-fz9n7v3l FAILED before rollouts. Same stage1 step100 weights, one Spot GPU and two-hour worker bound, KV/tail audit and four matched H32/H64 click_alarmclock rollouts. Fix standalone config resolution only; no training, freezing, LoRA, or automatic resubmission.",
+  "plan_file": "audit_runs/robotwin_h64/EVAL_PREFLIGHT_PLAN_V3.json",
+  "plan_sha256": "dc8b2ace18b7d82cac632c019943a850b197e7073d214350c9047ccc54dcd19c",
+  "submission_attempt_limit": 1
+}

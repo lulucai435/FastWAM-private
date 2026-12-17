@@ -1,0 +1,82 @@
+{
+  "checked_at": "2026-10-26T02:39:52.460791+00:00",
+  "jobs": {
+    "0": {
+      "job": "pt-cwsz31z1",
+      "state": "FAILED",
+      "PROGRESS.json": {
+        "task": "adjust_bottle",
+        "method": "full_cg",
+        "elapsed_seconds": 1503,
+        "completed_episodes": 13,
+        "log": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/adjust_bottle/full_cg/worker_3a899f03-96fd-4367-a4f8-ac4cb87ad617.log"
+      },
+      "tail": [
+        "ROLLOUT_PROGRESS {'task': 'adjust_bottle', 'method': 'full_cg', 'elapsed_seconds': 1413, 'completed_episodes': 11, 'log': '/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/adjust_bottle/full_cg/worker_3a899f03-96fd-4367-a4f8-ac4cb87ad617.log'}",
+        "ROLLOUT_PROGRESS {'task': 'adjust_bottle', 'method': 'full_cg', 'elapsed_seconds': 1443, 'completed_episodes': 11, 'log': '/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/adjust_bottle/full_cg/worker_3a899f03-96fd-4367-a4f8-ac4cb87ad617.log'}",
+        "ROLLOUT_PROGRESS {'task': 'adjust_bottle', 'method': 'full_cg', 'elapsed_seconds': 1473, 'completed_episodes': 12, 'log': '/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/adjust_bottle/full_cg/worker_3a899f03-96fd-4367-a4f8-ac4cb87ad617.log'}",
+        "ROLLOUT_PROGRESS {'task': 'adjust_bottle', 'method': 'full_cg', 'elapsed_seconds': 1503, 'completed_episodes': 13, 'log': '/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/adjust_bottle/full_cg/worker_3a899f03-96fd-4367-a4f8-ac4cb87ad617.log'}"
+      ]
+    },
+    "1": {
+      "job": "pt-km3unhiq",
+      "state": "RUNNING",
+      "PROGRESS.json": {
+        "task": "place_burger_fries",
+        "method": "global50_cg",
+        "elapsed_seconds": 1744,
+        "completed_episodes": 15,
+        "log": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/worker_d86ac025-4375-434b-a246-0a86f68405d8.log"
+      },
+      "tail": [
+        "ROLLOUT_PROGRESS {'task': 'place_burger_fries', 'method': 'global50_cg', 'elapsed_seconds': 1654, 'completed_episodes': 14, 'log': '/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/worker_d86ac025-4375-434b-a246-0a86f68405d8.log'}",
+        "ROLLOUT_PROGRESS {'task': 'place_burger_fries', 'method': 'global50_cg', 'elapsed_seconds': 1684, 'completed_episodes': 14, 'log': '/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/worker_d86ac025-4375-434b-a246-0a86f68405d8.log'}",
+        "ROLLOUT_PROGRESS {'task': 'place_burger_fries', 'method': 'global50_cg', 'elapsed_seconds': 1714, 'completed_episodes': 14, 'log': '/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/worker_d86ac025-4375-434b-a246-0a86f68405d8.log'}",
+        "ROLLOUT_PROGRESS {'task': 'place_burger_fries', 'method': 'global50_cg', 'elapsed_seconds': 1744, 'completed_episodes': 15, 'log': '/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/place_burger_fries/global50_cg/worker_d86ac025-4375-434b-a246-0a86f68405d8.log'}"
+      ]
+    },
+    "2": {
+      "job": "pt-9sybsxxn",
+      "state": "FAILED",
+      "PROGRESS.json": {
+        "task": "open_laptop",
+        "method": "full_cg",
+        "elapsed_seconds": 1383,
+        "completed_episodes": 13,
+        "log": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/open_laptop/full_cg/worker_1d162924-f030-4d61-828e-9b341069e40b.log"
+      },
+      "FAILURE.json": {
+        "error": "AssertionError('open_laptop/full_cg failed; inspect /data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/open_laptop/full_cg/worker_1d162924-f030-4d61-828e-9b341069e40b.log')",
+        "traceback": "Traceback (most recent call last):\n  File \"/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/run_shard.py\", line 58, in <module>\n    try:main(shard)\n  File \"/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/run_shard.py\", line 46, in main\n    assert code==0,f'{task}/{method} failed; inspect {log}'\nAssertionError: open_laptop/full_cg failed; inspect /data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/open_laptop/full_cg/worker_1d162924-f030-4d61-828e-9b341069e40b.log\n"
+      },
+      "tail": [
+        "    try:main(shard)",
+        "  File \"/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/run_shard.py\", line 46, in main",
+        "    assert code==0,f'{task}/{method} failed; inspect {log}'",
+        "AssertionError: open_laptop/full_cg failed; inspect /data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/open_laptop/full_cg/worker_1d162924-f030-4d61-828e-9b341069e40b.log"
+      ]
+    },
+    "3": {
+      "job": "pt-p8i46ss2",
+      "state": "FAILED",
+      "PROGRESS.json": {
+        "task": "open_microwave",
+        "method": "full_cg",
+        "elapsed_seconds": 631,
+        "completed_episodes": 2,
+        "log": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/open_microwave/full_cg/worker_1b0d4e98-0b91-4444-b2ed-30794ad06d97.log"
+      },
+      "FAILURE.json": {
+        "error": "AssertionError('open_microwave/full_cg failed; inspect /data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/open_microwave/full_cg/worker_1b0d4e98-0b91-4444-b2ed-30794ad06d97.log')",
+        "traceback": "Traceback (most recent call last):\n  File \"/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/run_shard.py\", line 58, in <module>\n    try:main(shard)\n  File \"/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/run_shard.py\", line 46, in main\n    assert code==0,f'{task}/{method} failed; inspect {log}'\nAssertionError: open_microwave/full_cg failed; inspect /data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/open_microwave/full_cg/worker_1b0d4e98-0b91-4444-b2ed-30794ad06d97.log\n"
+      },
+      "tail": [
+        "    try:main(shard)",
+        "  File \"/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/run_shard.py\", line 46, in main",
+        "    assert code==0,f'{task}/{method} failed; inspect {log}'",
+        "AssertionError: open_microwave/full_cg failed; inspect /data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/open_microwave/full_cg/worker_1b0d4e98-0b91-4444-b2ed-30794ad06d97.log"
+      ]
+    }
+  },
+  "complete": false
+}

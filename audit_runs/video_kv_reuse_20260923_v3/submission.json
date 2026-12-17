@@ -1,0 +1,15 @@
+{
+  "job_id": "pt-7hlknbmx",
+  "display_name": "fastwam-video-kv-reuse-0923-v3",
+  "state_at_submission": "STARTING",
+  "created": "2026-09-23T16:33:42+08:00",
+  "configuration_verified": true,
+  "worker_preflight_verified": false,
+  "runtime_hardware_verified": false,
+  "observed_spot_idle_gpus_before_submission": 14,
+  "launcher_sha256": "20de141bc5672bdf2ff3e7689d41a7d5f4aad49ddb76424829fa2d2be32c31b3",
+  "preflight_sha256": "f66346cfab87484fcddc3b52d22f5aad79aa01ed0d638dd44aa36bfefe650b0e",
+  "output": "/data/ckpt/FastWAM/audits/20260923_video_kv_reuse_v3",
+  "command": "bash /data/code/FastWAM/audit_runs/video_kv_reuse_20260923_v3/run.sh",
+  "replaces": "pt-v2bvu24z"
+}

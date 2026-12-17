@@ -1,0 +1,100 @@
+{
+  "rules": [
+    {
+      "name": "inverse_revision_top2",
+      "signal": "inverse_revision",
+      "threshold": 59.51999656315251,
+      "train_selected": 2,
+      "train_rescues": 2,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "inverse_revision_top3",
+      "signal": "inverse_revision",
+      "threshold": 53.321776635719836,
+      "train_selected": 3,
+      "train_rescues": 2,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "world_over_revision_top2",
+      "signal": "world_over_revision",
+      "threshold": 0.1095549363788027,
+      "train_selected": 2,
+      "train_rescues": 1,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "world_over_revision_top3",
+      "signal": "world_over_revision",
+      "threshold": 0.09870979584417272,
+      "train_selected": 3,
+      "train_rescues": 2,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "world_change_over_revision_top2",
+      "signal": "world_change_over_revision",
+      "threshold": 37.2881061839566,
+      "train_selected": 2,
+      "train_rescues": 1,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "world_change_over_revision_top3",
+      "signal": "world_change_over_revision",
+      "threshold": 28.587028497486248,
+      "train_selected": 3,
+      "train_rescues": 2,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "temporal_world_strength_top2",
+      "signal": "temporal_world_strength",
+      "threshold": 0.002000031468924135,
+      "train_selected": 2,
+      "train_rescues": 0,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "temporal_world_strength_top3",
+      "signal": "temporal_world_strength",
+      "threshold": 0.0018643908551894128,
+      "train_selected": 3,
+      "train_rescues": 0,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "motion_top2",
+      "signal": "motion",
+      "threshold": 0.046510953456163406,
+      "train_selected": 2,
+      "train_rescues": 1,
+      "train_n": 14,
+      "history_required": true
+    },
+    {
+      "name": "motion_top3",
+      "signal": "motion",
+      "threshold": 0.0364412497729063,
+      "train_selected": 3,
+      "train_rescues": 1,
+      "train_n": 14,
+      "history_required": true
+    }
+  ],
+  "discovery_snapshot_sha256": "fdfe6283c2eadcfbbbc4630cbb2b165f48029c63f57898cd58738376239aa7c0",
+  "first_plan": "abstain; temporal rules unavailable without history",
+  "threshold_scope": "fixed absolute thresholds from the discovery set, never recalibrated on confirmation",
+  "primary_world": "world_over_revision_top3",
+  "primary_nonworld": "inverse_revision_top3",
+  "interpretation": "Selected-state confirmation; not deployment SR. Compare actual selected rates and harms."
+}

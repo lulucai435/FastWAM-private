@@ -1,0 +1,87 @@
+"""Measure development-set single-edge relevance for a frozen control pool."""
+from __future__ import annotations
+
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+
+import numpy as np
+import torch
+
+from run_pairwise import PROFILE, ROOT, errors, infer
+from run_profile import make_model
+from run_causal import state_kwargs
+
+
+def sha256(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--pool', required=True, type=Path)
+    parser.add_argument('--state-ids', required=True, nargs='+', type=int)
+    parser.add_argument('--output', required=True, type=Path)
+    args = parser.parse_args()
+    assert torch.cuda.is_available()
+    torch.set_num_threads(8)
+    selected = set(args.state_ids)
+    assert len(selected) == len(args.state_ids) and selected <= set(range(108))
+    pool = json.loads(args.pool.read_text())
+    assert pool['status'] == 'random_pool_frozen_before_relevance_screen'
+    edges = [(int(item['layer']), int(item['head']), item['modality'])
+             for item in pool['screen_edges']]
+    assert edges == sorted(set(edges)) and edges
+    assert all(0 <= layer < 30 and 0 <= head < 24 and modality in ('video', 'action')
+               for layer, head, modality in edges)
+    output = args.output.resolve()
+    output.mkdir(parents=True, exist_ok=False)
+    cohort = json.loads((ROOT / 'cohort_manifest.json').read_text())
+    model, _ = make_model(output)
+    csv_path = output / 'single_edge_screen.csv'
+    count = 0
+    with csv_path.open('x', newline='') as stream:
+        writer = csv.DictWriter(stream, fieldnames=[
+            'state_id', 'task_index', 'episode_index', 'rollout_phase',
+            'layer', 'head', 'modality', 'baseline_archive_rmse',
+            'whole_rmse', 'prefix24_rmse', 'left_arm_rmse', 'left_gripper_rmse',
+            'right_arm_rmse', 'right_gripper_rmse'])
+        writer.writeheader()
+        for state in cohort['states']:
+            state_id = int(state['state_id'])
+            if state_id not in selected:
+                continue
+            with np.load(PROFILE / f'state_{state_id:03d}.npz', allow_pickle=False) as archive:
+                kwargs = state_kwargs(archive, model.device, model.torch_dtype)
+                archived = archive['reference_action'].copy()
+            baseline = infer(model, kwargs, [])
+            drift = float(np.sqrt(np.mean((baseline.astype(np.float64) - archived) ** 2)))
+            assert np.allclose(baseline, archived, atol=1e-5, rtol=1e-5), drift
+            sham = infer(model, kwargs, [(edges[0][0], edges[0][1], 'sham')])
+            assert np.array_equal(sham, baseline), f'sham drift at state {state_id}'
+            for layer, head, modality in edges:
+                changed = infer(model, kwargs, [(layer, head, modality)])
+                writer.writerow({
+                    'state_id': state_id, 'task_index': state['task_index'],
+                    'episode_index': state['episode_index'],
+                    'rollout_phase': state['rollout_phase'],
+                    'layer': layer, 'head': head, 'modality': modality,
+                    'baseline_archive_rmse': drift,
+                    **errors(baseline, changed),
+                })
+                count += 1
+            stream.flush()
+            print(json.dumps({'state_id': state_id, 'screened_edges': len(edges),
+                              'rows_written': count, 'baseline_archive_rmse': drift}), flush=True)
+    assert count == len(selected) * len(edges)
+    (output / 'SINGLE_EDGE_SCREEN_COMPLETE.json').write_text(json.dumps({
+        'state_ids': sorted(selected), 'edges': len(edges), 'rows': count,
+        'pool_sha256': sha256(args.pool), 'sham_parity': 'bitwise',
+        'training': False, 'environment_rollouts': 0,
+    }, indent=2) + '\n')
+
+
+if __name__ == '__main__':
+    main()

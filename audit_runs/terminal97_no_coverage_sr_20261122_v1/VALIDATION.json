@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "canonical_scenes": 120,
+  "baseline_successes": 102,
+  "compute_body_unchanged": true,
+  "original_evaluator_unchanged": true,
+  "all_fresh_counts_verified": true,
+  "syntax_checked": true,
+  "gpu_checks": "Each new prompt observes300 positions/97fresh, eager-compiled consistency and exact graph replay before executing actions."
+}

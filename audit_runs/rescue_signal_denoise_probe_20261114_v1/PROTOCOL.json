@@ -1,0 +1,47 @@
+{
+  "objective": "World-conditioned FM denoising consistency of actual early budget candidates",
+  "n_states": 12,
+  "development_counts": {
+    "rescue": 2,
+    "harm": 6,
+    "tie": 4
+  },
+  "additional_simulator_rollouts": 0,
+  "full_budget_suffixes": 0,
+  "common_prefix_fresh_blocks": 33,
+  "branch_fresh_blocks": 2,
+  "evaluator_fresh_blocks": 240,
+  "total_fresh_blocks_at_measurement": 275,
+  "noise_sigma": 0.5,
+  "noise_seed": 20261114,
+  "noise_variants": [
+    "epsilon",
+    "-epsilon"
+  ],
+  "noise_policy": "Shared identical float32 noise for both candidates and both worlds; antithetic pair averaged within each state",
+  "evaluation_timestep": 500,
+  "candidates": "Full horizon32 early clean estimates from actual native third-denoise forks (97 layer7,165 layer29)",
+  "evaluation": "All30 action blocks fresh; common fixed evaluation network and timestep",
+  "world_order": [
+    "current_image_current_context",
+    "previous_image_current_context"
+  ],
+  "previous_image_conditioning": "Re-prefill previous image with current proprio, prompt and other inference inputs; all30 world KV; current action context always used",
+  "primary_target": "noise-clean float32, matching FM training form",
+  "rounding_diagnostic": "(native_noisy_input.float-clean)/sigma; never selected as alternate signal by labels",
+  "scopes": [
+    "first8",
+    "first2"
+  ],
+  "primary_scope": "first8",
+  "direct_control": "G_current=L97current-L165current; positive favors high",
+  "primary_signal": "S=(L97current-L165current)-(L97previous-L165previous); positive hypothesis fixed before labels",
+  "accumulation": "CPU float64 from saved float32 native predictions and targets; paired difference of squares for cancellation",
+  "limits": [
+    "Diagnostic evaluator cost exceeds budget saving; not an online policy",
+    "Self-generated early candidates are not demonstrated groundtruth; loss not calibrated success probability",
+    "One fixed noise level and antithetic pair do not estimate full likelihood",
+    "Outcome-selected development states, no independent validation"
+  ],
+  "max_gpu_seconds": 1200
+}

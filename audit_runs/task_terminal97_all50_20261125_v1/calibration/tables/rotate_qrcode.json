@@ -1,0 +1,20 @@
+{
+  "task": "rotate_qrcode",
+  "input_fingerprint": "6824640732e16d77203451526c444ad2c247ec6e0d52ccdda66b13cad7e8fe22",
+  "state_receipts_sha256": "9ed9e41fd81b2bc2570e0ecc0b40757db8e5aa11cbc40a65f2fabd49c1fc841b",
+  "inputs_manifest_sha256": "3bf619b8f078782d11ea2fe6b14b2cc0c4545467aed156e1a042d90fb1b17377",
+  "episodes": [
+    22031,
+    22042,
+    22088,
+    22224,
+    22256,
+    22288,
+    22342,
+    22475
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "3fbbeeaf70d87c8fdf0f86130b1de3d8cb73c52869178783c814009b0414a2b0",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

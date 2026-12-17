@@ -1,0 +1,119 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e-02",
+  "reference_job": "pt-wh1xmnlu",
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "worker_spec": "N6lS.Iu.I10.2c4g",
+  "workers": 1,
+  "vcpus_per_task": 2,
+  "memory_gib_per_task": 4,
+  "gpus_per_task": 0,
+  "quota_type": "spot",
+  "priority": "NORMAL",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "mounts": [
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/data",
+      "name": "",
+      "region": "",
+      "subdir": "/L202500128",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    },
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/share",
+      "name": "",
+      "region": "",
+      "subdir": "/share-folder",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    }
+  ],
+  "maximum_runtime_seconds": 1209600,
+  "outputs": [
+    "/data/code/FastWAM/test.zip",
+    "/data/code/FastWAM/train.zip"
+  ],
+  "credential_status": "approved by user SUBMIT; staged owner-only; worker deletes after success",
+  "source_sha256": {
+    "worker.sh": "df74be74585bbe6b3c13d720158d93b438db81802bb76d4f525d8699e5b95bca",
+    "download.py": "25d9382b29354294b819d41a394364c214b02ae93601fd686c99a3f7d37428a0"
+  },
+  "tasks": [
+    {
+      "split": "test",
+      "create_argv": [
+        "/root/.sco/bin/sco",
+        "--profile",
+        "loop",
+        "acp",
+        "jobs",
+        "create",
+        "--workspace-name",
+        "share-space-01e",
+        "--aec2-name",
+        "computing-cluster-01e-02",
+        "--job-name",
+        "robotseg-download-test-20261116-v1",
+        "--container-image-url",
+        "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+        "--training-framework",
+        "pytorch",
+        "--worker-spec",
+        "N6lS.Iu.I10.2c4g",
+        "--worker-nodes",
+        "1",
+        "--priority",
+        "NORMAL",
+        "--quota-type",
+        "spot",
+        "--storage-mount",
+        "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+        "--command",
+        "bash /data/code/FastWAM/audit_runs/robotseg_download_sco_20261116/worker.sh test"
+      ]
+    },
+    {
+      "split": "train",
+      "create_argv": [
+        "/root/.sco/bin/sco",
+        "--profile",
+        "loop",
+        "acp",
+        "jobs",
+        "create",
+        "--workspace-name",
+        "share-space-01e",
+        "--aec2-name",
+        "computing-cluster-01e-02",
+        "--job-name",
+        "robotseg-download-train-20261116-v1",
+        "--container-image-url",
+        "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+        "--training-framework",
+        "pytorch",
+        "--worker-spec",
+        "N6lS.Iu.I10.2c4g",
+        "--worker-nodes",
+        "1",
+        "--priority",
+        "NORMAL",
+        "--quota-type",
+        "spot",
+        "--storage-mount",
+        "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+        "--command",
+        "bash /data/code/FastWAM/audit_runs/robotseg_download_sco_20261116/worker.sh train"
+      ]
+    }
+  ]
+}

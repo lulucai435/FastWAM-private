@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "scope": "CPU source-data and design consistency audit only",
+  "json_documents": 5,
+  "local_report_links": 6,
+  "raw_two_arm_oracle_recomputed": {
+    "train": {
+      "high_count": 42,
+      "low_count": 54,
+      "actual_mean_calls": 149.8125,
+      "state_blind_random_expected_rmse8": 0.003398150900369707,
+      "offline_same_histogram_oracle_rmse8": 0.0030975851661763304,
+      "oracle_relative_improvement_over_blind": 0.08844979019639068
+    },
+    "validation": {
+      "high_count": 21,
+      "low_count": 27,
+      "actual_mean_calls": 149.8125,
+      "state_blind_random_expected_rmse8": 0.003382361432821921,
+      "offline_same_histogram_oracle_rmse8": 0.0031479418141537093,
+      "oracle_relative_improvement_over_blind": 0.0693064958680759
+    },
+    "test": {
+      "high_count": 10,
+      "low_count": 14,
+      "actual_mean_calls": 149.25,
+      "state_blind_random_expected_rmse8": 0.0037394482155592005,
+      "offline_same_histogram_oracle_rmse8": 0.003484358293964043,
+      "oracle_relative_improvement_over_blind": 0.06821592569025883
+    }
+  },
+  "artifact_sha256": {
+    "PIPELINE.json": "b3c0437ca6384a50dbf7bbb393a5405ffa054f4662c4a7a47ebccf28f4a6b33c",
+    "RUNTIME_DESIGN.json": "09d9f705ed809dd67beaa543819223df13caf434e286a68464c085dd136e7249",
+    "SIGNAL_DESIGN.json": "1b9ba810a2d9939941de7bf1fd4b8f7d0d5a5dca3f1adf69f78b7dce01e44116",
+    "EVIDENCE_AND_EXPERIMENTS.json": "a7601f22cdfee7e81378b262b72d969bda84a559bbd028f358f00c1c6188cac1",
+    "RUNTIME_CHECK.json": "4ecb05bef8474e10d0cea7e1278cca5e7c8013e24990267866b2fc90cdebb5c3",
+    "REPORT_ZH.md": "052047c5e6cd0004b7e18c463f95aa825d0714b4622a83178aef1bcb11c60d47",
+    "verify_design.py": "a242ecdc89ae66e1cf900ef564234fcebba571c03ce8c83d7c1816f44e9e1ed1",
+    "check_runtime_contracts.py": "e999b3e2cf3bbdaaf1081e00d0b45323857a6e7b02219dbebd54432847ab1123",
+    "signal_probe_check.py": "904d349552d2ae225a0145e9dec0033c2a2776e12f2579e6eec879332e10b361"
+  },
+  "model_loaded": false,
+  "gpu_used": false,
+  "unverified": [
+    "native probe non-interference",
+    "BF16 feature stability",
+    "compiled inference and net latency",
+    "new signal prediction gain",
+    "dynamic closed-loop SR"
+  ]
+}

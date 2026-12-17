@@ -1,0 +1,132 @@
+{
+  "status": "design_only_not_submitted",
+  "purpose": "Whole-model mechanism and latency screening; no predictor or SR expansion",
+  "cohort_selection": "First state of each of the first eight distinct tasks in frozen development metadata order; no error label selection.",
+  "cohort": [
+    {
+      "state_id": "train:0",
+      "id": 0,
+      "task_name": "adjust_bottle",
+      "task_index": 0,
+      "episode_index": 20,
+      "frame_index": 32,
+      "file": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs/state_0004.npz"
+    },
+    {
+      "state_id": "train:6",
+      "id": 6,
+      "task_name": "blocks_ranking_rgb",
+      "task_index": 2,
+      "episode_index": 1100,
+      "frame_index": 120,
+      "file": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/jobs/test/inputs/state_00069.npz"
+    },
+    {
+      "state_id": "train:12",
+      "id": 12,
+      "task_name": "blocks_ranking_size",
+      "task_index": 3,
+      "episode_index": 1740,
+      "frame_index": 120,
+      "file": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs/state_0255.npz"
+    },
+    {
+      "state_id": "train:18",
+      "id": 18,
+      "task_name": "click_alarmclock",
+      "task_index": 4,
+      "episode_index": 2520,
+      "frame_index": 16,
+      "file": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs/state_0359.npz"
+    },
+    {
+      "state_id": "train:24",
+      "id": 24,
+      "task_name": "click_bell",
+      "task_index": 5,
+      "episode_index": 2820,
+      "frame_index": 16,
+      "file": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/jobs/test/inputs/state_00408.npz"
+    },
+    {
+      "state_id": "train:30",
+      "id": 30,
+      "task_name": "handover_block",
+      "task_index": 8,
+      "episode_index": 4520,
+      "frame_index": 72,
+      "file": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs/state_0396.npz"
+    },
+    {
+      "state_id": "train:36",
+      "id": 36,
+      "task_name": "hanging_mug",
+      "task_index": 10,
+      "episode_index": 5520,
+      "frame_index": 88,
+      "file": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs/state_0498.npz"
+    },
+    {
+      "state_id": "train:42",
+      "id": 42,
+      "task_name": "open_laptop",
+      "task_index": 16,
+      "episode_index": 9020,
+      "frame_index": 56,
+      "file": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs/state_0621.npz"
+    }
+  ],
+  "metadata_sha256": "7e2ad78b38a3293eb01675a3f14ce0143d87c0c0bc8dd64746fb25bac725c395",
+  "primary_arms": [
+    "native_joint_full",
+    "joint_no_mask_full",
+    "world_cache_interval2_terminal_fresh",
+    "world_cache_interval4_terminal_fresh"
+  ],
+  "refresh_steps_zero_based": {
+    "interval2": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      9
+    ],
+    "interval4": [
+      0,
+      4,
+      8,
+      9
+    ]
+  },
+  "rationale": "Final step stays fresh because earlier repair experiments identified terminal sensitivity. This differs from the microbenchmark, so do not transfer its exact speedup.",
+  "fresh_split_gate": "Run fresh split at a separate gate state before approximate arms; preserve existing model numeric gate thresholds and record action RMSE8/RMSE32/maxabs.",
+  "stages": [
+    "First prove all-visible no-mask joint end-to-end numerical behavior and latency as an independent exact-execution optimization.",
+    "Then compare actual world_cache interval2/4 against that stronger same-run baseline. Fresh split is a separate preflight gate."
+  ],
+  "reference_arms": [
+    "global50 frozen whole-layer residual schedule",
+    "exchange1 frozen138 whole-layer residual schedule"
+  ],
+  "references": "Run full/global50/exchange on the same device and states, rather than borrowing timing from old hardware. Four primary mechanism arms plus two deployment reference arms; no new schedules or predictors.",
+  "whole_layer_policy": "Primary mechanism arms keep all layer projections/context/FFN fresh to isolate attention. Existing global50/exchange references use their original residual runtime.",
+  "reuse_runtime": {
+    "model_io": "action_residual_acs_20261019_v1/model_io.py: load_model, inputs",
+    "input_capture": "world_read_diagnostic_20261020_v1/run_diagnostic.py: Capture + legacy_runtime.adapt_infer provides latents/context/context_mask/vk/vv/mask/ts/ds",
+    "attention_insertion": "action_residual_acs_20261019_v1/runtime.py: ActionLoop.make_step; preserve mot._build_expert_attention_io and mot._apply_expert_post_block_tensor around attention",
+    "kernels": "world_action_refresh_20261105_v1/partition_attention.py: flash_branch and merge, pinned as a source dependency",
+    "non_reusable_for_speed": "world_read_diagnostic ProbeLoop always computes native attention before perturbation; it is only an algebra/order reference, not the accelerated implementation"
+  },
+  "implementation_risks": [
+    "No-mask path only if every current action attention entry is visible; validate once before capture and never silently drop a nontrivial mask.",
+    "World output and LSE caches must be per layer and reset per planning invocation; world KV freshness also follows the native per-observation prefill.",
+    "Carry cached tensors explicitly through compiled step closures with stable shapes/addresses; step0 always refreshes before any reuse. Preserve scheduler deltas, casts and gate order.",
+    "Measure prefill/input staging/cache reset/merge overhead in end-to-end wall; do not multiply single-layer microbenchmark timing by30 as a model estimate.",
+    "Private aten FlashAttention schema is version-sensitive; keep pinned image/PyTorch and fail closed on gate/schema mismatch."
+  ],
+  "timing": "Same model/noise/state, frozen masks, compiled + CUDA Graph. Interleave arm order across 7 rounds. Report full action loop and observation-to-action wall including video prefill; initialization separately.",
+  "outputs": "RMSE8/RMSE32 versus native, per-state all arms, actual branch counts, peak memory, median/P95 latency, numeric-floor no-mask comparison.",
+  "continue_if": "World-cache improves full action-loop wall over exact no-mask baseline with acceptable per-state action error. Position it against same-device G50/exchange error-wall references before extending; a later matched-wall no-mask whole-attention-cache control remains needed for a component-specific paper claim.",
+  "stop_if": "No material full-model wall gain, large action-error outliers, or no plausible benefit relative to established G50/exchange tradeoffs; do not expand merely because the kernel was faster."
+}

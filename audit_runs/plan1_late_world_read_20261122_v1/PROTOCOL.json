@@ -1,0 +1,39 @@
+{
+  "question": "Does the world read at denoising step10 of fixed97, or its change from step1, distinguish initial-plan upgrade benefit?",
+  "states": 120,
+  "labels": {
+    "rescued": 7,
+    "not_rescued": 11,
+    "sufficient97": 102
+  },
+  "source": "/data/code/FastWAM/audit_runs/plan1_value_discovery_20261122_v2",
+  "source_outputs_untouched": true,
+  "new_rollouts": 0,
+  "layers_zero_based": [
+    2,
+    14,
+    29
+  ],
+  "denoise_steps_zero_based": [
+    0,
+    9
+  ],
+  "features": [
+    "per-head world mass/entropy/camera mass/max weight/xy center",
+    "per-head weighted world V",
+    "first8-query world conditional pattern, head averaged",
+    "late-minus-early matched features",
+    "action97 baseline"
+  ],
+  "validation": [
+    "leave_one_scene_out",
+    "leave_one_task_out"
+  ],
+  "scopes": [
+    "all120",
+    "failed18"
+  ],
+  "classifier": "train-only PCA4 per family, balanced L2 logistic, threshold0.5; with/without task onehot; all configurations reported",
+  "provenance": "exploratory repeatedly exposed development cohort, no independent confirmation",
+  "online_cost": "97 candidate; if reject and replay high suffix after shared first30 then232 total, not165; rollout amortization and actual latency unmeasured"
+}

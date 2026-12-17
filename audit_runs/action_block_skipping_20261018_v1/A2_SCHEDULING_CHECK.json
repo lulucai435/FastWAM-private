@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-10-18T16:42:21+08:00",
+  "job_id": "pt-gzkxjcbl",
+  "state": "STARTING",
+  "worker_phase": "Pending",
+  "allocated_replicas": 0,
+  "host_ip": null,
+  "pod_ip": null,
+  "pool": "computing-cluster-01e",
+  "spot_idle_gpu": 40,
+  "spot_idle_cpu": 198,
+  "spot_idle_memory_gib": 9195,
+  "requested_gpu": 1,
+  "requested_cpu": 22,
+  "requested_memory_gib": 230,
+  "other_active_jobs_for_user": 0,
+  "exact_scheduler_blocker": "not exposed by queried CLI endpoints",
+  "note": "Aggregate idle resources do not prove a schedulable node or available workspace quota. No failure/retry/duplicate submission."
+}

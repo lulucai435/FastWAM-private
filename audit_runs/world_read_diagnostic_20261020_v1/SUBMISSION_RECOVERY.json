@@ -1,0 +1,9 @@
+{
+  "status": "resolved",
+  "action": "read-only lookup by exact display name; do not resubmit",
+  "display_name": "fastwam-world-read-diagnostic-v1",
+  "time": 1792512284.17885,
+  "job_id": "pt-5586mrfi",
+  "configuration_verified": true,
+  "duplicate_created": false
+}

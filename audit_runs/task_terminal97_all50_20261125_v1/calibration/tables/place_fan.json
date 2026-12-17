@@ -1,0 +1,20 @@
+{
+  "task": "place_fan",
+  "input_fingerprint": "7e18adee574251b5c399d08c1e313fe2a412c3ef66f4962401b73f01538d1fd9",
+  "state_receipts_sha256": "2ad963925daef4ff0fd014883eae9f030b1be091194116e567f35279794f1d4c",
+  "inputs_manifest_sha256": "ceff885f90a94587eb4e51659a28117ba56806f3e3c0f7d0a324883bd321886c",
+  "episodes": [
+    16506,
+    16524,
+    16616,
+    16691,
+    16714,
+    17011,
+    17036,
+    17049
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "0866fa5280228ec9a854ea6d0950bc42e2ada6047d1983c81c45ca109a40aa4e",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

@@ -1,0 +1,18 @@
+{
+  "job_id": "pt-4zo5ysvz",
+  "job_uid": "f5073b746d3f4808841273fb36768b2b",
+  "platform_state": "SUCCEEDED",
+  "start_time": "2026-09-25T12:48:03Z",
+  "complete_time": "2026-09-25T12:54:40Z",
+  "runtime_seconds": 397,
+  "current_retries": 0,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "recovered": 36,
+  "overlap_controls": 0,
+  "exact_replay_gate": false,
+  "warmup_calls": 3,
+  "measured_calls": 36,
+  "completed_action_nfe": 390,
+  "environment_steps": 0,
+  "training_steps": 0
+}

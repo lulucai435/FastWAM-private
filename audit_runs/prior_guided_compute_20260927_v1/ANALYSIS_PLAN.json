@@ -1,0 +1,46 @@
+{
+  "primary_delta": 0.01,
+  "secondary_deltas": [
+    0.005,
+    0.02,
+    0.04
+  ],
+  "error": "float32 RMSE over current first16 actions, all7 dimensions, fresh N10 target",
+  "oracle": "minimum N whose complete suffix satisfies strict e < delta",
+  "Ns": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "signal_bin_edges": [
+    1.023770132321523,
+    1.0613597443962304,
+    1.0982156694868799,
+    1.1470979099602
+  ],
+  "signal_bin_counts": [
+    155,
+    154,
+    154,
+    154,
+    155
+  ],
+  "bin_policy": "pooled signal-only quintiles; right boundary assignment; no splitting ties",
+  "task_bin_min_states_for_comparison": 3,
+  "nonmonotonic_tolerances": [
+    0.0,
+    1e-06
+  ],
+  "theoretical_reduction": "1 - mean(Nstar)/10; Action-DiT only; not measured wall-clock speedup",
+  "expected_sweep_nfe": 42460,
+  "expected_nfe_per_state": 55,
+  "classifier": false,
+  "adaptive_closed_loop": false
+}

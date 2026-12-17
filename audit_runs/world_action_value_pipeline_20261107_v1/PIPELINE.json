@@ -1,0 +1,151 @@
+{
+  "version": "20261107_v1",
+  "status": "design_and_cpu_checks_only",
+  "objective": "ACS执行固定候选日程；在同一rollout每次inference用世界—动作交互预测边际计算价值并选择预算。",
+  "claim_status": "世界—动作信号是否具有增量预测价值、是否改善闭环SR与实际时延，均待验证。",
+  "scope": {
+    "model_weights": "冻结FastWAM，仅拟合小型计算价值读出器",
+    "decision_frequency": "每个action chunk的inference一次；当前每执行8个动作重新规划",
+    "inference_steps": 10,
+    "action_horizon": 32,
+    "executed_horizon": 8,
+    "world_prefill": "沿用当前每次inference的新世界KV，不改变视频刷新策略",
+    "acs_bank": "所有任务共享相同的两档mask，不通过task_id选择调度表",
+    "not_prerequisites": [
+      "复现RealtimeWAM的2F/4F执行器",
+      "新增BSF或Jacobian估计",
+      "跨inference世界缓存",
+      "外部deadline或严格前缀额度控制器"
+    ]
+  },
+  "candidate_bank": {
+    "source": "audit_runs/dynamic_budget_value_20261103_v1/SCHEDULES.json",
+    "low": {
+      "name": "exchange1",
+      "fresh_block_calls": 138
+    },
+    "high": {
+      "name": "global50",
+      "fresh_block_calls": 165
+    },
+    "prefix_fresh_block_calls": 33,
+    "prefix_boundary": "step0全部30层，step1的layer0至2；索引从0开始",
+    "continuation_boundary": "step1/layer3",
+    "prefix_included_in_total": true,
+    "suffixes_nested": false,
+    "switch_semantics": "共享前缀后选择一个后缀；不能先完成低档再补27次得到高档。",
+    "development_average_call_target": 150,
+    "target_interpretation": "在验证集冻结阈值，报告评估时真实平均调用和延迟，不保证分布变化后仍精确150。只有这两档时，平均138无法产生非退化动态分配。",
+    "maximum_nominal_call_reduction_vs_high_at_target": 0.09090909090909091
+  },
+  "primary_signal": {
+    "name": "action_conditioned_world_influence_drift",
+    "probe_sites": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "available_before_decision": true,
+    "requires_previous_inference": false,
+    "definition": "I_s = O_joint,s - O_action_only,s = alpha_s * (O_world,s - O_action,s);在同一世界KV下比较两次浅层动作查询所产生的I。",
+    "readout": "取I_1-I_0，经当前step1的输出投影和attention gate映射后的前8个token RMS；按实际block residual尺度归一化，下限仅由训练集冻结。精确公式和最小消融见SIGNAL_DESIGN.json。",
+    "interpretation": "测量世界条件对动作attention的局部贡献如何随去噪变化；不直接等于最终动作误差、接触概率或不确定性。",
+    "mutation_rule": "probe仅旁路读取；主执行保留原生attention、mask、精度、scheduler与cache更新。",
+    "extra_fresh_block_calls": 0,
+    "extra_cost": "部署候选复用native joint，两个位置各新增一次仅前8个query、保留全部32个action keys的action-only attention，加一次无bias输出投影、归约、读出与同步；FP32投影权重副本初始化缓存，计显存；全链路计时。"
+  },
+  "value_learning": {
+    "label": "g(x)=RMSE8(a_low(x),a_full(x))-RMSE8(a_high(x),a_full(x))",
+    "paired_inputs": "同一观察、提示、proprio、初始噪声、后端；两档mask固定。",
+    "signed": true,
+    "full_reference_scope": "仅离线生成动作保真标签；不是任务成功标签，不进入在线选择器。",
+    "initial_predictor": "低维、容量匹配的ridge线性读出；小型正则网格只在训练/验证内部选择。",
+    "decision_rule": "选择high当且仅当预测g > lambda*(165-138)，相等时选择low；lambda只在验证集校准并冻结。",
+    "inputs_excluded": [
+      "task_id",
+      "未来帧",
+      "候选后缀输出",
+      "Full动作",
+      "真实候选误差",
+      "未来rollout长度或成功结果"
+    ],
+    "first_inference": "与后续调用相同，因为主信号只依赖当前共享前缀。"
+  },
+  "execution": [
+    "当前观察与proprio构造原生世界KV和action初始噪声",
+    "执行共享33次fresh block的前缀，同时获取两处旁路probe",
+    "拟实现GPU端低维特征和冻结读出器，CPU只接收一次预算ID用于后缀图分派；旧OnlineRouter仍复制特征向量到CPU选择，并非现成GPU读出",
+    "执行所选ACS后缀，产生32个动作；规划器执行前8个",
+    "记录该次实际调用、预算ID、预测gain和真实时延；下次inference重新决策"
+  ],
+  "implementation_order": [
+    {
+      "stage": "A_接口与数值烟测",
+      "work": "新目录实现旁路probe和prefix扩展；先强制low/high，验证动作与独立固定mask一致；再验证A-B-A重放、reset和warmup隔离。",
+      "data": "预先固定的8个已暴露development状态，仅检查实现。",
+      "must_pass": [
+        "33+所选后缀=138或165，前缀仅运行一次",
+        "eager下probe开关不改变实际动作",
+        "eager分段执行与对应固定mask路径精确一致；compiled与eager按预声明数值容差比较，compiled同输入同状态重放要求一致",
+        "图输出不被下一次replay错误覆盖",
+        "真实选择器输入不含离线标签"
+      ]
+    },
+    {
+      "stage": "B_预测信号与实际成本并行筛查",
+      "work": "冻结候选mask，采集小规模新episode前缀及三种离线动作；拟合相同容量的对照读出；同时对已编译两档和新probe进行同机交错计时。",
+      "data": "旧170状态可用于开发诊断；新数据按完整episode分组，保留真实replanning序号。新确认任务需先审计历史暴露。",
+      "must_pass": [
+        "留出episode上相对prefix+motion对照存在稳定增量，而非仅训练拟合改善",
+        "同实际预算直方图离线随机对照呈现分配收益",
+        "probe与决策开销未吃掉被节约的后缀时间",
+        "未根据已暴露test挑特征后继续称其为盲测"
+      ]
+    },
+    {
+      "stage": "C_冻结后的新数据确认与闭环",
+      "work": "冻结信号、归一化、模型、阈值与两张ACS表；按episode和留出任务确认后，将一个候选接入真实动态rollout。",
+      "must_report": [
+        "逐次预算轨迹及一个rollout内的变化",
+        "成功率、每任务和配对差值区间",
+        "真实平均fresh block calls",
+        "含特征/同步/分派的完整infer_action中位数和尾时延",
+        "相同初态与随机种子的固定低档、高档、状态无关混合对照"
+      ]
+    }
+  ],
+  "evaluation_controls": {
+    "primary": [
+      "固定exchange138",
+      "固定global50",
+      "验证集冻结概率的状态无关两档混合",
+      "prefix+motion低维读出",
+      "相同基础特征+世界—动作交互信号"
+    ],
+    "mechanism": [
+      "世界信息强度或world-only小维度特征",
+      "同任务内打乱交互信号的离线分配诊断",
+      "相同probe站点的普通residual drift"
+    ],
+    "offline_cost_match": "同候选直方图的随机重分配和事后oracle只用于同状态动作保真诊断；不当作在线可实现的匹配策略。",
+    "online_cost_match": "状态无关混合概率、门控阈值均仅在验证集冻结，测试报告实际预算漂移和时延；不按测试误差重新校准。",
+    "uncertainty": "按task/episode聚类报告区间，避免把同一rollout相邻inference当独立样本；小样本P99仅描述。"
+  },
+  "decision_after_screen": {
+    "signal_works_cost_works": "进入一个冻结选择器的新数据确认和闭环SR。",
+    "signal_works_cost_fails": "仅优化该probe的实现或缩减统计，重测成本；不能声称整体加速。",
+    "signal_fails": "停止扩大预测器；检查交互信号与真实gain的关系、标签和候选可分配空间。",
+    "oracle_has_no_room": "调整研究工作点或候选库后重新冻结，避免在没有动态空间的位置训练门控。"
+  },
+  "related_artifacts": [
+    "RUNTIME_DESIGN.json",
+    "SIGNAL_DESIGN.json",
+    "EVIDENCE_AND_EXPERIMENTS.json"
+  ],
+  "gpu_jobs_submitted_in_this_exploration": 0
+}

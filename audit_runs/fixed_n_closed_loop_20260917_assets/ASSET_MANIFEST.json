@@ -1,0 +1,37 @@
+{
+  "checkpoint": {
+    "path": "libero_uncond_2cam224.pt",
+    "bytes": 12041735140,
+    "sha256": "1000437cfcf55c000094f79a2600634c502bcb5b492476b94bf8509883a49579"
+  },
+  "dataset_stats": {
+    "path": "libero_uncond_2cam224_dataset_stats.json",
+    "bytes": 40939,
+    "sha256": "30f81ad7d5076e97323e3328bce003e01a04cb21327b5bacd21bb72846768638"
+  },
+  "wan_text_encoder": {
+    "path": "models/DiffSynth-Studio/Wan-Series-Converted-Safetensors/models_t5_umt5-xxl-enc-bf16.safetensors",
+    "bytes": 11361845432,
+    "sha256": "d92de679881d38af9c89eff7bb1b6d6c9d96cb2b69831e4027e9ecabdd38eb23"
+  },
+  "wan_vae": {
+    "path": "models/DiffSynth-Studio/Wan-Series-Converted-Safetensors/Wan2.2_VAE.safetensors",
+    "bytes": 1409401152,
+    "sha256": "0e913a2ca571c75fcb63385a8edadcca73454af5842596cb1ad11e4142590996"
+  },
+  "wan_tokenizer": {
+    "path": "models/Wan-AI/Wan2.1-T2V-1.3B",
+    "files": 13,
+    "byte_identical_to": "/share/L202500128/ckpt/FastWAM/models/Wan-AI/Wan2.1-T2V-1.3B"
+  },
+  "fixed10_reference": {
+    "path": "reference/fixed_n10",
+    "episode_files": 36,
+    "byte_identical_to": "/share/L202500128/ckpt/FastWAM/audits/20260915_oracle_dynamic_n_v7/fixed_n10/oracle_dynamic_n_audit/fixed/episodes"
+  },
+  "adaptive_reference": {
+    "path": "reference/adaptive",
+    "episode_files": 36,
+    "byte_identical_to": "/share/L202500128/ckpt/FastWAM/audits/20260916_adaptive_closed_loop_v1/adaptive/adaptive_closed_loop/episodes"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "purpose": "Posthoc development follow-up after global unsupervised history world-action cluster inspection",
+  "motivation": "Global k3 geometry contained one cluster with2rescue9tie0harm. That observation used all states and label interpretation; it is not held-out evidence.",
+  "status_of_design": "Fixed before this additional cross-validation, but selected after inspecting earlier global clusters. No independent-validation claim.",
+  "cohort": "32 history states from5 task/scene groups;2rescues6harms24ties",
+  "families": ["history_phase", "history_video", "history_world_action"],
+  "feature_selection": "For history_video/history_world_action, discard all nuisance_columns; for history_phase, retain all phase/budget baseline columns. No label-based feature selection.",
+  "validation": "Leave one complete task/scene group out. Refit scaling, PCA, centroids and cluster scores on the remaining scenes. Never reuse global PCA coordinates or centroids.",
+  "preprocessing": "Training mean/std; remove constant coordinates through zeroing; train-only PCA with up to3 axes; deterministic loading sign. Preserve PCA variance scales, without coordinate whitening.",
+  "clustering": {"k": 3, "starts": 20, "seed": 20261115, "max_iterations": 100, "selection": "Minimum SSE only; labels never enter centroid fitting", "degenerate_case": "If fewer than3 distinct coordinates, actual k is their count, as implemented in frozen explore.kmeans"},
+  "test_assignment": "Nearest training centroid by squared Euclidean distance; deterministic argmin ties",
+  "cluster_score": "Training rescue-label mean weighted by classify.train_weights: equal scene mass first, then equal total positive/negative class mass. The second reweighting can alter scene masses. No smoothing or chosen-positive-cluster shortcut.",
+  "empty_cluster_fallback": "Training weighted rescue prevalence if a cluster has zero training weight; frozen kmeans normally ensures nonempty clusters.",
+  "threshold": 0.5,
+  "threshold_operator": ">=",
+  "hyperparameter_search": false,
+  "outputs": ["OOF AUC/AP and scene-equal versions", "rescueTP/harmFP/tieFP", "per-state score and assigned training cluster", "all train cluster members and labels", "positive case assigned-cluster members and whether it contains the only training rescue", "training-fitted PCA and centroids for each fold"],
+  "limits": ["Only2historyrescues. Holding out a rescue scene leaves only1trainingrescue.", "Cluster purity scores are weighted prototype scores, not calibrated deployment probabilities.", "Labels have informed many earlier experiments and this follow-up selection; this is development analysis.", "No new rollouts, GPU jobs, SR or rollout-speed measurements."]
+}

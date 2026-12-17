@@ -1,0 +1,28 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "zone": "cn-sh-01e",
+  "current_cci": "app-0tan0svc",
+  "current_cci_uid": "376e4b322d184716bed9fe44bc7adf05",
+  "current_cci_state": "RUNNING",
+  "current_cci_gpu_count": 0,
+  "current_cci_matches_hostname": true,
+  "afs_volume": "01995896-d54c-7816-90b3-0ce73bce9936",
+  "mounts": [
+    {"subdir": "/L202500128", "path": "/data"},
+    {"subdir": "/share-folder", "path": "/share"}
+  ],
+  "prior_fastwam_job": "pt-4zo5ysvz",
+  "prior_fastwam_job_state": "SUCCEEDED",
+  "prior_gpu_pool": "computing-cluster-01e",
+  "prior_gpu_spec": "N6lS.Iu.I10.1",
+  "prior_worker_count": 1,
+  "prior_requested_gpus": 1,
+  "prior_gpu_image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "current_quota_verified": false,
+  "h64_job_submitted": false,
+  "source_root": "/data/code/FastWAM",
+  "asset_root": "/data/code/FastWAM/data/robotwin_h64_assets",
+  "shared_pretrained_models": "/share/L202500128/ckpt/MemoryWAM/models",
+  "shared_action_bootstrap": "/share/L202500128/ckpt/MemoryWAM/formal_prep_1e235d2/ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt"
+}

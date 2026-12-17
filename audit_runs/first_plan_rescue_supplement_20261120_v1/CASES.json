@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "experiment": "first_plan_rescue_supplement_20261120_v1",
+  "tasks": {
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "scene_id": 1,
+        "cohort_id": 1,
+        "cohort_name": "far_handover_scene1_rescue",
+        "source_root": "stage_timing_shift_20261118_v1",
+        "source_canonical_scene_id": 1,
+        "scene_seed": 2026111902,
+        "source_manifest_sha256": "e397eac5b0e4086c3346bd1e9b8c5330d9b955e9afb29973d6d4b3e149ed0684",
+        "control_index": 3,
+        "source_control_case_id": 3,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0003.json",
+          "sha256": "1764ae72bea8de717879e517c55a2d59017e891dc3e4381ef1f92f8527a95dff"
+        },
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/pairs/handover_block/0001.json",
+          "sha256": "032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/first_plan_rescue_supplement_20261120_v1/pairs/handover_block/0001.json",
+        "pair_sha256": "032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+        "selection": "Missing first-plan-only baseline among the 11 known rescuable scenes",
+        "perturbation": {
+          "band": "far",
+          "object_attribute": "box",
+          "version": "native_xy_bands_v1",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ]
+        },
+        "case_id": 0,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p01_n1",
+        "start": 0,
+        "width": 1,
+        "window_plan_numbers1": [
+          1
+        ],
+        "execution": "new_rollout_required",
+        "source_fixed97_success": false
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "scene_id": 0,
+        "cohort_id": 0,
+        "cohort_name": "pilot_mug_scene1_rescue",
+        "source_root": "skill_stage_budget_20261117_v1",
+        "source_canonical_scene_id": 1,
+        "scene_seed": 2026112701,
+        "source_manifest_sha256": "b65318a415048302bd77c4c249537b0815d8722c51ce53b8af6d0becc26b30f3",
+        "control_index": 3,
+        "source_control_case_id": 3,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0003.json",
+          "sha256": "b43d5c940368dd4ec0d8cd5cfd2133f1c7d6be5df6ba3cf2ec4050af26d3646b"
+        },
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/hanging_mug/0001.json",
+          "sha256": "23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/first_plan_rescue_supplement_20261120_v1/pairs/hanging_mug/0000.json",
+        "pair_sha256": "23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+        "selection": "Missing first-plan-only baseline among the 11 known rescuable scenes",
+        "case_id": 0,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p01_n1",
+        "start": 0,
+        "width": 1,
+        "window_plan_numbers1": [
+          1
+        ],
+        "execution": "new_rollout_required",
+        "source_fixed97_success": false
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 2,
+        "cohort_id": 2,
+        "cohort_name": "near_mug_scene3_rescue",
+        "source_root": "stage_timing_shift_20261118_v1",
+        "source_canonical_scene_id": 3,
+        "scene_seed": 2026122100,
+        "source_manifest_sha256": "e397eac5b0e4086c3346bd1e9b8c5330d9b955e9afb29973d6d4b3e149ed0684",
+        "control_index": 9,
+        "source_control_case_id": 9,
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0009.json",
+          "sha256": "f4772c7e3b2644915edbb502bedfc2cae65ee7a3d80f1ec3606b1aa1291c728d"
+        },
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/pairs/hanging_mug/0003.json",
+          "sha256": "c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d"
+        },
+        "pair_path": "/data/code/FastWAM/audit_runs/first_plan_rescue_supplement_20261120_v1/pairs/hanging_mug/0002.json",
+        "pair_sha256": "c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+        "selection": "Missing first-plan-only baseline among the 11 known rescuable scenes",
+        "perturbation": {
+          "band": "near",
+          "object_attribute": "mug",
+          "version": "native_xy_bands_v1",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ]
+        },
+        "case_id": 1,
+        "kind": "window",
+        "arm": "window165",
+        "name": "boost_p01_n1",
+        "start": 0,
+        "width": 1,
+        "window_plan_numbers1": [
+          1
+        ],
+        "execution": "new_rollout_required",
+        "source_fixed97_success": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "task": "hanging_mug",
+      "scene_id": 0,
+      "cohort_id": 0,
+      "cohort_name": "pilot_mug_scene1_rescue",
+      "source_root": "skill_stage_budget_20261117_v1",
+      "source_canonical_scene_id": 1,
+      "scene_seed": 2026112701,
+      "source_manifest_sha256": "b65318a415048302bd77c4c249537b0815d8722c51ce53b8af6d0becc26b30f3",
+      "control_index": 3,
+      "source_control_case_id": 3,
+      "source_control": {
+        "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0003.json",
+        "sha256": "b43d5c940368dd4ec0d8cd5cfd2133f1c7d6be5df6ba3cf2ec4050af26d3646b"
+      },
+      "source_pair": {
+        "path": "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/hanging_mug/0001.json",
+        "sha256": "23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804"
+      },
+      "pair_path": "/data/code/FastWAM/audit_runs/first_plan_rescue_supplement_20261120_v1/pairs/hanging_mug/0000.json",
+      "pair_sha256": "23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+      "selection": "Missing first-plan-only baseline among the 11 known rescuable scenes",
+      "case_id": 0,
+      "kind": "window",
+      "arm": "window165",
+      "name": "boost_p01_n1",
+      "start": 0,
+      "width": 1,
+      "window_plan_numbers1": [
+        1
+      ],
+      "execution": "new_rollout_required",
+      "source_fixed97_success": false
+    },
+    {
+      "task": "handover_block",
+      "scene_id": 1,
+      "cohort_id": 1,
+      "cohort_name": "far_handover_scene1_rescue",
+      "source_root": "stage_timing_shift_20261118_v1",
+      "source_canonical_scene_id": 1,
+      "scene_seed": 2026111902,
+      "source_manifest_sha256": "e397eac5b0e4086c3346bd1e9b8c5330d9b955e9afb29973d6d4b3e149ed0684",
+      "control_index": 3,
+      "source_control_case_id": 3,
+      "source_control": {
+        "path": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0003.json",
+        "sha256": "1764ae72bea8de717879e517c55a2d59017e891dc3e4381ef1f92f8527a95dff"
+      },
+      "source_pair": {
+        "path": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/pairs/handover_block/0001.json",
+        "sha256": "032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1"
+      },
+      "pair_path": "/data/code/FastWAM/audit_runs/first_plan_rescue_supplement_20261120_v1/pairs/handover_block/0001.json",
+      "pair_sha256": "032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+      "selection": "Missing first-plan-only baseline among the 11 known rescuable scenes",
+      "perturbation": {
+        "band": "far",
+        "object_attribute": "box",
+        "version": "native_xy_bands_v1",
+        "xlim": [
+          -0.065,
+          -0.055
+        ],
+        "ylim": [
+          0.225,
+          0.245
+        ]
+      },
+      "case_id": 0,
+      "kind": "window",
+      "arm": "window165",
+      "name": "boost_p01_n1",
+      "start": 0,
+      "width": 1,
+      "window_plan_numbers1": [
+        1
+      ],
+      "execution": "new_rollout_required",
+      "source_fixed97_success": false
+    },
+    {
+      "task": "hanging_mug",
+      "scene_id": 2,
+      "cohort_id": 2,
+      "cohort_name": "near_mug_scene3_rescue",
+      "source_root": "stage_timing_shift_20261118_v1",
+      "source_canonical_scene_id": 3,
+      "scene_seed": 2026122100,
+      "source_manifest_sha256": "e397eac5b0e4086c3346bd1e9b8c5330d9b955e9afb29973d6d4b3e149ed0684",
+      "control_index": 9,
+      "source_control_case_id": 9,
+      "source_control": {
+        "path": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0009.json",
+        "sha256": "f4772c7e3b2644915edbb502bedfc2cae65ee7a3d80f1ec3606b1aa1291c728d"
+      },
+      "source_pair": {
+        "path": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/pairs/hanging_mug/0003.json",
+        "sha256": "c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d"
+      },
+      "pair_path": "/data/code/FastWAM/audit_runs/first_plan_rescue_supplement_20261120_v1/pairs/hanging_mug/0002.json",
+      "pair_sha256": "c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+      "selection": "Missing first-plan-only baseline among the 11 known rescuable scenes",
+      "perturbation": {
+        "band": "near",
+        "object_attribute": "mug",
+        "version": "native_xy_bands_v1",
+        "xlim": [
+          -0.245,
+          -0.235
+        ],
+        "ylim": [
+          -0.049,
+          -0.039
+        ]
+      },
+      "case_id": 1,
+      "kind": "window",
+      "arm": "window165",
+      "name": "boost_p01_n1",
+      "start": 0,
+      "width": 1,
+      "window_plan_numbers1": [
+        1
+      ],
+      "execution": "new_rollout_required",
+      "source_fixed97_success": false
+    }
+  ],
+  "existing_interventions": [],
+  "source_files": {
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/CASES.json": "6ba83345ec9ae6581d6204a971d531e4fca119f9fb894837008fff46d0cb85c0",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/MANIFEST.json": "b65318a415048302bd77c4c249537b0815d8722c51ce53b8af6d0becc26b30f3",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/SCHEDULES.json": "ff8f3b5e7cc4946db6f1b6ad11e2973f69db3e9ea6c3872c8f1d19c513e6b9f0",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/pairs/hanging_mug/0001.json": "23413834e482253c92e9d2d35b33c07b72d2ae3f4102edcef6b2455caf06d804",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0003.json": "b43d5c940368dd4ec0d8cd5cfd2133f1c7d6be5df6ba3cf2ec4050af26d3646b",
+    "/data/code/FastWAM/audit_runs/skill_stage_budget_20261117_v1/runs/hanging_mug/search/episodes/0004.json": "26181eec1a4aa85ac611d3e5275228cdb199d8a9d3dbf1d18412f5af846853a2",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/CASES.json": "404e41cb89c012bf9963d3c8ce1dff42a3cf55219b49b6f8dceb06a41a267189",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/MANIFEST.json": "e397eac5b0e4086c3346bd1e9b8c5330d9b955e9afb29973d6d4b3e149ed0684",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/SCHEDULES.json": "ff8f3b5e7cc4946db6f1b6ad11e2973f69db3e9ea6c3872c8f1d19c513e6b9f0",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/pairs/handover_block/0001.json": "032e6b93ed3cf424179ea68222a191a31305f11db1228a037e3c086ad631e6e1",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/pairs/hanging_mug/0000.json": "9664670669984876dd00d80ee2d69a6cbbbe1ba45fbfccd82671f0450a9da50c",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/pairs/hanging_mug/0003.json": "c52c42ed7f13709bc539793f4cbded50eef66b4c1365888212999087acf8c27d",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/pairs/hanging_mug/0005.json": "33c0254ca268c2bd5fa3c871caec98c3419233937a6ff3de61e619bb5f6d7582",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0003.json": "1764ae72bea8de717879e517c55a2d59017e891dc3e4381ef1f92f8527a95dff",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0004.json": "64a9a1439bcfe25823caa5b22cc3afb58afe60bf0766e7d1f71b8fb2922218dd",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0005.json": "27604c2d86354bdcbdc20a85426f57e00b2d5d90842c718470b257c4e5cab006",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0000.json": "aa6e47463a45e84b50d42dfad945a0624af10c63d82db6aa0cfd5f950bd0f8d8",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0001.json": "23470b1e14594f38e3a36689ecb7c565a359b463d44e4092af361126b47508d4",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0002.json": "f09ed008ea9a7ef38ef88ae3c0b29697fc045d720a1f889080f59b99cc251832",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0009.json": "f4772c7e3b2644915edbb502bedfc2cae65ee7a3d80f1ec3606b1aa1291c728d",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0010.json": "90cf8f1476f285f36e4b5344828ef07cf98fac0fa4d4e6c8b9f67cff8801aea0",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0011.json": "c64aeb3df2493b9a00b613cfab1beab60b220f9ba35d42b846de43971cc708c2",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0015.json": "47e6d499b2c2b68e4ad1fc98ca653da395ce5c21a5f81e4dd71191a497518d1b",
+    "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0016.json": "95978381e45daba73610243a100a457e9ccb190879393ce449f9d43e4e5924fe"
+  },
+  "expected_new_count": 3,
+  "existing_count": 0,
+  "expected_grid_count": 3,
+  "independent_scenes": 3,
+  "all_new_windows_run_even_after_success": true,
+  "selection": "Complete p1-only measurement for the 3 missing scenes among 11 prior rescues"
+}

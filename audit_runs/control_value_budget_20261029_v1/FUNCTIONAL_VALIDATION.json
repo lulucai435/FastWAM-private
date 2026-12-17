@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "Nonorthogonal decoder with unequal norms and nonunit scale maps Q to actual action MSE",
+    "Finite-difference half/base/double scales agree on known linear continuation",
+    "BF16 actual central projection and off-direction distortion measured",
+    "Observer preserves hidden/cache without patch and excludes future states",
+    "Offline stream patch leaves cached residual explicit and unchanged",
+    "Matched pooled Q feature agrees with uniform-mode action error",
+    "Actual mask runtime: observer equality,300/232/165/97 call counts,and identical prefix across budgets"
+  ]
+}

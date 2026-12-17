@@ -1,0 +1,11 @@
+{
+  "result": "PASS",
+  "archive": "FastWAM_world_action_value_transfer_20261107_v1.tar.gz",
+  "archive_size": 11815081,
+  "archive_sha256": "016b4204e186fe3f1fa39dbecdc971943b8f8ecf7c9b57ee289ffd0c3a5a6460",
+  "file_count": 506,
+  "stage_file_count": 502,
+  "probe_manifest_entries": 141,
+  "probe_manifest_verified": "141/141 source and staging SHA-256 exact",
+  "verified": "tar extraction and per-file size/SHA256 match"
+}

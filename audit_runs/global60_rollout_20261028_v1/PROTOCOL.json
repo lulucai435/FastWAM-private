@@ -1,0 +1,123 @@
+{
+  "tasks": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_laptop",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "methods": [
+    "global60_cg"
+  ],
+  "episodes_per_task_method": 20,
+  "expected_rollouts": 240,
+  "shards": 4,
+  "task_partition": "Four disjoint shards of3tasks;20paired episodes/task; dustbin last in shard3",
+  "condition": "demo_clean",
+  "instruction_type": "unseen",
+  "language_candidate_count": 100,
+  "seed": 42,
+  "scene_seed_start": 4300000,
+  "max_scene_candidates_per_task": 1000,
+  "pairing": "Full expert-admitted scenes, serialized setup RNG, exact initial camera/proprio hashes and actor poses; same instruction and action noise seed42; policy outcomes never filter scenes",
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "schedules": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/SCHEDULES.json",
+  "selector": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/selector/SELECTOR.json",
+  "selector_frozen": true,
+  "retraining": false,
+  "budgets": [
+    0,
+    25,
+    40,
+    50,
+    60,
+    65,
+    70,
+    75
+  ],
+  "dynamic_tolerances": [
+    0.005,
+    0.003
+  ],
+  "full_baseline": "Native full action computation with Compile+CUDA Graph; no probe",
+  "primary_metrics": [
+    "per-task SR",
+    "macro SR",
+    "paired SR delta with task/episode bootstrap CI",
+    "actual planning latency",
+    "budget histogram",
+    "episode steps and replans"
+  ],
+  "timing": "Steady infer_action includes probe/decision/copies, excludes preprocessing/warmup/simulation; also record rollout wall and warmup separately",
+  "recovery": "Verified per-episode continuation within this extension; canonical scenes always read from parent; zero automatic retries",
+  "limitations": [
+    "20 trials per task is a limited formal evaluation, not the native100-trial default",
+    "All12 tasks used for similarity calibration and predictor development; unseen instructions do not imply unseen tasks",
+    "Compiled backend differences can affect SR; Full is the deployment baseline, not expert actions"
+  ],
+  "comparison_methods": [
+    "full_cg",
+    "global50_cg",
+    "global60_cg"
+  ],
+  "task_order": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "stack_blocks_three",
+    "open_laptop",
+    "put_bottles_dustbin"
+  ],
+  "parent": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1",
+  "parent_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+  "dependency": "Read-only canonical scenes; wait<=3hours/task for missing scenes; incomplete dependency exits rather than substituting/excluding episodes",
+  "fixed_budgets": [
+    60
+  ],
+  "fixed_layer_calls": {
+    "60": 138
+  },
+  "budget_denominator": "162 of270 eligible layer calls skipped;138 of300 calls recomputed",
+  "execution": "Monolithic Compile+CUDA Graph fixed mask; no online probe or predictor; same fresh video prefill as Global50",
+  "shard_tasks": {
+    "0": [
+      "adjust_bottle",
+      "handover_block",
+      "place_burger_fries"
+    ],
+    "1": [
+      "beat_block_hammer",
+      "hanging_mug",
+      "stack_blocks_three"
+    ],
+    "2": [
+      "blocks_ranking_rgb",
+      "open_microwave",
+      "open_laptop"
+    ],
+    "3": [
+      "click_alarmclock",
+      "place_a2b_left",
+      "put_bottles_dustbin"
+    ]
+  },
+  "authorization": "用户：再跑一个global60的12个任务的eval吧，我想看看SR",
+  "canonical_scene_producer": "pt-5f8957fo",
+  "reuse_source": "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1"
+}

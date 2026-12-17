@@ -1,0 +1,26 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/acs50_10scenes_20261126_v1/CASES.json": "eb54ea544fd4dfcca9c53ec8637e862b8b9f0ad77e5bef631d8ab1fa6ce7ecaa",
+    "/data/code/FastWAM/audit_runs/acs50_10scenes_20261126_v1/MANIFEST.json": "1ba7ff215a85229056db6df257eccba1931cd234567aae23a4944e3e1494770c",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/CASES.json": "bbfd823681de257181a0dd5fe68a9321a7e3bda2d2f5ebb1f89422682021c1de",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/PROTOCOL.json": "ebdcfa87f6c59eac0674abd17da3699470c068d650cf2ebf4e5f7f7925ef3d1d",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/analyze.py": "9c3bc6109367ac1dcf612f206ff98275331803d5a001bd4bcbf623a757f504fd",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/budget_router.py": "4e19d29d9c95a5e47d2578379525870ce035b31ba6cc0d3bb03828339e98fa07",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/cohort.py": "5d60662b1ab56f00a18d61715fcccf4f20dfb835d978a2d78ae4c8c28fa9d96b",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/common.py": "24b116df7c3d64890c8bf72c7013e8242808cb6fc2b192f9f2065a615404a302",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/eval_paired.py": "47d8c425328f6ab9315137d4e6655991a8cc160d01187d8662b3362a6b805de3",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/native_recovery.py": "ca24103131a7e2fbc4010ddec1ac0febc4dc6c0295e0ba0bae66624e958aaa40",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/prepare.py": "a8a0c401db77646eb66535ced21cb69d04a067d22d5be8efc338ffa67ce2ebd9",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/reuse.py": "bee12623b6772b74811c257e14b793484364375c9eab78c881f375e7bfcd5189",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/runner.py": "86df9d2bc536c2adaef28e95dceb900ddab974385db8a8801a5521363c2b4e07",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/runtime_env.sh": "32dddb6b54ae403e868e2606765d008fa576c41c80466f6d4380fca70d28e237",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/score.py": "f76dba0f672aa8f1a737aa0d3418fcf8a1d21cfb6927051949b12cc2f36ab450",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/sr_adapter.py": "d731d831132a0697716eb0dc4580d3edf00e1e165ba82d273f3de42ab12c2ba6",
+    "/data/code/FastWAM/audit_runs/bac50_10scenes_20261126_v1/worker.sh": "f7942a069a3286ab106afca144ace14a696610c535f740a3ef7dd39ff2853038",
+    "/data/code/FastWAM/audit_runs/full_bac50_sr_20261125_v1/CALIBRATION_COMPLETE.json": "1513ed043045aea76a644a5333609ee4f55c3bce29d50a399a7081ba7652be80",
+    "/data/code/FastWAM/audit_runs/full_bac50_sr_20261125_v1/SCHEDULES.json": "6748086cd2e423ec59167e97bf360c367fc2e1059881f4f989a27030dd488ba5",
+    "/data/code/FastWAM/audit_runs/full_bac50_sr_20261125_v1/closed_loop/MANIFEST.json": "33affbd63d387f125c25fdbf352de7f46f25ca72dd1e1c01c263111b70c6cdcd"
+  },
+  "source_manifest_sha256": "1ba7ff215a85229056db6df257eccba1931cd234567aae23a4944e3e1494770c",
+  "previous_manifest_sha256": "33affbd63d387f125c25fdbf352de7f46f25ca72dd1e1c01c263111b70c6cdcd"
+}

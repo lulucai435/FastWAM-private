@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "observed_time": 1793987409.1458225,
+  "checks": [
+    "Both runner/report AST parse",
+    "Runner imported with /data/code/FastWAM/.venv/bin/python without loading a model",
+    "Numeric error self-reference zero and configured gate rejects RMSE=1",
+    "Synthetic eight-state report aggregates expected mean RMSE and baseline latency ratio",
+    "Report refuses altered state metrics hash"
+  ],
+  "gpu_executed": false,
+  "model_loaded": false,
+  "source_sha256": {
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/run_experiment.py": "d1f31a80b8517a1010433f63d06ac9d1536cd9850d5187d9530c08c6ff3e78c7",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/report.py": "534df2f07751f90e33642d8f97c761ecb117018b2bd32151f97ec83021db9c05"
+  },
+  "test_artifacts": "Temporary /tmp fixture automatically removed; tests ran in preceding tool executions, not rerun for this record"
+}

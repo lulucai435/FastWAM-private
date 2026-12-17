@@ -1,0 +1,19 @@
+{
+  "job_id": "pt-yvq722lu",
+  "state_at_submission": "STARTING",
+  "previous_failed_jobs": [
+    "pt-t41vs0gz",
+    "pt-aydp5z74"
+  ],
+  "correction": "Explicitly resolve EVALUATION.output_dir; full local Hydra config save passed",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "gpus": 1,
+  "quota": "SPOT",
+  "retry_times": 0,
+  "output": "/data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/results_v3",
+  "startup_script": "bash /data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/frozen_v3_fix2/run_gate_a.sh",
+  "create_time": "2026-09-28T02:31:59+08:00"
+}

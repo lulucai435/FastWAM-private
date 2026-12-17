@@ -1,0 +1,41 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "priority": "NORMAL",
+  "quota_type": "spot",
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "status": "prepared_pending_exact_target_authorization",
+  "purpose": "Pilot the frozen Phase B single-edge screen on development state 0, preserving action tensors for later joint-intervention reuse.",
+  "job_name": "fastwam-robotwin-head-redundancy-phase-b-single-pilot-v1-spot",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "requested_gpus": 1,
+  "automatic_fault_tolerance": false,
+  "max_create_attempts": 1,
+  "worker_timeout": "1h",
+  "source": "/data/code/FastWAM/audit_runs/head_redundancy_audit/pairwise_source_v3",
+  "source_manifest_sha256": "a9bca2cd77fa4d2ed06886164aca03ba5c5e2d527c2a37fdfc0fc2055690a3e5",
+  "candidate_pairs_path": "/data/code/FastWAM/audit_runs/head_redundancy_audit/pair_selection_v1/candidate_pairs.json",
+  "candidate_pairs_sha256": "8651bc3f5b7c8c045b29d683b6a437f74e13d786ceeef5f4eff65b166f48be4b",
+  "control_pool_path": "/data/code/FastWAM/audit_runs/head_redundancy_audit/pair_selection_v1/control_pool.json",
+  "control_pool_sha256": "dc487e4a5bed27776f60a0a1ad4632f3a6d1d3460fc39ba33acd15cd3a64c61d",
+  "state_ids": [
+    0
+  ],
+  "candidate_pairs": 67,
+  "screen_edges": 421,
+  "model_inferences": 423,
+  "model_inference_breakdown": {
+    "baseline": 1,
+    "sham": 1,
+    "single_edge_deletion": 421
+  },
+  "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_b_single_screen_pilot_v1",
+  "durable_log": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_b_single_screen_pilot_v1.worker.log",
+  "training": false,
+  "environment_rollouts": 0,
+  "joint_interventions": 0,
+  "command": "timeout --signal=TERM --kill-after=30s 1h bash /data/code/FastWAM/audit_runs/head_redundancy_audit/pairwise_source_v3/worker_single_screen.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_b_single_screen_pilot_v1 /data/code/FastWAM/audit_runs/head_redundancy_audit/pair_selection_v1/control_pool.json --state-ids 0"
+}

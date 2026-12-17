@@ -1,0 +1,1 @@
+../../../robotwin_root/script/add_annotation.py

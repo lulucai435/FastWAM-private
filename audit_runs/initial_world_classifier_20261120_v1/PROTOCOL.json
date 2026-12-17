@@ -1,0 +1,35 @@
+{
+  "experiment": "initial_world_classifier_20261120_v1",
+  "purpose": "Learn whether only the first inference should use165 instead of97",
+  "input_collection": "Restore only canonical initial states; execute no policy action or full rollout",
+  "feature": "Native current-observation video V pooled at layers9/19/29 over head/left/right cameras; proprio",
+  "action_blocks_for_features": 0,
+  "future_observations_used": false,
+  "complete_high_action_used": false,
+  "models": [
+    "task_only",
+    "proprio_only",
+    "world_only",
+    "world_proprio"
+  ],
+  "learning": {
+    "kind": "class-balanced L2 logistic",
+    "penalty": 1.0,
+    "threshold": 0.5,
+    "pca_components": 8,
+    "preprocessing": "fit within each training fold",
+    "unit": "whole canonical scene"
+  },
+  "execution_order": [
+    "initial_inputs",
+    "world_prefill",
+    "CPU_classifier",
+    "resume_remaining5_failed_rollouts"
+  ],
+  "success_guards_cancelled": 102,
+  "limitations": [
+    "Development sample selected/exposed in previous experiments",
+    "Only9 known first-upgrade rescues at this snapshot",
+    "Classification recall and false upgrades are not measured policy SR"
+  ]
+}

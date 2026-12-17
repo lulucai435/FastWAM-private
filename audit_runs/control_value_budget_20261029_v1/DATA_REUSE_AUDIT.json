@@ -1,0 +1,52 @@
+{
+  "exploratory": true,
+  "not_fresh_blind_test": true,
+  "episodes": {
+    "train": [
+      20,
+      1020,
+      1520,
+      2520,
+      4520,
+      5520,
+      9020,
+      9520,
+      11020,
+      13520,
+      21020,
+      24520
+    ],
+    "validation": [
+      240,
+      1240,
+      1740,
+      2740,
+      4740,
+      5740,
+      9240,
+      9740,
+      11240,
+      13740,
+      21240,
+      24740
+    ],
+    "test": [
+      400,
+      1400,
+      1900,
+      2900,
+      4900,
+      5900,
+      9400,
+      9900,
+      11400,
+      13900,
+      21400,
+      24900
+    ]
+  },
+  "parent_inputs": {
+    "development": "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1/jobs/development/inputs/INPUTS.json",
+    "test": "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1/jobs/test/inputs/INPUTS.json"
+  }
+}

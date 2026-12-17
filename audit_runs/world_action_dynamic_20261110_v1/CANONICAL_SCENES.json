@@ -1,0 +1,26 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/adjust_bottle/0000.json": "83423e51116f79fe97518f9fd9ce6cdcd02cc73a68b619481196ba9efad59be5",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/adjust_bottle/0001.json": "831dde237caffed827c181cf8903f98678edd73955cf17b527377269c6ddecfe",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/adjust_bottle/0002.json": "175b3761e2aae69782a44907000258f2df2b37c0575d1000c1486c0bb191d995",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/adjust_bottle/0003.json": "0a1e67e0e20c72081054d86a601ad6b02294fc96ca73209032b9f9d13256b944",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/adjust_bottle/0004.json": "e89911de1db6914458669ee43a04b6ceba3b757b8c8397c8d29226eca7073926",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0000.json": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0001.json": "669e2585f4c8f1e553975c148989d7f3a9327f794df58c391cb998a141c1b637",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0002.json": "62e750724c8fdbc91e0843a201fb9839ee98be9c8738beac52607b44c11412cb",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0003.json": "73af43bd068f69ff91b1f0c938ce56d37ecefba45d30681a40f5fecbf26dd889",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/click_alarmclock/0004.json": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/open_laptop/0000.json": "5baf3d3e4e53d2196d1c9256eb8549122d5798a9b240df68cb848f81ded89c82",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/open_laptop/0001.json": "c34903da9b93dc0fb8fb4cfc9d7890a899637e6bd68a02db51fffb3e506cd6dc",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/open_laptop/0002.json": "00f9a28da19c017f0a49fc174e045021d3d4f8f47852f38a424b0ca7a30534af",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/open_laptop/0003.json": "0ffa22071d8f9c7c282db46a47a226f7b8637709baa4379bb948c865e2ae1a44",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/open_laptop/0004.json": "4ec3f1c8a6fb34d44d705506559e336caaa556fc6d3f17f0be34f2a2fc7afb9e",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0000.json": "f043225bda444d6877226153b38e34c312c3585952e463d1e7cbda4f70f75d22",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0001.json": "1220054467dbbfedf6a5148d1125ac231c83377531a5e9b0f0984c68f0b204f7",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0002.json": "cdb16930dec505f9d19794fff71c4f7835c09f9b9537ae9c2f5621535c91c4d6",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0003.json": "9cc2bd6c66434c7895aecb513f4346319c67425577272911a6ad07cdd4a1a9c0",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/place_burger_fries/0004.json": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01"
+  },
+  "count": 120,
+  "outcome_filtering": false
+}

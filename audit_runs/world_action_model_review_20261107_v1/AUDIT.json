@@ -1,0 +1,373 @@
+{
+  "status": "audited_complete",
+  "source_pins_verified": 130,
+  "states_verified": 8,
+  "recomputed_scalar_action_error_checks": 576,
+  "receipts_verified": true,
+  "graph_arrays_equal_compiled": true,
+  "recorded_gpu_checks_passed": true,
+  "world_branch_counts_verified": true,
+  "baseline": {
+    "n": 8,
+    "rmse8_mean": 0.0022543261178101658,
+    "rmse32_mean": 0.002276147875037037,
+    "rmse8_max_state": 0.0030902290510483104,
+    "rmse8_vs_nomask_mean": 0.0,
+    "rmse8_vs_fresh_split_mean": 0.002413202439113229,
+    "floor_confounded_states": 0,
+    "actual_counts": {
+      "block": 300,
+      "joint": 300,
+      "world": 0,
+      "action": 0,
+      "world_cache_hit": 0
+    },
+    "mean_state_median_ms": {
+      "action_event": 36.64865938822428,
+      "action_wall": 36.38204179393748,
+      "model_wall": 129.3966630473733
+    },
+    "mean_state_p95_ms": {
+      "action_event": 36.86821908950806,
+      "action_wall": 36.476133887966476,
+      "model_wall": 145.04140431527048
+    },
+    "latency_reduction_vs_nomask": {
+      "action_event": 0.0,
+      "action_wall": 0.0,
+      "model_wall": 0.0
+    }
+  },
+  "comparisons": {
+    "worldcache2_terminal": {
+      "action_wall_ms": 36.17300038846831,
+      "full_wall_ms": 136.34237623773515,
+      "action_wall_reduction": 0.005745730452764386,
+      "full_wall_reduction": -0.05367768400502704,
+      "faster_action_states": 8,
+      "faster_full_wall_states": 2,
+      "faster_full_wall_same_round_pairs": 15,
+      "same_round_pairs": 56,
+      "same_round_delta_mean_ms": 6.020989634894899,
+      "same_round_delta_median_ms": 4.491644911468029,
+      "same_round_delta_iqr_ms": [
+        -0.6003514863550663,
+        13.293199241161346
+      ],
+      "mean_within_state_full_wall_range_ms": 28.275934513658285,
+      "mean_within_state_action_wall_range_ms": 0.2859163408478107,
+      "per_state": [
+        {
+          "state_id": "train:0",
+          "task": "adjust_bottle",
+          "action_median_delta_ms": -0.17251012225946027,
+          "model_median_delta_ms": 14.198234304785728,
+          "same_round_model_delta_ms": [
+            1.325296238064766,
+            25.125758722424507,
+            19.982358440756798,
+            5.913013592362404,
+            30.66970594227314,
+            11.644227430224419,
+            2.490127459168434
+          ],
+          "same_round_faster": 0
+        },
+        {
+          "state_id": "train:6",
+          "task": "blocks_ranking_rgb",
+          "action_median_delta_ms": -0.25690843661626417,
+          "model_median_delta_ms": -9.471647441387177,
+          "same_round_model_delta_ms": [
+            -1.3107024133205414,
+            -1.3225395232439041,
+            -2.597358077764511,
+            -13.951916247606277,
+            -11.309891939163208,
+            -4.272060468792915,
+            9.690040722489357
+          ],
+          "same_round_faster": 6
+        },
+        {
+          "state_id": "train:12",
+          "task": "blocks_ranking_size",
+          "action_median_delta_ms": -0.16156211495399475,
+          "model_median_delta_ms": 18.266022205352783,
+          "same_round_model_delta_ms": [
+            30.862856656312943,
+            11.913768947124481,
+            57.68739990890026,
+            7.380595430731773,
+            7.049147039651871,
+            29.40681017935276,
+            13.340802863240242
+          ],
+          "same_round_faster": 0
+        },
+        {
+          "state_id": "train:18",
+          "task": "click_alarmclock",
+          "action_median_delta_ms": -0.23015712698300916,
+          "model_median_delta_ms": 24.81132559478283,
+          "same_round_model_delta_ms": [
+            34.330299124121666,
+            24.489354342222214,
+            38.5135505348444,
+            12.616181746125221,
+            4.528354853391647,
+            15.045545995235443,
+            -30.92426247894764
+          ],
+          "same_round_faster": 1
+        },
+        {
+          "state_id": "train:24",
+          "task": "click_bell",
+          "action_median_delta_ms": -0.19206975897153455,
+          "model_median_delta_ms": -2.640616148710251,
+          "same_round_model_delta_ms": [
+            -13.562362641096115,
+            11.078940704464912,
+            4.454934969544411,
+            6.154527887701988,
+            0.9246319532394409,
+            -4.736060276627541,
+            -55.72197772562504
+          ],
+          "same_round_faster": 3
+        },
+        {
+          "state_id": "train:30",
+          "task": "handover_block",
+          "action_median_delta_ms": -0.2073918779691013,
+          "model_median_delta_ms": 5.921509116888046,
+          "same_round_model_delta_ms": [
+            16.18204265832901,
+            3.420153632760048,
+            1.8430165946483612,
+            4.135197028517723,
+            7.745729759335518,
+            6.071781739592552,
+            13.277331367135048
+          ],
+          "same_round_faster": 0
+        },
+        {
+          "state_id": "train:36",
+          "task": "hanging_mug",
+          "action_median_delta_ms": -0.1892770330111162,
+          "model_median_delta_ms": 2.26503424346447,
+          "same_round_model_delta_ms": [
+            6.111385300755501,
+            -0.36356784403324127,
+            23.881834000349045,
+            3.114689141511917,
+            3.7919804453849792,
+            -15.661658719182014,
+            -27.32042968273163
+          ],
+          "same_round_faster": 3
+        },
+        {
+          "state_id": "train:42",
+          "task": "open_laptop",
+          "action_median_delta_ms": -0.2624547729889528,
+          "model_median_delta_ms": 2.2158436477184296,
+          "same_round_model_delta_ms": [
+            17.4937192350626,
+            2.2158436477184296,
+            -6.119564175605774,
+            2.2857431322336197,
+            -5.4224953055381775,
+            2.263324335217476,
+            1.3202633708715439
+          ],
+          "same_round_faster": 2
+        }
+      ]
+    },
+    "worldcache4_terminal": {
+      "action_wall_ms": 35.68982977109651,
+      "full_wall_ms": 133.61415383405983,
+      "action_wall_reduction": 0.01902620052941384,
+      "full_wall_reduction": -0.03259350502062386,
+      "faster_action_states": 8,
+      "faster_full_wall_states": 2,
+      "faster_full_wall_same_round_pairs": 23,
+      "same_round_pairs": 56,
+      "same_round_delta_mean_ms": 4.693476782579507,
+      "same_round_delta_median_ms": 3.6832960322499275,
+      "same_round_delta_iqr_ms": [
+        -4.677542019635439,
+        12.074704747647047
+      ],
+      "mean_within_state_full_wall_range_ms": 31.37292747851461,
+      "mean_within_state_action_wall_range_ms": 0.2835501994316787,
+      "per_state": [
+        {
+          "state_id": "train:0",
+          "task": "adjust_bottle",
+          "action_median_delta_ms": -0.7042344659566879,
+          "model_median_delta_ms": 2.5199279189109802,
+          "same_round_model_delta_ms": [
+            -4.401331767439842,
+            15.323502942919731,
+            15.287734568119049,
+            9.129589423537254,
+            -13.469722121953964,
+            30.939392745494843,
+            -8.902432397007942
+          ],
+          "same_round_faster": 3
+        },
+        {
+          "state_id": "train:6",
+          "task": "blocks_ranking_rgb",
+          "action_median_delta_ms": -0.7291690756877287,
+          "model_median_delta_ms": 2.9006358236074448,
+          "same_round_model_delta_ms": [
+            21.381981670856476,
+            -2.6989784091711044,
+            5.487343296408653,
+            -21.465467289090157,
+            -13.609729707241058,
+            -2.188578248023987,
+            10.048067197203636
+          ],
+          "same_round_faster": 4
+        },
+        {
+          "state_id": "train:12",
+          "task": "blocks_ranking_size",
+          "action_median_delta_ms": -0.6423704326152802,
+          "model_median_delta_ms": 16.18441380560398,
+          "same_round_model_delta_ms": [
+            7.715918123722076,
+            20.120050758123398,
+            14.1370240598917,
+            32.19466097652912,
+            2.123091369867325,
+            21.20194584131241,
+            39.09006156027317
+          ],
+          "same_round_faster": 0
+        },
+        {
+          "state_id": "train:18",
+          "task": "click_alarmclock",
+          "action_median_delta_ms": -0.6402103851238863,
+          "model_median_delta_ms": 13.034189119935036,
+          "same_round_model_delta_ms": [
+            37.73731738328934,
+            13.096552342176437,
+            27.71824039518833,
+            -7.029352709650993,
+            8.377188816666603,
+            11.269085109233856,
+            -26.357702910900116
+          ],
+          "same_round_faster": 2
+        },
+        {
+          "state_id": "train:24",
+          "task": "click_bell",
+          "action_median_delta_ms": -0.6848033517599106,
+          "model_median_delta_ms": 1.12139992415905,
+          "same_round_model_delta_ms": [
+            -5.754588171839714,
+            5.680190399289131,
+            -11.985229328274727,
+            8.670318871736526,
+            7.515309378504753,
+            11.734088882803917,
+            -0.16021355986595154
+          ],
+          "same_round_faster": 3
+        },
+        {
+          "state_id": "train:30",
+          "task": "handover_block",
+          "action_median_delta_ms": -0.7232750455538408,
+          "model_median_delta_ms": 5.544023588299751,
+          "same_round_model_delta_ms": [
+            8.490566164255142,
+            1.9994210451841354,
+            9.838659316301346,
+            17.52541773021221,
+            -2.1585989743471146,
+            10.375028476119041,
+            -5.780749022960663
+          ],
+          "same_round_faster": 2
+        },
+        {
+          "state_id": "train:36",
+          "task": "hanging_mug",
+          "action_median_delta_ms": -0.7201861590147018,
+          "model_median_delta_ms": -2.1094437688589096,
+          "same_round_model_delta_ms": [
+            -2.983078360557556,
+            2.551807090640068,
+            1.8424652516841888,
+            24.98331293463707,
+            -0.5824975669384003,
+            -19.054332748055458,
+            -20.31494677066803
+          ],
+          "same_round_faster": 4
+        },
+        {
+          "state_id": "train:42",
+          "task": "open_laptop",
+          "action_median_delta_ms": -0.6934472670157703,
+          "model_median_delta_ms": -5.455220118165016,
+          "same_round_model_delta_ms": [
+            4.814784973859787,
+            -7.707569748163223,
+            -8.12588632106781,
+            0.9871479123830795,
+            -4.182618111371994,
+            -5.506172776222229,
+            -2.1327901631593704
+          ],
+          "same_round_faster": 5
+        }
+      ]
+    }
+  },
+  "decision": "No observed end-to-end gain; does not pass predeclared expansion gate. Do not expand SR for this implementation.",
+  "interpretation": "Measured full-call time is noisy; do not infer intrinsic cache slowdown or attribute all excess to upstream overhead.",
+  "source_sha256": {
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/MANIFEST.json": "fba6719d512fb4f86d688009d3a400a6a329a8363e846759035f6c862b5878f8",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/RESULTS.json": "465098d63f7654bc1af1a8608d2bf1d3e03ee6bdc3aee8c8108de28642b3eb05",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/REPORT_ZH.md": "ac643e02f08d906501a84ab097a737d5a5834a87b942d88c8e5f46f95542a0cb",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/per_state.csv": "14f9d799f1f92d470767a2c845c2277ca55947dec67aeadbc56db9b933cab70c",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/COMPLETE.json": "e40997fc638efdfc6922658a7d52bbf0a848a88b90a71434a700a298e5895fad",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/jobs/attempt1/exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00000/actions.npz": "1d035ca64fd1847093699308bf8d399bf5368c5c4b91c424d222e4be16af65bd",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00000/metrics.json": "f7a67f00266581d88f81a8099f7c2b25580a2c61765f5844d0bae05500dabdd3",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00000/COMPLETE.json": "d45254a6d3a36f1140618696b140a4ef18310352275a2ab64dde6548893a0784",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00006/actions.npz": "2b94fe8d1e8ae1dba681a60098ba0164315961f61fad46e55818e5b6eebff98a",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00006/metrics.json": "d8a9540dc6cacbc0bd4a3b3d8dcc01cec34a50d42035145e576d943e05bd1975",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00006/COMPLETE.json": "7bd0560e5c4e0ad646796a1169755ff6567d586556214af0e6b9701a91cf824d",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00012/actions.npz": "07b6b341017d1ccf76c0e1ec073c0c03da9850b5fd30b394b76a2eaf6e9eb14b",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00012/metrics.json": "f02ff1f0858617a0dbc367d864799afbee92c811986c4f747fc91f184dcd8f02",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00012/COMPLETE.json": "26a6ed4c24dad47b183b3c87940ccd7ede458d3132e697f05ac8200cee5a755a",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00018/actions.npz": "7ea3b2b736293bb96aa5075d41716bd1f653ab12a742c4b1d1e9ad2657fe741a",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00018/metrics.json": "b493aa4aa969bde746c27dac2cc5821875ae94446dbc95c2ab09e7ac16ec3ae6",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00018/COMPLETE.json": "6f396dc23b3f74c43bf2fe60995ea6689c2e76853f544e02c87f18b73c833691",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00024/actions.npz": "b682b484c7bb132ba90be5dded0a49bcf85095d28f144e50d6db647cb5e9f903",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00024/metrics.json": "bd24861769c902474031b2fac25a935cb585b3bba7820f8835a1b5bda426d3b0",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00024/COMPLETE.json": "9470ad0f7ce29d28c286517575ba1aa83714463274d789ce06474e412dc6de77",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00030/actions.npz": "7d2c5dce72cdeebb507e0931cc706c9d9b62dc61303264bc436e8f5afe6581fe",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00030/metrics.json": "c243774c8c48cb7327baa0ea5a182bd9e0585483d29902f056cc703dec2e1a64",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00030/COMPLETE.json": "7dd22a9b031a003378e6e33c6dac01844a1850eb8c6977d5a6247a9eb2fed87b",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00036/actions.npz": "a54f6a5ddd4392769d17ea232e3c3e73e0acc101c8d929b060d7d75105f0c97e",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00036/metrics.json": "9bbe32340c3e4a14264130a44328f1927df00b602cedf6695cd56925b6d2fc5f",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00036/COMPLETE.json": "741b5406c3fa0f7aac95990b07a185021b35b0a7bc33324ef5582e45b76b3341",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00042/actions.npz": "833db952a0fe6e2520afe9bba0539884590ce4dfd354413c67a1c277777e5357",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00042/metrics.json": "9186d3e4d43dff6eea74b19670dfcfcbbe474c2aeb793668fe2f86476a67e2ec",
+    "/data/code/FastWAM/audit_runs/world_action_model_20261107_v1/attempts/attempt1/states/state_00042/COMPLETE.json": "26b5e5f0b9f665d8c776d1002989798bc0bedced7bf43231ca5073828d8f592c"
+  }
+}

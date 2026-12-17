@@ -1,0 +1,8 @@
+{
+  "new_rollouts": 480,
+  "baseline_continuation": 4,
+  "canonical_scenes": 240,
+  "original_evaluator_unchanged": true,
+  "no_refit": true,
+  "source_masks_sha256": "8ec52870a54ba84d07479ed83660260635ffb4237b864a6595a8aadbf120a569"
+}

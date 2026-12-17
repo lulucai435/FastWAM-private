@@ -1,0 +1,28 @@
+{
+  "job": "pt-wy9qh499",
+  "state": "SUCCEEDED",
+  "checked_at": "2026-10-25T10:28:23.907591+00:00",
+  "log": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_recovery_v1/logs/ea83c5ac-feef-4214-bafa-21cfac2e4ebb.log",
+  "progress": [
+    "CAUSAL_FEATURES 840 995",
+    "CAUSAL_FEATURES 880 995",
+    "CAUSAL_FEATURES 920 995",
+    "CAUSAL_FEATURES 960 995",
+    "ANALYSIS_COMPLETE /data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_recovery_v1/assembled/REPORT.md"
+  ],
+  "tail": [
+    "CAUSAL_FEATURES 760 995",
+    "CAUSAL_FEATURES 800 995",
+    "CAUSAL_FEATURES 840 995",
+    "CAUSAL_FEATURES 880 995",
+    "CAUSAL_FEATURES 920 995",
+    "CAUSAL_FEATURES 960 995",
+    "PHASE_COMPLETE features",
+    "ANALYSIS_COMPLETE /data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_recovery_v1/assembled/REPORT.md"
+  ],
+  "result": {
+    "status": "analyzed",
+    "attempt": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_recovery_v1/assembled",
+    "report": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_recovery_v1/assembled/REPORT.md"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "authorization": "User explicitly said 提交 for the staged 4 GPU + dependent 1 SCO CPU batch",
+  "submitted_at_local": "2026-09-30T19:45:02.392897+08:00",
+  "plan": "FULL_CAUSAL_PLAN.json",
+  "jobs": [
+    {
+      "shard": 0,
+      "job_id": "pt-cct5zsx5",
+      "job_name": "fastwam-robotwin-head-causal-full-s00-spot",
+      "output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/gpu_causal_full_s00",
+      "submission": "accepted",
+      "result": "SUCCEEDED",
+      "validated_at_local": "2026-09-30T21:15:40.625103+08:00",
+      "validated_rows": {
+        "single_rows": 4860,
+        "full_rows": 1620,
+        "sham_rows": 810
+      },
+      "marker_sha256": "2d40a12736982ba03702b4fba9927d9f14918922784f1935c0134a949d723a17"
+    },
+    {
+      "shard": 1,
+      "job_id": "pt-bw1h5qhq",
+      "job_name": "fastwam-robotwin-head-causal-full-s01-spot",
+      "output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/gpu_causal_full_s01",
+      "submission": "accepted",
+      "submitted_at_local": "2026-09-30T19:45:50.148584+08:00",
+      "result": "SUCCEEDED",
+      "validated_at_local": "2026-09-30T21:43:14.974689+08:00",
+      "validated_rows": {
+        "single_rows": 4860,
+        "full_rows": 1620,
+        "sham_rows": 810
+      },
+      "marker_sha256": "78a38abe37385f3a70829970110bdeb494370255e97f9b19c1a084581f5ac32a"
+    },
+    {
+      "shard": 2,
+      "job_id": "pt-caat7nre",
+      "job_name": "fastwam-robotwin-head-causal-full-s02-spot",
+      "output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/gpu_causal_full_s02",
+      "submission": "accepted",
+      "submitted_at_local": "2026-09-30T19:45:50.498613+08:00",
+      "result": "SUCCEEDED",
+      "validated_at_local": "2026-09-30T21:29:08.969990+08:00",
+      "validated_rows": {
+        "single_rows": 4860,
+        "full_rows": 1620,
+        "sham_rows": 810
+      },
+      "marker_sha256": "5193a7fa0cf9c613dff2f94f34a929de715074b9c7ab78ef3a46617db870cf98"
+    },
+    {
+      "shard": 3,
+      "job_id": "pt-4iolo50q",
+      "job_name": "fastwam-robotwin-head-causal-full-s03-spot",
+      "output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/gpu_causal_full_s03",
+      "submission": "accepted",
+      "submitted_at_local": "2026-09-30T19:45:50.779472+08:00",
+      "result": "SUCCEEDED",
+      "validated_at_local": "2026-09-30T21:32:46.271435+08:00",
+      "validated_rows": {
+        "single_rows": 4860,
+        "full_rows": 1620,
+        "sham_rows": 810
+      },
+      "marker_sha256": "046e4d9f84faf694d71543d7afc98805f283e3b74a794b0728bbe900a5ee965e"
+    }
+  ],
+  "analysis_job": {
+    "job_id": "pt-81pczwrz",
+    "job_name": "fastwam-robotwin-head-causal-analysis-v1-cpu-spot",
+    "submission": "accepted",
+    "result": "SUCCEEDED",
+    "validated_states": 108,
+    "validated_episode_rows": 25920,
+    "sham_max_rmse": 0.0,
+    "output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/causal_analysis_v1",
+    "submitted_at_local": "2026-09-30T21:44:14.787040+08:00",
+    "authorization": "User explicitly approved staged batch of four GPU shards plus dependent SCO CPU analysis"
+  }
+}

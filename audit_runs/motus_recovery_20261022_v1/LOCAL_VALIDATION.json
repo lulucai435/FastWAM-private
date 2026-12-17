@@ -1,0 +1,15 @@
+{
+  "ast": "PASS",
+  "shell_syntax": "PASS",
+  "wheel_zip_crc": "PASS",
+  "wheel_sha256": "2d1819070504b6f9d8f117c453815835c6730a90b01aa25dca13f6d2b53c3f1e",
+  "two_independent_downloads_same_sha256": true,
+  "local_libc": [
+    "glibc",
+    "2.31"
+  ],
+  "local_import": "BLOCKED: wheel requires GLIBC_2.32; preparation host has GLIBC_2.31",
+  "gpu_validation": "Pending on SCO target image; fail-fast preflight before checkpoint loading",
+  "torch": "2.7.1+cu128",
+  "cxx11_abi": true
+}

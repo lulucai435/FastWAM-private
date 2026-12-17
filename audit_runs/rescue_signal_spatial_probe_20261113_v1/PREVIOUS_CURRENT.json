@@ -1,0 +1,9 @@
+{
+  "root": "/data/code/FastWAM/audit_runs/rescue_signal_live_20261113_v1",
+  "purpose": "Frozen candidate validation on currently completed source and guard rollouts",
+  "snapshot_states": 39,
+  "new_states": 19,
+  "rules_changed": false,
+  "reused_feature_states": 20,
+  "updated_unix": 1794506137.85626
+}

@@ -1,0 +1,12 @@
+# @package _global_
+
+defaults:
+  - robotwin_uncond_3cam_384_1e-4
+  - _self_
+
+# The original released RoboTwin checkpoint predates the August shift=1 change.
+# Original config: yuantianyuan01/FastWAM@2764a1ace96c7a3e5644c229647822bf7b36a532.
+model:
+  action_scheduler:
+    train_shift: 5.0
+    infer_shift: 5.0

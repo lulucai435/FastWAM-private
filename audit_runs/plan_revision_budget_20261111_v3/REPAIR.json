@@ -1,0 +1,10 @@
+{
+  "parent": "/data/code/FastWAM/audit_runs/plan_revision_budget_20261111_v2",
+  "parent_manifest_sha256": "aa3ae5418596ea2db82c69325ad14c18fe3fbf6ddfe20d872f080d299342fecd",
+  "parent_failure_sha256": "7eee2b723202aee22d21b769090339a789cba2d3f82644d909a9fd251a2a21c6",
+  "cause": "Missing test_render module link in isolated simulator runtime",
+  "added_path": "/data/code/FastWAM/audit_runs/plan_revision_budget_20261111_v3/robotwin_root/script/test_render.py",
+  "target": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/fastwam_source/third_party/RoboTwin/script/test_render.py",
+  "target_sha256": "4426c0e313e51995d28858bc2c264ba01ce28fcc56275a56e9efff682f2f84f8",
+  "target_already_pinned": true
+}

@@ -1,0 +1,442 @@
+{
+  "scope": "Retrospective development diagnostics of two selected source97 failures; not evidence of online signal validity or generalization.",
+  "plan_numbering": "1-based; sampled before the named plan, after preceding plan's executed actions",
+  "impulse_diagnostic_threshold": "point impulse Euclidean norm > 1e-6; not a native success condition",
+  "sources": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/robotwin_root/envs/turn_switch.py",
+      "resolved_path": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/fastwam_source/third_party/RoboTwin/envs/turn_switch.py",
+      "sha256": "035e108a861f94f61369ba2221431e123b7ac231e8de683d8bf38090bf021f9a"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/robotwin_root/envs/press_stapler.py",
+      "resolved_path": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/fastwam_source/third_party/RoboTwin/envs/press_stapler.py",
+      "sha256": "69274cf09aa1d4ba51469621461683b5225b8f98cf7837f821e848196ce51f9c"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/robotwin_root/envs/utils/actor_utils.py",
+      "resolved_path": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/fastwam_source/third_party/RoboTwin/envs/utils/actor_utils.py",
+      "sha256": "252d43c526b23adcf4ba549fec64a49f037fc4a24e9edd1998e5f60d3e13d5d9"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/robotwin_root/envs/utils/create_actor.py",
+      "resolved_path": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/fastwam_source/third_party/RoboTwin/envs/utils/create_actor.py",
+      "sha256": "6bababee8e70da2460b2bbf47d3b5fbb20ccf73368782a7be596a63c962dce6d"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/robotwin_root/envs/_base_task.py",
+      "resolved_path": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/fastwam_source/third_party/RoboTwin/envs/_base_task.py",
+      "sha256": "a4fa65537d2ba34206b89980b031e0bdc543561e01b0b1a0ae735617d577d2e7"
+    }
+  ],
+  "tasks": {
+    "turn_switch": {
+      "source97": {
+        "source": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "resolved_path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0000.json",
+          "sha256": "8317ff703ae33f3fb6f2443f12a4e334d4a4868a4e6fe68e0f15f95e86c773a5"
+        },
+        "case_id": 0,
+        "scene_id": 0,
+        "seed": 2026210000,
+        "arm": "fixed97",
+        "success": false,
+        "steps": 400,
+        "replans": 50,
+        "first_recorded_contact_candidate_plan_number1": 6,
+        "first_recorded_nonzero_impulse_plan_number1": 7
+      },
+      "source165": {
+        "source": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "resolved_path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/turn_switch/search/episodes/0001.json",
+          "sha256": "229d7a3317d4b5bb89936220afb50a54e73d4bd7a8a65adcd34ac9511632e56f"
+        },
+        "case_id": 1,
+        "scene_id": 0,
+        "seed": 2026210000,
+        "arm": "fixed165",
+        "success": false,
+        "steps": 400,
+        "replans": 50,
+        "first_recorded_contact_candidate_plan_number1": 7,
+        "first_recorded_nonzero_impulse_plan_number1": 7
+      },
+      "asset": {
+        "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/robotwin_root/assets/objects/056_switch/100880/model_data.json",
+        "resolved_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_simulator/objects/056_switch/100880/model_data.json",
+        "sha256": "23eb9762cd1f4cff77dc9419b6dd90d920e62c81b47802f4ba29ffbb2c0bdcfd"
+      },
+      "expert_contact_reference_xyz_m": [
+        0.16841268970134218,
+        0.02479869491038112,
+        0.8178364874140946
+      ],
+      "reference_only": "Expert annotation, not native success target; native success uses joint qpos only",
+      "native_qpos_threshold": 0.4910520434379578,
+      "samples": [
+        {
+          "plan_number1": 4,
+          "tcp_world_xyz_m": [
+            0.29377886424965277,
+            -0.17371231587339014,
+            0.9817311574754103
+          ],
+          "gripper_command": 0.004648479167371988,
+          "candidate_point_count": 0,
+          "loaded_point_count": 0,
+          "minimum_separation_m": null,
+          "sum_point_impulse_norms": 0,
+          "qpos": [
+            0.0020772318821400404
+          ]
+        },
+        {
+          "plan_number1": 5,
+          "tcp_world_xyz_m": [
+            0.2471419938194016,
+            -0.08824195251218198,
+            0.9908449089663276
+          ],
+          "gripper_command": 0.001030265586450696,
+          "candidate_point_count": 0,
+          "loaded_point_count": 0,
+          "minimum_separation_m": null,
+          "sum_point_impulse_norms": 0,
+          "qpos": [
+            0.0020772318821400404
+          ]
+        },
+        {
+          "plan_number1": 6,
+          "tcp_world_xyz_m": [
+            0.17936390212220674,
+            -0.00928992969773594,
+            0.8963578153260316
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 3,
+          "loaded_point_count": 0,
+          "minimum_separation_m": 0.019477475434541702,
+          "sum_point_impulse_norms": 0.0,
+          "qpos": [
+            0.002588059986010194
+          ]
+        },
+        {
+          "plan_number1": 7,
+          "tcp_world_xyz_m": [
+            0.1622498513811668,
+            0.0010167405782562505,
+            0.8551550334818305
+          ],
+          "gripper_command": 0.001030265586450696,
+          "candidate_point_count": 14,
+          "loaded_point_count": 2,
+          "minimum_separation_m": -0.00047334545524790883,
+          "sum_point_impulse_norms": 1.1471644384813948,
+          "qpos": [
+            -7.940458885968837e-07
+          ]
+        },
+        {
+          "plan_number1": 8,
+          "tcp_world_xyz_m": [
+            0.16027885142697998,
+            0.0014343050579086053,
+            0.8538660108809057
+          ],
+          "gripper_command": 0.001030265586450696,
+          "candidate_point_count": 16,
+          "loaded_point_count": 3,
+          "minimum_separation_m": -0.0008280869224108756,
+          "sum_point_impulse_norms": 1.7576539037366585,
+          "qpos": [
+            -1.216381974700198e-06
+          ]
+        },
+        {
+          "plan_number1": 12,
+          "tcp_world_xyz_m": [
+            0.1549537295547845,
+            0.009091516779930059,
+            0.8604752051128601
+          ],
+          "gripper_command": 0.001030265586450696,
+          "candidate_point_count": 19,
+          "loaded_point_count": 5,
+          "minimum_separation_m": -0.005215035285800695,
+          "sum_point_impulse_norms": 3.3998816664078966,
+          "qpos": [
+            -5.127691565576242e-06
+          ]
+        },
+        {
+          "plan_number1": 20,
+          "tcp_world_xyz_m": [
+            0.15007798832174468,
+            0.008740833883440338,
+            0.863667262154762
+          ],
+          "gripper_command": 0.001030265586450696,
+          "candidate_point_count": 20,
+          "loaded_point_count": 6,
+          "minimum_separation_m": -0.0046189627610147,
+          "sum_point_impulse_norms": 3.730848074257456,
+          "qpos": [
+            -4.03944841309567e-06
+          ]
+        },
+        {
+          "plan_number1": 50,
+          "tcp_world_xyz_m": [
+            0.14098136283715132,
+            0.007824084686085267,
+            0.8631788075015567
+          ],
+          "gripper_command": 0.001030265586450696,
+          "candidate_point_count": 18,
+          "loaded_point_count": 6,
+          "minimum_separation_m": -0.00453947763890028,
+          "sum_point_impulse_norms": 4.015761576645818,
+          "qpos": [
+            -3.9596234273631126e-06
+          ]
+        }
+      ]
+    },
+    "press_stapler": {
+      "source97": {
+        "source": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "resolved_path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0002.json",
+          "sha256": "479263468a68c1c2950b7b6167434326cb699e390e734b32fa5f1133d36e46cc"
+        },
+        "case_id": 2,
+        "scene_id": 1,
+        "seed": 2026230100,
+        "arm": "fixed97",
+        "success": false,
+        "steps": 400,
+        "replans": 50,
+        "first_recorded_contact_candidate_plan_number1": 10,
+        "first_recorded_nonzero_impulse_plan_number1": 12
+      },
+      "source165": {
+        "source": {
+          "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "resolved_path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/runs/press_stapler/search/episodes/0003.json",
+          "sha256": "2bb11f65458eee99dceb648ab5e71f1a8aa8c9528d536d3f5712f9eeac93fd8c"
+        },
+        "case_id": 3,
+        "scene_id": 1,
+        "seed": 2026230100,
+        "arm": "fixed165",
+        "success": false,
+        "steps": 400,
+        "replans": 50,
+        "first_recorded_contact_candidate_plan_number1": 10,
+        "first_recorded_nonzero_impulse_plan_number1": 12
+      },
+      "asset": {
+        "path": "/data/code/FastWAM/audit_runs/cross_task_budget_pilot_20261119_v1/robotwin_root/assets/objects/048_stapler/model_data1.json",
+        "resolved_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_simulator/objects/048_stapler/model_data1.json",
+        "sha256": "f6268b73a678763fd7129b89d7fa6833da76520ac83d4cd6c8de7f0673aebf4e"
+      },
+      "actor_pose": {
+        "p": [
+          -0.1037018671631813,
+          -0.0022971699945628643,
+          0.7409999966621399
+        ],
+        "q": [
+          -0.4236997067928314,
+          -0.4236997067928314,
+          0.5661082863807678,
+          0.5661082863807678
+        ]
+      },
+      "contact_point_index": 2,
+      "target_xyz_m": [
+        -0.13485487063207346,
+        0.006856586679187992,
+        0.7812024980783463
+      ],
+      "native_position_rule": "abs(dx)<0.03 AND abs(dy)<0.03 AND abs(dz)<0.03; strict component-wise box, not Euclidean distance",
+      "samples": [
+        {
+          "plan_number1": 8,
+          "tcp_world_xyz_m": [
+            -0.09185754231111246,
+            -0.0023573129493139017,
+            0.8713070776496715
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 0,
+          "loaded_point_count": 0,
+          "minimum_separation_m": null,
+          "sum_point_impulse_norms": 0
+        },
+        {
+          "plan_number1": 9,
+          "tcp_world_xyz_m": [
+            -0.09059973486295292,
+            0.0007270083235079382,
+            0.8497306398784004
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 0,
+          "loaded_point_count": 0,
+          "minimum_separation_m": null,
+          "sum_point_impulse_norms": 0
+        },
+        {
+          "plan_number1": 10,
+          "tcp_world_xyz_m": [
+            -0.09008210486529314,
+            0.0014212394110916207,
+            0.8104792457360354
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 16,
+          "loaded_point_count": 0,
+          "minimum_separation_m": 0.00033148337388411164,
+          "sum_point_impulse_norms": 0.0,
+          "best_componentwise_contact_position_m": [
+            -0.09498880803585052,
+            0.004208927508443594,
+            0.7745165228843689
+          ],
+          "best_componentwise_contact_delta_m": [
+            0.03986606259622294,
+            -0.002647659170744398,
+            -0.0066859751939774
+          ],
+          "any_recorded_contact_inside_native_box": false
+        },
+        {
+          "plan_number1": 11,
+          "tcp_world_xyz_m": [
+            -0.08987116381209435,
+            0.0009317461506530775,
+            0.8103685434817415
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 17,
+          "loaded_point_count": 0,
+          "minimum_separation_m": 0.0003266494895797223,
+          "sum_point_impulse_norms": 0.0,
+          "best_componentwise_contact_position_m": [
+            -0.0944937989115715,
+            0.0012574833817780018,
+            0.7744414806365967
+          ],
+          "best_componentwise_contact_delta_m": [
+            0.04036107172050196,
+            -0.00559910329740999,
+            -0.006761017441749617
+          ],
+          "any_recorded_contact_inside_native_box": false
+        },
+        {
+          "plan_number1": 12,
+          "tcp_world_xyz_m": [
+            -0.08912559451595858,
+            0.0009429158195204562,
+            0.8097088202247701
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 18,
+          "loaded_point_count": 1,
+          "minimum_separation_m": -9.58909367909655e-07,
+          "sum_point_impulse_norms": 0.04454680285045367,
+          "best_componentwise_contact_position_m": [
+            -0.0937805324792862,
+            -0.0011259587481617928,
+            0.7579861879348755
+          ],
+          "best_componentwise_contact_delta_m": [
+            0.04107433815278727,
+            -0.007982545427349785,
+            -0.02321631014347081
+          ],
+          "any_recorded_contact_inside_native_box": false
+        },
+        {
+          "plan_number1": 15,
+          "tcp_world_xyz_m": [
+            -0.08736777311230137,
+            0.0006630803005334865,
+            0.8089499372321536
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 18,
+          "loaded_point_count": 1,
+          "minimum_separation_m": -1.0320673027308658e-06,
+          "sum_point_impulse_norms": 0.0678880132216078,
+          "best_componentwise_contact_position_m": [
+            -0.09578422456979752,
+            -0.00724989827722311,
+            0.7580412030220032
+          ],
+          "best_componentwise_contact_delta_m": [
+            0.03907064606227595,
+            -0.014106484956411102,
+            -0.023161295056343123
+          ],
+          "any_recorded_contact_inside_native_box": false
+        },
+        {
+          "plan_number1": 20,
+          "tcp_world_xyz_m": [
+            -0.08693007492647466,
+            0.0001310949762036895,
+            0.8088575631398931
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 17,
+          "loaded_point_count": 1,
+          "minimum_separation_m": -1.2842283467762172e-06,
+          "sum_point_impulse_norms": 0.06866608121467963,
+          "best_componentwise_contact_position_m": [
+            -0.0953141450881958,
+            -0.007498179096728563,
+            0.7580402493476868
+          ],
+          "best_componentwise_contact_delta_m": [
+            0.039540725543877664,
+            -0.014354765775916555,
+            -0.02316224873065953
+          ],
+          "any_recorded_contact_inside_native_box": false
+        },
+        {
+          "plan_number1": 50,
+          "tcp_world_xyz_m": [
+            -0.0890743377994642,
+            -0.007045960540073395,
+            0.8089772948404318
+          ],
+          "gripper_command": 0.0,
+          "candidate_point_count": 18,
+          "loaded_point_count": 3,
+          "minimum_separation_m": -3.589793777791783e-07,
+          "sum_point_impulse_norms": 0.12613755644235486,
+          "best_componentwise_contact_position_m": [
+            -0.09416171163320541,
+            -0.0065111019648611546,
+            0.7734966278076172
+          ],
+          "best_componentwise_contact_delta_m": [
+            0.04069315899886805,
+            -0.013367688644049146,
+            -0.007705870270729109
+          ],
+          "any_recorded_contact_inside_native_box": false
+        }
+      ],
+      "all_recorded_plans_any_contact_inside_native_box": false
+    }
+  }
+}

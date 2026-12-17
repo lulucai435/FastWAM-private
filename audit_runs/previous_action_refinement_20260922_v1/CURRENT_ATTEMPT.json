@@ -1,0 +1,13 @@
+{
+  "job_id": "pt-g91h9y1l",
+  "submission": "launch_v3/submission.json",
+  "status": "launch_v3/JOB_STATUS.json",
+  "completion_state": "SUCCEEDED_AND_RAW_ARTIFACTS_RECHECKED",
+  "results": "RESULTS.md",
+  "completion_audit": "COMPLETION_AUDIT.json",
+  "previous_job_id": "pt-1b145rpt",
+  "previous_job_state": "SUSPENDED",
+  "pool": "computing-cluster-01e",
+  "stopped_attempts": ["pt-utxdoafo", "pt-1b145rpt"],
+  "note": "V3 completed successfully; all 108 new episodes and 558 historical-input offline replays passed CPU revalidation. V1 and V2 remain stopped and are not pooled into results. All original records, logs and outputs remain preserved."
+}

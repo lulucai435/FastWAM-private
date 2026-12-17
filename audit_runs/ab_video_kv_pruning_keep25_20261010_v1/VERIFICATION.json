@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "keep25_rows": 432,
+  "combined_rows": 864,
+  "keep49_rows_identical_to_original": true,
+  "prototype_identical": true,
+  "source_files_verified": 243,
+  "null_controls": 150,
+  "null_max_error": 0,
+  "real_qkv_checks": 36,
+  "real_qkv_max_abs": {
+    "torch.float32": 2.86102294921875e-06,
+    "torch.bfloat16": 0.015625
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "python_ast_files": 7,
+  "runtime_cpu_tests": 5,
+  "independent_cpu_tests": 3,
+  "gpu_used": false,
+  "notes": "A-B-A perturbation preserves cloned container/stride signatures; new captures rejected. GPU checks are the submitted smoke objective.",
+  "source_sha256": {
+    "prepare.py": "d38ae2c858f070e0383728b0dd9c7a5d06e5f456fe162fbc6781a63065af9231",
+    "probe_runtime.py": "5598b60f721a2d1d63c52cac849ba920a9ae947c1605a8b90751e9706f38fa06",
+    "review_smoke.py": "1f96098f5183061ac913b4104c7c63936db97d0e05b2ba17d0dc380822a4bc80",
+    "run_experiment.py": "0334d423d4e5e37d4105b1f10af4546b783f47b283952c85a0296f3c555aaff8",
+    "seal.py": "fe88c3d31b5e27986e93e7eb5b206f2e4568af7491627ef970519c612e40b7a2",
+    "submit.py": "adbbd8666a6b711827bae2db039ecc068efe5a0f041221abc24b913cce6c68d8",
+    "test_probe_runtime.py": "a197ee79d9bd9b5ec953479f20496f37cb0877c0df7818a5d149055da30740a9"
+  }
+}

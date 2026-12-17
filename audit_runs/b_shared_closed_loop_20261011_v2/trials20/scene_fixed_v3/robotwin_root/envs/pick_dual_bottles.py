@@ -1,0 +1,1 @@
+../../../../robotwin_source/third_party/RoboTwin/envs/pick_dual_bottles.py

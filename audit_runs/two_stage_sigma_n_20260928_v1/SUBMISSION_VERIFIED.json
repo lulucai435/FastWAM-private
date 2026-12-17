@@ -1,0 +1,7 @@
+{
+  "job_id": "pt-su5qdf1o",
+  "state": "CREATING",
+  "resources_and_mounts_verified": true,
+  "expected_action_nfe": 77230,
+  "worker_timeout_seconds": 7200
+}

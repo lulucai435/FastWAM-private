@@ -1,0 +1,174 @@
+{
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "arms": [
+    "fixed97",
+    "acquire_once",
+    "yoked_once"
+  ],
+  "method": "search",
+  "seed_start": 2081124000,
+  "task_seed_starts": {
+    "handover_block": 2081124000,
+    "hanging_mug": 2081134000
+  },
+  "max_seed_candidates": 100,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "maximum_rollouts": 72,
+  "scenes_per_task": 12,
+  "first_plan_budget": 97,
+  "max_upgrades": 1,
+  "task_method_timeout_seconds": 86400,
+  "phase_timeout_seconds": 259200,
+  "selection": "First native-expert-admissible seed in each predeclared independent scene interval; no policy-outcome or trigger-time filtering",
+  "unknown": "97",
+  "stage_observation": "privileged current simulator state and own causal history; no world-feature predictor claim",
+  "timing": "Within-current-run paired controller+model timings; diagnostic observation and full rollout separate",
+  "missed_stage": "retain and report untriggered rollout; never replace scene or window",
+  "sources": {
+    "schedules": "audit_runs/low97_rescue_20261112_v2/SCHEDULES.json"
+  },
+  "stage_rules": {
+    "version": "stage_proxy_20261117_v1",
+    "near_object_m": 0.25,
+    "approach_progress_m": 0.01,
+    "lifted_above_initial_m": 0.02,
+    "transport_progress_m": 0.005,
+    "first_plan_budget": 97,
+    "low_budget": 97,
+    "high_budget": 165,
+    "max_upgrades": 1
+  },
+  "seed_stride": 100,
+  "low_budget": 97,
+  "high_budget": 165,
+  "decision": "Frozen acquire rule or single other-scene time preset, all first plans 97",
+  "design": "12 independent near/far/middle scenes per task and 3 paired arms",
+  "scene_bands_order": [
+    "near",
+    "far",
+    "middle",
+    "near",
+    "far",
+    "middle",
+    "near",
+    "far",
+    "middle",
+    "near",
+    "far",
+    "middle"
+  ],
+  "admission_limit": "100 candidates per scene, independent seed interval; unexpected errors stop, not reject",
+  "inference_value_goal": "Test state-timed versus fixed-position single upgrade at equal maximum incremental action compute (+68 calls)",
+  "estimand": "Within-task SR, harm, rescue and rollout time of state versus same-task donor timing",
+  "frozen_rule_source": "audit_runs/skill_stage_budget_20261117_v1/stage_controller.py",
+  "position_bands": {
+    "handover_block": {
+      "near": [
+        [
+          -0.245,
+          -0.235
+        ],
+        [
+          0.005,
+          0.025
+        ]
+      ],
+      "middle": [
+        [
+          -0.17,
+          -0.15
+        ],
+        [
+          0.1,
+          0.13
+        ]
+      ],
+      "far": [
+        [
+          -0.065,
+          -0.055
+        ],
+        [
+          0.225,
+          0.245
+        ]
+      ]
+    },
+    "hanging_mug": {
+      "near": [
+        [
+          -0.245,
+          -0.235
+        ],
+        [
+          -0.049,
+          -0.039
+        ]
+      ],
+      "middle": [
+        [
+          -0.21,
+          -0.19
+        ],
+        [
+          -0.005,
+          0.005
+        ]
+      ],
+      "far": [
+        [
+          -0.16,
+          -0.151
+        ],
+        [
+          0.039,
+          0.049
+        ]
+      ]
+    }
+  },
+  "donor_shuffle_seeds": {
+    "handover_block": 2411202601,
+    "hanging_mug": 2411202602
+  },
+  "donor_scene_by_recipient": {
+    "handover_block": [
+      4,
+      3,
+      11,
+      1,
+      2,
+      0,
+      5,
+      9,
+      6,
+      10,
+      7,
+      8
+    ],
+    "hanging_mug": [
+      6,
+      5,
+      1,
+      8,
+      2,
+      3,
+      7,
+      10,
+      11,
+      4,
+      9,
+      0
+    ]
+  },
+  "donor_assignment": "uniform within-task derangement, first draw without fixed points; independent of bands, observations, timing and outcomes",
+  "position_bounds_source": "stage_timing_shift_20261118_v1/PROTOCOL.json",
+  "position_bounds_source_sha256": "1e34e946d174cef7b8c67698c368810f1c16b90805d9ab3265d5893b6f253508"
+}

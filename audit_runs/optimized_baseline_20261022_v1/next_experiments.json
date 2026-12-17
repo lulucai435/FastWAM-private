@@ -1,0 +1,90 @@
+{
+  "created": "2026-10-22",
+  "status": "Prepared; no new GPU jobs submitted",
+  "fastwam_sr": {
+    "purpose": "Measure closed-loop SR before calling the optimized baseline quality-preserving",
+    "asset_check": {
+      "simulator_assets": "/data/code/FastWAM/audit_runs/robotwin_h64/eval_source_v4/third_party/RoboTwin/assets",
+      "asset_directories_present": true,
+      "gpu_renderer_preflight_this_turn": false
+    },
+    "adapter_status": "Not implemented. Preserve the frozen action source; do not run historical B_shared/KV-pruning adapter for this method.",
+    "configuration": {
+      "H": 32,
+      "N": 10,
+      "sigma_shift": 5,
+      "replan_steps": 8,
+      "instruction_type": "unseen"
+    },
+    "methods": [
+      "native_full",
+      "full_action_cg_video_cg_textcache",
+      "global50_action_cg_video_cg_textcache"
+    ],
+    "smoke": {
+      "tasks": [
+        "adjust_bottle",
+        "click_bell"
+      ],
+      "task_config": "demo_clean",
+      "episodes_per_task_per_method": 1,
+      "nominal_seed": 42,
+      "purpose": "Validate renderer, normalization, fresh observation/proprio/noise copying, signatures and graph lifetime; not estimate SR"
+    },
+    "pilot": {
+      "tasks": "The existing 12 calibration task identities, resolved from dataset task metadata before freezing episode list",
+      "episodes_per_task_per_method": 10,
+      "paired_episodes_per_method": 120,
+      "total_rollouts": 360,
+      "task_config": "demo_clean",
+      "selection": "Predetermine environment reset states, instruction and per-plan noise seeds independent of outcomes. Do not discard failed rollout/timeout silently. Pair by initial state and instruction, not just seed."
+    },
+    "report": [
+      "taskwise and aggregate SR",
+      "paired success difference and uncertainty",
+      "failure and timeout counts",
+      "steady model latency and full control latency separately",
+      "cold compile/capture cost and recapture counts"
+    ],
+    "next_gate": "Smoke must pass before pilot. Pilot is a screening result, not proof of small SR non-inferiority. Separate task-held-out evaluation required; current 36-state test split holds out episodes only."
+  },
+  "second_backbone": {
+    "preferred": "Motus, official RoboTwin joint video-action inference",
+    "repo": "https://github.com/thu-ml/Motus",
+    "checkpoint": "https://huggingface.co/motus-robotics/Motus_robotwin2",
+    "policy_source": "https://raw.githubusercontent.com/thu-ml/Motus/main/inference/robotwin/Motus/deploy_policy.py",
+    "model_source": "https://raw.githubusercontent.com/thu-ml/Motus/main/inference/robotwin/Motus/models/motus.py",
+    "config_source": "https://raw.githubusercontent.com/thu-ml/Motus/main/inference/robotwin/Motus/utils/robotwin.yml",
+    "verified_from_source": [
+      "RoboTwin policy calls inference_step returning video and actions",
+      "Active inference_step updates video and action latents inside denoising loop",
+      "Official config uses num_inference_timesteps=10, num_video_frames=8, 384x320",
+      "Inference decodes predicted video after the loop; policy also saves visualizations"
+    ],
+    "not_yet_verified": [
+      "checkpoint download and strict loading compatibility",
+      "actual wall-time fractions on our H100",
+      "SR reproduction",
+      "checkpoint action horizon: model card default 48 differs from what configuration-derived horizon may imply"
+    ],
+    "first_experiment": "Pin code revision and checkpoint; reproduce native inference. Profile VLM, VAE encode, joint denoising, VAE decode, text and I/O separately. Then establish a strong exact-computation baseline before learned prediction.",
+    "fairness": "Do not count removing optional visualization or unused video decode as learned-predictor benefit. Changing joint attention/video interactions requires new compatibility and error tests; FastWAM schedule cannot be transferred unchanged.",
+    "alternative": {
+      "name": "OpenWAM-Alpha (OpenWAM-Official/OpenWAM)",
+      "repo": "https://github.com/OpenWAM-Official/OpenWAM",
+      "checkpoint_documentation": "https://github.com/OpenWAM-Official/OpenWAM/blob/main/assets/openwam_usage_docs/docker.md",
+      "status": "Official docs list OpenWAM-Alpha-Sim-RoboTwin-Full; actual inference route not yet audited. Distinct from Stanford OpenWAM/OpenWAM."
+    }
+  },
+  "learned_predictor": {
+    "status": "Not implemented or trained",
+    "target": "Action-relevant world representation across control chunks, with measured refresh/correction cost",
+    "comparators": [
+      "strong exact baseline",
+      "periodic hold",
+      "simple linear/damped extrapolation",
+      "relevant existing world-cache methods"
+    ],
+    "evaluation": "Matched latency or compute budget plus closed-loop SR; split tasks and trajectories before training and tuning; include predictor overhead."
+  }
+}

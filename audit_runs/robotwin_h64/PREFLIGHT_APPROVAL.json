@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "user_message": "提交吧",
+  "scope": "The previously reviewed finite one-GPU preflight v2 only; no full training or evaluation jobs",
+  "plan_file": "audit_runs/robotwin_h64/PREFLIGHT_PLAN.json",
+  "plan_sha256": "b4e503dc785d06b66024e7ffb2cf9a7841fbbf31afd2767ec6b11cf4c449c9f3",
+  "submission_timing": "After pinned dataset download verification and extraction, without reserving a GPU while waiting",
+  "submission_attempt_limit": 1
+}

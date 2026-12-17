@@ -1,0 +1,688 @@
+{
+  "status": "passed",
+  "feature_parity_states": 32,
+  "feature_exact_states": 32,
+  "maximum_feature_abs_error": 0.0,
+  "export_assignment_score_budget_exact_states": 32,
+  "maximum_pca_coordinate_abs_error": 4.263256414560601e-14,
+  "minimum_training_squared_distance_margin": 77.99286734867297,
+  "gpu_used": false,
+  "states": [
+    {
+      "state_id": "handover_block_0003_p0005_e0124d318ee8b5b82865",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "handover_block_0003_p0010_794c1ef45002ed3fbfb5",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "handover_block_0003_p0015_e5463a0d590257822ff9",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "handover_block_0003_p0021_0cd764b922074451d3ef",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "handover_block_0003_p0026_14d5d7137a8b6225b38b",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "handover_block_0003_p0031_1e1af1d21277e20167da",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "handover_block_0003_p0036_d22b6d35a3bbaf1a239f",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "handover_block_0003_p0001_17e4c5a03b2322d9de46",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0006_ec77de6b4baacb148dbf",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0011_d4d28ade14649f8b8f90",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0017_afec1920fc7ad7e8bbec",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0023_d4691604d885ec0e99a3",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0029_0dffa8abceff20d4ab67",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0034_cb13cd0f51cb83ed22d5",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0040_27252c2417a1427f6b00",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0001_0e9a955cd0226f148cfe",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0007_1d12006647f5c343a3c6",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0012_815f097f10a900c646e4",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0018_f2fd443c4e249bc52120",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0024_591aa2be398e56d312eb",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0030_4fe0357889311bb80fff",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0035_d927240f774b95783727",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0009_p0041_2836bdca95ca5833381d",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0000_p0001_235b1dd09152d8c5e546",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0000_p0010_3980cc3ac26eb6255c3f",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0000_p0020_7704e0ac16cc59419cbd",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0000_p0029_a68b27f6e30ac3a0aa58",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0003_p0001_5dc037064ef13edc8d15",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0003_p0010_31eeae9a93254e190f94",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0003_p0021_31cfdc343c7476bff1aa",
+      "feature_exact": true,
+      "max_abs": 0.0
+    },
+    {
+      "state_id": "hanging_mug_0003_p0032_416a5204608105893c7d",
+      "feature_exact": true,
+      "max_abs": 0.0
+    }
+  ],
+  "training_predictions": [
+    {
+      "state_id": "handover_block_0003_p0005_e0124d318ee8b5b82865",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -19.675849389273758,
+        1.4996354811767019,
+        -4.884983062313836
+      ],
+      "squared_distances": [
+        45.035064566823515,
+        549.5706247168855,
+        1593.1147937181584
+      ]
+    },
+    {
+      "state_id": "handover_block_0003_p0010_794c1ef45002ed3fbfb5",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -15.762082690414335,
+        6.429957115287218,
+        -3.478080009588955
+      ],
+      "squared_distances": [
+        6.31206701333498,
+        542.4946529935341,
+        1336.9408523003362
+      ]
+    },
+    {
+      "state_id": "handover_block_0003_p0015_e5463a0d590257822ff9",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        -10.039171231905977,
+        -9.94615472005631,
+        1.5382896182036025
+      ],
+      "squared_distances": [
+        409.2194370019419,
+        102.80909927869936,
+        1031.2203228070546
+      ]
+    },
+    {
+      "state_id": "handover_block_0003_p0021_0cd764b922074451d3ef",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        -12.948793212575579,
+        -15.979084191520114,
+        4.650430517161525
+      ],
+      "squared_distances": [
+        675.127141071376,
+        136.09422026065593,
+        1409.3120028559488
+      ]
+    },
+    {
+      "state_id": "handover_block_0003_p0026_14d5d7137a8b6225b38b",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        -5.812368479315735,
+        -13.632492779181929,
+        6.892038856569231
+      ],
+      "squared_distances": [
+        730.5096704673822,
+        34.738757491735015,
+        961.2274281398259
+      ]
+    },
+    {
+      "state_id": "handover_block_0003_p0031_1e1af1d21277e20167da",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        -17.26323089301214,
+        -25.259352263736957,
+        -1.8502020657281826
+      ],
+      "squared_distances": [
+        1101.6917901518511,
+        551.5013802751107,
+        2026.3347287249342
+      ]
+    },
+    {
+      "state_id": "handover_block_0003_p0036_d22b6d35a3bbaf1a239f",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        -15.67744079374017,
+        -24.668665970661586,
+        3.870405500514029
+      ],
+      "squared_distances": [
+        1132.9945314777733,
+        388.1794131402864,
+        1933.006701910458
+      ]
+    },
+    {
+      "state_id": "handover_block_0003_p0001_17e4c5a03b2322d9de46",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -15.135227871264965,
+        13.903449884603546,
+        -8.797091844926758
+      ],
+      "squared_distances": [
+        57.693172461924874,
+        996.9322921637295,
+        1476.7072137011646
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -18.974010980504058,
+        15.164876007254634,
+        1.1594140096328034
+      ],
+      "squared_distances": [
+        93.22673492770983,
+        855.5171025968457,
+        1794.3586576495004
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0006_ec77de6b4baacb148dbf",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -17.609264070067045,
+        5.50912244070372,
+        0.9753196780097033
+      ],
+      "squared_distances": [
+        39.390814343417304,
+        449.27937114856195,
+        1481.8720481870585
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0011_d4d28ade14649f8b8f90",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        5.1987394199054044,
+        2.724218742302975,
+        21.522294172318926
+      ],
+      "squared_distances": [
+        1230.483447227884,
+        376.42229827749816,
+        861.3987290202454
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0017_afec1920fc7ad7e8bbec",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -19.04377202536118,
+        -6.1342230835747635,
+        -1.5817022701973376
+      ],
+      "squared_distances": [
+        207.66425348338439,
+        336.9419956574138,
+        1575.628742551664
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0023_d4691604d885ec0e99a3",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        34.6730761062777,
+        21.179876575878264,
+        -6.843106358492422
+      ],
+      "squared_distances": [
+        2889.6583674804483,
+        2852.4477468628406,
+        683.4161718776546
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0029_0dffa8abceff20d4ab67",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        18.692880519629796,
+        -13.924762661437429,
+        -7.682818515782135
+      ],
+      "squared_distances": [
+        1778.9214234326082,
+        954.2276853073265,
+        204.48612227523847
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0034_cb13cd0f51cb83ed22d5",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        9.886573521964475,
+        0.33052051253346115,
+        8.752371240308898
+      ],
+      "squared_distances": [
+        983.0592717944569,
+        335.2272102474754,
+        257.2343428988024
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0040_27252c2417a1427f6b00",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        23.200038596804035,
+        -15.323999301505886,
+        -27.607839083161256
+      ],
+      "squared_distances": [
+        2696.228068757729,
+        2337.7168730525177,
+        813.7675444050215
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0001_0e9a955cd0226f148cfe",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -13.1834773132075,
+        9.384894015365596,
+        -9.659466142448975
+      ],
+      "squared_distances": [
+        42.898171508784,
+        810.6987708914376,
+        1244.3863843764157
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0007_1d12006647f5c343a3c6",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -27.30371831855722,
+        16.201098919539337,
+        -10.741809844190497
+      ],
+      "squared_distances": [
+        204.24762826727425,
+        1565.3079742945044,
+        2578.977874579349
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0012_815f097f10a900c646e4",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        6.281781101728202,
+        9.75233318599643,
+        23.715962348769317
+      ],
+      "squared_distances": [
+        1379.197072299071,
+        669.266549512213,
+        1037.0666929646463
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0018_f2fd443c4e249bc52120",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -16.092446106917254,
+        1.7823734855757427,
+        2.5693717047574447
+      ],
+      "squared_distances": [
+        92.99581322085663,
+        292.0850981700926,
+        1356.9164726779122
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0024_591aa2be398e56d312eb",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        13.194005804702737,
+        -1.9924986532529763,
+        -10.332182305160254
+      ],
+      "squared_distances": [
+        1058.7465141293803,
+        847.7687090139971,
+        97.71024428945883
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0030_4fe0357889311bb80fff",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        21.150022297836102,
+        -8.53494074059483,
+        0.1849230718917742
+      ],
+      "squared_distances": [
+        1774.5572625245538,
+        830.4296629056867,
+        82.28006802081336
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0035_d927240f774b95783727",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        19.304453538522484,
+        -5.166472923303455,
+        9.85791769506879
+      ],
+      "squared_distances": [
+        1728.424313722096,
+        640.86347491992,
+        203.62339736973507
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0009_p0041_2836bdca95ca5833381d",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        20.446008386648863,
+        -17.381481778226448,
+        -18.92615986769556
+      ],
+      "squared_distances": [
+        2260.2818678372323,
+        1626.9476136492808,
+        528.0489618381121
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0000_p0001_235b1dd09152d8c5e546",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -13.7725603080246,
+        11.008998540850502,
+        -9.141982421460211
+      ],
+      "squared_distances": [
+        41.440417054379395,
+        861.7962531834305,
+        1312.1241155747337
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0000_p0010_3980cc3ac26eb6255c3f",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        4.257582074543237,
+        1.518120651832688,
+        22.109318847522303
+      ],
+      "squared_distances": [
+        1233.9322233273847,
+        342.84050631620744,
+        914.3470804588615
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0000_p0020_7704e0ac16cc59419cbd",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        19.644757767194683,
+        27.920789064602058,
+        0.9316362485454812
+      ],
+      "squared_distances": [
+        1807.379120092321,
+        2107.088849795739,
+        817.7711421079248
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0000_p0029_a68b27f6e30ac3a0aa58",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        18.191183403628646,
+        -7.318750463504993,
+        6.921146547938189
+      ],
+      "squared_distances": [
+        1630.6276745074056,
+        587.4756833877859,
+        162.25148386855284
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0003_p0001_5dc037064ef13edc8d15",
+      "budget": 165,
+      "score": 0.781512605042017,
+      "cluster": 0,
+      "coordinate": [
+        -14.317742918615629,
+        10.996526400765166,
+        -9.923877202141945
+      ],
+      "squared_distances": [
+        45.056013860635474,
+        901.9800467841445,
+        1358.5316665939977
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0003_p0010_31eeae9a93254e190f94",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 1,
+      "coordinate": [
+        -5.2107184903020425,
+        -6.416578120646994,
+        13.480198018473995
+      ],
+      "squared_distances": [
+        685.8925671194606,
+        15.39599313458475,
+        971.0631508541126
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0003_p0021_31cfdc343c7476bff1aa",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        20.62986621280228,
+        26.248944148273495,
+        -1.465631518582694
+      ],
+      "squared_distances": [
+        1794.7011755425171,
+        2089.3651116907004,
+        710.3963516152338
+      ]
+    },
+    {
+      "state_id": "hanging_mug_0003_p0032_416a5204608105893c7d",
+      "budget": 97,
+      "score": 0.0,
+      "cluster": 2,
+      "coordinate": [
+        23.07090634087055,
+        -9.876277521336904,
+        3.7858944361850093
+      ],
+      "squared_distances": [
+        2021.0993851846347,
+        875.0502823205023,
+        153.31824585509298
+      ]
+    }
+  ],
+  "gate_artifact_sha256": "5aeea77c0630ffb817c8dbf12cb08a962f3f1c7e8d9a89840cca93775956d38d",
+  "gate_metadata_sha256": "6d82e0f14878e6769dc6eaf95a001dc10834cec79c0635326095f52b1741dc25"
+}

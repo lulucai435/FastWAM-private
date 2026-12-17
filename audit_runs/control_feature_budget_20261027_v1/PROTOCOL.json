@@ -1,0 +1,118 @@
+{
+  "objective": "Pilot: do control-relevant token subspaces predict cache error and mediate its action effects?",
+  "paper": "https://arxiv.org/abs/2610.20767",
+  "vendor": {
+    "repo": "goodfire-ai/robotics_multi_dimensional",
+    "commit": "abdabd8163c6e3d5e479d8f050fdc127222bd5df",
+    "license": "MIT",
+    "files": {
+      "bsf.py": {
+        "url": "https://raw.githubusercontent.com/goodfire-ai/robotics_multi_dimensional/abdabd8163c6e3d5e479d8f050fdc127222bd5df/train/bsf.py",
+        "sha256": "5ead371da2c3762b77651a446468199164882b82bcdd209edd4d10a16c14d413"
+      },
+      "LICENSE": {
+        "url": "https://raw.githubusercontent.com/goodfire-ai/robotics_multi_dimensional/abdabd8163c6e3d5e479d8f050fdc127222bd5df/LICENSE",
+        "sha256": "5d3e1b560022f10f48349bcac7446b74a71d2d0f581fc4be1a4d574f28d5b39b"
+      }
+    }
+  },
+  "scope": "12existing tasks; recorded demonstration states; NO closed-loop SR or deployment-speed claim",
+  "episode_offsets": {
+    "train": 20,
+    "validation": 240,
+    "test": 400
+  },
+  "frames": {
+    "train_cap": 24,
+    "validation_cap": 12,
+    "test_cap": 12,
+    "selection": "Evenly spaced among every8frames, independent of actions/outcomes"
+  },
+  "budgets": [
+    0,
+    25,
+    50,
+    75
+  ],
+  "schedules": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/SCHEDULES.json",
+  "refit_acs": false,
+  "prefix_sites": [
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      14
+    ],
+    [
+      0,
+      29
+    ]
+  ],
+  "prefix_decision": "After step0 all30 + step1 first3; no later activations in router inputs",
+  "patch_site": [
+    5,
+    14
+  ],
+  "patch_scope": "Offline diagnostic only; single hidden-stream edit after layer; that layer cached residual is left unchanged",
+  "collection": "Eager BF16 instrumented loop, exactly checked against uninstrumented eager masks; all4budgets share input/noise; no diagnostic timing used as latency",
+  "bridge": "Report eager vs archived compiled action difference for reused development states; deployable compiled feature parity is a later gate",
+  "featurizers": {
+    "width": 96,
+    "bsf_group_size": 3,
+    "bsf_groups": 32,
+    "bsf_active_groups": 4,
+    "sae_group_size": 1,
+    "sae_groups": 96,
+    "sae_active_groups": 12,
+    "pca_components": 96,
+    "training_steps": 1000,
+    "batch_size": 512,
+    "lr": 0.001,
+    "seeds": [
+      20261027
+    ],
+    "normalization": "Per-token-position training mean, one training RMS scale; no validation/test fitted preprocessing",
+    "implementation": "Pinned official VanillaBSF, BatchTopK, inference EMA threshold, AuxK; no Fisher objective",
+    "limitation": "Pilot uses much smaller activation corpus than paper; failure is not a broad BSF rejection"
+  },
+  "router": {
+    "inputs": "Probe19 alone or plus mean/std of per-token PCA/SAE/BSF96codes at3prefix sites",
+    "labels": "Log RMSE of first8 normalized actions vs same-runtime Full for25/50/75",
+    "ridge_alphas": [
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "selection": "Validation log-MSE only",
+    "allocation": "Validation-calibrated Lagrange cost targeting165layer calls; report heldout actual cost and offline same-histogram random control",
+    "caveat": "This remains an action-fidelity proxy, not success probability; target165 is not a per-episode cap"
+  },
+  "control_probe": "Per-feature train ridge to predict mean first8 Full actions; select4 BSF groups and12 SAE coordinates by validation R2; names such as grasp/recovery require later labels",
+  "intervention": {
+    "test_states_per_task": 3,
+    "selection": "Evenly spaced heldout frames, no error-based selection",
+    "arms": [
+      "noop",
+      "bsf_selected",
+      "sae_selected_energy_matched",
+      "pca12_energy_matched",
+      "random12_energy_matched_seed0",
+      "random12_energy_matched_seed1",
+      "random12_energy_matched_seed2",
+      "full_hidden"
+    ],
+    "budget": 50,
+    "matching": "Per-token L2 perturbation norm matched to BSF for SAE/PCA/random; actual norm errors recorded",
+    "interpretation": "Single-site mediation of output fidelity only; Full output is not guaranteed a better policy"
+  },
+  "limitations": [
+    "Observed task set; unseen episodes only",
+    "Demonstration states exclude policy-induced failures",
+    "One seed and small pilot, no SR claim",
+    "All training/selection frozen before test collection",
+    "BSF means feature-coordinate blocks, not Transformer blocks"
+  ]
+}

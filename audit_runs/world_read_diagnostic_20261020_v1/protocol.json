@@ -1,0 +1,59 @@
+{
+  "objective": "Test whether video reads can be reused separately from action refinement",
+  "discovery_states": 36,
+  "heldout_episode_states": 36,
+  "tasks": 12,
+  "H": 32,
+  "N": 10,
+  "sigma_shift": 5,
+  "single_point_ids": [
+    0,
+    10,
+    20,
+    27,
+    37,
+    47,
+    54,
+    64,
+    74,
+    81,
+    91,
+    101
+  ],
+  "single_point_steps": [
+    3,
+    6,
+    9
+  ],
+  "single_point_layers": [
+    4,
+    14,
+    24
+  ],
+  "single_point_anchor": "previous fully computed step; zero-based indices",
+  "combined_schedules": [
+    "fixed50",
+    "global50"
+  ],
+  "combined_interventions_per_schedule": 135,
+  "modes": [
+    "video_fresh_alpha",
+    "video_partition",
+    "action_fresh_alpha",
+    "attention",
+    "layer"
+  ],
+  "expected_single_interventions": 540,
+  "expected_combined_interventions": 720,
+  "source": "Exact frozen source of completed residual ACS audit",
+  "limitations": [
+    "Historical inputs, same tasks across splits",
+    "No unseen-task evaluation",
+    "No SR, training, or latency measurement",
+    "Additive interventions use fresh reference computation; diagnostic-only",
+    "Fresh-alpha modes are oracle diagnostics",
+    "Global50 was fitted on these discovery inputs in the prior experiment",
+    "Equal replacement counts are not equal compute budgets"
+  ],
+  "continuation": "Only after mechanism evidence: cheap predictor, optimized runtime, unseen-task SR"
+}

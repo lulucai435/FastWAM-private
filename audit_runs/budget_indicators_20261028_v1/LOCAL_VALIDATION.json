@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "Actual cached loop equivalence and actual layer counts for all8 budgets and3 prefix schemes",
+    "Decision-time features identical across candidate suffixes, including midpoint with preserved cache",
+    "Finite-difference injection exactly once and nonzero; no online sensitivity forwards",
+    "Deterministic world compression and train-only PCA reuse; future action labels excluded from features",
+    "Exact compute-constrained oracle matches exhaustive search20 cases",
+    "Synthetic end-to-end ridge fit, validation calibration, evaluation, oracle and receipt resume",
+    "Fresh test offset460 disjoint from prior400 and existing development/test cohorts"
+  ],
+  "gpu_gates": "Native/captured Full exact and observed/plain masks exact at first state of every episode; no local GPU"
+}

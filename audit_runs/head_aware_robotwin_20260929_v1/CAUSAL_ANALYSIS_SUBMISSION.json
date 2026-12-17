@@ -1,0 +1,17 @@
+{
+  "job_id": "pt-81pczwrz",
+  "job_name": "fastwam-robotwin-head-causal-analysis-v1-cpu-spot",
+  "submission": "SUCCEEDED",
+  "validated_output": {
+    "states": 108,
+    "episodes": 36,
+    "single_forward_rows": 19440,
+    "full_denoise_rows": 6480,
+    "sham_rows": 3240,
+    "episode_rows": 25920,
+    "sham_max_rmse": 0.0
+  },
+  "output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/causal_analysis_v1",
+  "submitted_at_local": "2026-09-30T21:44:14.787040+08:00",
+  "authorization": "User explicitly approved staged batch of four GPU shards plus dependent SCO CPU analysis"
+}

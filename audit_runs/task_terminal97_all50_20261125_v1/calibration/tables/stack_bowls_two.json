@@ -1,0 +1,20 @@
+{
+  "task": "stack_bowls_two",
+  "input_fingerprint": "15e645e07ad6f0b7d31dd71c8613181acd01259766fa31e138e0c47e5f6bde0d",
+  "state_receipts_sha256": "46a2fd5ecdfa1ab4d42760df6f4373a42faebec8d4d72f5bd73ec9149f179f28",
+  "inputs_manifest_sha256": "bb8fbde7f40fb0851280b9c824b736e21bb80685b07a3bb9bb9b41702d893e0f",
+  "episodes": [
+    25868,
+    25891,
+    25974,
+    26026,
+    26051,
+    26165,
+    26191,
+    26197
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "4a67b0caf6a52f8b22f2808fbc4b4e85bd9e9705cc5279118e5ab386c3ac3142",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

@@ -1,0 +1,9 @@
+{
+  "user_instruction": "SUBMIT",
+  "private_afs_credentials_approved": true,
+  "two_cpu_spot_jobs_approved": true,
+  "credential_paths": [
+    "/data/.robotseg-bypy-private/test/bypy.json",
+    "/data/.robotseg-bypy-private/train/bypy.json"
+  ]
+}

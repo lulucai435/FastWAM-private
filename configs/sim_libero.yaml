@@ -41,6 +41,41 @@ EVALUATION:
   dataset_stats_path: null
   device: cuda
 
+# Inference-only feasibility audit.  The environment always executes the
+# unchanged cold-start full-NFE action above; oracle calls are observational.
+AUDIT:
+  enabled: false
+  save_observations: true
+  oracle_stride: 1
+  max_oracle_replans_per_episode: 8
+  cold_nfe: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  warm_nfe: [2, 4, 6, 10]
+  warm_sigmas: [0.0, 0.25, 0.5, 0.75, 1.0]
+
+# Closed-loop comparison between the released fixed-N=10 policy and an oracle
+# that selects the minimum proper N from the complete same-noise N=1..10 sweep.
+# Keep disabled for ordinary evaluation and for the observational AUDIT above.
+ORACLE_DYNAMIC_N:
+  enabled: false
+  mode: oracle  # fixed or oracle
+  oracle_delta: 0.01
+  n_max: 10
+  save_observations: true
+
+# Phase-3 closed-loop evaluation of the frozen Phase-2 adaptive Euler
+# controller.  This is mutually exclusive with AUDIT and ORACLE_DYNAMIC_N.
+ADAPTIVE_INTEGRATION:
+  enabled: false
+  atol: 0.001
+  rtol: 0.01
+  rho_max: 4.0
+
+# Independent observational E=16 dataset; never combines with previous audits.
+FUTURE_PRIOR:
+  enabled: false
+  probe_seeds: [0, 1, 2, 3]
+  protocol: e16_native_latent
+
 MULTIRUN:
   create_only: false
   task_file: null

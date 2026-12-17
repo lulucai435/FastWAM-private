@@ -1,0 +1,2797 @@
+{
+  "episodes": {
+    "source_draws": "shared97_stability_20261126_v1/episodes.json",
+    "source_sha256": "2a5fffc2c6f53179cdead7d92fe53b3cab656ebc2fbe26b0653d4baadfe3ef91",
+    "summary": {
+      "overlap_new50_hist": {
+        "87": 1,
+        "90": 1,
+        "91": 1,
+        "92": 3,
+        "93": 8,
+        "95": 16,
+        "96": 1,
+        "97": 33
+      },
+      "overlap_old12_hist": {
+        "87": 1,
+        "90": 1,
+        "91": 1,
+        "92": 3,
+        "93": 8,
+        "95": 16,
+        "96": 1,
+        "97": 33
+      },
+      "overlap_paired_prefix3_hist": {
+        "88": 2,
+        "89": 1,
+        "91": 22,
+        "92": 39
+      },
+      "overlap_paired_prefix3_to_prefix3_shared50_hist": {
+        "91": 1,
+        "93": 6,
+        "94": 2,
+        "95": 4,
+        "96": 1,
+        "97": 50
+      },
+      "second_step_layer_sets_hist": {
+        "21": 59,
+        "23": 3,
+        "8": 2
+      },
+      "paired_score_gain_min_mean_max": [
+        0.19545148478613328,
+        0.20211227623642003,
+        0.21005426016120055
+      ],
+      "second_step_counts_hist": {
+        "1": 64
+      },
+      "unique_masks": 10
+    },
+    "draws": [
+      {
+        "draw_index": 0,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20147632559144313,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 1,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 93,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20379342138767242,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ]
+        ]
+      },
+      {
+        "draw_index": 2,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20542861521249733,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 3,
+        "overlap_new50": 87,
+        "overlap_old12": 87,
+        "overlap_paired_prefix3": 88,
+        "overlap_paired_prefix3_to_prefix3_shared50": 94,
+        "second_step_layers": [
+          8
+        ],
+        "paired_score_gain": 0.21005426016120055,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            8,
+            23
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      {
+        "draw_index": 4,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19604521824254562,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 5,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2053933027717676,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 6,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2023636665609274,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 7,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20385076767871624,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 8,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19956240885784382,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 9,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20579093363545553,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 10,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20075541734695435,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 11,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20004442168607284,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 12,
+        "overlap_new50": 92,
+        "overlap_old12": 92,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          23
+        ],
+        "paired_score_gain": 0.20658197171155734,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            2,
+            21
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            21
+          ]
+        ]
+      },
+      {
+        "draw_index": 13,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20466169549359847,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 14,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19848466416203792,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 15,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19904948274290746,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 16,
+        "overlap_new50": 92,
+        "overlap_old12": 92,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          23
+        ],
+        "paired_score_gain": 0.199995701511682,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            2,
+            21
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            21
+          ]
+        ]
+      },
+      {
+        "draw_index": 17,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2003212339348579,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 18,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20630813472797627,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 19,
+        "overlap_new50": 96,
+        "overlap_old12": 96,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 96,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20037390291690826,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            7
+          ]
+        ]
+      },
+      {
+        "draw_index": 20,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19545148478613328,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 21,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20254869924656305,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 22,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20255226890247968,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 23,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19999119970538004,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 24,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 93,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20459122127954288,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ]
+        ]
+      },
+      {
+        "draw_index": 25,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 95,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2044951866070619,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            11
+          ]
+        ]
+      },
+      {
+        "draw_index": 26,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 88,
+        "overlap_paired_prefix3_to_prefix3_shared50": 93,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19874161647419442,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 27,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20336484246786313,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 28,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20582294298537818,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 29,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 95,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20105812119112443,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 30,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 89,
+        "overlap_paired_prefix3_to_prefix3_shared50": 94,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20372029973401595,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 31,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2037813729710365,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 32,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 93,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20360772973964458,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ]
+        ]
+      },
+      {
+        "draw_index": 33,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2036840584542574,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 34,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19623251590468271,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 35,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20241764684516284,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 36,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.202365870277049,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 37,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20578217671982202,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            23
+          ]
+        ]
+      },
+      {
+        "draw_index": 38,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20349519948160832,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 39,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2054823090632567,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 40,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19912594887944124,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 41,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 95,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2046596590015497,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 42,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20437856680820232,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 43,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 93,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19694947368566318,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ]
+        ]
+      },
+      {
+        "draw_index": 44,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.1956473506159,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 45,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20388331347038502,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            23
+          ]
+        ]
+      },
+      {
+        "draw_index": 46,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2022777563996101,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 47,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.202206361624917,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 48,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20028657880089895,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 49,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20039625962573382,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 50,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19997566607258932,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 51,
+        "overlap_new50": 91,
+        "overlap_old12": 91,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 93,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20563179420099686,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ]
+        ]
+      },
+      {
+        "draw_index": 52,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20644876526461076,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 53,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20540894071257298,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 54,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19892802503369467,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            23
+          ]
+        ]
+      },
+      {
+        "draw_index": 55,
+        "overlap_new50": 90,
+        "overlap_old12": 90,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 91,
+        "second_step_layers": [
+          8
+        ],
+        "paired_score_gain": 0.20295998454093933,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            6,
+            4
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            21
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            7
+          ]
+        ]
+      },
+      {
+        "draw_index": 56,
+        "overlap_new50": 92,
+        "overlap_old12": 92,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          23
+        ],
+        "paired_score_gain": 0.2041796760426564,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            2,
+            21
+          ],
+          [
+            2,
+            23
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            21
+          ]
+        ]
+      },
+      {
+        "draw_index": 57,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 95,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19766507214967532,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 58,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19926506115325537,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 59,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2001231610774994,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 60,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2019708520836616,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 61,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.1996740367677603,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 62,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20148664712911568,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            23
+          ]
+        ]
+      },
+      {
+        "draw_index": 63,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2021344188186731,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      }
+    ]
+  },
+  "subsets": {
+    "source_draws": "shared97_stability_20261126_v1/subsets.json",
+    "source_sha256": "4f9446ce322c44e956e5e469678f4076be3d7bcf792b1982990dec1ebb892cf4",
+    "summary": {
+      "overlap_new50_hist": {
+        "91": 1,
+        "93": 3,
+        "95": 1,
+        "97": 59
+      },
+      "overlap_old12_hist": {
+        "91": 1,
+        "93": 3,
+        "95": 1,
+        "97": 59
+      },
+      "overlap_paired_prefix3_hist": {
+        "90": 1,
+        "91": 2,
+        "92": 61
+      },
+      "overlap_paired_prefix3_to_prefix3_shared50_hist": {
+        "93": 2,
+        "97": 62
+      },
+      "second_step_layer_sets_hist": {
+        "21": 63,
+        "7": 1
+      },
+      "paired_score_gain_min_mean_max": [
+        0.19385557125013975,
+        0.2025171972151556,
+        0.20932086515762194
+      ],
+      "second_step_counts_hist": {
+        "1": 64
+      },
+      "unique_masks": 5
+    },
+    "draws": [
+      {
+        "draw_index": 0,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20334389971361588,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 1,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20273925736546516,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 2,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19955413250460197,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 3,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2019821649624305,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 4,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2016717162397299,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 5,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20589162326518817,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 6,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20500294802087637,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 7,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2046742271631956,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 8,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19784609621603977,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 9,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20172729281085822,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 10,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20084953597847743,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 11,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19922554348079302,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 12,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20677028658485597,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 13,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20457373518087252,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 14,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20388293845792305,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 15,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20458011163606216,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 16,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20657628505597359,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 17,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19970302097493686,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 18,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19941203130622398,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 19,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20591033312183527,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 20,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20167806351344097,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 21,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19806801424260811,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 22,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20214354619383812,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 23,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20339113308324386,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 24,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2058421054647397,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 25,
+        "overlap_new50": 95,
+        "overlap_old12": 95,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19385557125013975,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ]
+        ]
+      },
+      {
+        "draw_index": 26,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19975588822529744,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 27,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2055827414410487,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 28,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20365898062783572,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 29,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20049553964702227,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 30,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20297899552508625,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 31,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 93,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20222686955492009,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ]
+        ]
+      },
+      {
+        "draw_index": 32,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19979805644192083,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 33,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20465505143829432,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 34,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20317803654404543,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 35,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2035324668718772,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 36,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19915605501995515,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 37,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.1992947935230518,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 38,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20482322076958326,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 39,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2080158293247223,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 40,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20172129861185795,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 41,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19921746084258984,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 42,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20200217701494694,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 43,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20392948430446722,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 44,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20238595807717275,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 45,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20432055472502952,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 46,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.1989062037318945,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 47,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20174462969106344,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 48,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2025443094057664,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 49,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2062742492805114,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 50,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20111649586920066,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 51,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 91,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20298997623228843,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            23
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            23
+          ]
+        ]
+      },
+      {
+        "draw_index": 52,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20382874107201587,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 53,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20168702863156796,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 54,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2021344302015109,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 55,
+        "overlap_new50": 91,
+        "overlap_old12": 91,
+        "overlap_paired_prefix3": 90,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          7
+        ],
+        "paired_score_gain": 0.20932086515762194,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            21
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            21
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            5,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            21
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            8,
+            21
+          ]
+        ]
+      },
+      {
+        "draw_index": 56,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2027914896607399,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 57,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20350099375679065,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 58,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19889347006875369,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 59,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.2057918748922134,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 60,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.19963155210848527,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 61,
+        "overlap_new50": 93,
+        "overlap_old12": 93,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 93,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.1987863644543495,
+        "mip_gap": 0.0,
+        "changes_from_new50": [
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            9,
+            7
+          ],
+          [
+            9,
+            8
+          ]
+        ]
+      },
+      {
+        "draw_index": 62,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20370931592248098,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      },
+      {
+        "draw_index": 63,
+        "overlap_new50": 97,
+        "overlap_old12": 97,
+        "overlap_paired_prefix3": 92,
+        "overlap_paired_prefix3_to_prefix3_shared50": 97,
+        "second_step_layers": [
+          21
+        ],
+        "paired_score_gain": 0.20582355931401253,
+        "mip_gap": 0.0,
+        "changes_from_new50": []
+      }
+    ]
+  },
+  "settings": {
+    "constraints": {
+      "total_calls": 97,
+      "prefix_layers": 0,
+      "require_step_coverage": true,
+      "terminal_anchor": true,
+      "require_optimal": true,
+      "time_limit_seconds": 300.0
+    },
+    "coordinates": "one-based step, layer",
+    "overlap": "shared refreshes out of 97",
+    "draw_index": "zero-based source JSON row in original order"
+  }
+}

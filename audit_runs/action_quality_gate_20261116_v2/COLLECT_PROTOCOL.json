@@ -1,0 +1,13 @@
+{
+  "objective": "Supplement ordinary low97 candidates for separated acquisition-quality and paid candidate-ranking models",
+  "scope": "Offline feature replay of recorded source candidates, no new success labels or simulator rollouts",
+  "sampling": "Deterministic within-trajectory positions p0, floor(.25*(n-1)), floor(.5*(n-1)), floor(.75*(n-1)); handover/mug success/failure scene balance where available; deduplicate source observation/action identity",
+  "features": "Complete native pooled prefix hidden and existing video V pools; original normalized first8 candidate actions retained without PCA3",
+  "source_labels": "Observed compiled fixed97 candidate action and its actual fixed97 continuation outcome; replayed eager action and terminal hidden cannot inherit source labels",
+  "backbone": "Frozen FastWAM H32 N10 sigma5 bf16, same97 mask as previous probe",
+  "collector_validation": "Source and file digest binding; low97 native split execution reference check on first unfinished candidate; exact fresh-block counts; all arrays finite; resumable receipts",
+  "analysis_stage": "Separate immutable ANALYSIS_MANIFEST.json will pin the analysis implementation and completed feature receipts before model fitting",
+  "limitations": ["Adjacent plans are dependent", "Outcome-balanced sampling is not deployment prevalence", "Source compiled and eager replay actions can differ", "Old development scenes do not provide independent rollout evidence"],
+  "local_gpu": "One idle local H100; no SCO submission",
+  "timeout_seconds": 1800
+}

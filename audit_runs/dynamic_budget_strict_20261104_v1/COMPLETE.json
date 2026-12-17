@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "protocol_sha256": "bbbb402bb186a647be7a4ac1bd2cd3114a8efd80f3b79bf6e0741bb95e45a8cb",
+  "files": {
+    "RESULTS.json": "84ae173512283e72e8e40cbde965161ed97cf783ee2179427c6fb0aa74b4fab2",
+    "REPORT_ZH.md": "83006e75d9323a9f40a823fdd9012c1470e9c60a62cc29c17c3b7d0315b4fa50",
+    "per_decision.csv": "8147aed07eea19e661914765bf7d84f47ea790a5266162ddcd15487fd9218bf2"
+  },
+  "previous_artifacts_modified": false
+}

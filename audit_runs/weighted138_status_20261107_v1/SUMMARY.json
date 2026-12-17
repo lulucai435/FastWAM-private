@@ -1,0 +1,276 @@
+{
+  "completed_new": 98,
+  "expected_new": 120,
+  "matched_methods": {
+    "qfixed_weighted_b138_cg": {
+      "successes": 86,
+      "episodes": 98,
+      "sr": 0.8775510204081632
+    },
+    "exchange1_cg": {
+      "successes": 86,
+      "episodes": 98,
+      "sr": 0.8775510204081632
+    },
+    "global50_cg": {
+      "successes": 91,
+      "episodes": 98,
+      "sr": 0.9285714285714286
+    }
+  },
+  "missing": [
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "handover_block",
+      "episode_id": 8
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "handover_block",
+      "episode_id": 9
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 0
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 1
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 2
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 3
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 4
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 5
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 6
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 7
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 8
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "open_microwave",
+      "episode_id": 9
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 0
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 1
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 2
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 3
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 4
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 5
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 6
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 7
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 8
+    },
+    {
+      "method": "qfixed_weighted_b138_cg",
+      "task": "put_bottles_dustbin",
+      "episode_id": 9
+    }
+  ],
+  "completed_tasks": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "hanging_mug",
+    "open_laptop",
+    "place_a2b_left",
+    "place_burger_fries",
+    "stack_blocks_three"
+  ],
+  "failed_shard_attempts": [
+    {
+      "attempt": "attempt1",
+      "job": "pt-naxb45zy",
+      "state": "FAILED",
+      "start_time": "2026-11-05T06:10:58Z",
+      "complete_time": "2026-11-05T06:44:43Z",
+      "telemetry_records": 206,
+      "max_events": {
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "cgroup_peak_gib": 38.10098648071289,
+      "last_sample_kind": "sample",
+      "classification": {
+        "classification": "preemption-consistent",
+        "retry_permitted": true,
+        "exclusion_reasons": [],
+        "telemetry_records": 206,
+        "incomplete_final_telemetry_lines": 0,
+        "source_sha256": {
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt1/wrapper.log": "cf8a6960eb5245588c25a1ece1e2d36dd29fc1aead5bb7fbf413a02ab88aa98d",
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/1/attempts/8c80d3a2-6847-413e-b720-4dd2eb37ed90/worker.log": "9888a5b76ed46dfaa1baa7a627c1e06e57d91f97c37a87c0adafb0a8d4228b79",
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/runs/beat_block_hammer/qfixed_weighted_b138_cg/EXIT_8c80d3a2-6847-413e-b720-4dd2eb37ed90.json": "cb0b97f78855699d81498cd6825c5129ddbe6011c964b352ba884e36d14330f5",
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt1/telemetry/aae18fec-5e12-4a09-9eef-95039df6667f.jsonl": "43109b6d0b2f18b18c91e744d7bf2e11de1dd2debdd0263e27cf1474ce9a8354"
+        },
+        "created_utc": "2026-11-05T06:45:12.278088+00:00",
+        "provenance": "User confirmed both earlier failures were resource preemption. New failures are conservatively classified from local evidence; no platform termination reason is invented."
+      },
+      "platform_reason_available": false,
+      "interpretation": "Worker-wide abrupt termination consistent with preemption; API exposes no reason, so not independently confirmed platform cause."
+    },
+    {
+      "attempt": "attempt2",
+      "job": "pt-u2uwplpv",
+      "state": "FAILED",
+      "start_time": "2026-11-05T06:47:25Z",
+      "complete_time": "2026-11-05T06:47:56Z",
+      "telemetry_records": 7,
+      "max_events": {
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "cgroup_peak_gib": 10.10543441772461,
+      "last_sample_kind": "sample",
+      "classification": {
+        "classification": "preemption-consistent",
+        "retry_permitted": true,
+        "exclusion_reasons": [],
+        "telemetry_records": 6,
+        "incomplete_final_telemetry_lines": 0,
+        "source_sha256": {
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt2/wrapper.log": "3b39db534ad928b089715aafd4cfbced25165f07782f8d4902276ff342027ade",
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/1/attempts/81204945-5c57-4062-b2ba-939277ea6306/worker.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt2/telemetry/3c6a72e3-43ce-4dbf-87ea-8872aeb515c8.jsonl": "bb30fb2a06c61418d9f1692f99207f848f88889b261f1f1d2582d35fedef2434"
+        },
+        "created_utc": "2026-11-05T06:48:23.390307+00:00",
+        "provenance": "User confirmed both earlier failures were resource preemption. New failures are conservatively classified from local evidence; no platform termination reason is invented."
+      },
+      "platform_reason_available": false,
+      "interpretation": "Worker-wide abrupt termination consistent with preemption; API exposes no reason, so not independently confirmed platform cause."
+    },
+    {
+      "attempt": "attempt3",
+      "job": "pt-jpie1zbo",
+      "state": "FAILED",
+      "start_time": "2026-11-05T06:50:35Z",
+      "complete_time": "2026-11-05T07:20:42Z",
+      "telemetry_records": 184,
+      "max_events": {
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      },
+      "cgroup_peak_gib": 43.966861724853516,
+      "last_sample_kind": "sample",
+      "classification": {
+        "classification": "preemption-consistent",
+        "retry_permitted": true,
+        "exclusion_reasons": [],
+        "telemetry_records": 184,
+        "incomplete_final_telemetry_lines": 0,
+        "source_sha256": {
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt3/wrapper.log": "ae123935c2213405fd76da4e34f97b53360e918b913309a39724e15ad28c792b",
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/1/attempts/47f49b52-a1de-4ed0-a68f-1b8050a21cfc/worker.log": "5cefbafcc926895a9f7917dbf6db472bded1400716c70e7de310fafac3d432f9",
+          "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt3/telemetry/434bf9ed-f324-4694-9d13-19e62c00349b.jsonl": "5cc9781d42601e67b15e1ab2100bfd56fb19f9d622ad88b6c7adbb2b5d0d70e9"
+        },
+        "created_utc": "2026-11-05T07:22:28.327263+00:00",
+        "provenance": "User confirmed both earlier failures were resource preemption. New failures are conservatively classified from local evidence; no platform termination reason is invented."
+      },
+      "platform_reason_available": false,
+      "interpretation": "Worker-wide abrupt termination consistent with preemption; API exposes no reason, so not independently confirmed platform cause."
+    }
+  ],
+  "live_platform_states": {
+    "pt-cj60vdz3": "SUCCEEDED",
+    "pt-jpie1zbo": "FAILED",
+    "pt-naxb45zy": "FAILED",
+    "pt-u2uwplpv": "FAILED",
+    "pt-zsxljg2t": "SUCCEEDED"
+  },
+  "source_sha256": {
+    "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/audit.py": "f80d7f4f45b1b4c42b74d4d94aaf70cb036b5193b01d008ae99782650afe8546",
+    "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/OBSERVED_SCOPE.json": "c80ae7f3724820989a2b4a26ce847b631eda4b5c8ea742ac5afa60b70fb62ebe",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/analyze.py": "74d1536c161ef086af84121d605fdf029194cfbe05eaa253ad76cfec604731d8",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/run_common.py": "aa09941104a8c5f86c14ae1760e863b5843fb6a1cf3baddaf1f179f6053772da",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/PROTOCOL.json": "dbe8c96a19edba05091ce76c2e30d3f0d9c6ba43bcf71303f668fba1f079da43",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/MANIFEST.json": "4bf08ff5c5aaca8858ec523177c04b6f0c6b3864225e6f99cdd688a04b738e13",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/MONITOR.json": "cabbac72eeaffdd1bdd97a64da8a8e40195f5c61e143ce736249be95c6089162",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt1/telemetry/aae18fec-5e12-4a09-9eef-95039df6667f.jsonl": "43109b6d0b2f18b18c91e744d7bf2e11de1dd2debdd0263e27cf1474ce9a8354",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt1/wrapper.log": "cf8a6960eb5245588c25a1ece1e2d36dd29fc1aead5bb7fbf413a02ab88aa98d",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt1/CONTINUATION_CLASSIFICATION.json": "a7164b9447f8dd2ce5476e1034bd543763d4e1348c014f199eddf0a91a5ed85c",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt2/telemetry/3c6a72e3-43ce-4dbf-87ea-8872aeb515c8.jsonl": "d0ac52cb6d61b18633092fffb1d081aefc407a5f6bdf048338a836bb37c247d1",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt2/wrapper.log": "3b39db534ad928b089715aafd4cfbced25165f07782f8d4902276ff342027ade",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt2/CONTINUATION_CLASSIFICATION.json": "717351dd60a28a965bd4548685bc67187840031ad2ec1355a43308682a8f9d81",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt3/telemetry/434bf9ed-f324-4694-9d13-19e62c00349b.jsonl": "5cc9781d42601e67b15e1ab2100bfd56fb19f9d622ad88b6c7adbb2b5d0d70e9",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt3/wrapper.log": "ae123935c2213405fd76da4e34f97b53360e918b913309a39724e15ad28c792b",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/operations_20261105_v1/shard1/attempt3/CONTINUATION_CLASSIFICATION.json": "55bd60930d8213d3427be05588f6becf7149e5d82472731bd2fa90281c08d0ad",
+    "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/platform/pt-cj60vdz3.json": "827651efdeaf437f6af171f52fa5542e44b99a636840bbecd0e1474678c076b4",
+    "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/platform/pt-jpie1zbo.json": "6aa6006d7be6684737bac90412f13a42e6729b755678fbfd408e9e00e06b7c62",
+    "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/platform/pt-naxb45zy.json": "9833ba75635182e8b652ec6107e14623434b89544bf3d6f8ddc77fed39903860",
+    "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/platform/pt-u2uwplpv.json": "6c5347f131fac26214492e3c779324c4a0554ab3ad7ff23f13b666ce1160af5f",
+    "/data/code/FastWAM/audit_runs/weighted138_status_20261107_v1/platform/pt-zsxljg2t.json": "2dddb8ab3aa49831b5eb865231aa24893a738b278063487084b6824cbc1d689d",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/runs/handover_block/qfixed_weighted_b138_cg/worker_47f49b52-a1de-4ed0-a68f-1b8050a21cfc.log": "3e2b9da1b2ba51be19229b6b38d25bef77942d89b4dac69e22ede65fc92efe95",
+    "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/runs/handover_block/qfixed_weighted_b138_cg/worker_8c80d3a2-6847-413e-b720-4dd2eb37ed90.log": "590bc9cba8d5f659456c5babe5dbf39a8a16376560e97f71da80701882205f1f"
+  },
+  "scope": "Dated observed subset, not final120 or new blind evaluation. Missing records never counted as failures."
+}

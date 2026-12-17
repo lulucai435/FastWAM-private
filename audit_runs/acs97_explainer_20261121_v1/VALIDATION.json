@@ -1,0 +1,15 @@
+{
+  "slides": 18,
+  "layout_issues": [],
+  "pptx_reopened": true,
+  "editable_vectors": true,
+  "pdf": "Same-source vector PDF preview; LibreOffice unavailable; not a PowerPoint-engine rendering",
+  "files": {
+    "FastWAM_ACS97_原理与改进.pptx": "0a6918d94272445bda54d06fc7c3285d14420ca927b5325326d459d0580a4325",
+    "FastWAM_ACS97_原理与改进.pdf": "d2b0213a02c3894464bf00ae231b1d6161e9c1bb12b6fd6eba64738ac76f6665"
+  },
+  "zip_integrity": true,
+  "missing_font_glyphs": [],
+  "table_cell_fit_passed": true,
+  "visual_review": "Reviewed three contact sheets and formula slide; corrected wrapping and unsupported Unicode superscripts/subscripts. PDF is same-source preview, not Office render."
+}

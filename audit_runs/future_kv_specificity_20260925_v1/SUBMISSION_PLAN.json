@@ -1,0 +1,42 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "gpus": 1,
+  "quota": "SPOT",
+  "priority": "NORMAL",
+  "mounts": [
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/L202500128",
+      "mount_path": "/data"
+    },
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/share-folder",
+      "mount_path": "/share"
+    }
+  ],
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "production_source_sha256": "ca66b3052f13c28c27f9636d00da2dbaa84dae3ed9500df9cdf32be48b52eed3",
+  "inputs_sha256": "f03ba5091ab305f18ab080a4aaf7aec7d64d828839039708c0d8dcd41720ad96",
+  "authorized": true,
+  "source_of_resource_settings": "Previously verified job pt-c4qgw3xw; recheck before submit",
+  "display_name": "fastwam-future-kv-specificity-recovery-0925-v1",
+  "command": "bash /data/code/FastWAM/audit_runs/future_kv_specificity_20260925_v1/frozen_v1/run_recovery.sh",
+  "timeout_seconds": 3600,
+  "retries": 0,
+  "output": "/data/ckpt/FastWAM/audits/20260925_future_kv_specificity_recovery_v1",
+  "recovered_states": 36,
+  "exact_overlap_controls": 12,
+  "measured_joint_prefills": 48,
+  "measured_action_nfe": 480,
+  "warmup_joint_prefills": 3,
+  "warmup_action_nfe": 30,
+  "environment_steps": 0,
+  "training_steps": 0,
+  "harness_content_sha256": "6dab568ad985441366b321e41a595a7a23395ed9f918184fcc1e4409ad6f17e3",
+  "harness_manifest_sha256": "e7c72e6287e8ae9560aff2db54b2b6677cd2dbb02f5a8df7cb93f7707d8ac7fb"
+}

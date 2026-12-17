@@ -1,0 +1,14 @@
+{
+  "manifest_sha256": "8ef2a055c77c975ff2b71f7268e8f5599b68925b45e4c1b79acae7e41ae62c28",
+  "files": {
+    "REPORT_ZH.md": "e6dde627d02c2ed9e595f723eb80466b15b3678ba631f3ee422802c4a3f21aba",
+    "results/COMPLETE.json": "27f25dc371be40433d1b1f1b46b997fd7038beda3c31467f1dacd069971e3bd0",
+    "results/RESULTS.json": "0b207cc12be2abd193935320ea82feccd3d422e6f87930365de668d5ddac0428",
+    "results/OOF_PREDICTIONS.csv": "e27aff763887064a6a4c60dd512acbef95515b2f4d0d8632318375169a56223c",
+    "results/DESCRIPTIVE_THRESHOLD_CURVES.csv": "8dd1f2ca7ccc040fb8238ea81f0b1ec5c0340383feec84c9612a1d8cf94dd555",
+    "results/DESCRIPTIVE_GROUP_MEANS.json": "15b492db940a30d9c4828d4b922a7e3c1b37cd77f4c1fcfd1c98aaf70def0f38",
+    "features/TRACE_CHECK.json": "d2646a1eb778cea54d35f059423fd9842bcbf21e8425aeb5508f225f885fba19",
+    "jobs/local_01/exit_code.txt": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+  },
+  "posthoc_analysis": "descriptive group means and threshold curves; no new tuned classifier"
+}

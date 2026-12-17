@@ -1,0 +1,162 @@
+{
+  "protocol_sha256": "3757a7786cf09b7152b824a6e3eb4719d5a5840ab86744e2be4d03846550e760",
+  "scan_sha256": "f9934f6479b7167ebea0f1c170b591a42686658b96dc452d9bd3b58d013c88bb",
+  "selections": [
+    {
+      "scene": 1,
+      "valley_plan1": 46,
+      "ordinary_plan1": 43,
+      "valley_similarity": 0.874568265168755,
+      "ordinary_similarity": 0.8921217603815926,
+      "threshold20": 0.8776978401961149,
+      "median": 0.8788720194940214,
+      "local_minimum_found": true,
+      "ordinary_same_third": true,
+      "ordinary_at_least_median": true,
+      "windows": [
+        [
+          "valley_single",
+          45,
+          1
+        ],
+        [
+          "before_valley_single",
+          44,
+          1
+        ],
+        [
+          "ordinary_single",
+          42,
+          1
+        ],
+        [
+          "valley_three",
+          44,
+          3
+        ],
+        [
+          "ordinary_three",
+          41,
+          3
+        ]
+      ]
+    },
+    {
+      "scene": 2,
+      "valley_plan1": 44,
+      "ordinary_plan1": 40,
+      "valley_similarity": 0.8617300456872693,
+      "ordinary_similarity": 0.8989770867427188,
+      "threshold20": 0.8764125452880507,
+      "median": 0.8828356863723861,
+      "local_minimum_found": true,
+      "ordinary_same_third": true,
+      "ordinary_at_least_median": true,
+      "windows": [
+        [
+          "valley_single",
+          43,
+          1
+        ],
+        [
+          "before_valley_single",
+          42,
+          1
+        ],
+        [
+          "ordinary_single",
+          39,
+          1
+        ],
+        [
+          "valley_three",
+          42,
+          3
+        ],
+        [
+          "ordinary_three",
+          38,
+          3
+        ]
+      ]
+    },
+    {
+      "scene": 8,
+      "valley_plan1": 29,
+      "ordinary_plan1": 26,
+      "valley_similarity": 0.885990399453375,
+      "ordinary_similarity": 0.9047797808161487,
+      "threshold20": 0.8885593201451832,
+      "median": 0.891528062997041,
+      "local_minimum_found": true,
+      "ordinary_same_third": true,
+      "ordinary_at_least_median": true,
+      "windows": [
+        [
+          "valley_single",
+          28,
+          1
+        ],
+        [
+          "before_valley_single",
+          27,
+          1
+        ],
+        [
+          "ordinary_single",
+          25,
+          1
+        ],
+        [
+          "valley_three",
+          27,
+          3
+        ],
+        [
+          "ordinary_three",
+          24,
+          3
+        ]
+      ]
+    },
+    {
+      "scene": 9,
+      "valley_plan1": 50,
+      "ordinary_plan1": 47,
+      "valley_similarity": 0.8719356039166452,
+      "ordinary_similarity": 0.8863804619179831,
+      "threshold20": 0.8729589981812019,
+      "median": 0.8765559211704466,
+      "local_minimum_found": true,
+      "ordinary_same_third": true,
+      "ordinary_at_least_median": true,
+      "windows": [
+        [
+          "valley_single",
+          49,
+          1
+        ],
+        [
+          "before_valley_single",
+          48,
+          1
+        ],
+        [
+          "ordinary_single",
+          46,
+          1
+        ],
+        [
+          "valley_three",
+          48,
+          3
+        ],
+        [
+          "ordinary_three",
+          45,
+          3
+        ]
+      ]
+    }
+  ]
+}

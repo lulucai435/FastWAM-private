@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "objective": "Measure the corrected static budget quality/latency frontier before selecting dynamic per-plan budget range",
+  "scope": "24 exposed development states / 8 episodes / 8 tasks; 8 fixed timing states; no fitted predictor and no closed-loop SR",
+  "budgets": [
+    300,
+    165,
+    138,
+    124,
+    111,
+    97
+  ],
+  "bank": "Fixed raw ACS, equal-budget exchange, fixed-quota integration-weighted repairs; existing free weighted124 and terminal111/97 controls",
+  "mask_source": "Only original 36-state calibration similarities and pre-existing integration weights; no evaluation outputs used to build masks",
+  "reference": "Same backend whole compiled Full300 on identical observations and initial noise",
+  "quality": {
+    "primary": "RMSE of first 8 of 32 predicted actions in native action units",
+    "secondary": [
+      "RMSE32",
+      "max_abs",
+      "RMSE8 p90/p95/max across the 24 exposed states"
+    ],
+    "interpretation": "Finite-candidate fidelity frontier only; RMSE does not establish task success or a mathematical SR bound"
+  },
+  "timing": {
+    "rounds": 7,
+    "warmup": 2,
+    "action_repeats": 3,
+    "arm_order": "Seeded randomized interleaving within each batch; global50 and Full repeated in every batch",
+    "action": "Whole compiled CUDA-graphed action denoising loop",
+    "whole": "Decoded CPU observations staged to GPU through native world prefill and CPU action return",
+    "excludes": [
+      "Disk decoding",
+      "Model loading",
+      "Compilation",
+      "Initial graph capture",
+      "Simulator"
+    ],
+    "upstream_compiled": false,
+    "batch_comparison": "Report raw milliseconds and paired same-batch ratios to global50; inspect anchor drift across batches"
+  },
+  "resource": {
+    "gpus": 1,
+    "workers": 1,
+    "arms_per_batch": 4,
+    "max_running_seconds": 7200,
+    "platform_retries": 0,
+    "platform": "Local H100 MIG 3g.40gb; no SCO submission"
+  },
+  "checks": [
+    "Actual eager fresh-call count matches each mask",
+    "All masks preserve common 33-call prefix and at least one fresh call per step",
+    "Compiled plain vs CUDA Graph output identity",
+    "No compilation or graph capture during timing",
+    "Finite outputs; candidate-vs-Full error is reported and never used as a run gate"
+  ],
+  "numeric_gate": {
+    "rmse32_max": 0.02,
+    "max_abs_max": 0.25,
+    "scope": "Report-only same-mask eager/compiled diagnostic; not an acceptance threshold for candidate quality"
+  },
+  "sr_next": "Use matched canonical scenes, fixed seeds/noise/instructions, original G50 and exchange138 anchors, and at most two selected corrected low-budget arms; run only where SAPIEN rendering is available. This scan is not SR.",
+  "failure_policy": "Preserve completed batches and all raw measurements; numerical/backend implementation failure is distinct from poor candidate fidelity",
+  "candidate_order": [
+    "global75",
+    "g75_exchange1_plain_b97",
+    "qfixed_weighted_b97",
+    "terminal_plain_b97",
+    "global70",
+    "g70_exchange1_plain_b111",
+    "qfixed_weighted_b111",
+    "terminal_plain_b111",
+    "global65",
+    "g65_exchange1_plain_b124",
+    "qfixed_weighted_b124",
+    "qfree_weighted_b124",
+    "global60",
+    "exchange1",
+    "qfixed_weighted_b138",
+    "g50_qfixed_weighted_b165",
+    "g50_exchange1_weighted"
+  ],
+  "candidate_order_reason": "Pre-result fixed order groups equal budgets together and prioritizes the unexplored 97/111-call repairs. Full and G50 remain in every batch."
+}

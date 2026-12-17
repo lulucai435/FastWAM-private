@@ -1,0 +1,46 @@
+{
+  "tasks": [
+    "click_alarmclock",
+    "place_burger_fries"
+  ],
+  "methods": [
+    "current165_then97",
+    "current97_then97"
+  ],
+  "cases_per_task": 6,
+  "expected_rollouts": 24,
+  "source_episodes": 6,
+  "policy": "Replay165 strictly before intervention; current plan165 or97; every later plan97 for both arms.",
+  "comparison": "Identical replay up to branch; both current branches measured against full300; native success/steps and task progress recorded.",
+  "branch_order": "current165_then97 before current97_then97 per task",
+  "seed_start": 6300000,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "current_plan_candidates": [
+    97,
+    165
+  ],
+  "reference": 300,
+  "prefix_calls": 33,
+  "task_method_timeout_seconds": 7200,
+  "max_running_seconds": 21600,
+  "source_manifest_sha256": "1b03a45fd271c8d8c8e3284b1ef0c798c72c70d6c9025d1daac9cf487aff920b",
+  "parent_run": "/data/code/FastWAM/audit_runs/world_action_temporal_20261110_v1",
+  "label_replay_tolerance": 1e-07,
+  "selection_scope": "Exploratory mechanism diagnostic on development scenes, not blind evaluation or a new controller.",
+  "analysis_unit": "Task/scene: paired branch points within a source scene are correlated; no independent-binomial claim across12pairs.",
+  "continuation": "Both arms use97 at every subsequent plan. Exactly one current-plan budget differs within a pair.",
+  "local_schedule": "Yield static replica at the specified completed episode, run24 paired rollouts, then resume remaining static episodes.",
+  "static_resume_root": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1",
+  "static_batch_attempt": "local_20261110_after_fork_01",
+  "phase_timeout_seconds": 21600,
+  "continuation_budget": 97,
+  "paired_continuation165_root": "/data/code/FastWAM/audit_runs/control_value_fork_20261110_v1",
+  "paired_continuation165_manifest_sha256": "3473148166abdc462eb44a9140c44a16118634f4ae101b827b4dcfb7b6cf4a77",
+  "static_after_attempt": "local_20261110_after_cont97_01",
+  "static_handover_task": "open_laptop",
+  "static_handover_method": "terminal_plain_b97_cg",
+  "static_handover_episode": 9
+}

@@ -1,0 +1,1707 @@
+{
+  "kind": "historical_counts_not_timing_benchmark",
+  "settings": {
+    "10": {
+      "successes": 35,
+      "episodes": 36,
+      "planner_calls": 558,
+      "planner_calls_per_episode": 15.5,
+      "normal_action_nfe": 5580,
+      "executed_control_actions": 5445,
+      "normal_model_seconds": null,
+      "environment_step_seconds": null,
+      "normal_rollout_wall_seconds": null,
+      "episode_inventory": [
+        {
+          "key": [
+            "libero_10",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 35,
+          "normal_action_nfe": 350,
+          "executed_actions": 349,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_10_task00_episode000.json",
+          "sha256": "87345118cf08a1ee82fc0c24464b026699d51c562f270bbed05f0fb9244236d6"
+        },
+        {
+          "key": [
+            "libero_10",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 24,
+          "normal_action_nfe": 240,
+          "executed_actions": 236,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_10_task00_episode001.json",
+          "sha256": "098c45d1361dd87f976a8465a006522e594d819a17538c7103af36ab3f4062bc"
+        },
+        {
+          "key": [
+            "libero_10",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 25,
+          "normal_action_nfe": 250,
+          "executed_actions": 243,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_10_task00_episode002.json",
+          "sha256": "e6159e3ec87a2e110e5572e1511c305e97dee157c896cd21ebf35d9e886cd39a"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 24,
+          "normal_action_nfe": 240,
+          "executed_actions": 232,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_10_task01_episode000.json",
+          "sha256": "7cfc09ba02cf497a6997bed0a7dde5cdc8f8898ebc535cb2dbb8d2051ad34ca2"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 25,
+          "normal_action_nfe": 250,
+          "executed_actions": 243,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_10_task01_episode001.json",
+          "sha256": "c48cc4e144b8c3936c5a93621498b211976e2773e78712ab31e7475447784b68"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            2
+          ],
+          "success": false,
+          "planner_calls": 70,
+          "normal_action_nfe": 700,
+          "executed_actions": 700,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_10_task01_episode002.json",
+          "sha256": "31c8dc79cab8665dc4141d59ee334a3fe107a43f257416ccd719b66e1c8ec7b2"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 23,
+          "normal_action_nfe": 230,
+          "executed_actions": 230,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_10_task02_episode000.json",
+          "sha256": "2e20650222fb3b5989c37c73ccb2ca80f8b59acc3a5ca4027d5773275b79696e"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 23,
+          "normal_action_nfe": 230,
+          "executed_actions": 230,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_10_task02_episode001.json",
+          "sha256": "74f552a3d301f6ddcfed0c79bd5a92af480c5d2328fb0624cf764b0150820fcc"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 21,
+          "normal_action_nfe": 210,
+          "executed_actions": 206,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_10_task02_episode002.json",
+          "sha256": "e313851ad7b029da5c77ce5bfd61cd35b2de0cb888eda9d89f01e9c454e9f93c"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 15,
+          "normal_action_nfe": 150,
+          "executed_actions": 145,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_goal_task00_episode000.json",
+          "sha256": "95b40d48db7a1733847ee8dc89a242efbacb7f83372cbcf6008079c497c8bafb"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 12,
+          "normal_action_nfe": 120,
+          "executed_actions": 115,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_goal_task00_episode001.json",
+          "sha256": "728c41276ffba77e1bdc0e5e35a9abb308c65b1407f6e25cd30cbdabfced5ac8"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 110,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_goal_task00_episode002.json",
+          "sha256": "b71a6b37ab2c82fbbccc7704c1c307dc3ef7b6684c4f7e270081aa3ca597332a"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 9,
+          "normal_action_nfe": 90,
+          "executed_actions": 83,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_goal_task01_episode000.json",
+          "sha256": "aa842511ec8331e921a317b8ba6db6bf76f3cd35f8caf2c60fe8caa2dff810f0"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 9,
+          "normal_action_nfe": 90,
+          "executed_actions": 83,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_goal_task01_episode001.json",
+          "sha256": "6fa0a21faa8304766e52e9343156777901d0a98c0f2a92dedc2677eb9ae9d9e7"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 77,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_goal_task01_episode002.json",
+          "sha256": "3f2c789e1fa4ab49fda4f8e0368481a83138ad3cd1f87a4523476de56a59f020"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 78,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_goal_task02_episode000.json",
+          "sha256": "3d5df46752bd82035f93c232af20b8731d619b81dcd2d11553c36d8aa5f6e93a"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 78,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_goal_task02_episode001.json",
+          "sha256": "58f68296d9733a2a60a951137e2a2155b2db3823806239d93f2f1a7129488aac"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 92,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_goal_task02_episode002.json",
+          "sha256": "5ebe1ce1825b0412e7feb3a4632930ab0b85fa10050caec3349dee9a1f4530ff"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 13,
+          "normal_action_nfe": 130,
+          "executed_actions": 128,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_object_task00_episode000.json",
+          "sha256": "9fa9ec7bf01894144ea1fd733ee67598711f5c7e3ed2ea49ed36cc3af07b9bef"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 14,
+          "normal_action_nfe": 140,
+          "executed_actions": 135,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_object_task00_episode001.json",
+          "sha256": "939e48419c192cd6824e99bcbf0a1f056d1080fe5e89d8bc3e63ea8a75b356af"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 14,
+          "normal_action_nfe": 140,
+          "executed_actions": 139,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_object_task00_episode002.json",
+          "sha256": "9b4e675a6891f2cc9b1be74cac96cc2b23e1879f123b44ccba78fdd6a1776c82"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 12,
+          "normal_action_nfe": 120,
+          "executed_actions": 119,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_object_task01_episode000.json",
+          "sha256": "da61218ec93417db03a221b5d625c532a1d994d40deac60a4f21a86b5d3d8802"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 13,
+          "normal_action_nfe": 130,
+          "executed_actions": 121,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_object_task01_episode001.json",
+          "sha256": "568b87bb10d64de96af493f6386211ff53ed15f07689b831a6ee1800794a7dc0"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 110,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_object_task01_episode002.json",
+          "sha256": "460f79034e0c18f832b79bff18c8229378048d531439dedc67667a3e0235920c"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 109,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_object_task02_episode000.json",
+          "sha256": "e6b269da4cbfed7185ec72590c2de8557714b3c55bbca4e246df18b460b45b8c"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 109,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_object_task02_episode001.json",
+          "sha256": "754ab0a07950c1ffc6e0448ff9164cc24d8267a50e4c081d17006b91553bf10e"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 12,
+          "normal_action_nfe": 120,
+          "executed_actions": 118,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_object_task02_episode002.json",
+          "sha256": "68d1b82200e0c008161528dc40bc390f3350c7b14a57f0d466e0cfe87d905cb8"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 69,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_spatial_task00_episode000.json",
+          "sha256": "c99c4337f621776fce462531e3ed06eb6397e7a851ae1a5b386462e899b0d3ef"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 100,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_spatial_task00_episode001.json",
+          "sha256": "37994cb014ba1d29feade484f9adfc7d54f2ecee37fac61d5e294d0831caab6b"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 77,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/adaptive_refinement_audit/episodes/libero_spatial_task00_episode002.json",
+          "sha256": "7fd5dd9c7365289f3b9daaff9cd83bb2ab4958fd916515f66a4f129032494e25"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 103,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_spatial_task01_episode000.json",
+          "sha256": "296dfbf632951ca282c9090ac73be09149dd447e027f49d9f02dc066bd181ed8"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 102,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_spatial_task01_episode001.json",
+          "sha256": "6a23dd26518656e056b1c9cbe1420afcddfe16f6052e11847b25c33d5becbf37"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 101,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_spatial_task01_episode002.json",
+          "sha256": "8eb4bf317aeced1f5e9ace30281355db72425f382e1d9f5232444928716c9e17"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 93,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_spatial_task02_episode000.json",
+          "sha256": "e4477f5376808196bcd77821d03a8ebf1d097ebb46950cc159d2c647af788953"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 92,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_spatial_task02_episode001.json",
+          "sha256": "059f93060ea92b4cc32ac0accf0c84a9bc646e982e7fc9e4c460a9ea482d04fa"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 9,
+          "normal_action_nfe": 90,
+          "executed_actions": 90,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_spatial_task02_episode002.json",
+          "sha256": "e4fc7e7254190397c003884d8e19c6bb4a66d8f78447e954f28f766e51b335ee"
+        }
+      ],
+      "excluded": [
+        {
+          "key": [
+            "libero_10",
+            1,
+            3
+          ],
+          "success": true,
+          "planner_calls": 24,
+          "normal_action_nfe": 240,
+          "executed_actions": 237,
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/adaptive_refinement_audit/episodes/libero_10_task01_episode003.json",
+          "sha256": "cfbf99da0de7dd53368bcc29aefef0f9c9739a2a1dd0cda92d8a07dcbc925293"
+        }
+      ],
+      "contaminated_task_durations": [
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_10/gpu0_task0_results.json",
+          "sha256": "4fc4226a193aac080a2131be741a38ce2fac5e83aa41088d6985efde93bce2f8",
+          "duration_seconds": 155.45847010612488,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_goal/gpu0_task0_results.json",
+          "sha256": "1c3cbc30a1ea1a77d426b387ddcb30fc87f28f74c73a712e086df863b95c9b3d",
+          "duration_seconds": 106.91320323944092,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_object/gpu0_task0_results.json",
+          "sha256": "23540e90f20393f754a47accf3a113bccb72ad78ade2796a671ce09dfb811a59",
+          "duration_seconds": 91.81125164031982,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_spatial/gpu0_task0_results.json",
+          "sha256": "04e741a62e5dc5141155e5929505577128e1a0b7eab0583dec2b35f8c5d2de0d",
+          "duration_seconds": 191.79603123664856,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/gpu0_task1_results.json",
+          "sha256": "fe3b7c577cf71a65f3926d3a3cc3d9785567659ae5b13e97051d49c7c76e1f95",
+          "duration_seconds": 228.0793685913086,
+          "episodes": 4
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/gpu0_task2_results.json",
+          "sha256": "d524651ec29a96e80e128c87fade7bf9aadd75259d4f482e276f14967d694f08",
+          "duration_seconds": 168.81014919281006,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_goal/gpu0_task1_results.json",
+          "sha256": "c117434393ca533a7f7387d8bef9dd29a30ad80789865f693856f4010ec02641",
+          "duration_seconds": 81.63564801216125,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_goal/gpu0_task2_results.json",
+          "sha256": "f3a7ad034b47016b1015ded6f9c767039983079a628f7bf4ad915289a067347b",
+          "duration_seconds": 81.85311698913574,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_object/gpu0_task1_results.json",
+          "sha256": "8d41a813986d561bea3bb9d308e6bba3866193a05f2423ab3323764f6518ab7c",
+          "duration_seconds": 70.06859469413757,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_object/gpu0_task2_results.json",
+          "sha256": "491b41a460ae0464f8d1888c6f2caf8bfd7ae550d37314dd4b54bb95d6071d6d",
+          "duration_seconds": 70.00945281982422,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_spatial/gpu0_task1_results.json",
+          "sha256": "b144d6edcb5a5697d2e4dc0699f4cde8fb85973000e732c0cf501470b0f917a5",
+          "duration_seconds": 105.37693333625793,
+          "episodes": 3
+        },
+        {
+          "source": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_spatial/gpu0_task2_results.json",
+          "sha256": "fc7273b4b761c8a95cd5ce3b8d744542b0e18b9282e1df918b8cfbfccf075464",
+          "duration_seconds": 100.73424005508423,
+          "episodes": 3
+        }
+      ],
+      "contaminated_task_seconds": 1452.5464599132538,
+      "contamination": "Synchronous audit work, setup/reset, output/video I/O, possible first-call compilation; E10 also includes the excluded ep3. NOT normal rollout time."
+    },
+    "12": {
+      "successes": 35,
+      "episodes": 36,
+      "planner_calls": 472,
+      "planner_calls_per_episode": 13.11111111111111,
+      "normal_action_nfe": 4720,
+      "executed_control_actions": 5487,
+      "normal_model_seconds": null,
+      "environment_step_seconds": null,
+      "normal_rollout_wall_seconds": null,
+      "episode_inventory": [
+        {
+          "key": [
+            "libero_10",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 26,
+          "normal_action_nfe": 260,
+          "executed_actions": 306,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task00/episode000/episode.json",
+          "sha256": "6a8caba7d3f5a57e8a12ad978be09caf48c3590daf363a0b9649730286651745"
+        },
+        {
+          "key": [
+            "libero_10",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 20,
+          "normal_action_nfe": 200,
+          "executed_actions": 236,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task00/episode001/episode.json",
+          "sha256": "73297d83b0972359db661e6bb566dc1be6ae2f3c25807b867cb16fc03f133478"
+        },
+        {
+          "key": [
+            "libero_10",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 21,
+          "normal_action_nfe": 210,
+          "executed_actions": 246,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task00/episode002/episode.json",
+          "sha256": "16b68d45d584e288224cd12d0ad8e570e40eac00cf619b5a3855a728e7e3b18f"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 20,
+          "normal_action_nfe": 200,
+          "executed_actions": 237,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task01/episode000/episode.json",
+          "sha256": "e40944dfd7d9595b202fa4cb34e9141b95b9b8f7626dc7f5e9da5e60adc27a57"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 21,
+          "normal_action_nfe": 210,
+          "executed_actions": 241,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task01/episode001/episode.json",
+          "sha256": "773eab25fec1ac7d249bd72b561a513c384d074fd684eb850fdc210b7fd59878"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 22,
+          "normal_action_nfe": 220,
+          "executed_actions": 263,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task01/episode002/episode.json",
+          "sha256": "e79290ea4c766c7b744c43be645e75cf7ea8255da2f043df326f7f28346a49bd"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 19,
+          "normal_action_nfe": 190,
+          "executed_actions": 227,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task02/episode000/episode.json",
+          "sha256": "52e22fad1fc1bd7d5fa5a863d909812b3f5b041f0d30def7d629909c4392d672"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            1
+          ],
+          "success": false,
+          "planner_calls": 59,
+          "normal_action_nfe": 590,
+          "executed_actions": 700,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task02/episode001/episode.json",
+          "sha256": "b58ca2e1e7dac31bea59777cbb50751e1168a520defe22db7352839d79258472"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 17,
+          "normal_action_nfe": 170,
+          "executed_actions": 202,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_10/task02/episode002/episode.json",
+          "sha256": "c3913f4cb7ff0741fb8083bef1ce72872d2fe506e70c46a4dc82c953edd47aec"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 121,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task00/episode000/episode.json",
+          "sha256": "18b843cea82773acfdbcad95ba7ea35e6a6cdc846b80db39618e6048a09e2f10"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 122,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task00/episode001/episode.json",
+          "sha256": "072d16d533c9f32b8721b76798381ec52fb30c16e125951a3dae43c5537b0daa"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 111,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task00/episode002/episode.json",
+          "sha256": "926512c9fffa6fc69454c1b36c554062e25f1bdf91a39ceb2e596a172fb05aa1"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 83,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task01/episode000/episode.json",
+          "sha256": "c04cf34ef0e7333e1f6b921295f188ea0db89cb18c3effda3aac507ce6743a1e"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 85,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task01/episode001/episode.json",
+          "sha256": "8dc8cf3a11b08ac4f5f584f47375f0fb63cd1462bc7143ef64fb1405f2e74389"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 78,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task01/episode002/episode.json",
+          "sha256": "0261fe8b330657df8011af1028deed08effbd86e0132ad71dcf80684eb7cbf30"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 78,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task02/episode000/episode.json",
+          "sha256": "ad91fd0579b303c0a87ee8577add6b3ae52ad3516a4971f8d744a99369c409e7"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 79,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task02/episode001/episode.json",
+          "sha256": "002319456abb13989f7560e12d29ea34768c95035fd10a30d9c1686ae5d7616b"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 91,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_goal/task02/episode002/episode.json",
+          "sha256": "00781accb68f5f8817523369b614334fc902007ca8d283ed17462e64668174a4"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 13,
+          "normal_action_nfe": 130,
+          "executed_actions": 153,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task00/episode000/episode.json",
+          "sha256": "34db1e029e8b0919bfbf03afc5c6894130ea1b6c3717fc535ff2dc6aeb3ebb03"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 13,
+          "normal_action_nfe": 130,
+          "executed_actions": 156,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task00/episode001/episode.json",
+          "sha256": "ab674347de598a08b4f1b2e7864d2563cbad4326eedd680f31efd6c81637ddd3"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 12,
+          "normal_action_nfe": 120,
+          "executed_actions": 141,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task00/episode002/episode.json",
+          "sha256": "727631f9add74758c377808bec034e3910bf862dfe0d028bdc4f3e1805c46c3d"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 121,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task01/episode000/episode.json",
+          "sha256": "5ddd6755c8279de7cb777bc9c8cac8f6d344a5880c44ac799e93436ede9b63d3"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 120,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task01/episode001/episode.json",
+          "sha256": "c063223b20843de885540862c01142ad7a6d05187e10a9e9187bd705ba1ed4f0"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 118,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task01/episode002/episode.json",
+          "sha256": "1c33386261d09d0c81c8c159733e37a3a66a4bf0c14cf5ed224292168da273f3"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 9,
+          "normal_action_nfe": 90,
+          "executed_actions": 108,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task02/episode000/episode.json",
+          "sha256": "6df618c86a12aea58cab16b0614aaf795f937fd0fdc0ce429de5184f92150cc7"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 110,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task02/episode001/episode.json",
+          "sha256": "871fc0b1e725b76361b3c56abf92e5aaa0cb51f8adfbdcc1fb26c0988d008758"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 10,
+          "normal_action_nfe": 100,
+          "executed_actions": 112,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_object/task02/episode002/episode.json",
+          "sha256": "b0efb6ec5fb520d9cb1ce3fd7ba21690ae06ee23b54186130a1d5fae445a7f36"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 6,
+          "normal_action_nfe": 60,
+          "executed_actions": 71,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task00/episode000/episode.json",
+          "sha256": "a627526b9ecc6ec2fe65192aa3fc0e67896002f79b95eb845810dcdadb0b2bc7"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 6,
+          "normal_action_nfe": 60,
+          "executed_actions": 72,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task00/episode001/episode.json",
+          "sha256": "f3f6970082d396bf67dd19b24c92e9678644beb57769fb435dcbc7892b43c703"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 77,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task00/episode002/episode.json",
+          "sha256": "506c0907e3fcb5b0025d51d08fb910cb7b164104d6622e02efbf2bc7db3a9371"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 9,
+          "normal_action_nfe": 90,
+          "executed_actions": 103,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task01/episode000/episode.json",
+          "sha256": "7a471fe8b20a0bd5a233b213477c7b63dd6295de3dfcd02e875b07fdb5e4254a"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 12,
+          "normal_action_nfe": 120,
+          "executed_actions": 139,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task01/episode001/episode.json",
+          "sha256": "9edf35210d26db066252ba3dcf8a8c22fe0832e7247a670eef73e9058103d928"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 9,
+          "normal_action_nfe": 90,
+          "executed_actions": 105,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task01/episode002/episode.json",
+          "sha256": "c7d3b2f50f44696183623547ac9cf83ee6a602213b3948a28ba22529165f995c"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 90,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task02/episode000/episode.json",
+          "sha256": "b371225031aeb1e08a854708909154607efe7004c9c925e4ef7ee2661e84bcfd"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 92,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task02/episode001/episode.json",
+          "sha256": "658b192859197f8e35124a1460305846619598c613e360a0fb8ee5f02bb77023"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 93,
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/future_prior_e12/libero_spatial/task02/episode002/episode.json",
+          "sha256": "c754d4985725d7699ed34f1324f96235e0449ec15f3987998f101e8f3190a4a1"
+        }
+      ],
+      "excluded": [],
+      "contaminated_task_durations": [
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_10/gpu0_task0_results.json",
+          "sha256": "e79420697f0503ef99782a93c8a7d02182aec5de70989d64615f2d82930c4410",
+          "duration_seconds": 245.12482285499573,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_10/gpu0_task1_results.json",
+          "sha256": "9b59a6c69c50a3bac4c03afc44fe4d9fe0b59eedaeba8e41250f5c8419b912c5",
+          "duration_seconds": 140.9526023864746,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_10/gpu0_task2_results.json",
+          "sha256": "4e92921352ef228d9b6b23d2b48cf7b94fc4d8d9f8eec82363100163cb50ff2e",
+          "duration_seconds": 279.427898645401,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_goal/gpu0_task0_results.json",
+          "sha256": "cc8031a18f3a0490bcdaba8fbebd604f6d0337183fa2357d026d63d7dc79f1cf",
+          "duration_seconds": 95.3714075088501,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_goal/gpu0_task1_results.json",
+          "sha256": "8b0dea97c4efac77321d8e4ae054fc040e1291ea5221fc782834da918fd170b9",
+          "duration_seconds": 80.12401866912842,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_goal/gpu0_task2_results.json",
+          "sha256": "42d59f776afb80aec15a034601e9ee1f1bca24b455091fab16ef908c455d67e1",
+          "duration_seconds": 80.69684171676636,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_object/gpu0_task0_results.json",
+          "sha256": "265aeadbd880bcf04769397f3e2d83b24e4e33409609289e5eec30c776489a83",
+          "duration_seconds": 88.62652564048767,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_object/gpu0_task1_results.json",
+          "sha256": "0920b85432d7e10893bad913d75d77c0d69eaeed973b62964f5810eb78b6b7b2",
+          "duration_seconds": 76.92910528182983,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_object/gpu0_task2_results.json",
+          "sha256": "6a60baacc00295960d9be8e3c96cd6dabc87058d97a2386fe2fa71f2f97b3933",
+          "duration_seconds": 72.94953632354736,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_spatial/gpu0_task0_results.json",
+          "sha256": "6b06eb560ec4a26b678bb2e30765c2fd3400e76d0b4a498b7cff9d766072bd0e",
+          "duration_seconds": 85.01098489761353,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_spatial/gpu0_task1_results.json",
+          "sha256": "31a9fb3f1f7df9341d0efbe71d5c7d08b5ef472580563effe59946624061dbdf",
+          "duration_seconds": 111.12661361694336,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1/collection/libero_spatial/gpu0_task2_results.json",
+          "sha256": "9eda7b0c931c219543f0e508b5bcd736e303ea86483b53eac8175c37fe0de834",
+          "duration_seconds": 98.59707927703857,
+          "episodes": 3
+        }
+      ],
+      "contaminated_task_seconds": 1454.9374368190765,
+      "contamination": "Synchronous audit work, setup/reset, output/video I/O, possible first-call compilation; E10 also includes the excluded ep3. NOT normal rollout time.",
+      "vs_e10": {
+        "planner_call_reduction": 0.15412186379928317,
+        "action_nfe_reduction": 0.15412186379928317,
+        "measured_model_time_reduction": null,
+        "measured_rollout_time_reduction": null
+      }
+    },
+    "16": {
+      "successes": 33,
+      "episodes": 36,
+      "planner_calls": 408,
+      "planner_calls_per_episode": 11.333333333333334,
+      "normal_action_nfe": 4080,
+      "executed_control_actions": 6295,
+      "normal_model_seconds": null,
+      "environment_step_seconds": null,
+      "normal_rollout_wall_seconds": null,
+      "episode_inventory": [
+        {
+          "key": [
+            "libero_10",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 26,
+          "normal_action_nfe": 260,
+          "executed_actions": 411,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task00/episode000/episode.json",
+          "sha256": "d9a5d87c6ad7f7f64c32623b373b049c427939c6688269cfb0867913da5c5109"
+        },
+        {
+          "key": [
+            "libero_10",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 15,
+          "normal_action_nfe": 150,
+          "executed_actions": 235,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task00/episode001/episode.json",
+          "sha256": "9cb80b2b28efa4f407671fe0265e9c4b9f008e7ff65056b26bd801cafffbdd5a"
+        },
+        {
+          "key": [
+            "libero_10",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 16,
+          "normal_action_nfe": 160,
+          "executed_actions": 241,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task00/episode002/episode.json",
+          "sha256": "c9f039ee0df9fc89e8084eef82d251bc1ae93cc71c16ec0911be1b02a6a20cea"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 16,
+          "normal_action_nfe": 160,
+          "executed_actions": 241,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task01/episode000/episode.json",
+          "sha256": "92d4853a5f7fb8ea4840b3aed3e0392e7085164dabcc903822b41204968efebc"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 18,
+          "normal_action_nfe": 180,
+          "executed_actions": 274,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task01/episode001/episode.json",
+          "sha256": "5317e2f1d8b09f2e98c1221505e1d33b51d7d6e32ef31dc6e61a65ca9df86cd8"
+        },
+        {
+          "key": [
+            "libero_10",
+            1,
+            2
+          ],
+          "success": false,
+          "planner_calls": 44,
+          "normal_action_nfe": 440,
+          "executed_actions": 700,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task01/episode002/episode.json",
+          "sha256": "300a7a2e601a777ec99f7a444468db1c2f15d8ac1adef24693a80a58de7f6e4b"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 14,
+          "normal_action_nfe": 140,
+          "executed_actions": 218,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task02/episode000/episode.json",
+          "sha256": "17f29d01a3bde2e64dd4377b810e31594e16c1388551cbceb15d53ebd1db9352"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            1
+          ],
+          "success": false,
+          "planner_calls": 44,
+          "normal_action_nfe": 440,
+          "executed_actions": 700,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task02/episode001/episode.json",
+          "sha256": "a70483647e8b02bac72aa8d188e76f97b1a9b6c3b781a4376427b09ea6bdcf09"
+        },
+        {
+          "key": [
+            "libero_10",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 13,
+          "normal_action_nfe": 130,
+          "executed_actions": 206,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_10/task02/episode002/episode.json",
+          "sha256": "d5bfc9dbb3efe284366509b43764048d9078a3beb66945bd45fd668a1e43ffb8"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 113,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task00/episode000/episode.json",
+          "sha256": "20e5541db39d1b1e8d3ede38081c0ec218df0107ca38af473dc7ee7eed345dc2"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 120,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task00/episode001/episode.json",
+          "sha256": "32d733c4cd731b4a30b52a6ff048e623d0dece679a3b323354d3b9e2f731db65"
+        },
+        {
+          "key": [
+            "libero_goal",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 112,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task00/episode002/episode.json",
+          "sha256": "009bdf0bc25b268254b4ee0c91b1fcf4d1d5f8f5ca869956609b45793372f67b"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 5,
+          "normal_action_nfe": 50,
+          "executed_actions": 80,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task01/episode000/episode.json",
+          "sha256": "7b1ccb6dc8d1fd4bd1b23c120d2cd0c74bb0a92f42acdda9f8932e44d6e12471"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 6,
+          "normal_action_nfe": 60,
+          "executed_actions": 84,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task01/episode001/episode.json",
+          "sha256": "7c7d4e40738cef6d099bfea40a61d8820a60b84eee09fbb1ddfe16f521a75f41"
+        },
+        {
+          "key": [
+            "libero_goal",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 5,
+          "normal_action_nfe": 50,
+          "executed_actions": 78,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task01/episode002/episode.json",
+          "sha256": "8146a4c4dee89f75686e7c29f04d8cca96254d37ee919f65f0291078e9f6a073"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 5,
+          "normal_action_nfe": 50,
+          "executed_actions": 78,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task02/episode000/episode.json",
+          "sha256": "2b92e6cfbea660ef2a5e9ffc425029d97e1cb66d7307a3e217eade141a9815f1"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 5,
+          "normal_action_nfe": 50,
+          "executed_actions": 78,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task02/episode001/episode.json",
+          "sha256": "bda2320026bc4a05cc169612806776a8b1af5f669c3345d64c2fa0b1444f038c"
+        },
+        {
+          "key": [
+            "libero_goal",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 6,
+          "normal_action_nfe": 60,
+          "executed_actions": 87,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_goal/task02/episode002/episode.json",
+          "sha256": "d3b1ae1f8412938f9e7705d8a60b6aee12a1f6c024961383c7c951c0a1eb01ed"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 11,
+          "normal_action_nfe": 110,
+          "executed_actions": 161,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task00/episode000/episode.json",
+          "sha256": "5fca110d74c0a02b56ebb76211b732b265b7d09b23cc6ad73e161633236e9339"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 124,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task00/episode001/episode.json",
+          "sha256": "838e01bf4481f73ad927012c7665d3cd701fdcc47f36a7888ab8847c5e17966f"
+        },
+        {
+          "key": [
+            "libero_object",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 9,
+          "normal_action_nfe": 90,
+          "executed_actions": 139,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task00/episode002/episode.json",
+          "sha256": "aababb3b37fd98c79664fd41d79ad930c133c5084bdb75a118a553f7c8fa6975"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 119,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task01/episode000/episode.json",
+          "sha256": "45ceb280d7c9e1b516152777e0782871af3fdfa629f0c366330062f823e85c02"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            1
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 118,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task01/episode001/episode.json",
+          "sha256": "ee90708d7e9257ce9019f2b4e5db2d06eccecb1936dbb3957ca875c21124b468"
+        },
+        {
+          "key": [
+            "libero_object",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 8,
+          "normal_action_nfe": 80,
+          "executed_actions": 119,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task01/episode002/episode.json",
+          "sha256": "f261c146dc0af1df332f4a70f7b6182ab0533d4182b6c62430574dd88221d659"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 105,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task02/episode000/episode.json",
+          "sha256": "ed8eb18566d282d6cb814816bb589a52438635cbba2e87756e4d9991625fac9a"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 109,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task02/episode001/episode.json",
+          "sha256": "7150ef4c5cc8cf42c0c1dd400c86a60d6c731ff4126efe4cfa712a72ff8b5b2b"
+        },
+        {
+          "key": [
+            "libero_object",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 112,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_object/task02/episode002/episode.json",
+          "sha256": "0a395f2222e1c9ece5f1757eb6ebb512d065d1b37723998b4d43446c12365aae"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            0
+          ],
+          "success": true,
+          "planner_calls": 5,
+          "normal_action_nfe": 50,
+          "executed_actions": 71,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task00/episode000/episode.json",
+          "sha256": "9141f2a36ea242c324ebe7c67ebf5720c73f3f447a19829913c002df4b5c2558"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            1
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 102,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task00/episode001/episode.json",
+          "sha256": "0d2e4ba822607ab49658a844d317a52a087b5755ba7a02bfaf42c66e98e78b19"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            0,
+            2
+          ],
+          "success": true,
+          "planner_calls": 5,
+          "normal_action_nfe": 50,
+          "executed_actions": 73,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task00/episode002/episode.json",
+          "sha256": "67d794eb17f6b30599f03b6ee3b0df5fd730f23899108713be79351f1899ec5f"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            0
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 101,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task01/episode000/episode.json",
+          "sha256": "03a9d795589106463efc0eb72b627ebcb0fa646607d437f28f58c6c789324adb"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            1
+          ],
+          "success": false,
+          "planner_calls": 25,
+          "normal_action_nfe": 250,
+          "executed_actions": 400,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task01/episode001/episode.json",
+          "sha256": "a2fa26b83cd2fc5f33d5c502298ce155c70e5bf64490e03c648dad9f45b5cdc7"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            1,
+            2
+          ],
+          "success": true,
+          "planner_calls": 7,
+          "normal_action_nfe": 70,
+          "executed_actions": 106,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task01/episode002/episode.json",
+          "sha256": "a6e559965e06f7ce4e41a3801b212bbfc1a02115d3ae1b68bca4f1955f86d176"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            0
+          ],
+          "success": true,
+          "planner_calls": 6,
+          "normal_action_nfe": 60,
+          "executed_actions": 93,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task02/episode000/episode.json",
+          "sha256": "9646be8b1fd83a362805b3af7d65f1a0fe0102dc1a9380d6364c5ea327c5de69"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            1
+          ],
+          "success": true,
+          "planner_calls": 6,
+          "normal_action_nfe": 60,
+          "executed_actions": 96,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task02/episode001/episode.json",
+          "sha256": "da655960e5421acb808eb9dea24131aa86b0a7e206d3dcd7e546e08eca2d19eb"
+        },
+        {
+          "key": [
+            "libero_spatial",
+            2,
+            2
+          ],
+          "success": true,
+          "planner_calls": 6,
+          "normal_action_nfe": 60,
+          "executed_actions": 91,
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/future_prior_e16/libero_spatial/task02/episode002/episode.json",
+          "sha256": "c2ecc2b33dfb13a365ad6689fab13fd98a1a384bce2e536bfc2f9b64cbb803a0"
+        }
+      ],
+      "excluded": [],
+      "contaminated_task_durations": [
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_10/gpu0_task0_results.json",
+          "sha256": "54ae9827c43f81444679e9d95da2306ef1d6cb2f958b17e7e274a4f159cd06de",
+          "duration_seconds": 242.57008385658264,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_10/gpu0_task1_results.json",
+          "sha256": "4f91db90641159923394781afb71fc381ad4e34c83198d74da44277b4f6df9c4",
+          "duration_seconds": 199.10623455047607,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_10/gpu0_task2_results.json",
+          "sha256": "c965836c49af88a8fc6e305f08ddc30739fedbe16a7a95c665c468d8f7d4a1ca",
+          "duration_seconds": 264.2986614704132,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_goal/gpu0_task0_results.json",
+          "sha256": "1bbe93332190686cde55dc6bac2cc4c7a38dbaa8f99d90514f11e5b81e693845",
+          "duration_seconds": 87.9313097000122,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_goal/gpu0_task1_results.json",
+          "sha256": "97a9ddf57a36c8410fb2ce1cd71f5c011a211b398dc3f05a59cf0465e0a8fabf",
+          "duration_seconds": 73.77007174491882,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_goal/gpu0_task2_results.json",
+          "sha256": "f2233bc02b1c4ac4df6ccc745c1ccee600c593fa0e8b1465cfb2d5f6f0001502",
+          "duration_seconds": 73.89798951148987,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_object/gpu0_task0_results.json",
+          "sha256": "b4644e568ae670ef13d2d4f1c816a42a8eb09d60fa44dc0bb5804e77f3f74c2f",
+          "duration_seconds": 75.76293778419495,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_object/gpu0_task1_results.json",
+          "sha256": "e24810f8dee1c7866d29fa73351fc1a94c2a7101ff75eeae83ef049ef427976e",
+          "duration_seconds": 65.56373977661133,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_object/gpu0_task2_results.json",
+          "sha256": "8d11cb59a2cf4a2aef44c7b9f96d42fcb8dce746e93cb1ee0786c8c29ac3ef8f",
+          "duration_seconds": 62.95812773704529,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_spatial/gpu0_task0_results.json",
+          "sha256": "94429f0d5afa476f0c8e2f2a6927ea4847e6e3cc21029436fb81c74ab7ebedd1",
+          "duration_seconds": 86.65304374694824,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_spatial/gpu0_task1_results.json",
+          "sha256": "62fb55efec9eb8476e7b3783dd476a0f90b2bef5bb0335c42d8df54b219c50b5",
+          "duration_seconds": 157.9867286682129,
+          "episodes": 3
+        },
+        {
+          "source": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_full_v1/collection/libero_spatial/gpu0_task2_results.json",
+          "sha256": "ce21074c3422fe6d0bae4cf3103c88e975149048583bcabc8d47472db2cfefe9",
+          "duration_seconds": 96.31968641281128,
+          "episodes": 3
+        }
+      ],
+      "contaminated_task_seconds": 1486.8186149597168,
+      "contamination": "Synchronous audit work, setup/reset, output/video I/O, possible first-call compilation; E10 also includes the excluded ep3. NOT normal rollout time.",
+      "vs_e10": {
+        "planner_call_reduction": 0.26881720430107525,
+        "action_nfe_reduction": 0.26881720430107525,
+        "measured_model_time_reduction": null,
+        "measured_rollout_time_reduction": null
+      }
+    }
+  },
+  "normal_timing_availability": "not logged separately; null is not zero",
+  "identical_initial_states_verified": true
+}

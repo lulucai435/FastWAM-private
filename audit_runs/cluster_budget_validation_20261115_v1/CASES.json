@@ -1,0 +1,279 @@
+{
+  "tasks": {
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "case_id": 0,
+        "scene_id": 20,
+        "controller": "fixed97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 1,
+        "scene_id": 20,
+        "controller": "cold97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 2,
+        "scene_id": 20,
+        "controller": "fixed165",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 3,
+        "scene_id": 20,
+        "controller": "random",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 4,
+        "scene_id": 20,
+        "controller": "cluster",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 5,
+        "scene_id": 21,
+        "controller": "cold97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 6,
+        "scene_id": 21,
+        "controller": "fixed165",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 7,
+        "scene_id": 21,
+        "controller": "random",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 8,
+        "scene_id": 21,
+        "controller": "cluster",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 9,
+        "scene_id": 21,
+        "controller": "fixed97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 10,
+        "scene_id": 22,
+        "controller": "fixed165",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 11,
+        "scene_id": 22,
+        "controller": "random",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 12,
+        "scene_id": 22,
+        "controller": "cluster",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 13,
+        "scene_id": 22,
+        "controller": "fixed97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "handover_block",
+        "case_id": 14,
+        "scene_id": 22,
+        "controller": "cold97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "case_id": 0,
+        "scene_id": 20,
+        "controller": "cold97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 1,
+        "scene_id": 20,
+        "controller": "fixed165",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 2,
+        "scene_id": 20,
+        "controller": "random",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 3,
+        "scene_id": 20,
+        "controller": "cluster",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 4,
+        "scene_id": 20,
+        "controller": "fixed97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 5,
+        "scene_id": 21,
+        "controller": "fixed165",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 6,
+        "scene_id": 21,
+        "controller": "random",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 7,
+        "scene_id": 21,
+        "controller": "cluster",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 8,
+        "scene_id": 21,
+        "controller": "fixed97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 9,
+        "scene_id": 21,
+        "controller": "cold97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 10,
+        "scene_id": 22,
+        "controller": "random",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 11,
+        "scene_id": 22,
+        "controller": "cluster",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 12,
+        "scene_id": 22,
+        "controller": "fixed97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 13,
+        "scene_id": 22,
+        "controller": "cold97",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 14,
+        "scene_id": 22,
+        "controller": "fixed165",
+        "first_budget": 165,
+        "random_high_probability": 0.34375,
+        "random_seed": 20261115
+      }
+    ]
+  },
+  "order": "Five arms per scene; cyclic predeclared order by task/scene index, no outcome-dependent skipping"
+}

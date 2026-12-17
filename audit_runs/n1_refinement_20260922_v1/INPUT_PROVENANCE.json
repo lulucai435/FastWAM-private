@@ -1,0 +1,27 @@
+[
+  {
+    "file": "BASELINE_INPUTS.json",
+    "source": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/BASELINE_INPUTS.json",
+    "sha256": "e0544dd3a56f7d4452a7a57182389a8afffaff6bbd0d47f1ca336e36bb2d788a"
+  },
+  {
+    "file": "warmup_observation.npz",
+    "source": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/warmup_observation.npz",
+    "sha256": "9be4d12a592fbc4277219c9e266f061576462bfd698a187d5fc34a1d00dcece6"
+  },
+  {
+    "file": "EXISTING_RESULTS.json",
+    "source": "/data/ckpt/FastWAM/audits/20260922_previous_action_refinement_v3/SUMMARY.json",
+    "sha256": "595f60daad14cde4811746ac62ac823e4ffe557a2cdc623b54d39fd2de38f347"
+  },
+  {
+    "file": "EXISTING_RUNTIME.json",
+    "source": "/data/ckpt/FastWAM/audits/20260922_previous_action_refinement_v3/runtime.json",
+    "sha256": "89d9fc36bd1d2028d68e0cfe0639d617cde874e013e1f72ee858cc3cc2a3a906"
+  },
+  {
+    "file": "EXISTING_COMPLETION_AUDIT.json",
+    "source": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/COMPLETION_AUDIT.json",
+    "sha256": "6d85b268f508745e896a9478acbe9ca302a8e0345e1785732fe69bd9bb5f9d22"
+  }
+]

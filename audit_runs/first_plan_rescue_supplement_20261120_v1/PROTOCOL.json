@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "experiment": "first_plan_rescue_supplement_20261120_v1",
+  "purpose": "Test p1=165, all later plans=97 on the 3 previously untested rescued scenes",
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "independent_scenes": 3,
+  "maximum_rollouts": 3,
+  "maximum_new_rollouts": 3,
+  "expected_rollouts": 3,
+  "new_control_rollouts": 0,
+  "grid": {
+    "plan_numbers1": [
+      1
+    ],
+    "start_indices0": [
+      0
+    ],
+    "upgrade_width": 1,
+    "upgraded_budget": 165,
+    "all_other_plans_budget": 97,
+    "total_target_interventions": 3
+  },
+  "budget_identity": {
+    "low_name": "terminal_plain_b97",
+    "low_calls": 97,
+    "low_mask_sha256": "1cb29bfe1cec4bf24c0e7c4054b07ba4d5188a5b4524f94d013607944cd959ed",
+    "high_name": "global50",
+    "high_calls": 165,
+    "high_mask_sha256": "0ee838856939dce145f2acdf030a07fb728d74be12b9732c3bc06e1861bad684",
+    "incremental_calls_per_executed_upgrade": 68
+  },
+  "runtime_identity": {
+    "H": 32,
+    "N": 10,
+    "execute_actions_per_plan": 8,
+    "condition": "Keep source model checkpoint, sampler,precision and backend semantics; check paired prefixes, do not assume backend identity from GPU model alone"
+  },
+  "task_seed_starts": {
+    "handover_block": 2026111902,
+    "hanging_mug": 2026112701
+  },
+  "task_method_timeout_seconds": 7200,
+  "phase_timeout_seconds": 14000,
+  "canonical_reconstruction": {
+    "pair_copy": "Copy source_pair byte-for-byte to local pair_path; retain its original episode_id and RNG snapshots",
+    "source_pair_sha_required": true,
+    "source_control_sha_required": true,
+    "position_perturbation": "For source pairs with perturbation/initial_perturbation, restore the original native_xy_bands_v1 setup hooks before canonical reset; source canonical file contents must remain unchanged",
+    "same_instruction_and_noise": true
+  },
+  "causal_integrity": {
+    "baseline": "Every source_control must have97budget at every plan",
+    "pre_upgrade": "All prior inputs, actions and physical observations match the all97control exactly",
+    "at_upgrade": "Current model input and physical observation match the all97control; action may first differ here",
+    "post_upgrade": "Actual closed-loop continuation with97; do not splice the original baseline trajectory",
+    "capture": "Save each plan input, action, hashes and stage observation, plus endpoint and native-success video"
+  },
+  "execution": {
+    "run_all_even_after_success": true,
+    "reuse_source_fixed97": true,
+    "new_native_expert_admission": false,
+    "resume": "Skip only fully validated completed episodes"
+  },
+  "interpretation": "Outcome-selected development scenes. Completes a fixed-first-plan baseline; not population SR.",
+  "historical_catalog": "/data/code/FastWAM/audit_runs/all_rescue_mechanisms_20261120_v1/CATALOG.json",
+  "historical_interventions": "/data/code/FastWAM/audit_runs/all_rescue_mechanisms_20261120_v1/ALL_INTERVENTIONS.json"
+}

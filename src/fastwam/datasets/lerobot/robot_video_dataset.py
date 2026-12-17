@@ -236,7 +236,7 @@ class RobotVideoDataset(torch.utils.data.Dataset):
             "prompt": instruction,
             "image_is_pad": image_is_pad,
             "action_is_pad": sample["action_is_pad"],
-            "proprio_is_pad": sample["proprio_is_pad"],
+            "proprio_is_pad": sample["proprio_is_pad"][:-1],
         }
         if self.use_text_embed_cache:
             context, context_mask = self._get_cached_text_context(instruction)

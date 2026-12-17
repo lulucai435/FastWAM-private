@@ -1,0 +1,20 @@
+{
+  "task": "place_empty_cup",
+  "input_fingerprint": "d317a420d6a5eee1546010773937da7fe136117c31f12e7b7e2dad038ddc239c",
+  "state_receipts_sha256": "ddfa02f67eeb16557f04195caafac9b116da0c3852b404b15b86b5e99d0bb2fb",
+  "inputs_manifest_sha256": "abe9a05aea392202f72e3fcce479e252f5390ec9c59b761b2b91b0133e12ef23",
+  "episodes": [
+    16038,
+    16103,
+    16109,
+    16146,
+    16279,
+    16307,
+    16349,
+    16429
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "1bc4cfa1847767fe99072bdfc804ecd4c24bbf35d7ce465b661995c8560c1cfd",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checked_at": "2026-10-29T09:07:22.273347+00:00",
+  "schedule_tests": 8,
+  "collector_tests": 6,
+  "analysis_self_test": true,
+  "synthetic_analysis_end_to_end": {
+    "states": 4,
+    "arms": 28,
+    "passed": true,
+    "fixture": "/tmp/cache-cliff-analysis-test-gf11eg3g"
+  },
+  "shell_syntax": true,
+  "python_syntax": true,
+  "independent_review": "No blocking issues; runtime metadata hashes and exchange figure labeling repaired.",
+  "gpu_validation": "Deferred to first real state: CUDA/cuDNN/model/input/Full/G50/G60 exact gates before any state completion.",
+  "not_applicable": [
+    "Training/backward/optimizer/distributed: inference-only one GPU"
+  ]
+}

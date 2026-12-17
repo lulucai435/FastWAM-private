@@ -1,0 +1,20 @@
+{
+  "task": "handover_mic",
+  "input_fingerprint": "cba3b5282762eae48d4df76c8e776431861a6d1de426e7a2969ea175a6c57487",
+  "state_receipts_sha256": "82a56dd544a1f3c8ddeb378fc6527b606ec1f4735655c811d3d4a009e9f7adb0",
+  "inputs_manifest_sha256": "4261b2b104f7ba2d7767a1f79de99120d71a401f2451648b6e50fce4913adc86",
+  "episodes": [
+    5002,
+    5019,
+    5043,
+    5199,
+    5392,
+    5435,
+    5444,
+    5496
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "054ccad7f3773ffb6890da247b51928a23a11241d69ba3e0f219e3ae9ae85dc6",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

@@ -1,0 +1,40 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "gpus": 1,
+  "quota": "SPOT",
+  "priority": "NORMAL",
+  "mounts": [
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/L202500128",
+      "mount_path": "/data"
+    },
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/share-folder",
+      "mount_path": "/share"
+    }
+  ],
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "authorized": true,
+  "display_name": "fastwam-kv-missing36-0925-v1",
+  "command": "bash /data/code/FastWAM/audit_runs/future_kv_missing36_20260925_v1/frozen_v1/run.sh",
+  "output": "/data/ckpt/FastWAM/audits/20260925_future_kv_missing36_v1",
+  "timeout_seconds": 3600,
+  "retries": 0,
+  "recovered_states": 36,
+  "overlap_controls": 0,
+  "exact_replay_gate": false,
+  "measured_joint_prefills": 36,
+  "warmup_joint_prefills": 3,
+  "action_nfe_total": 390,
+  "environment_steps": 0,
+  "training_steps": 0,
+  "harness_content_sha256": "14fe6353e03be97499b894e19aeddafd17dac393036a01a210e71a53020a816a",
+  "harness_manifest_sha256": "4b5b138a90e786b98f1e405e97e8f37e729df405086e9d4dde5f9cdad91f24ce",
+  "source_of_resource_settings": "Prior verified 01e single-GPU SPOT jobs; recheck before submission"
+}

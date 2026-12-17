@@ -1,0 +1,29 @@
+{
+  "source": "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1",
+  "source_adapter_sha256": "93067e0db8a96016bfe87202494850fedab343530bab291186c1c65ef30e2981",
+  "adapter_unchanged": true,
+  "evaluator_unchanged": true,
+  "expected_rollouts": 240,
+  "shards": {
+    "0": [
+      "adjust_bottle",
+      "handover_block",
+      "place_burger_fries"
+    ],
+    "1": [
+      "beat_block_hammer",
+      "hanging_mug",
+      "stack_blocks_three"
+    ],
+    "2": [
+      "blocks_ranking_rgb",
+      "open_microwave",
+      "open_laptop"
+    ],
+    "3": [
+      "click_alarmclock",
+      "place_a2b_left",
+      "put_bottles_dustbin"
+    ]
+  }
+}

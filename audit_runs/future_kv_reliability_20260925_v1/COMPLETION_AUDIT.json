@@ -1,0 +1,28 @@
+{
+  "complete": true,
+  "scientific_review_complete": true,
+  "job": "pt-c4qgw3xw",
+  "answer": "Substantial in-sample association, noise-stable best candidate; not a validated deployment gate.",
+  "best_candidate": "l19/V/relative_l2",
+  "requirements": {
+    "save_future1_and_next_current_every_E16_transition": "All 1860 BF16 bundles independently hashed/read; 372 same-episode pairs.",
+    "all_layers_K_and_V_L2_relative_L2_cosine": "All 30*2*3=180 candidates in ALL_LAYERS.md and raw metrics.csv.",
+    "old_plan_K4_full16_reliable_labels": "372 TRANSITIONS.csv rows checked against original actions and strict K4<0.1.",
+    "rho_demeaned_AUROC_AP_task_signs": "900 seed/mean4 rows plus 10800 per-task rows independently recomputed.",
+    "best_layer_kind_metric": "Predeclared mean4 task-demeaned-rho selection verified, marked exploratory.",
+    "same_states_several_future_noise_seeds": "408 state identities/hashes; seeds71-74 on all 372 nonterminal states; recorded latent/input/RNG invariants.",
+    "score_and_rho_AUROC_seed_stability": "180 candidate stability records independently recomputed; winner and unstable early-layer counterexample discussed.",
+    "averaging_stability": "Disjoint pair averages and leave-one-out mean checked; increased rank agreement but no clear predictive gain.",
+    "no_unnecessary_environment_rerun": "Frozen historical states only; zero environment steps, no simulator rollout entry point.",
+    "no_classifier_training": "Descriptive ranking/distance analysis only, no fitted classifier or learned threshold.",
+    "main_question_and_limitations": "English RESULTS.md reviewed; observation-at-t+16, action-agreement proxy, selection and dependence limits stated."
+  },
+  "report_artifacts": {
+    "RESULTS.md": "f9b71ab07000eb535054ace11b59e2b3365bd88a3a041864c03a4ed9416b973c",
+    "ALL_LAYERS.md": "af69aa4bc67e5bcc1ad2568ed773e56c76df9cae898269ff7d082ccd9dfe3b62",
+    "TRANSITIONS.csv": "3125fde65c54ec2b3c2dfe8b0e5cbe4feafcbf207b2a0b31e17b73dc130adaa0",
+    "COLLECTION_VERIFIED.json": "e5d0520859d5779b8955d99266f106fff1f133f925b2c21b46700a32589304d1",
+    "JOB_COMPLETION.json": "ede11e2c3c66b0ff8a0f46b01a1f69c0601b439ed1dcf71eaf495366be3ea1e3"
+  },
+  "raw_summary_sha256": "c30ca278518a40428d7eef149ab9dc5ebd059a95e17a462b786ede4400e0c2fe"
+}

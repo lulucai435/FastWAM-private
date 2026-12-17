@@ -1,0 +1,35 @@
+# @package _global_
+
+defaults:
+  - robotwin_uncond_3cam_384_h64_1e-4
+  - _self_
+
+# H32 release -> H64 adaptation, not reproduction of the original training run.
+# Deliberately require explicit paths and a reviewed finite optimizer-step budget.
+init_checkpoint: ${oc.env:FASTWAM_ROBOTWIN_INIT_CHECKPOINT}
+resume: null
+max_steps: ${oc.decode:${oc.env:H64_FINETUNE_MAX_STEPS}}
+learning_rate: 1.0e-5
+batch_size: 8
+gradient_accumulation_steps: 8
+num_workers: 1
+log_every: 1
+save_every: 100
+eval_every: 0
+
+model:
+  skip_dit_load_from_pretrain: true
+  action_dit_pretrained_path: null
+  # Online frozen T5 avoids preparing the ~966 GB full text cache.
+  # This has a different memory footprint from the cached-text capacity probe.
+  load_text_encoder: true
+
+data:
+  train:
+    dataset_dirs: ["${oc.env:FASTWAM_ROBOTWIN_DATA}"]
+    pretrained_norm_stats: ${oc.env:FASTWAM_ROBOTWIN_STATS}
+    use_text_embed_cache: false
+  val:
+    dataset_dirs: ["${oc.env:FASTWAM_ROBOTWIN_DATA}"]
+    pretrained_norm_stats: ${oc.env:FASTWAM_ROBOTWIN_STATS}
+    use_text_embed_cache: false

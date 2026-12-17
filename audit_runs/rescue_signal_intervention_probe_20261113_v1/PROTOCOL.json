@@ -1,0 +1,37 @@
+{
+  "objective": "Measure budget-specific early action response to local visual-value intervention",
+  "n_states": 12,
+  "development_counts": {
+    "rescue": 2,
+    "harm": 6,
+    "tie": 4
+  },
+  "additional_simulator_rollouts": 0,
+  "full_budget_suffixes": 0,
+  "common_prefix_full_blocks": 33,
+  "branch_fresh_layers": {
+    "97": 7,
+    "165": 29
+  },
+  "region_size": [
+    2,
+    2
+  ],
+  "selection": [
+    "current_attention",
+    "current_attention_times_prior_spatial_novelty"
+  ],
+  "controls": [
+    "3 fixed-seed random regions in same view and same area for each target",
+    "pooled fixed attention without labels",
+    "identity V replacement"
+  ],
+  "region_constraints": "Targets and replacement ring exclude collage seam boundary; region and ring stay in one camera, ring outside region",
+  "seed": 20261113,
+  "perturbation": "Replace selected world-V rows at the branch fresh layer with same-camera one-cell-ring mean; K/mask/action-V untouched",
+  "response": "Full attention and post-block followed by cached tail and head; early third-denoise clean action only",
+  "primary_contrast": "I=(intervened165-native165)-(intervened97-native97)",
+  "limits": "Post-hoc outcome-selected mechanism discovery; no fitted threshold, no new rollout SR; layers differ between branches",
+  "max_gpu_seconds": 1200,
+  "interpretation_detail": "World V at layers7/29 is contextualized visual-token representation; intervention is internal, not isolated pixel change or future-world prediction"
+}

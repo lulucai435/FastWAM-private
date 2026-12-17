@@ -1,0 +1,37 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/MANIFEST.json": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v1/MANIFEST.json": "657e28e85b0239ba38a0987a724780a17d87d1160e999ed0e9a792c1c182246a",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v2/MANIFEST.json": "c4caf4628bb46a119b0be6a1c551d31fe8ef36f078d476aa355cbcb23b377a2e",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v3/MANIFEST.json": "fdcebd7d956dbfc20a79a1c965b2358e601b5990db3d0b2f690b3af7a0c63ef1",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/MANIFEST.json": "e029f1a104029159194b304cc283cf17d88651b7e491df4846e839d18a3d81c1",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/admission.py": "b2aa1920c7739653484c9fb90d6f5de5e4bfb7eaaafdd9e2f62bc26db90fd8a6",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/analyze.py": "1275392964198e94eb7a046b3cce78eef7d5f6e19098aa80083daa2eee02db79",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/prepare.py": "96c839a2ec1837edff65a77c7ae2f00c094d96be5c82ad98abe3f306e2dea494",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/run_common.py": "c08ecf3af155967a90ef75ddbd2ac82dafcd771d11ec1ed6cb849bf147567da7",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/run_shard.py": "17ce89a47ad6ec6ee2111d10c0722d78b9c70faf4f63d72962f6e52e3444f259",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/scene_state.py": "34485880823b47fd76e4e222136eef1ccbbd5de098276a086928f69362696a53",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/seal.py": "0c8e8b19fb91849af106a82548daa39ff7669dfe94fc29b0fea8671941cc966d",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/sr_adapter.py": "93067e0db8a96016bfe87202494850fedab343530bab291186c1c65ef30e2981",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/submit.py": "bfb2ce2f68272ff05a73f84f5e7abdb0d992b1b389e072d859a26bf187ff5f0c",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/test_extension.py": "cce0f5ce29eb6243ae815e730fca746aa3480a41b67937ba2d31baadbeba4111",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/LOCAL_VALIDATION.json": "0f22c6afcd3109eb7bb9c69ba7c17c4f39eb3fa9e4db7006fc68a0f835da6a9a",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/PREPARATION.json": "7089d7f56be885a7517cdb361b32e0d7be0a0a58ece69031ccbe8b12296716cb",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/PROTOCOL.json": "18ecbedf99103d4baeb89cc16496b9fff30f6d06eabff7cf78fa507494097adb",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/TASKS.json": "af1545532ac1a0699be13c68d6d027fe8d7f7eb7be0c45bede2a0adbc03aa5bd",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/worker.sh": "613745532c7e5a2a00ef7c3fb5fb43ca59d68a77211fb49101204b57dd6eda12",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/jobs/0/plan.json": "b34bf359a45d0d4786044497f7c00433fe276302109517d432481f15a9d33bff",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/jobs/1/plan.json": "ec1d44b05ba3ed369fc2c5d51ceb863ee614156c4853f43fe8500261347442d7",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/jobs/2/plan.json": "3441520e4337e0b01218a976a718dd2b0da8b69c68fa2b7ec41faef5329e8f2f",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/jobs/3/plan.json": "00e187b6aacbf3e94ee6f7a125e2b7e6c183b78f3433693dd166f3d5d730dbcc",
+    "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/robotwin_root/script/eval_policy.py": "ba0ad0a7ae2fa0a6e39d6439483b245b6267c916f370a5392ff4169fa7bf8c9d"
+  },
+  "dependency_manifests": [
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v1/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v2/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v3/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/MANIFEST.json"
+  ],
+  "expected_rollouts": 240
+}

@@ -1,0 +1,10 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/rescue_signal_recovery_20261113_v1/PROTOCOL.json": "0114db0359e591b24c6ac31aaf69456e68a52a51f4bddfb23956054b3c75ae3c",
+    "/data/code/FastWAM/audit_runs/rescue_signal_recovery_20261113_v1/recover.py": "a4a8dff87864e8356ed8ec63e088a2336ade7398f65c7c5c03c99d79ca9d6a89",
+    "/data/code/FastWAM/audit_runs/rescue_signal_recovery_20261113_v1/run_guards.sh": "c87ea5758f4ee33deba293568232e94d1923f55d4a7abfc78e2d71845ab15fe5",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/MANIFEST.json": "485fe2134bdd92f9c0ea39094a2d8a1ebcfd9af2d479677a6a2ec3a9b87bc3b9",
+    "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/QUEUE_MANIFEST.json": "f03376cb899ed4a64a4dc066ea5d71af30e38fe807125617adc4262770f8d487",
+    "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/FROZEN_RULES.json": "0f4fb67e16215ccf8a1af7da23588dc0607ba0b15273d9d0e789ac52c2d4eb12"
+  }
+}

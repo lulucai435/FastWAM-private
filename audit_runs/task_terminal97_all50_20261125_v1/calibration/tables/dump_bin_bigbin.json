@@ -1,0 +1,20 @@
+{
+  "task": "dump_bin_bigbin",
+  "input_fingerprint": "17e6cf394625bb64bc074fadac1b5e7c6b350933cdbcf1617acb12a4391d9537",
+  "state_receipts_sha256": "1d3f8565eab45d68f714446d976330afae323803f61404b3d3f8f3052fd299f8",
+  "inputs_manifest_sha256": "019b79ff9289eae83cf00e686c127e050b69cfa3160e0518f36e5eadbfbed0f7",
+  "episodes": [
+    3408,
+    3410,
+    3411,
+    3431,
+    3505,
+    3721,
+    3772,
+    3829
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "f3b5e40c5256ec276720639b29babef9354e9164d072ea2bd8bda6b710f9ec29",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

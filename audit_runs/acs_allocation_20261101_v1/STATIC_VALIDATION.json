@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "python_syntax_files": 13,
+  "worker_shell_syntax": true,
+  "source_sha256": {
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/analyze.py": "2bc8c4e27758cf8283d6bc7fb149c9bd58080bc17343a76839b898b7968d218d",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/collect.py": "571de87780d22c5239baf40090f757039c6334535f787fc98398aa2f9c83dd96",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/experiment_io.py": "3b13d3edf9b4bb28fd14ba4263864d9887154f2ba292190b8552be2937efe099",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/prepare.py": "656cc86b1e048e5ceb00c7c630df396531493a4968aadf59b072730bf5ac01e5",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/prepare_inputs.py": "89e999b21648ae0df2932b6c6d51abf7b79ced8c70dbcf1a29a4ea20162ef891",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/prepare_schedules.py": "04e47a7296f73be0ffac49d5026951b832914f6a899d07cb67d41d9fea7bb31e",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/runtime_controls.py": "202884cd55b3ccb2fba962d11d5dbd69e1fb0852a35b53d0fff7d91427e31f1d",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/schedule_solver.py": "9b941557c7450e373554b3d5718f28ec77fa394223fdfb797b96eda47caf0b37",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/seal.py": "28535944744d5297514adc7cf560359e93bd7a58d70a42362aa841f1f2a0d7cd",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/submit.py": "fe910ce1475ead07092052c4ab0f81530e56786c94d86761564be75601a7ba33",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/test_analyze.py": "ed1823dfa8dc828a98338eaf06592ad568e081ff9086b0101677855db504f832",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/test_collect.py": "e1f80a7efdc4b5d767e53b112707b441e60c36e9250d7bc02480255428a4a660",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/test_schedule_solver.py": "3f2ae3ca7575f4e186e466418a0c013181a170906f7d07dd17fa8f622017565f",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/worker.sh": "6dfea6f1040f69c0e1013f698adb0f50a9107a703d2c82a1affd7d79b51c913e"
+  },
+  "checks": "AST parse only and bash -n; GPU gates execute inside worker."
+}

@@ -1,0 +1,133 @@
+{
+  "job_id": "pt-rt34m55o",
+  "display_name": "fastwam-future-prior-e16-pilot-0919-v1",
+  "created_at": "2026-09-19T18:28:25+08:00",
+  "start_time": "2026-09-19T10:28:32Z",
+  "observed_state": "RUNNING",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "source_snapshot": "/data/code/FastWAM/audit_runs/future_prior_e16_pilot_20260919_v1/source",
+  "source_sha256": "b037b438d6798b88fd7c9020a36e250981d13ba447c8c7f415dae46b512a0bf7",
+  "passed_smoke_result_sha256": "7597125ec8f435420030d2d2e0efb746b9d856b438f5e2a3603ca49fee28682f",
+  "output_directory": "/data/ckpt/FastWAM/audits/20260919_future_prior_e16_pilot_v1",
+  "authorization": "AUTHORIZATION.md",
+  "execution_timeout_seconds": 3600,
+  "termination_grace_seconds": 30,
+  "automatic_retries": 0,
+  "automatic_full_submission": false,
+  "checks": {
+    "immutable_204_file_source_verified": true,
+    "passed_smoke_gate_verified": true,
+    "protected_files_matching_gpu_validated_source": 69,
+    "asset_manifest_verified": true,
+    "no_duplicate_at_submission": true,
+    "output_absent_at_submission": true,
+    "workspace_pool_association": "ACTIVE",
+    "pool_spot_idle_gpus_at_preflight": 6,
+    "member_numeric_quota": "Not exposed by workspace describe; normal ACP admission used without quota override",
+    "resolved_command_and_one_gpu_and_image_and_afs_verified": true,
+    "worker_phase": "Running",
+    "actual_gpu_model_verified": false,
+    "real_collection_progress_verified": false,
+    "scientific_result_verified": false
+  },
+  "resolved_job": {
+    "subscription_name": "0197ee17-b6eb-7846-b2b4-a77c5f509b92",
+    "resource_group_name": "default",
+    "zone": "cn-sh-01z",
+    "workspace_name": "share-space-01e",
+    "name": "pt-rt34m55o",
+    "uid": "995d7c1f7d904cd8bb9225bacdddeb9c",
+    "display_name": "fastwam-future-prior-e16-pilot-0919-v1",
+    "id": "/subscriptions/0197ee17-b6eb-7846-b2b4-a77c5f509b92/resourceGroups/default/zones/cn-sh-01z/workspaces/share-space-01e/trainingJobs/pt-rt34m55o",
+    "ownership": {
+      "requestor_id": "",
+      "tenant_id": "0197ee17-b6eb-7846-b2b4-a77c5f509b92",
+      "user_id": "019bb190-a5dc-7d45-be4f-e7d616899101",
+      "user_name": "L202500128"
+    },
+    "framework": "PYTORCH",
+    "roles": [
+      {
+        "image_path": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+        "name": "Worker",
+        "resource_spec": [
+          {
+            "description": "1XN6lS-80GB",
+            "limits": {
+              "cpu": "22",
+              "device": "1",
+              "memory": "230",
+              "nvidia.com/gpu": "1"
+            },
+            "name": "N6lS.Iu.I10.1",
+            "replicas": 1,
+            "requests": {
+              "cpu": "22",
+              "device": "1",
+              "memory": "230",
+              "nvidia.com/gpu": "1"
+            }
+          }
+        ],
+        "startup_script": "bash /data/code/FastWAM/audit_runs/future_prior_e16_pilot_20260919_v1/source/scripts/run_future_prior_pipeline.sh /data/code/FastWAM/audit_runs/future_prior_e16_pilot_20260919_v1/source /data/code/FastWAM/audit_runs/fixed_n_closed_loop_20260917_assets /data/ckpt/FastWAM/audits/20260919_future_probe_validation_v2 /data/ckpt/FastWAM/audits/20260919_future_prior_e16_pilot_v1 pilot",
+        "total_replicas": 1
+      }
+    ],
+    "mount": [
+      {
+        "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+        "endpoint": "",
+        "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+        "mount_options": "",
+        "mount_path": "/data",
+        "name": "",
+        "region": "",
+        "subdir": "/L202500128",
+        "type": "PV_AFS",
+        "zone": "cn-sh-01e"
+      }
+    ],
+    "tensorboard": {
+      "log_path": ""
+    },
+    "scheduling": {
+      "priority": "NORMAL",
+      "quota_type": "SPOT",
+      "scoring_strategy": {
+        "type": "LEAST_ALLOCATED"
+      }
+    },
+    "resource_pool": {
+      "display_name": "computing_cluster_01e_02",
+      "name": "computing-cluster-01e-02",
+      "vpc_id": "01984147-90dc-76cb-8daa-b7dbf2d35ef1",
+      "zone": "cn-sh-01e"
+    },
+    "state": "RUNNING",
+    "root_mapping": false,
+    "fault_tolerance": {
+      "backoff_limit": 0,
+      "rules": []
+    },
+    "ssh": {
+      "auto_key_setup": false,
+      "config_mount_path": ""
+    },
+    "create_time": "2026-09-19T18:28:25+08:00",
+    "start_time": "2026-09-19T10:28:32Z",
+    "update_time": "2026-09-19T18:28:32.641227+08:00",
+    "fine_tuning_specs": "",
+    "async_checkpoint": {
+      "max_ckpt_rounds": 0
+    },
+    "lme": {
+      "current_retries": 0,
+      "enable_checker": false,
+      "enable_health_monitor": false,
+      "enable_warmingup": false,
+      "max_retries": 0
+    },
+    "AdditionalProperties": {}
+  }
+}

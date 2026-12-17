@@ -1,0 +1,79 @@
+{
+  "objective": "Explore mutual information, similarities, clustering and multivariate classifiers of per-plan budget benefit",
+  "scope": "CPU only, no new model inference or rollout",
+  "data": {
+    "all_states": 42,
+    "history_states": 32,
+    "all_outcomes": [
+      7,
+      7,
+      28
+    ],
+    "history_outcomes": [
+      2,
+      6,
+      24
+    ],
+    "outcome_order": [
+      "rescue",
+      "harm",
+      "tie"
+    ],
+    "groups": "task/scene,10all/5history",
+    "selection": "Outcome-selected repeatedly examined development set"
+  },
+  "target": "delta_sr>0: whether increasing just the prescribed plan budget rescued the paired rollout; harm tracked separately",
+  "families": [
+    "phase",
+    "task_phase",
+    "video_static",
+    "routing_mi",
+    "world_action_heads",
+    "history_phase",
+    "history_video",
+    "history_world_action"
+  ],
+  "routing_mi": "Attention-induced I(action query or head; world token or camera), natural log nats, fixed3bands; not latent MI(Q;K)",
+  "feature_target_mi": "Empirical discrete MI in bits. <=3 unique values encoded as categories; other columns fixed1/3,2/3 quantiles with ties preserved. Exact within-scene binary label arrangements18all/8history, family/cohort max-feature reference. Temporal phase exchangeability is NOT established: reference tails not a significance proof.",
+  "similarity": "Global zscore/PCA3 purely exploratory; Euclidean PCA and cosine standardized feature geometry; nearest3 exclude same scene",
+  "cluster": "Kmeans3,20 starts fixedseed20261115; choose minimum inertia without labels; report outcome/task/scene/phase composition",
+  "classifier": "Fixed lambda1 L2 linear and quadratic logistic, weighted mean loss; nuisance columns retained; other features training-only zscore/PCA<=3; quadratic terms training-scaled; task_phase linear only",
+  "splits": "Leave one entire task/scene out. No random perplan split. No held-out features in normalization/PCA. Global exploratory coordinates never feed classifiers.",
+  "training_weight": "Scene equal initially then balance class mass to0.5; second stage changes scene totals. Scores not calibrated target-distribution probabilities.",
+  "threshold": "Fixed>=0.5. Report harmFP,tieFP,rescueTP and OOF AUC/AP, including scene-equal metrics. No score-selected threshold or model deployment.",
+  "missing_history": "NaN stored for10firstplanrows; history cohort filtered, never imputedzero",
+  "forbidden": [
+    "controlled history extra prefills as online input",
+    "all-state position template in CV",
+    "labels in clustering/PCA",
+    "completed current action suffix"
+  ],
+  "checks": [
+    "Routing MI independent0/identityln2/scale/permutation invariance",
+    "Classifier AUC/AP tie and gradient/selftest",
+    "MI rarebinary/exactenum/PCA/kmeans deterministic selftest",
+    "All feature receipts hash verified"
+  ],
+  "limits": [
+    "No independent validation",
+    "Only2 history positives",
+    "Dataset development labels previously used across rounds",
+    "Scalar MI does not exhaust joint information",
+    "PCA3 can lose discriminative low-variance information",
+    "No SR or speed claim from saved-state classifier scores"
+  ],
+  "references": [
+    {
+      "title": "Mutual information discrete contingency definition",
+      "url": "https://scikit-learn.org/stable/modules/generated/sklearn.metrics.mutual_info_score.html"
+    },
+    {
+      "title": "Preprocessing leakage and train-only fitting",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+    },
+    {
+      "title": "Grouped cross validation",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html"
+    }
+  ]
+}

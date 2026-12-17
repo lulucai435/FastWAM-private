@@ -1,0 +1,118 @@
+{
+  "plan": "PHASE_A_DEVELOPMENT_PLAN.json",
+  "authorization": "User approved all three sequential Phase A development shards on 2026-10-09.",
+  "submission_order": "one at a time; validate each shard before the next submission",
+  "shards": [
+    {
+      "shard": "s0",
+      "job_name": "fastwam-robotwin-head-redundancy-phase-a-dev-s0-spot",
+      "job_id": "pt-i4nskyxj",
+      "job_uid": "bd431513fb27487ba467f92bd9ff191b",
+      "submitted_at_utc": "2026-10-09T05:30:19Z",
+      "initial_state": "QUEUEING",
+      "state_ids": [
+        1,
+        2,
+        9,
+        10,
+        11,
+        18,
+        19,
+        20,
+        27,
+        28,
+        29
+      ],
+      "verified": {
+        "workspace": "share-space-01e",
+        "pool": "computing-cluster-01e",
+        "worker_spec": "N6lS.Iu.I10.1",
+        "gpus": 1,
+        "quota_type": "SPOT",
+        "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+        "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s0"
+      },
+      "final_state": "SUCCEEDED",
+      "completed_at_utc": "2026-10-09T05:48:50Z",
+      "validated_states": 11,
+      "baseline_parity": "bitwise",
+      "max_decomposition_relative_error": 1.701424565681009e-07
+    },
+    {
+      "shard": "s1",
+      "job_name": "fastwam-robotwin-head-redundancy-phase-a-dev-s1-spot",
+      "job_id": "pt-wa2ib9vg",
+      "job_uid": "950cca4e983c44ca801ab6a683da311f",
+      "submitted_at_utc": "2026-10-09T06:40:57Z",
+      "initial_state": "QUEUEING",
+      "state_ids": [
+        36,
+        37,
+        38,
+        45,
+        46,
+        47,
+        54,
+        55,
+        56,
+        63,
+        64,
+        65
+      ],
+      "verified": {
+        "workspace": "share-space-01e",
+        "pool": "computing-cluster-01e",
+        "worker_spec": "N6lS.Iu.I10.1",
+        "gpus": 1,
+        "quota_type": "SPOT",
+        "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+        "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_capture_v3/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s1 --state-ids 36 37 38 45 46 47 54 55 56 63 64 65",
+        "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s1"
+      },
+      "validated_states": 12,
+      "baseline_parity": "bitwise",
+      "max_decomposition_relative_error": 1.9365106140867283e-07,
+      "validation_scope": "completion, log, NPZ headers, and tiny projection error arrays; full arrays checked on SCO",
+      "final_state": "SUCCEEDED",
+      "completed_at_utc": "2026-10-09T07:12:21Z"
+    },
+    {
+      "shard": "s2",
+      "job_name": "fastwam-robotwin-head-redundancy-phase-a-dev-s2-spot",
+      "job_id": "pt-njuj0azu",
+      "job_uid": "858df89b7fa74971830ef6272e5902b9",
+      "submitted_at_utc": "2026-10-09T07:13:00Z",
+      "initial_state": "STARTING",
+      "state_ids": [
+        72,
+        73,
+        74,
+        81,
+        82,
+        83,
+        90,
+        91,
+        92,
+        99,
+        100,
+        101
+      ],
+      "verified": {
+        "workspace": "share-space-01e",
+        "pool": "computing-cluster-01e",
+        "worker_spec": "N6lS.Iu.I10.1",
+        "gpus": 1,
+        "quota_type": "SPOT",
+        "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+        "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_capture_v3/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s2 --state-ids 72 73 74 81 82 83 90 91 92 99 100 101",
+        "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s2"
+      },
+      "validated_states": 12,
+      "baseline_parity": "bitwise",
+      "max_decomposition_relative_error": 1.7547529296280118e-07,
+      "validation_scope": "completion, log, NPZ headers, and tiny projection error arrays; full arrays checked on SCO",
+      "final_state": "SUCCEEDED",
+      "completed_at_utc": "2026-10-09T07:28:36Z"
+    }
+  ]
+}

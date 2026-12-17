@@ -1,0 +1,20 @@
+{
+  "task": "place_phone_stand",
+  "input_fingerprint": "2cc5afaa4214e62e86f9fecb3931cd2586d201c1a1c4812e412001a6d6946e70",
+  "state_receipts_sha256": "f3fc50872624dfd541e2d8fd39e994e6de1966687d9cd398c823dd684a27d864",
+  "inputs_manifest_sha256": "7e1479dec726f3a08bf7adccbaee3abfaebdf9d74692352ef90894c7c3057837",
+  "episodes": [
+    19263,
+    19280,
+    19362,
+    19450,
+    19470,
+    19491,
+    19688,
+    19788
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "27f957c9ea95cd3aa02c374ff974fb71f3f78bd27b9c30a3d11c3ba2dd566182",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

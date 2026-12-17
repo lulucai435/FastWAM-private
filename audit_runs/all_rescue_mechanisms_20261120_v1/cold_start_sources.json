@@ -1,0 +1,257 @@
+[
+  {
+    "task": "click_alarmclock",
+    "scene": 0,
+    "baseline": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0000.json",
+    "upgrade": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0002.json",
+    "baseline_sha256": "a5b948b1f59635289adc8a02480191ed456355cce72af16faf3ea90d904bfdc0",
+    "upgrade_sha256": "8e800a65f49a98d8f2ec69876e8e713c498a9e07f912047ef8fb04cec3ce3e56",
+    "baseline_steps": 400,
+    "upgrade_steps": 56,
+    "baseline_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episode0_randomized-false_success-false.mp4",
+    "upgrade_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episode2_randomized-false_success-true.mp4",
+    "video_metadata": [
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 40.0
+      },
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 5.7
+      }
+    ],
+    "first_input_equal": true,
+    "upgraded_plans1": [
+      1
+    ],
+    "evidence_prefix": "click_alarmclock_scene0"
+  },
+  {
+    "task": "click_alarmclock",
+    "scene": 4,
+    "baseline": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0021.json",
+    "upgrade": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0023.json",
+    "baseline_sha256": "9c7f626b642715a218f8d9186bd0a2752edbcf92ec567efb151939e43704fb8d",
+    "upgrade_sha256": "49099a174a489f1aa92ea05a344728ef1ce57bdea462b4438b459e64211c078d",
+    "baseline_steps": 400,
+    "upgrade_steps": 56,
+    "baseline_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episode21_randomized-false_success-false.mp4",
+    "upgrade_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episode23_randomized-false_success-true.mp4",
+    "video_metadata": [
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 40.0
+      },
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 5.7
+      }
+    ],
+    "first_input_equal": true,
+    "upgraded_plans1": [
+      1
+    ],
+    "evidence_prefix": "click_alarmclock_scene4"
+  },
+  {
+    "task": "place_burger_fries",
+    "scene": 4,
+    "baseline": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/episodes/0000.json",
+    "upgrade": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/episodes/0002.json",
+    "baseline_sha256": "bae7748c3d122b9312abb9728628d7978bb26993fc4d2f7b5655884221688999",
+    "upgrade_sha256": "6a8451a9b37fb8e25615497b901533eb0a60cb20aae3308085d179384b49a0a6",
+    "baseline_steps": 500,
+    "upgrade_steps": 205,
+    "baseline_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/episode0_randomized-false_success-false.mp4",
+    "upgrade_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/episode2_randomized-false_success-true.mp4",
+    "video_metadata": [
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 50.0
+      },
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 20.6
+      }
+    ],
+    "first_input_equal": true,
+    "upgraded_plans1": [
+      1
+    ],
+    "evidence_prefix": "place_burger_fries_scene4"
+  },
+  {
+    "task": "put_bottles_dustbin",
+    "scene": 4,
+    "baseline": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/put_bottles_dustbin/search/episodes/0000.json",
+    "upgrade": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/put_bottles_dustbin/search/episodes/0002.json",
+    "baseline_sha256": "5a4eb5f0dcb0b8a0a350ea00d465d8248b467dee377a1159c1837cfc12dca809",
+    "upgrade_sha256": "1d5810cfa2fe05bc58f3088a688961a21427635df7683c1a4941b52206cc8952",
+    "baseline_steps": 1700,
+    "upgrade_steps": 834,
+    "baseline_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/put_bottles_dustbin/search/episode0_randomized-false_success-false.mp4",
+    "upgrade_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/put_bottles_dustbin/search/episode2_randomized-false_success-true.mp4",
+    "video_metadata": [
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 170.0
+      },
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 83.5
+      }
+    ],
+    "first_input_equal": true,
+    "upgraded_plans1": [
+      1
+    ],
+    "evidence_prefix": "put_bottles_dustbin_scene4"
+  },
+  {
+    "task": "stack_blocks_three",
+    "scene": 9,
+    "baseline": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/stack_blocks_three/search/episodes/0000.json",
+    "upgrade": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/stack_blocks_three/search/episodes/0002.json",
+    "baseline_sha256": "c70ecc60c64347f6c749608d043a5f083f44da935d18352d92742d9312b9baa9",
+    "upgrade_sha256": "b0ec72e9998886c9898fa14d272da1d14572bb5fc4e34ae400082dff194315f7",
+    "baseline_steps": 1200,
+    "upgrade_steps": 421,
+    "baseline_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/stack_blocks_three/search/episode0_randomized-false_success-false.mp4",
+    "upgrade_video": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/stack_blocks_three/search/episode2_randomized-false_success-true.mp4",
+    "video_metadata": [
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 120.0
+      },
+      {
+        "ffmpeg_version": "7.0.2-static https://johnvansickle.com/ffmpeg/ built with gcc 8 (Debian 8.3.0-6)",
+        "codec": "h264",
+        "pix_fmt": "yuv420p(progressive)",
+        "fps": 10.0,
+        "source_size": [
+          640,
+          480
+        ],
+        "size": [
+          640,
+          480
+        ],
+        "rotate": 0,
+        "duration": 42.2
+      }
+    ],
+    "first_input_equal": true,
+    "upgraded_plans1": [
+      1
+    ],
+    "evidence_prefix": "stack_blocks_three_scene9"
+  }
+]

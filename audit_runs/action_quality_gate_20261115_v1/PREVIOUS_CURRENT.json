@@ -1,0 +1,90 @@
+{
+  "root": "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1",
+  "purpose": "Iterative world-action budget signal discovery using short redesigned probes",
+  "status": "cluster_validation_complete_no_gain",
+  "primary_report": "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/results/REPORT_ZH.md",
+  "iterations": [
+    {
+      "root": "rescue_signal_search_20261113_v1",
+      "states": 42,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_branch_probe_20261113_v1",
+      "states": 42,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_spatial_probe_20261113_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_intervention_probe_20261113_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_equal_dose_probe_20261113_v1",
+      "states": 12,
+      "doses": [
+        0.5,
+        1.0
+      ],
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_compatibility_probe_20261113_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_denoise_probe_20261114_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_late61_probe_20261114_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_late61_holdout_20261114_v1",
+      "states": 30,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_video_qkv_20261114_v1",
+      "states": 42,
+      "history_states": 32,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_video_action_20261114_v1",
+      "states": 42,
+      "history_states": 32,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_multivariate_20261115_v1",
+      "states": 42,
+      "history_states": 32,
+      "status": "complete",
+      "type": "CPU multivariate exploration and posthoc grouped cluster gate"
+    },
+    {
+      "root": "cluster_budget_validation_20261115_v1",
+      "status": "complete",
+      "scenes": 6,
+      "rollouts": 30,
+      "type": "prospective full-rollout fixed world-action cluster validation",
+      "completed_rollouts": 30
+    }
+  ],
+  "coordinate_errata": "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/COORDINATE_ERRATA_ZH.md",
+  "independent_validation": "fresh-scene validation in progress; no SR result yet",
+  "updated_unix": 1794747725.0175507,
+  "next_probe": "Frozen per-inference cluster97/165 vs four controls, six fresh scenes, 30 rollouts",
+  "last_gpu_probe": "cluster_budget_validation_20261115_v1",
+  "launch_receipt": "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/jobs/local_20261115_02/LAUNCH.json"
+}

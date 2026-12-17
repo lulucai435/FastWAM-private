@@ -1,0 +1,26 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/MANIFEST.json": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v1/MANIFEST.json": "657e28e85b0239ba38a0987a724780a17d87d1160e999ed0e9a792c1c182246a",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v2/MANIFEST.json": "c4caf4628bb46a119b0be6a1c551d31fe8ef36f078d476aa355cbcb23b377a2e",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v3/MANIFEST.json": "fdcebd7d956dbfc20a79a1c965b2358e601b5990db3d0b2f690b3af7a0c63ef1",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/MANIFEST.json": "e029f1a104029159194b304cc283cf17d88651b7e491df4846e839d18a3d81c1",
+    "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1/MANIFEST.json": "8e5eace931e8ce3fab9179b744a32671ff25721f2231921eb9b5a5d59b5341bb",
+    "/data/code/FastWAM/audit_runs/recovery_batch_20261027_v1/analyze_six.py": "986683d7f4b09c8029863821b122635f62999b9e51f688b4b39cb88058b07718",
+    "/data/code/FastWAM/audit_runs/recovery_batch_20261027_v1/prepare.py": "9cd20b86f418d71a2336679fcc2347bc44f9f7807bd9f0e15aff35aa12ad622c",
+    "/data/code/FastWAM/audit_runs/recovery_batch_20261027_v1/submit.py": "32be61aa260351829983cb2e2426ef5f267a45841dc0fc1df9a97bf953b3b8e3",
+    "/data/code/FastWAM/audit_runs/recovery_batch_20261027_v1/ADOPTION_STATIC25.json": "9413708fa9934debef14c1a8e31a20357e7bc1fc6a8f1bf1e0b85b6bf7617bca",
+    "/data/code/FastWAM/audit_runs/recovery_batch_20261027_v1/DIAGNOSIS.json": "46b8fb12dee374b2266b24954ca4456273494a6391b438feb03a01e8fe743691",
+    "/data/code/FastWAM/audit_runs/recovery_batch_20261027_v1/jobs/bsf/plan.json": "3dd5c77b8d9c5101722e3ee7a266aed361c8b9e647fb240b300e6c767497598a",
+    "/data/code/FastWAM/audit_runs/recovery_batch_20261027_v1/jobs/dustbin/plan.json": "01220e40c30ab0df29be5ff9dd6042a1107e297205826c17dc3e21bf52645363",
+    "/data/code/FastWAM/audit_runs/recovery_batch_20261027_v1/jobs/global25/plan.json": "4cdcceadc1aa6229d7d0790503ef9ef4f8dbe90a9ec9ab3947e1d90950d273fc"
+  },
+  "dependency_manifests": [
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v1/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v2/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v3/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/MANIFEST.json",
+    "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1/MANIFEST.json"
+  ]
+}

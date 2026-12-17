@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "你用spot资源",
+  "scope": "Same finite one-GPU preflight using Spot quota, with unique job/output; no automatic retries, formal training or evaluation.",
+  "plan_file": "audit_runs/robotwin_h64/PREFLIGHT_PLAN_V3_SPOT1.json",
+  "plan_sha256": "2ba800fa5841c5dbbbcfb76bf36f9d05bb5517357e2e4aa7ae9c4155c95b29b6",
+  "submission_attempt_limit": 1
+}

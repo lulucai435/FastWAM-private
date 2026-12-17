@@ -1,0 +1,81 @@
+{
+  "old_12_tasks_36_states": {
+    "source": "global_dynamic_cache_20261025_v1/similarity.npy",
+    "sha256": "48c7a982d4e47cb47012b3808648336bf2252b67a3b0dd19d62c18cfef75dcae",
+    "reference_score": 296.7519920402103,
+    "alternative_score": 296.75162769026224,
+    "reference_minus_alternative": 0.0003643499480858736,
+    "upper_bound_on_alternative": 296.7516276902622,
+    "mip_gap": 0.0,
+    "max_feasibility_residual": 0.0,
+    "removed_refreshes_1based": [
+      {
+        "denoising_step": 3,
+        "layer": 8
+      },
+      {
+        "denoising_step": 6,
+        "layer": 7
+      },
+      {
+        "denoising_step": 8,
+        "layer": 8
+      },
+      {
+        "denoising_step": 9,
+        "layer": 7
+      }
+    ],
+    "added_refreshes_1based": [
+      {
+        "denoising_step": 3,
+        "layer": 7
+      },
+      {
+        "denoising_step": 6,
+        "layer": 8
+      },
+      {
+        "denoising_step": 8,
+        "layer": 7
+      },
+      {
+        "denoising_step": 9,
+        "layer": 8
+      }
+    ]
+  },
+  "new_50_tasks_1200_states": {
+    "source": "task_terminal97_all50_20261125_v1/calibration/tables/shared50.npy",
+    "sha256": "644c9cc73ff59d0840522552d702d4eac0fffe2938d296f96ec905cc144635a6",
+    "reference_score": 296.64164697125545,
+    "alternative_score": 296.6404123932619,
+    "reference_minus_alternative": 0.0012345779935571954,
+    "upper_bound_on_alternative": 296.64041239326195,
+    "mip_gap": 0.0,
+    "max_feasibility_residual": 0.0,
+    "removed_refreshes_1based": [
+      {
+        "denoising_step": 4,
+        "layer": 4
+      },
+      {
+        "denoising_step": 5,
+        "layer": 11
+      }
+    ],
+    "added_refreshes_1based": [
+      {
+        "denoising_step": 4,
+        "layer": 11
+      },
+      {
+        "denoising_step": 5,
+        "layer": 4
+      }
+    ]
+  },
+  "score_units": "Sum of 30 x 10 residual-cosine similarity terms. Maximum 300.",
+  "indexing": "Denoising step and action-network layer are 1-based.",
+  "solver_sha256": "9b941557c7450e373554b3d5718f28ec77fa394223fdfb797b96eda47caf0b37"
+}

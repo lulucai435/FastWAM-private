@@ -1,0 +1,26 @@
+{
+  "attempt": "local_20261109_02",
+  "recorded_utc": "2026-11-09T06:35:14.459471+00:00",
+  "supervisor_pid": 2624,
+  "command": [
+    "flock",
+    "-n",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/jobs/0/local_worker.lock",
+    "bash",
+    "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/worker.sh",
+    "local_20261109_02"
+  ],
+  "detached_session": true,
+  "validated_existing_episodes": 50,
+  "remaining_episodes": 190,
+  "gpu_uuid": "GPU-2250cd9b-ba87-f7d4-6c77-36979cd704c5",
+  "driver": "580.95.05",
+  "resume_from": {
+    "task": "blocks_ranking_rgb",
+    "method": "terminal_plain_b97_cg",
+    "episode_id": 0
+  },
+  "worker_log": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/jobs/0/attempts/local_20261109_02/worker.log",
+  "manifest_sha256": "bfb621b660fe6f10dd6c8786998389ac27e2a08ce05a606e87a65865d091d5f8",
+  "scientific_protocol_changed": false
+}

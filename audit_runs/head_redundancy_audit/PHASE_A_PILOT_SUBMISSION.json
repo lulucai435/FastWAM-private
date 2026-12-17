@@ -1,0 +1,25 @@
+{
+  "plan": "PHASE_A_PILOT_PLAN.json",
+  "authorization": "User explicitly authorized the exact one-state Phase A pilot on 2026-10-08.",
+  "submitted_at_utc": "2026-10-08T08:53:26Z",
+  "job_name": "fastwam-robotwin-head-redundancy-phase-a-pilot-v1-spot",
+  "job_id": "pt-8sptylq7",
+  "job_uid": "784407982ae249b5b10762d74945dd71",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "initial_state": "STARTING",
+  "final_state": "FAILED",
+  "completed_at_utc": "2026-10-08T09:15:42Z",
+  "result": "No diversity capture artifact; output contains only resolved_config.yaml.",
+  "diagnostic_limit": "SCO stream-logs returns 403 after the worker was deleted (Resource Pod Info Expired); no worker traceback is available through CLI.",
+  "verified": {
+    "worker_spec": "N6lS.Iu.I10.1",
+    "gpus": 1,
+    "workers": 1,
+    "quota_type": "SPOT",
+    "priority": "NORMAL",
+    "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+    "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_v1/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_pilot_v1 --state-ids 0",
+    "mounts": ["/data", "/share"]
+  }
+}

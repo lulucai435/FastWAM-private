@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-25",
+  "objective": "Test causal indicators of per-planning-call cache budget tolerance on FastWAM",
+  "dataset": "RoboTwin recorded demonstration states, stride 8; no generated actions executed",
+  "splits": {"train": "tasks 0..7 episode_rank0", "validation": "tasks 0..7 episode_rank1", "test_seen": "tasks 0..7 episode_rank2", "test_unseen": "tasks 8..11 episode_rank2"},
+  "acs_calibration": "24 existing early/middle/late states, tasks 0..7 episode_rank0 only",
+  "budgets_eligible_percent": [0, 25, 50, 75],
+  "common_prefix": "All 30 layers at step0; first3 layers at step1. Constrained ACS preserves the original per-layer budgets; all routes use these same tables.",
+  "video": "Always fresh Compile+CUDA Graph prefill; exact text cache; no world-cache staleness intervention",
+  "routes": {
+    "probe": "Train-only isotonic risk curves from mean shallow-feature relative L1 change between denoise step0/step1",
+    "observation": "Train-only isotonic risk curves from causal previous-chunk image/proprio drift or world-feature drift; choose signal using validation only",
+    "predictor": "Ridge log-error prediction per budget using observation/world/probe feature union; validation chooses regularization; ablate probe-only and observation-only"
+  },
+  "primary_label": "Per-state RMSE over first8x14 raw action elements against same-state same-noise optimized Full",
+  "secondary_label": "RMSE32 and max absolute deviation; Full is numerical reference, not expert or task-success guarantee",
+  "error_thresholds": [0.002, 0.005, 0.01, 0.02],
+  "ridge_alphas": [0.1, 1.0, 10.0, 100.0],
+  "calibration": "Nonnegative 90th-percentile log-error underprediction correction on validation; empirical margin only, no formal coverage guarantee",
+  "baselines": ["Each static budget", "Validation-selected static budget", "500 random permutations of selected budgets preserving test-set budget histogram", "Per-state oracle error-constrained choice, diagnostic upper bound"],
+  "timing": "Three shuffled repetitions per state, candidate wall includes current video plus full action call. Diagnostic feature passes excluded. Report candidate-only latency explicitly; no deployed selector speedup claim. CPU prediction overhead measured separately.",
+  "controls": ["Frozen model/source/inputs", "Episode-disjoint train/validation/test", "Held-out tasks excluded from ACS and predictor fitting", "No task ID, phase, GT actions, future observations, or Full output as deployed predictor inputs", "Same input/noise across budgets", "Causal feature history reset per episode", "First2 shallow features come from shared prefix", "Finite outputs and repeat equality", "Compiled/eager tolerance gate", "No compilation/new captures during timing"],
+  "analysis": "State and episode summaries; correlations by budget; error exceedance and candidate cost; episode-cluster bootstrap where applicable; no random state-level split",
+  "limitations": ["Previously examined model/tasks; retrospective exploration, not a blind benchmark", "Four tasks held out from this fit, not necessarily from backbone training", "One episode per task per split", "Probe-compatible schedules differ from historical Global50", "Feature collection is diagnostic and not a measured deployable switcher", "RMSE tolerance does not certify rollout SR"],
+  "next_gate": "Only indicators beating same-budget random allocation and fixed baselines warrant measured online routing and closed-loop SR evaluation"
+}

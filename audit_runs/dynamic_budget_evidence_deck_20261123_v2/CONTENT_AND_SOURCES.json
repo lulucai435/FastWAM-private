@@ -1,0 +1,26 @@
+[
+  {
+    "page": 1,
+    "title": "① 动态预算：先验证“少数 plan 多算，能不能救回”",
+    "source": "COHORT.json；rescue_case_analysis_20261123_v1/REPORT_ZH.md",
+    "notes": "完整探索与来源见v1。其他原失败task4 1条、task5 4条、task6 1条、task7 2条首次升级均未救回。未训练分类器。block计算次数不是端到端时间，在线预算信号与速度—SR平衡仍未验证。"
+  },
+  {
+    "page": 2,
+    "title": "② 首 plan 相似度普遍偏低；task 5 的低谷更多出现在后期",
+    "source": "ALL_PLANS_RAW_SIMILARITY.csv；score97_plot/all_tasks_score97.png；COHORT.json",
+    "notes": "完整嵌入指定Image #2。原始相似度每层平均45个非对角去噪步对，再平均30层。首点是全轨迹最低4/12。任务顺序0调整瓶子1锤击方块2方块排序3按闹钟4交接方块5挂杯6开笔记本7开微波炉8放A到B9摆汉堡薯条10扔瓶子11堆三块积木。score是同一97执行表在Full残差表上的300项得分。表中全程均值只代表该任务一条样本轨迹，不是任务总体统计。"
+  },
+  {
+    "page": 3,
+    "title": "③ 首 plan 升至 165，score 明显提高；这还不能解释救回",
+    "source": "score97_plot/all_tasks_first165_then97.png；FIRST165_THEN97.json",
+    "notes": "完整嵌入指定Image #1。后续点完全相同因为输入固定，真实干预会改变未来环境状态。两种预算均在Full-path残差表计分，不是各自闭环运行后的相似度。新增刷新还会改变之后复用所读的缓存。"
+  },
+  {
+    "page": 4,
+    "title": "④ Task 5：试过低谷与下降起点，多数无效；局部窗口仍能救回",
+    "source": "mug_similarity_rescue / mug_similarity_onset / mug_fixed_p12_14_20261122_v1；rescue_case_analysis_20261123_v1",
+    "notes": "并非逐plan穷举。起点/平稳共24项含1项复用；统一12–14的新3条与scene2复用结果合计4场景。原102成功不混入该失败场景探索。scene2 p12–14已持杯搬运准备中间放置；成功40plans317actions平均102.1fresh/plan。延长p12–18与p12–14前14plan动作相同，p15输入仍同；不能把失败仅归因于p15，因p15–18都增预算。所有结果是开发场景干预，不是冻结在线策略的整体SR。"
+  }
+]

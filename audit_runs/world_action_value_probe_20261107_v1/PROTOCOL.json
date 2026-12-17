@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "objective": "Eight-state observational world-action value probe correctness and net-cost smoke",
+  "scope": "Frozen exposed development states; no predictor fitting, simulator SR, new tasks or held-out test",
+  "candidate_bank": {
+    "low": "exchange1",
+    "high": "global50"
+  },
+  "expected_calls": {
+    "exchange1": 138,
+    "global50": 165,
+    "full": 300
+  },
+  "prefix_calls": 33,
+  "continuation": "step1/layer3; prefix computed exactly once; mask suffixes are not nested",
+  "probe": {
+    "sites": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "executed_queries": 8,
+    "action_keys": 32,
+    "extra_action_only_attention_calls": 2,
+    "extra_output_projections": 1,
+    "extra_full_block_calls": 0,
+    "world_reads": "reuse existing native joint output",
+    "production_path": "Native masked mixed attention unchanged",
+    "fp32_weight_copy": "Cache layer2 Wo FP32 once at initialization and count resident bytes",
+    "scalar": "RMS(G1 * linear_no_bias(Ihat1-Ihat0, Wo)) / max(RMS(r1), fixed diagnostic floor)",
+    "no_trained_threshold": "This smoke may log raw numerator/denominator; no validation or test-derived learned budget threshold"
+  },
+  "numeric_gate": {
+    "rmse32_max": 0.02,
+    "max_abs_max": 0.25,
+    "scope": "Only inherited eager/compiled backend floor; probe on/off at fixed budget requires exact same-backend output"
+  },
+  "timing": {
+    "rounds": 7,
+    "warmup": 2,
+    "action_repeats": 3,
+    "arm_order": "Seeded interleaving; record actual order",
+    "action": "Compiled/captured prefix plus selected suffix, including probe and dispatch when present",
+    "whole": "Decoded CPU observation staging through native upstream and CPU action return",
+    "excludes": "NPZ disk decoding, model load, compilation, initial capture, simulator",
+    "upstream_compiled": false
+  },
+  "checks": [
+    "Fixed low/high probe off/on action and cache identity",
+    "33-call shared prefix and actual suffix counts",
+    "A-B-A replay and request-local probe reset",
+    "No graph output alias after replay",
+    "FP32 reference versus BF16 deployment signal reported separately",
+    "No new graph capture during timing",
+    "No full reference or candidate suffix output in selector input"
+  ],
+  "quality": {
+    "reference": "Same state/noise/backend full only offline if diagnostic runner requests it",
+    "primary": "Noninterference and measured overhead, not SR or predictive validity"
+  },
+  "resource": {
+    "gpus": 1,
+    "workers": 1,
+    "cpu": 8,
+    "memory_gib": 128,
+    "max_running_seconds": 7200,
+    "platform_retries": 0
+  },
+  "cost_gate": "Probe+reduction+single host dispatch must fit actual same-device saved suffix time; 150 vs165 calls saves only9.09% block calls, not whole latency",
+  "design_sources": {
+    "/data/code/FastWAM/audit_runs/world_action_value_pipeline_20261107_v1/PIPELINE.json": "b3c0437ca6384a50dbf7bbb393a5405ffa054f4662c4a7a47ebccf28f4a6b33c",
+    "/data/code/FastWAM/audit_runs/world_action_value_pipeline_20261107_v1/SIGNAL_DESIGN.json": "f9f58871231db93d17fce4f3e4c56a95ee4dd35c2af30b2b78de5db1c72428f0",
+    "/data/code/FastWAM/audit_runs/world_action_value_pipeline_20261107_v1/RUNTIME_DESIGN.json": "09d9f705ed809dd67beaa543819223df13caf434e286a68464c085dd136e7249"
+  }
+}

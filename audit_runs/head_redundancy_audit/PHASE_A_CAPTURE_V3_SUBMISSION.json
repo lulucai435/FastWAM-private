@@ -1,0 +1,31 @@
+{
+  "plan": "PHASE_A_CAPTURE_V3_PLAN.json",
+  "authorization": "User explicitly requested resubmission of the repaired Phase A one-state pilot on 2026-10-09.",
+  "submitted_at_utc": "2026-10-09T04:09:17Z",
+  "job_name": "fastwam-robotwin-head-redundancy-phase-a-capture-v3-spot",
+  "job_id": "pt-2rv569vg",
+  "job_uid": "0a5d6d0cfbb14c44a1feb7b3b7f81db7",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "initial_state": "STARTING",
+  "final_state": "SUCCEEDED",
+  "completed_at_utc": "2026-10-09T04:51:55Z",
+  "validated_output": {
+    "state_ids": [0],
+    "cosine_shape": [10, 12, 32, 24, 24],
+    "norm_shape": [10, 12, 32, 24],
+    "observer_baseline_parity": "bitwise",
+    "max_projection_decomposition_relative_error": 1.5840309686154797e-7,
+    "worker_exit_status": 0
+  },
+  "verified": {
+    "worker_spec": "N6lS.Iu.I10.1",
+    "gpus": 1,
+    "workers": 1,
+    "quota_type": "SPOT",
+    "priority": "NORMAL",
+    "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+    "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_capture_v3/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_capture_v3 --state-ids 0",
+    "mounts": ["/data", "/share"]
+  }
+}

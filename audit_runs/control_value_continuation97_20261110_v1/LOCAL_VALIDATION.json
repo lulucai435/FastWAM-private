@@ -1,0 +1,8 @@
+{
+  "cpu_contract_tests": 12,
+  "label_tests": 5,
+  "status": "passed",
+  "python_syntax_files": 16,
+  "gpu_gates": "pending; exact original prefix, branch state and all candidate actions required",
+  "test_code_sha256": "f55ad99230fa03f344339ae46b288009cf7a7997dc4da3d3edc71b41b025bc04"
+}

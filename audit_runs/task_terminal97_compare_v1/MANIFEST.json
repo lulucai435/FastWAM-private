@@ -1,0 +1,20 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/task_terminal97_compare_v1/compare.py": "782e98e47c787266d18ae9c7773be05bb013e5d4176bbde1308404ba9a224d26",
+    "/data/code/FastWAM/audit_runs/task_terminal97_compare_v1/decode_inputs.py": "4a3e54c0866deaa64f51f8d4ab9a2c56fcd8b42030101a05b13bfb8ad6fb0cd6",
+    "/data/code/FastWAM/audit_runs/task_terminal97_compare_v1/prepare_inputs.py": "b1642b93629a69b4b7be5d32b948480d0013f3f336c9353555116326930b9729",
+    "/data/code/FastWAM/audit_runs/task_terminal97_compare_v1/decode_local.sh": "516d6a867d77fca51bb83888b50d8e9453451a1f2a21f020ba02376051150577",
+    "/data/code/FastWAM/audit_runs/task_terminal97_compare_v1/queue_local.sh": "fb4d825a0dd24b9df78e4c3afa2d60e808c65367d284bacb00e2a9168abb080a",
+    "/data/code/FastWAM/audit_runs/task_terminal97_compare_v1/runtime_env.sh": "64837afc603dbbdb7676e7ccb8f843774e630633658eca506145f4e20a047195",
+    "/data/code/FastWAM/audit_runs/task_terminal97_compare_v1/COHORT.json": "7c3bde94cabadd929e004152b732c50f23e2f5399b560d114c61eeace520868a",
+    "/data/code/FastWAM/audit_runs/corrected_budget_frontier_20261108_v1/run_experiment.py": "badcbbae83797cdcd4402058eb98ead87c9a960844a4a57ee3d8927e7f1ac036",
+    "/data/code/FastWAM/audit_runs/full_trajectory_similarity_20261121_v1/SCHEDULES.json": "f67ed702b636985fedb6b1a0195d1d12022a4a5a3dcfbf4ba5e9fa613b516311",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/schedule_solver.py": "9b941557c7450e373554b3d5718f28ec77fa394223fdfb797b96eda47caf0b37"
+  },
+  "native_membership_correction": {
+    "previous_compare_sha256": "e656eaf369d6dd48130fa70bdc4355dfe5e56f19e974b726b0d58819ff3c9b44",
+    "reason": "500-episode buckets crossed native task boundaries. Use audited episode memberships for both splits before calibration.",
+    "effective_cohort": "../task_terminal97_all50_20261125_v1/COHORT.json",
+    "receipt": "EFFECTIVE_INPUTS.json"
+  }
+}

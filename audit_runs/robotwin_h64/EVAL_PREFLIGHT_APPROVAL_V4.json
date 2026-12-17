@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "提交",
+  "scope": "One V4 evaluation preflight submission using existing H64 step100 checkpoint, same single-GPU Spot target and two-hour worker bound. Verify pinned supplemental h5py and actual task/CuRobo imports, then full-weight KV/tail audit and four H32/H64 matched E24/N10 click_alarmclock rollouts. No automatic resubmission, additional training, freezing or LoRA.",
+  "plan_file": "audit_runs/robotwin_h64/EVAL_PREFLIGHT_PLAN_V4.json",
+  "plan_sha256": "d5c9744a89395d8f10883aeaafa8309d642cbfa785f1027df8aa4aae934ef1ea",
+  "submission_attempt_limit": 1
+}

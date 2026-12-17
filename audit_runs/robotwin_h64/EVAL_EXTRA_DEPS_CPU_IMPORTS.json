@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "hashed_files_checked": 103,
+  "h5py_version": "3.14.0",
+  "extras": "/data/code/FastWAM/data/robotwin_h64_assets/runtime_extra_deps_v1",
+  "record_sha256": "432af7cddaba98010c3b19641aab752aa6b80827488dccc86ffe8ab52016b6bf",
+  "entrypoint_import_passed": true,
+  "task_import_passed": false,
+  "task": null,
+  "gpu_render_verified": false,
+  "policy_quality_verified": false
+}

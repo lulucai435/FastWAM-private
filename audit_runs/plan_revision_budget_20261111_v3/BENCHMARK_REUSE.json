@@ -1,0 +1,16 @@
+{
+  "source": "/data/code/FastWAM/audit_runs/plan_revision_budget_20261111_v2/benchmark",
+  "source_manifest_sha256": "aa3ae5418596ea2db82c69325ad14c18fe3fbf6ddfe20d872f080d299342fecd",
+  "source_receipt_sha256": "dc68ede70b97bfc67dd4023117439b839c4e17304aa962732d1ff329cfd19e5d",
+  "identical_code": {
+    "revision_router.py": "a89800176b740be20e43ca910c26d8d3287789824da4b7d8c0aca047766a79b7",
+    "decision.py": "712b4f6690f51e920c9f19bbec89fa9b2532223b3f43ff6a733828a33846cc37",
+    "validation_runtime.py": "8cbf63b434fde017254781f8034b1863ee571981c7abdd9602cbef6a68cdd7b9",
+    "sr_adapter.py": "db2fa2eb2094f982d2dd711a9fb7e3739e52053464d386ee2967a92d6a9b9dd0",
+    "benchmark.py": "cc915e21c76191905f43362b2c3bf79af78c0e40dd151e586774398d3edeadd0",
+    "deployment/FIT.json": "5f0c30fc173935dae6524d27899fbda9deff304b9fbd3c6af44a934730d4fff1",
+    "SCHEDULES.json": "9b31946308c11f27bd6e3e4423efd855559840403e8c07d0d2134a21d2f3f23e",
+    "SCENES.json": "44a3ad0e539205c3478fc05f9a8fec1c4cb91b55f503463533ad062aecacf82b"
+  },
+  "reason": "Only repair missing renderer helper path; model math unchanged"
+}

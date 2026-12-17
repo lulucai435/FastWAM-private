@@ -1,0 +1,27 @@
+{
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "method": "search",
+  "task_seed_starts": {
+    "handover_block": 2081124000,
+    "hanging_mug": 2081134000
+  },
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "scenes_per_task": 12,
+  "task_method_timeout_seconds": 86400,
+  "phase_timeout_seconds": 259200,
+  "max_upgrades": 1,
+  "arms": [
+    "plan1_once"
+  ],
+  "first_plan_budget": 165,
+  "following_plan_budget": 97,
+  "maximum_rollouts": 24,
+  "cohort_source": "within_task_state_timing_20261124_v1"
+}

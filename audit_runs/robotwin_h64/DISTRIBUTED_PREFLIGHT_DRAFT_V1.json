@@ -1,0 +1,41 @@
+{
+  "status": "draft_pending_user_approval_not_submittable",
+  "scope": "One finite 8-GPU single-worker Spot distributed preflight, two optimizer steps plus full-state resume for step3; no formal training or evaluation.",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "worker_spec": "N6lS.Iu.I10.8",
+  "workers": 1,
+  "requested_gpus": 8,
+  "requested_cpu": 176,
+  "requested_memory_gib": 1840,
+  "quota_type": "spot",
+  "priority": "NORMAL",
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "proposed_job_name": "fastwam-h64-dist-preflight-v1-spot1",
+  "proposed_output": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_dist_preflight_v1_spot1",
+  "training_recipe": {
+    "microbatch_per_gpu": 16,
+    "gradient_accumulation_steps": 8,
+    "effective_batch": 1024,
+    "deepspeed": "ZeRO-2 without CPU optimizer offload",
+    "text_mode": "On-demand frozen text for consumed batches only, as single-GPU smoke; no full text-cache precompute",
+    "model_loss_initialization": "Released H64 configuration unchanged"
+  },
+  "automatic_fault_tolerance": false,
+  "automatic_resubmission": false,
+  "prior_gate": "PREFLIGHT_REVALIDATED_PT_3YYLAZ1Y.json",
+  "pool_observation": {
+    "spot_idle_gpu": 56,
+    "member_quota_known": false,
+    "single_node_allocation_guaranteed": false
+  },
+  "remaining_before_submission": [
+    "Explicit approval of expansion to 8 GPUs and bounded text mode",
+    "Implement distributed worker and per-rank verification; CPU regression checks",
+    "Freeze new source including corrected verifier and bind exact command/config",
+    "Refresh quota, duplicate-job and source-integrity gates"
+  ],
+  "formal_training_text_path": "Still cached in existing formal launcher; align/validate final intended path before treating this as complete formal configuration validation."
+}

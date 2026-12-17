@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "objective": "Current action queries reading current versus previous-plan world; causal per-inference97/165 routing",
+  "tasks": [
+    "adjust_bottle",
+    "click_alarmclock",
+    "open_laptop",
+    "place_burger_fries"
+  ],
+  "methods": [
+    "temporal",
+    "simple",
+    "random",
+    "fixed97",
+    "fixed138",
+    "fixed165"
+  ],
+  "phase_scene_ids": {
+    "admit": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "train_cal": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "confirm": [
+      4,
+      5
+    ],
+    "pilot": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extra": [
+      11,
+      12
+    ]
+  },
+  "split_scene_ids": {
+    "train": [
+      0,
+      1,
+      2
+    ],
+    "calibration": [
+      3
+    ],
+    "confirmation": [
+      4,
+      5
+    ],
+    "pilot": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "extra_confirmation": [
+      11,
+      12
+    ]
+  },
+  "seed_start": 6300000,
+  "max_seed_candidates": 1000,
+  "condition": "demo_clean",
+  "instruction_type": "unseen",
+  "policy_seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "prefix_calls": 33,
+  "low": 97,
+  "high": 165,
+  "target_mean_calls": 138,
+  "probe_layer": 2,
+  "queries": 8,
+  "alpha_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "bootstrap_repeats": 1000,
+  "bootstrap_seed": 20261110,
+  "training": "Episode-balanced weighted ridge; outer leave-task OOF; alpha/strong simple selected from training only",
+  "simple_candidates": [
+    "baseline",
+    "motion",
+    "world",
+    "residual"
+  ],
+  "primary": "baseline41 + temporal interaction scalar42",
+  "gain": "RMSE8(97,full300)-RMSE8(165,full300), signed, same observation/noise/prefix/backend",
+  "history": "Own previous layer2 world K/V,residual,mask buffers; commit only after decision; reset on episode/instruction/shape/visibility change",
+  "dynamic_fallback": "All dynamic methods choose165 on invalid history; fixed methods retain their budget",
+  "calibration": "Scores only; include fallback165 cost; threshold nonnegative, ties low",
+  "gate": {
+    "near_identical_fraction": 0.99,
+    "overhead_fraction_max": 0.05,
+    "confirmation_extra_rounds": 1,
+    "ci_level": 0.95,
+    "closed_loop_cost_tolerance_calls": 1.0,
+    "causal_threshold_guard": "Temporal advantage over its same-histogram random allocation must be positive; causal agreement with chosen simple must be below0.99"
+  },
+  "benchmark": {
+    "scene_ids": [
+      0,
+      1
+    ],
+    "planning_index": 1,
+    "cases": 8,
+    "rounds": 7,
+    "budget": 97,
+    "scope": "Full infer call, fitted CPU decision plus probe/history; actions forced97 and compared exactly",
+    "aggregation": "Mean across8cases of (median selector ms - median fixed97 ms)/median fixed97 ms"
+  },
+  "episodes_per_task_method": 5,
+  "expected_pilot_rollouts": 120,
+  "expected_teacher_rollouts": 24,
+  "max_extra_teacher_rollouts": 8,
+  "expected_admission_scenes": 52,
+  "task_method_timeout_seconds": 7200,
+  "phase_timeout_seconds": 43200,
+  "max_gpu_workers": 1,
+  "parent_run": "/data/code/FastWAM/audit_runs/world_action_dynamic_20261110_v1",
+  "parent_manifest_sha256": "d688efd394b6814b23c466be0667df799fcf9b1b6eb5f56b4d15e517a1842772",
+  "authorization": "User: Implement the plan.",
+  "status": "prepared; GPU work waits for original pilot complete",
+  "limits": [
+    "Only one new signal; no predictor-family search",
+    "Development on four known tasks; no unseen-task or noninferiority claim",
+    "Budget thresholds do not guarantee on-policy cost; report actual counts and wall time",
+    "Confirmation features/labels are inaccessible to fitting",
+    "Additional confirmation only for inconclusive intervals, once, frozen models"
+  ],
+  "offline_equal_cost_diagnostic": "Within-episode ranks of frozen predictions, matched high counts including invalid-history fallback; not a deployed policy",
+  "collection_calls_per_valid_plan": 496,
+  "collection_calls_detail": {
+    "shared_prefix": 33,
+    "teacher_suffix": 132,
+    "shadow_low_suffix": 64,
+    "shadow_full_suffix": 267
+  }
+}

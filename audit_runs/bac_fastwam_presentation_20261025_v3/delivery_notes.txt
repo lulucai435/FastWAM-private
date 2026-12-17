@@ -1,0 +1,8 @@
+BAC x FastWAM v3 — 2026-10-25
+16 main slides + 4 appendix slides. Research narrative: BAC original setting and method -> FastWAM transfer questions -> implemented adaptations and evidence -> proposed dynamic budgets.
+
+Browse BAC_FastWAM_v3.pdf. Edit BAC_FastWAM_v3.pptx (native shapes, connectors and text). All slides also exported as SVG. Source paths and qualifications are preserved in slide notes and speaker_notes.txt.
+
+Verification: LibreOffice rendered PDF; all20 pages reviewed, one orphan punctuation fixed. Three paper figures reuse reviewed v2 content and have matching rendered pixels. Numerical labels, editable content and source hashes checked. v1 and v2 preserved.
+
+The requested research-paper-writing SKILL.md is unavailable in this environment; production follows the user's supplied six-step SOP. AUC was not treated as a required BAC component: original components are ACS and BUA.

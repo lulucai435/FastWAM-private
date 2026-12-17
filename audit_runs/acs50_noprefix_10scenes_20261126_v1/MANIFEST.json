@@ -1,0 +1,24 @@
+{
+  "scope": "50 tasks x 10 replayed canonical scenes x 2 no-prefix ACS97 arms",
+  "files": {
+    "prepare.py": "56a085c16a3401559140a2a95dce4f94e734f880b6fb09e81e6277aa3b1f6b6f",
+    "common.py": "998da1fca9285af2006fed2d821286db9c07337a0ff23333c6241b15a501a857",
+    "run_task.sh": "4d02554fdcf8feffb8ed6bbf307e5b780dfb03006220cc51499c0fe42ab4da4e",
+    "runner.py": "097c22c94f30fec550d5036f1ad2688fd7fd98f61e7caacf59f1905c14c58b65",
+    "runtime_env.sh": "2061d2f1c822af6982e5d90c41c07049a810947dcb88e87ddca2555fccb15b07",
+    "analyze.py": "c8713e75fd54b8146093e67e2dfd6c2f54813ca97b8d727bb14c73d1d1bc4797",
+    "budget_router.py": "2c20c86801f3b6d2a4cb4184711fdebaf3bb08b78952c46ddd54e884a3f96f24",
+    "budget_controller.py": "010d20199066dcc66a957401fcef5a35cc50361216c6e0b7582c96fd9bb4438a",
+    "native_recovery.py": "ca24103131a7e2fbc4010ddec1ac0febc4dc6c0295e0ba0bae66624e958aaa40",
+    "cohort.py": "5d60662b1ab56f00a18d61715fcccf4f20dfb835d978a2d78ae4c8c28fa9d96b",
+    "prefix.py": "5d49eb1fdb8b18e946d3b97da8a61af69ab8e904ff52f7527aabb96ddfba008c",
+    "sr_adapter.py": "da0184e85d024f63f3aa07dd2123e23df2dceb389d6f120aa63f942712ef298f",
+    "scene_admission.py": "7f16d4040b09bf79ac659f2d6c5c487cbbdd6a47c0f235ba6fe35461373b15c3",
+    "robotwin_root/script/eval_policy.py": "3bb806329678103a1ed901cd635ba9f2f3e348c5e7776de7701acab4986e4270",
+    "robotwin_root/script/test_render.py": "8cee3e7082f6ffa225fb67af23e540c093254f9093488d4dae1ce395dad92c5f",
+    "SCHEDULES.json": "044a72a181c9f4006cb8b548940e45dba056cdc930785a5a4ac1b65f9b0cab21",
+    "PROTOCOL.json": "1c1288f12ea9bd7abcd5cf79fa01bf5fd9a31b4d7da3cf8817b0d148d245d9e9",
+    "CASES.json": "eb54ea544fd4dfcca9c53ec8637e862b8b9f0ad77e5bef631d8ab1fa6ce7ecaa",
+    "../acs50_10scenes_20261126_v1/MANIFEST.json": "1ba7ff215a85229056db6df257eccba1931cd234567aae23a4944e3e1494770c"
+  }
+}

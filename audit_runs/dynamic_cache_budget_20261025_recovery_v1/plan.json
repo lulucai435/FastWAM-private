@@ -1,0 +1,20 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e-02",
+  "name": "fastwam-dynamic-cache-recovery-20261025-v1",
+  "spec": "N6lS.Iu.I10.1.8c128g",
+  "workers": 1,
+  "gpus": 1,
+  "cpu": 8,
+  "memory_gib": 128,
+  "quota_type": "spot",
+  "priority": "NORMAL",
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "mounts": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "timeout --signal=TERM --kill-after=60s 10800 bash /data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_recovery_v1/worker.sh",
+  "max_running_seconds": 10800,
+  "retries": 0,
+  "authorization": "你去探索一下吧，这三条路都可以",
+  "scope": "Same 995 inputs and three-route protocol; budgets isolated in sequential processes; reuse prepared data"
+}

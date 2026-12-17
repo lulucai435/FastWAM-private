@@ -1,0 +1,19 @@
+{
+  "local_equivalent": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1",
+  "local_manifest_sha256": "bfb621b660fe6f10dd6c8786998389ac27e2a08ce05a606e87a65865d091d5f8",
+  "copied_input_hashes": {
+    "run_common.py": "1db73331aa698ef307be9587c1ecfea1a26703570816570fedac30e46c8068eb",
+    "sr_adapter.py": "820509416bbc1a198b0fd929fada33e01c0f7b6f5e749404a69daec86f15a002",
+    "run_shard.py": "4b49db81bace8d25f633c968d4289ee4257862cc9ae0772835ce7e17c58ea258",
+    "scene_state.py": "34485880823b47fd76e4e222136eef1ccbbd5de098276a086928f69362696a53",
+    "admission.py": "b2aa1920c7739653484c9fb90d6f5de5e4bfb7eaaafdd9e2f62bc26db90fd8a6",
+    "analyze.py": "432c54b1b984524c39803e70f0a641c08d10806192543743e0273a0e8fe6dd5c",
+    "TASKS.json": "af1545532ac1a0699be13c68d6d027fe8d7f7eb7be0c45bede2a0adbc03aa5bd",
+    "SCHEDULES.json": "7cb522f82af25750a18f7685e6b95ab4407d0f2f39af7aa974e2e5575ad7483c",
+    "CANONICAL_SCENES.json": "fd2f6907ea2d105ecc3625c7a96d8ad22f9fb5147d56483172db450b219f400a",
+    "BASELINE_REUSE_AUDIT.json": "4417bcb37c547ae48851ca43002a0f2b614ff5ca9928cd8796a2d1255a66552f"
+  },
+  "local_outputs_copied": false,
+  "new_rollouts": 240,
+  "shared_inputs_read_only": true
+}

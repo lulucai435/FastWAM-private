@@ -1,0 +1,8 @@
+{
+  "parent": "/data/code/FastWAM/audit_runs/plan_revision_budget_20261111_v1",
+  "parent_manifest_sha256": "b81b3d3a2192979cc7e48632b38b1bed7500644bc1e63e61a67acdce6067a007",
+  "parent_failure_sha256": "f624b5eace742854b26f346cf6fc0d40205712a3a8df70d219be5281545029f5",
+  "cause": "Eager Python-list tensor indexing creates an unsupported transfer during CUDA Graph capture",
+  "repair": "Compile baseline readout before capture; use slice/concat action summaries; all models, thresholds, masks and pilot scenes reused unchanged",
+  "fit_sha256": "5f0c30fc173935dae6524d27899fbda9deff304b9fbd3c6af44a934730d4fff1"
+}

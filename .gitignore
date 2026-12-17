@@ -125,6 +125,26 @@ instance/
 # Sphinx documentation
 docs/_build/
 
+# Inference-only adaptive-refinement audit artifacts kept in source control.
+!tests/
+tests/*
+!tests/test_adaptive_refinement_audit.py
+!tests/test_feature_nstar_audit.py
+!tests/test_current_action_nstar_audit.py
+!tests/test_first_step_scalar_audit.py
+!tests/test_future_prior_inputs.py
+!tests/test_future_prior_probe.py
+!tests/test_future_prior_collection.py
+!tests/test_future_prior_analysis.py
+!tests/test_future_prior_gate.py
+!tests/test_future_prior_pipeline.py
+!tests/test_future_prior_vae.py
+!experiments/libero/adaptive_refinement_tasks.txt
+
+# External benchmark checkout; its pinned revision is documented separately.
+third_party/LIBERO/
+.deps/
+
 # PyBuilder
 .pybuilder/
 target/
@@ -240,7 +260,11 @@ manifest.json
 !data/fastwam_model_hf_release/libero_uncond_2cam224.pt
 !data/fastwam_model_hf_release/robotwin_uncond_3cam_384.pt
 
+
 # OneLogger
 wandb/
 onelogger.err
 onelogger.log
+
+# Immutable local audit submissions and generated results.
+audit_runs/

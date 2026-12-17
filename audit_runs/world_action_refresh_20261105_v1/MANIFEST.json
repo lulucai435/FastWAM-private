@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "files": {
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/partition_attention.py": "b2865c3abc23dcbc306c779de4e834ab71af5bb333974c7711444b579d91a05c",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/benchmark.py": "e566694beb86aeb3620fe429d4987b72074f8d637ce0dd1f25582764ed7eb514",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/worker.sh": "62c501223f3912cfecfcfcb5997cfacba795100b5efe8470400654adc8656d4f",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/PROTOCOL.json": "e0a0b00f6ea5df46cfa9988037d9581869639d4b5866217c4822736cc32a5cb8",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/test_partition_attention.py": "b5bb5adc0c941b1d7190652100a4e27cc85317a4ec32c38e0f37622aae533377",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/README_ZH.md": "c62b11c8f9a4cff80ec3ccd83244947265b6a9ed2ff8612a8c629f4a6539c5ba",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/FLOP_DIAGNOSTIC.json": "79b1f657043a97caa930493d19f5b32517211fc5b2ab0fac55d75f95dcd42e5b",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/LOCAL_TESTS.log": "70dd1dfe8c2d4bad29be89caf425baeb1c4a2b260e9514440c6dc4f902266b4d",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/submit.py": "684ed6c04e0039e8027aea890ecb66917138a0145b28682df08b02ff9a433cea",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/plan.json": "ec594995ab029d909f2fa28f780f8a7712187c62b8843ad377e98c8ce9a52137",
+    "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/configs/model/fastwam.yaml": "0c9378106366d35f99ea3a82ef30afdfbab9a1d330af3e6de6c94c4490d24868",
+    "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/configs/data/robotwin.yaml": "f1ba509fac21fc59d5a210d6f68bcf94640729ce00dce695b7ca6df24c7b5aa7",
+    "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/src/fastwam/models/wan22/fastwam.py": "f37240c06104ca72c2e67ce1dcdac79b9421a60dba6ed7f191a10a51b59ccf02",
+    "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/src/fastwam/models/wan22/wan_video_dit.py": "578712e83fac2815d3e3a3fd9134178028082deba361433122fe3c5764982dd6",
+    "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/src/fastwam/models/wan22/wan_video_vae.py": "cb2b1b53f35a1a201c640ec52d12a7c4cb4ba1df322155addd3dc409e04dc07c",
+    "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/frozen_inputs_v1/state_000.npz": "9072dfa93c56dde6c161fb205c47d6b17e585d14cea7745403dd853aa59a234e",
+    "/data/code/FastWAM/audit_runs/world_read_diagnostic_20261020_v1/inputs.json": "59de513431acec425c4914fc4706546080640782cc0b979feb4dd078ed1b7eb8"
+  },
+  "source_scope": "Pinned standalone microbenchmark and original shape evidence. No mutable model checkout imported.",
+  "authorized_scope": "Independent exploration; 1 GPU <=1h; no SR or training."
+}

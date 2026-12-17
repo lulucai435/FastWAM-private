@@ -1,0 +1,27 @@
+{
+  "manifest_sha256": "6c09cde14f521c387b50c971c3c3bfbde563075d556c437e9cb52f2bfba9c558",
+  "files": {
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/pairs/handover_block/0020.json": "e8fb453a82fd21e44d2f187e483e1d92f6fb78d8f4911eae58003d407211c2d6",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/pairs/handover_block/0021.json": "a7596472b02a1812194ed0210d23124405c49f389e726cfb2665e4c32b69f8a7",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/pairs/handover_block/0022.json": "9196046b8bce048db7eb3537c5be8001629b5fb4be3c962dc6e0e02351466f6f",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/pairs/hanging_mug/0020.json": "857bff61ccaf0c982988581bce49b484ba543f11af00c333d891034eae698934",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/pairs/hanging_mug/0021.json": "a0f9e3cb2e38e15727d36f48854288cde22db786b379b3d0e4e1a89a3068b346",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/pairs/hanging_mug/0022.json": "b9b1ad208f716e95fea8359ab5e630f5f886c43544c810c840822b0a0f1f2237"
+  },
+  "scenes": 6,
+  "seeds_by_task": {
+    "handover_block": [
+      7300000,
+      7300001,
+      7300002
+    ],
+    "hanging_mug": [
+      7300001,
+      7300002,
+      7300003
+    ]
+  },
+  "excluded_seeds_sha256": "f1f3d5df4036ef008ddc68867e34e5a1054911e15b93ac40fe794480f8e2568d",
+  "policy_outcomes_used_for_admission": false,
+  "all_scenes_frozen_before_policy": true
+}

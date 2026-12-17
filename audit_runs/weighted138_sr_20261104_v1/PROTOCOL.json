@@ -1,0 +1,102 @@
+{
+  "tasks": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_laptop",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "methods": [
+    "qfixed_weighted_b138_cg"
+  ],
+  "comparison_methods": [
+    "qfixed_weighted_b138_cg",
+    "exchange1_cg",
+    "global50_cg"
+  ],
+  "episodes_per_task_method": 10,
+  "episode_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "expected_rollouts": 120,
+  "reused_control_records": 240,
+  "shards": 3,
+  "shard_tasks": {
+    "0": [
+      "adjust_bottle",
+      "click_alarmclock",
+      "open_laptop",
+      "place_burger_fries"
+    ],
+    "1": [
+      "beat_block_hammer",
+      "handover_block",
+      "open_microwave",
+      "put_bottles_dustbin"
+    ],
+    "2": [
+      "blocks_ranking_rgb",
+      "hanging_mug",
+      "place_a2b_left",
+      "stack_blocks_three"
+    ]
+  },
+  "condition": "demo_clean",
+  "instruction_type": "unseen",
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "action_calls": 138,
+  "authorization": "User: 去做 — proceed with strict-budget verification and small paired SR for weighted138.",
+  "selection": "Canonical IDs0..9 in each of the same12 explicit simulator tasks, independent of outcomes. No task or scene replacement.",
+  "candidate": "qfixed_weighted_b138",
+  "candidate_source": "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/SCHEDULES.json",
+  "candidate_source_sha256": "9d3fffac1fc8b45d0387231272de8b6d33efefe1d14320bd4c15315b920fad38",
+  "candidate_mask_sha256": "999ca67a39415aa18e2662136b622c1e849439df22f77e878f2b8328d8ffb633",
+  "candidate_motivation": "Frozen previously computed schedule; selected for SR following two offline screens. No mask search or predictor fitting in this SR run.",
+  "pairing": "Historical canonical expert-admitted scenes; exact camera/proprio/actor hashes, instruction and rollout RNG checked before scoring.",
+  "baseline_reuse": "Read-only, hash-audited existing exchange1_cg and global50_cg on exactly the same120 canonical scenes. No duplicate baseline writer.",
+  "primary_comparator": "exchange1_cg",
+  "secondary_comparator": "global50_cg",
+  "execution": "Same frozen Compile+CUDA Graph policy runtime, BF16 residual cache, fresh video prefill per planning call.",
+  "gpu_preflight": "Pilot first checks weighted138 on adjust_bottle/0 and open_laptop/0; no scored action in preflight. Exact repeatability, actual calls, backend tolerance and native success-state restoration are checked.",
+  "release": "Shards1/2 may be submitted only after hash-verified GPU preflight COMPLETE. No job stop or automatic GPU retry.",
+  "task_method_timeout_seconds": 7200,
+  "max_running_seconds": 21600,
+  "automatic_platform_retries": 0,
+  "max_gpu_workers": 3,
+  "cpu_per_worker": 8,
+  "memory_gib_per_worker": 128,
+  "metrics": [
+    "per-task and macro SR",
+    "paired candidate-only/comparator-only successes",
+    "task-then-paired-episode bootstrap interval",
+    "actual layer calls",
+    "descriptive planning timing"
+  ],
+  "timing": "Historical allocations and trajectories differ; observed planning times are not a controlled same-GPU speedup.",
+  "missing": "Missing or failed runs remain missing; never imputed as task failure or replaced by a different scene.",
+  "limitations": [
+    "Small exploratory screen on previously evaluated tasks and scenes; not a fresh blind test.",
+    "Ten episodes per task have limited power for small SR differences.",
+    "RMSE improvements do not imply SR improvement; no dynamic policy is evaluated in these rollouts."
+  ]
+}

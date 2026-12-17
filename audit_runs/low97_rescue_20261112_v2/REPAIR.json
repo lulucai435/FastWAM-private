@@ -1,0 +1,9 @@
+{
+  "source": "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v1",
+  "failure": "Missing seed_start required before canonical-pair override in eval_policy.main",
+  "fix": "Add seed_start=4300000 and disallow admission with max_seed_candidates=0",
+  "source_rollouts": 0,
+  "scenes_unchanged": true,
+  "windows_unchanged": true,
+  "masks_unchanged": true
+}

@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "completed_at_utc": "2026-10-31T18:58:38.036548+00:00",
+  "unit_tests": 15,
+  "python_syntax_files": 13,
+  "shell_syntax_passed": true,
+  "new_observations": 24,
+  "historical_reproduction_inputs": 2,
+  "arms": 23,
+  "evidence_files": {
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/LOCAL_TESTS.log": "fed528dc4605f0770a695e384c949da98308e010d914f2840344ac2a0ef0c29e",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/STATIC_VALIDATION.json": "0da270022f27842afac3cd1f81f77f73a468499cb4b613ceef3d8ad7ff07a79b",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/FINAL_INPUT_VALIDATION.json": "6405f444419d3c23aa5b7ffc2ebdadbfb0713f8baebf5ce6a4f5df4cabdc2a8f",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/INPUT_SOURCE_PINS.json": "a1e656d9c91a4cfc68540c563f604f46cb3b2e7c4c23993af255e7e2f6634bbf",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/COHORT.json": "419bd7039bc090664f605b1bc7f8a9f6de52eca1279db2e5fa0dbda5309d1b79",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/SCHEDULES.json": "05b9a2f60768afdd05cdba6560932a8b7ed9c869a33adb88f24b9fec4abdbd45",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/PROTOCOL.json": "1c179469f42467a05e11d81e3ae86286f340fa7c9ef7da9c6bb9ab33267cc4a9"
+  },
+  "gpu_validation": "Not executed on preparation host; native Full, historical action reproduction, exact actual-call count, initial noise, and replay gates run inside worker.",
+  "preparation_recovery": "8 GiB preparation host interrupted initial multi-episode decode; final decoder isolates episodes. Prior12 NPZ are preserved and explicitly validated. Historical validation prompt provenance resolved and recorded without modifying archived input."
+}

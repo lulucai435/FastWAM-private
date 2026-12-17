@@ -1,0 +1,33 @@
+{
+  "jobs": {
+    "full": {
+      "rows": 4908,
+      "artifacts_verified": true,
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "gpu_inventory": "NVIDIA H100 80GB HBM3, GPU-13750bf6-f01e-80fe-4bc0-da5e05a005d1, 580.95.05, 81559 MiB",
+      "torch": "2.7.1+cu128",
+      "cudnn": 90701
+    },
+    "global25": {
+      "rows": 4908,
+      "artifacts_verified": true,
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "gpu_inventory": "NVIDIA H100 80GB HBM3, GPU-13750bf6-f01e-80fe-4bc0-da5e05a005d1, 580.95.05, 81559 MiB",
+      "torch": "2.7.1+cu128",
+      "cudnn": 90701,
+      "fresh_bac_rmse8_vs_optimized_full": 0.002359990795196932
+    },
+    "global50": {
+      "rows": 4908,
+      "artifacts_verified": true,
+      "gpu": "NVIDIA H100 80GB HBM3",
+      "gpu_inventory": "NVIDIA H100 80GB HBM3, GPU-13750bf6-f01e-80fe-4bc0-da5e05a005d1, 580.95.05, 81559 MiB",
+      "torch": "2.7.1+cu128",
+      "cudnn": 90701,
+      "fresh_bac_rmse8_vs_optimized_full": 0.002904483226904458
+    }
+  },
+  "native_references_exact_across_jobs": true,
+  "total_timing_rows": 14724,
+  "sr_measured": false
+}

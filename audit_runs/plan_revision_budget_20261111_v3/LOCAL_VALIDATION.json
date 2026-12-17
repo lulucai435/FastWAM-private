@@ -1,0 +1,8 @@
+{
+  "cpu_tests": 4,
+  "status": "passed_reused_identical_controller",
+  "gpu_capture_regression": "passed_v2",
+  "full_model_cases": 4,
+  "full_model_checks": "passed_v2_reused",
+  "reuse_sha256": "529c17f8e4f2024f665c358cf901e06c824e27f1a552e5215b72946573f98487"
+}

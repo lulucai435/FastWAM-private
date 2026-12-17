@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "checks": [
+    "5CPU tests: cosine axes/zero convention, original mask reproduction, equal per-layer budgets, RMSE time axis, checkpoint integrity",
+    "All Python syntax and worker shell syntax passed",
+    "Worker imports passed with original torch2.7.1+cu128 environment",
+    "Protocol labels future Full residual access as privileged offline diagnostic, not online acceleration or RMSE oracle"
+  ],
+  "gpu_validation": "Pending actual worker: native/archived/traced Full exact parity; shared actions exact; repeated input-specific execution parity"
+}

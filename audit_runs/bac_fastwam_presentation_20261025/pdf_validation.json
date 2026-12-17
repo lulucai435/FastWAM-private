@@ -1,0 +1,38 @@
+{
+  "pages": 21,
+  "width": 1280,
+  "height": 720,
+  "missing_glyphs": [],
+  "searchable_text_checked": true,
+  "all_pages_rasterized": true,
+  "embedded_fonts": [
+    [
+      5,
+      "ttf",
+      "Type0",
+      "WFVCKP+Droid Sans Fallback Regular",
+      "CJKEmbedded",
+      "Identity-H"
+    ],
+    [
+      13,
+      "n/a",
+      "Type1",
+      "Helvetica-Bold",
+      "hebo",
+      "WinAnsiEncoding"
+    ],
+    [
+      22,
+      "n/a",
+      "Type1",
+      "Helvetica",
+      "helv",
+      "WinAnsiEncoding"
+    ]
+  ],
+  "fit_adjustments": [],
+  "bytes": 363074,
+  "sha256": "ab7d72eefbfea88fcde8ef162058128fbf845a33b91cf9422ca483512f3b716a",
+  "source": "Same editable scene graph used to generate the PPTX; not LibreOffice conversion."
+}

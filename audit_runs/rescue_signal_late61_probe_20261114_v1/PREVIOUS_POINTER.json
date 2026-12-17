@@ -1,0 +1,52 @@
+{
+  "root": "/data/code/FastWAM/audit_runs/rescue_signal_denoise_probe_20261114_v1",
+  "purpose": "Iterative world-action budget signal discovery using short redesigned probes",
+  "status": "seven_discovery_iterations_complete",
+  "primary_report": "/data/code/FastWAM/audit_runs/rescue_signal_denoise_probe_20261114_v1/REPORT_ZH.md",
+  "iterations": [
+    {
+      "root": "rescue_signal_search_20261113_v1",
+      "states": 42,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_branch_probe_20261113_v1",
+      "states": 42,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_spatial_probe_20261113_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_intervention_probe_20261113_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_equal_dose_probe_20261113_v1",
+      "states": 12,
+      "doses": [
+        0.5,
+        1.0
+      ],
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_compatibility_probe_20261113_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_denoise_probe_20261114_v1",
+      "states": 12,
+      "status": "complete"
+    }
+  ],
+  "coordinate_errata": "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/COORDINATE_ERRATA_ZH.md",
+  "independent_validation": false,
+  "updated_unix": 1794587398.512097,
+  "next_probe": "Later low-path decision at61fresh; designed, not launched",
+  "launch_receipt": "/data/code/FastWAM/audit_runs/rescue_signal_denoise_probe_20261114_v1/jobs/local_20261114_01/LAUNCH.json"
+}

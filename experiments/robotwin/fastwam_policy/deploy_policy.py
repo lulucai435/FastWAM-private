@@ -3,6 +3,7 @@ import os
 import sys
 import time
 import inspect
+import json
 from collections import deque
 from pathlib import Path
 from typing import Any, Dict, Optional
@@ -155,6 +156,8 @@ class WorldActionRobotWinPolicy:
         tiled: bool,
         timing_enabled: bool,
         num_video_frames: int,
+        horizon_audit_enabled: bool = False,
+        evaluation_task_config: str = "",
     ) -> None:
         model_cfg_copy = OmegaConf.create(OmegaConf.to_container(model_cfg, resolve=True))
         model_cfg_copy.load_text_encoder = True
@@ -178,6 +181,12 @@ class WorldActionRobotWinPolicy:
         self.tiled = bool(tiled)
         self.timing_enabled = bool(timing_enabled)
         self._num_video_frames = int(num_video_frames)
+        self.horizon_audit_enabled = bool(horizon_audit_enabled)
+        self.evaluation_task_config = evaluation_task_config
+        self.last_normalized_action: Optional[torch.Tensor] = None
+        self.actions_since_plan = 0
+        self.planning_calls = 0
+        self._episode_reported = False
 
         self.pending_actions: deque[np.ndarray] = deque()
         self.episode_count = 0
@@ -261,8 +270,17 @@ class WorldActionRobotWinPolicy:
             self._timing_rollout["infer_s"] += time.perf_counter() - infer_t0
 
         action_tensor = pred["action"]  # [T, D]
+        self.last_normalized_action = action_tensor.detach().to(device="cpu", dtype=torch.float32).clone()
+        self.actions_since_plan = 0
+        self.planning_calls += 1
         action_chunk = self._denormalize_action(action_tensor)[0]  # [T, D]
         return action_chunk
+
+    def get_previous_action_tail(self) -> Optional[torch.Tensor]:
+        """Unexecuted normalized prediction; an exported candidate, never reused here."""
+        if self.last_normalized_action is None:
+            return None
+        return self.last_normalized_action[self.actions_since_plan:].clone()
 
     def _fill_action_queue(self, observation: Dict[str, Any], instruction: str) -> None:
         action_chunk = self._infer_action_chunk(observation=observation, instruction=instruction)
@@ -281,6 +299,7 @@ class WorldActionRobotWinPolicy:
                     "(replan step for fastwam)."
                 )
             instruction = task_env.get_instruction()
+            self.last_instruction = instruction
             self._fill_action_queue(observation=observation, instruction=instruction)
 
         if not self.pending_actions:
@@ -293,6 +312,23 @@ class WorldActionRobotWinPolicy:
         if self.timing_enabled:
             self._timing_rollout["sim_s"] += time.perf_counter() - sim_t0
         self.step_count += 1
+        self.actions_since_plan += 1
+        if (self.horizon_audit_enabled and not self._episode_reported
+                and (task_env.eval_success or task_env.take_action_cnt >= task_env.step_lim)):
+            print("FASTWAM_HORIZON_EPISODE " + json.dumps({
+                "task": task_env.task_name,
+                "task_config": self.evaluation_task_config,
+                "instruction": self.last_instruction,
+                "episode_index": int(task_env.test_num),
+                "success": bool(task_env.eval_success),
+                "action_horizon": self.action_horizon,
+                "replan_steps": self.replan_steps,
+                "num_inference_steps": self.num_inference_steps,
+                "sigma_shift": self.sigma_shift,
+                "planning_calls": self.planning_calls,
+                "policy_steps": self.step_count,
+            }), flush=True)
+            self._episode_reported = True
 
     def reset_timing_rollout(self) -> None:
         self._timing_rollout["infer_s"] = 0.0
@@ -308,6 +344,10 @@ class WorldActionRobotWinPolicy:
         self.pending_actions.clear()
         self.episode_count += 1
         self.step_count = 0
+        self.last_normalized_action = None
+        self.actions_since_plan = 0
+        self.planning_calls = 0
+        self._episode_reported = False
         self.reset_timing_rollout()
 
 
@@ -387,6 +427,8 @@ def get_model(usr_args: Dict[str, Any]):
         tiled=tiled,
         timing_enabled=timing_enabled,
         num_video_frames=(int(cfg.data.train.num_frames) - 1) // int(cfg.data.train.action_video_freq_ratio) + 1,
+        horizon_audit_enabled=_parse_bool(usr_args.get("horizon_audit_enabled", False)),
+        evaluation_task_config=str(usr_args.get("task_config", "")),
     )
     return policy
 

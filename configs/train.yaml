@@ -30,6 +30,8 @@ seed: 42
 max_grad_norm: 1.0
 weight_decay: 0.0
 resume: null
+# Weights-only warm start before AdamW/DeepSpeed creation. Mutually exclusive with resume.
+init_checkpoint: null
 
 # wandb
 wandb:

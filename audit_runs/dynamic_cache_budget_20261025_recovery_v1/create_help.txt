@@ -1,0 +1,117 @@
+
+  # sco acp jobs create                                                           
+                                                                                  
+  ## Synopsis                                                                     
+                                                                                  
+  Create a training job and run it immediately.                                   
+                                                                                  
+    sco acp jobs create                                                           
+        --workspace-name=WORKSPACE_NAME                                           
+        --aec2-name=AEC2_NAME                                                     
+        --job-name=JOB_NAME                                                       
+        --container-image-url=IMAGE_URI                                           
+        --training-framework=FRAMEWORK                                            
+        --worker-spec=WORKER_SPEC                                                 
+        [--worker-nodes=WORKER_NUM]                                               
+        [--command='COMMAND;...']                                                 
+        [--priority=NORMAL|HIGH|HIGHEST]                                          
+        [--storage-mount=VOLUME_ID:MOUNT_PATH[,VOLUME_ID/SUB_DIR:MOUNT_PATH...]]  
+        [--enable-fault-tolerance=true|false]                                     
+        [--enable-anomaly-detection=true|false]                                   
+        [--restart-times=RESTART_TIMES]                                           
+        [--env=KEY=VALUE[,KEY=VALUE...]]                                          
+        [--quota-type=reserved|spot]                                              
+        [--wait]                                                                  
+        [--follow]                                                                
+        [--vpc-id=VPC_ID --az=AZ]                                                 
+        [--job-id=JOB_ID]                                                         
+        [--sbatch]                                                                
+                                                                                  
+  ## Required Flags                                                               
+                                                                                  
+  --workspace-name --job-name --aec2-name --container-image-url --training-       
+  framework --worker-spec                                                         
+                                                                                  
+  ## Optional Flags                                                               
+                                                                                  
+  --worker-nodes  --command --priority --storage-mount --enable-fault-tolerance --
+  enable-anomaly-                                                                 
+  detection --restart-times --env --quota-type --wait --follow --vpc-id --az --job-
+  id --sbatch                                                                     
+                                                                                  
+  • --training-framework: pytorch|pt|tensorflow|tf|senseparrots|mpi               
+  • --priority: NORMAL|HIGH|HIGHEST                                               
+  • --quota-type: reserved|spot                                                   
+  • --storage-mount: VOLUME_ID:MOUNT_PATH or VOLUME_ID/SUB_DIR:MOUNT_PATH         
+  • --enable-anomaly-detection requires --enable-fault-tolerance                  
+  • defaults: --worker-nodes=1 --priority=NORMAL --quota-type=reserved --         
+  command="sleep inf"                                                             
+  • if --aec2-name=public, --vpc-id and --az are required                         
+                                                                                  
+  SCO wide flags: --version --debug --config --profile --format. Run sco help for 
+  details.                                                                        
+                                                                                  
+  ## Usage                                                                        
+                                                                                  
+  sco acp jobs create [flags]                                                     
+                                                                                  
+  ## Examples                                                                     
+                                                                                  
+  To create a job under workspace my-workspace and aec2 my-aec2, run:             
+                                                                                  
+    sco acp jobs create \                                                         
+      --workspace-name=my-workspace \                                             
+      --aec2-name=my-aec2 \                                                       
+      --job-name=test \                                                           
+      --priority=HIGH \                                                           
+      --container-image-url='registry.example.com/example/image:latest' \         
+      --training-framework=pytorch \                                              
+      --worker-nodes=2 \                                                          
+      --worker-spec='1XA100-80GB' \                                               
+      --command='sleep inf' \                                                     
+      --storage-mount=test85cd-560e-7a82-9201-8faf94ad8f6x/datasets:/data \       
+      [*SCO_WIDE_FLAG*...]                                                        
+                                                                                  
+  ## Flags                                                                        
+                                                                                  
+  • --aec2-name string           	(Required) aec2 name                             
+  • -j, --job-name string        	(Required) job name                              
+  • --name string                	(Optional) job resource name (advanced/optional) 
+  • -f, --training-framework string	(Required) job type, can be Pytorch(pt)|       
+  TensorFlow(tf)|senseparrots|mpi                                                 
+  • -w, --worker-spec string     	(Required) sku specifications ID                 
+  • --container-image-url string 	(Required) name to use for saving and loading    
+  the container on the host                                                       
+  • -N, --worker-nodes int       	(Optional) number of nodes on which to run       
+  (default 1)                                                                     
+  • --priority string            	(Optional) priority of the job, it could be      
+  normal, high or highest (default "NORMAL")                                      
+  • --command ;                  	(Optional) the command to execute the training   
+  job, separated by; (default "sleep inf")                                        
+  • --enable-fault-tolerance     	(Optional) enable job fault tolerance switches   
+  • --enable-anomaly-detection   	(Optional) enable job to anomaly detection       
+  switches                                                                        
+  • --quota-type string          	(Optional) quota type of training job, it could  
+  be spot or reserved (default "reserved")                                        
+  • --wait                       	(Optional) allow the job to wait for quota when  
+  resources are temporarily insufficient                                          
+  • --storage-mount string       	(Optional) bind mount[s] inside the container    
+  • --retry-times int            	(Optional) when the fault tolerance switch is    
+  enabled, the maximum number of retries                                          
+  • --env string                 	(Optional) env[s] inside the container,          
+  separated by ","                                                                
+  • --follow                     	(Optional) specify if the logs should be         
+  streamed                                                                        
+  • --vpc-id string              	(Optional) vpc id                                
+  • --az string                  	(Optional) available zone                        
+  • -h, --help                   	Help for create                                  
+                                                                                  
+  ## Global Flags                                                                 
+                                                                                  
+  • --color string       	Color output mode: no | auto (default "no")              
+  • --profile string     	Active profile for this invocation (default "loop")      
+  • --region string      	Target region (by name)                                  
+  • --resource-group string	Resource group to scope the request to                 
+  • --subscription string	Subscription to scope the request to                     
+  • --workspace-name string	(Required) Workspace name                              
+

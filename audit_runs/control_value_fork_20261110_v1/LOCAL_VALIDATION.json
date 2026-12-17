@@ -1,0 +1,11 @@
+{
+  "cpu_tests": 10,
+  "cpu_tests_passed": 10,
+  "syntax_passed": true,
+  "real_dependency_imports": true,
+  "sapien_articulation_api_verified": true,
+  "GPU_replay_validation": "pending first control replay",
+  "selected_pairs": 12,
+  "source_episodes": 6,
+  "confirmation_accessed": false
+}

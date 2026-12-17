@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "objective": "Ablate step2 first3 refresh only, fixed97 exact budget; same calibration, terminal anchor and step coverage",
+  "scope": "24 exposed development states / 8 episodes / 8 tasks; 8 fixed timing states; no fitted predictor and no closed-loop SR",
+  "budgets": [
+    300,
+    165,
+    97
+  ],
+  "bank": "Full,global50,original terminal97,no-prefix terminal97",
+  "mask_source": "Only original 36-state calibration similarities and pre-existing integration weights; no evaluation outputs used to build masks",
+  "reference": "Same backend whole compiled Full300 on identical observations and initial noise",
+  "quality": {
+    "primary": "RMSE of first 8 of 32 predicted actions in native action units",
+    "secondary": [
+      "RMSE32",
+      "max_abs",
+      "RMSE8 p90/p95/max across the 24 exposed states"
+    ],
+    "interpretation": "Finite-candidate fidelity frontier only; RMSE does not establish task success or a mathematical SR bound"
+  },
+  "timing": {
+    "rounds": 7,
+    "warmup": 2,
+    "action_repeats": 3,
+    "arm_order": "Seeded randomized interleaving within each batch; global50 and Full repeated in every batch",
+    "action": "Whole compiled CUDA-graphed action denoising loop",
+    "whole": "Decoded CPU observations staged to GPU through native world prefill and CPU action return",
+    "excludes": [
+      "Disk decoding",
+      "Model loading",
+      "Compilation",
+      "Initial graph capture",
+      "Simulator"
+    ],
+    "upstream_compiled": false,
+    "batch_comparison": "Report raw milliseconds and paired same-batch ratios to global50; inspect anchor drift across batches"
+  },
+  "resource": {
+    "gpus": 1,
+    "workers": 1,
+    "arms_per_batch": 2,
+    "platform": "Local H10080GB"
+  },
+  "checks": [
+    "Exact fresh counts",
+    "First and last step fresh; every step covered",
+    "Same-mask compiled/graph identity",
+    "No timed compilation"
+  ],
+  "numeric_gate": {
+    "rmse32_max": 0.02,
+    "max_abs_max": 0.25,
+    "scope": "Report-only same-mask eager/compiled diagnostic; not an acceptance threshold for candidate quality"
+  },
+  "sr_next": "Use matched canonical scenes, fixed seeds/noise/instructions, original G50 and exchange138 anchors, and at most two selected corrected low-budget arms; run only where SAPIEN rendering is available. This scan is not SR.",
+  "failure_policy": "Preserve completed batches and all raw measurements; numerical/backend implementation failure is distinct from poor candidate fidelity",
+  "candidate_order": [
+    "terminal_plain_b97",
+    "terminal97_no_prefix"
+  ],
+  "candidate_order_reason": "Pre-result fixed order groups equal budgets together and prioritizes the unexplored 97/111-call repairs. Full and G50 remain in every batch.",
+  "prefix_layers": 0
+}

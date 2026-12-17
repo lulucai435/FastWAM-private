@@ -1,0 +1,153 @@
+{
+  "tasks": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_laptop",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "methods": [
+    "restore1_cg",
+    "exchange1_cg"
+  ],
+  "episodes_per_task_method": 20,
+  "expected_rollouts": 480,
+  "shards": 4,
+  "task_partition": "4 shards x3 tasks x2 methods x20 episodes; shard3 first resumes only missing Global60 dustbin baseline episodes; existing Global50 worker continues separately",
+  "condition": "demo_clean",
+  "instruction_type": "unseen",
+  "language_candidate_count": 100,
+  "seed": 42,
+  "scene_seed_start": 4300000,
+  "max_scene_candidates_per_task": 1000,
+  "pairing": "Full expert-admitted scenes, serialized setup RNG, exact initial camera/proprio hashes and actor poses; same instruction and action noise seed42; policy outcomes never filter scenes",
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "schedules": "/data/code/FastWAM/audit_runs/cache_cliff_20261029_v1/SCHEDULES.json",
+  "retraining": false,
+  "full_baseline": "Native full action computation with Compile+CUDA Graph; no probe",
+  "primary_metrics": [
+    "per-task SR",
+    "macro SR",
+    "paired SR delta with task/episode bootstrap CI",
+    "actual planning latency",
+    "budget histogram",
+    "episode steps and replans"
+  ],
+  "timing": "Steady infer_action through CPU action return; excludes preprocessing, warmup and simulation. Historical baselines may use different GPU allocations, so cross-job timing is descriptive, not a controlled speedup.",
+  "recovery": "Hash-checked per-episode continuation; zero automatic platform retries; no scene replacement or outcome filtering",
+  "limitations": [
+    "12 seen tasks x20 episodes; reused paired scenes, not unseen-task or fresh-blind validation.",
+    "Candidate repairs motivated by reused offline exploration; report both methods.",
+    "SR uncertainty uses paired task/episode resampling, not independent replans.",
+    "Historical baseline planning latencies are not measured on the same new allocation.",
+    "Complete12-task comparisons require all240 episodes per method; missing is not failure."
+  ],
+  "comparison_methods": [
+    "full_cg",
+    "global50_cg",
+    "global60_cg",
+    "restore1_cg",
+    "exchange1_cg"
+  ],
+  "task_order": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "stack_blocks_three",
+    "open_laptop",
+    "put_bottles_dustbin"
+  ],
+  "parent": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1",
+  "parent_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+  "dependency": "All240 canonical scenes exist; prior repair shards0-2 and old Global60 are FAILED; original shard3 continues Global50; no duplicate baseline writer",
+  "budget_denominator": "300 total positions; first30 mandatory. restore1 skips161/270 eligible positions (139 executed); exchange1 skips162/270 (138 executed).",
+  "execution": "Fixed mask Compile+CUDA Graph; no online probe/predictor; original fresh video prefill",
+  "shard_tasks": {
+    "0": [
+      "adjust_bottle",
+      "handover_block",
+      "place_burger_fries"
+    ],
+    "1": [
+      "beat_block_hammer",
+      "hanging_mug",
+      "stack_blocks_three"
+    ],
+    "2": [
+      "blocks_ranking_rgb",
+      "open_microwave",
+      "open_laptop"
+    ],
+    "3": [
+      "click_alarmclock",
+      "place_a2b_left",
+      "put_bottles_dustbin"
+    ]
+  },
+  "authorization": "User: ok，可以试试 — paired closed-loop SR for the two repaired schedules",
+  "required_baseline_continuation": 4,
+  "baseline_continuation": {
+    "task": "put_bottles_dustbin",
+    "method": "global60_cg",
+    "episodes": 20,
+    "source": "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1",
+    "shard": 3,
+    "global50": "Continue the already-running original job pt-n2m3fisv; no duplicate Global50 writer",
+    "inventory": "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261030_v2/RECOVERY_INVENTORY.json"
+  },
+  "shard_methods": {
+    "0": [
+      "restore1_cg",
+      "exchange1_cg"
+    ],
+    "1": [
+      "exchange1_cg",
+      "restore1_cg"
+    ],
+    "2": [
+      "restore1_cg",
+      "exchange1_cg"
+    ],
+    "3": [
+      "exchange1_cg",
+      "restore1_cg"
+    ]
+  },
+  "schedules_sha256": "8ec52870a54ba84d07479ed83660260635ffb4237b864a6595a8aadbf120a569",
+  "arm_mapping": {
+    "restore1_cg": "restore1",
+    "exchange1_cg": "exchange1"
+  },
+  "layer_calls": {
+    "restore1_cg": 139,
+    "exchange1_cg": 138
+  },
+  "interventions": {
+    "restore1": "Restore zero-based step9/layer2 to Global60",
+    "exchange1": "Restore step9/layer2 and skip step4/layer29;138 calls"
+  },
+  "selection": "Both arms approved after offline diagnostic; no further selection or fitting during SR evaluation",
+  "previous_attempt": "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261029_v1",
+  "previous_manifest_sha256": "bb01c61a51fc755a0d069b285553a5df58ae79f0accde3af7f107e01d4bbf26e",
+  "runtime_fix": "Create both adapt_infer bindings before installing wrapper; explicitly switch shared runner for eager validation and always restore CG",
+  "gpu_preflight": "Shard0 validates both arms on the real paired scene/model before scored actions; other shards submitted only after hash-verified GPU preflight PASS",
+  "global60_baseline": "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1",
+  "task_method_timeout_seconds": 21600,
+  "max_running_seconds": 43200
+}

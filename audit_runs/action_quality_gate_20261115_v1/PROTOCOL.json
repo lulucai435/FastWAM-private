@@ -1,0 +1,23 @@
+{
+  "objective": "Test candidate-action quality scoring for low97 first, conditional high165 recomputation and best-candidate selection",
+  "scope": "Retrospective grouped offline feasibility using previously completed matched interventions; no new rollout SR claim",
+  "candidate_semantics": "Execute candidate first8 actions then fixed97 continuation under identical remaining environment budget",
+  "backbone": "Frozen FastWAM; H32,N10,sigma5,bf16; original97/global50-165 masks",
+  "online_cost": "Low direct97; if upgrade, restore common first30 checkpoint and run high135 suffix:232 actual fresh blocks, plus scoring/readout cost",
+  "source_labels": "Original compiled executed candidate actions remain the primary scoring inputs. Eager replay outputs are separate and cannot inherit source SR when different.",
+  "features": "Native shared first-step hidden pools, existing videoV camera pools from three frozen layers, actual recorded candidate actions, proprio and phase controls; no extra QK attention readout",
+  "primary_models": "See ANALYSIS_PROTOCOL.json; group-held-out candidate-shared quality heads. No budget identity feature.",
+  "thresholds": "Primary 0.5 with fixed descriptive0.25/0.75 curve; no result-dependent tuning",
+  "execution": "One local idleH100 GPU for feature replay and cost measurement, CPU grouped model fitting; no model weight fine-tuning",
+  "limitations": [
+    "Outcome-selected old dataset, not prospective rollout evaluation",
+    "Rare positive scene groups; adjacent plans are dependent",
+    "Native eager equality does not imply exact replay of older compiled action",
+    "World state and shared action features already contain fused context; extra world value requires ablation"
+  ],
+  "evaluation": "Gate using low_score only; high_score accessible only after upgraded compute. Record paid upgrades separately from selected high actions, rescue/harm/net, compute and measured overhead. No full rollout SR claim.",
+  "timing_state_count": 3,
+  "timing_repetitions": 5,
+  "online_head_timing": "Separate future deployment check; current collector profiles pooling+transfers with 97/232 executor, not complete inference",
+  "feature_collection_states": 42
+}

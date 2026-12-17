@@ -1,0 +1,20 @@
+{
+  "task": "move_pillbottle_pad",
+  "input_fingerprint": "94d33c6d3b2837b14566dce70ff8145d84b7d7007b82adb12433f5636058050c",
+  "state_receipts_sha256": "745dbefe14eb87e2eb09309f52f7acbed7f6169cc56b4b247fb5ffc5610f098b",
+  "inputs_manifest_sha256": "a4a605967825baa927754760aad9279c4ee9bbec308ee9430dfa5502320fd9b2",
+  "episodes": [
+    7157,
+    7342,
+    7351,
+    7394,
+    7487,
+    7514,
+    7531,
+    7545
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "a2b99a1c9453cbddc995c8b89a5258b1a58cba3a3592fe45a2ac217c1d9b1779",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

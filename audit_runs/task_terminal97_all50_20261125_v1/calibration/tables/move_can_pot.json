@@ -1,0 +1,20 @@
+{
+  "task": "move_can_pot",
+  "input_fingerprint": "9282fb330bb2e4d2e58c12b6312c6dc645c2b3705943e8be0ed4a73df44914a7",
+  "state_receipts_sha256": "a83e9b0ab4e1c8d10f4e9b71c834077cac0d543801f1921a0102aeaa78eadf9d",
+  "inputs_manifest_sha256": "a2ed18eb593c65f2238154b3110fc7b4108bc92bce07ece90706d7f68b81a70f",
+  "episodes": [
+    6681,
+    6702,
+    6706,
+    6736,
+    6793,
+    6869,
+    6894,
+    7081
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "5e26c98d46d536db5b5c496cf4dcb0657eac1b4a7e1d08ce48e4e9c286d92126",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

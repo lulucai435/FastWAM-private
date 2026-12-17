@@ -1,0 +1,30 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/acs50_10scenes_20261126_v1/MANIFEST.json": "1ba7ff215a85229056db6df257eccba1931cd234567aae23a4944e3e1494770c",
+    "/data/code/FastWAM/audit_runs/acs50_10scenes_20261126_v1/PROTOCOL.json": "8c537e7f8a4a4669cf8791b0498c3a92a01147bda81109535d060bca17c0d689",
+    "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/CASES.json": "013b333e32552617350d6064b8ec9c1800e5f2cf0694e871599a7bcd918d7c85",
+    "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/MANIFEST.json": "82e0622ad8fffcd8e9d639458ce5344ffd3fd95da78229551f547fa62962ffc5",
+    "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/PROTOCOL.json": "336f265647c536a484343168dc4ae9de74dd60867ad1ac70c668058516efaaa6",
+    "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/common.py": "d2e2092b51437caab632d53251d2c8b3f2ea178b5c1ef7c81ebbea7854aac925",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/CASES.json": "866fd78b40c63b608f6ac6c89018bd7bcbfc616d2e39ab6690e719a57fbcb9bd",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/PROTOCOL.json": "747fdc42b9dcecf9fe63fcb6dd253fe64007edc2bc53b66b74f17a407a26094c",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/SCHEDULES.json": "3e2b668233ca953b739656f5209d62937e2a400bed291c9c04c2b1d69851ac8b",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/SELECTORS.json": "91f3217a7861073f5fa153b2cb504e7c89b3eb78a359bdfbc4825e91155acd3e",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/analyze.py": "59620e3bbfb0b20fa3c46305781dfa7da2f0f2425883a8452a0d763cc37e4dad",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/budget_router.py": "2855e0974fd7bd76dfb705b10af62c5787d1b2ada7aee944309ef350f0b5d465",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/cohort.py": "5d60662b1ab56f00a18d61715fcccf4f20dfb835d978a2d78ae4c8c28fa9d96b",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/common.py": "6e0f7c64c478d5492671fbb33eb41a5fe7ae3ff00212d64f231d8e235b409351",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/learned_controller.py": "dd86ce193a3914ec3062eb5d00139a61ec5efb8c0cbc717da63759f667eef93c",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/native_recovery.py": "ca24103131a7e2fbc4010ddec1ac0febc4dc6c0295e0ba0bae66624e958aaa40",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/phase_features.py": "4ae7d43606c701f568b75b34db161cc626c01a708748f5a2384ee6d97e2beb7e",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/prepare.py": "0969278a6536e4649723cf03673c2e7a33a4e1879e6d7c09032b9e41adc75195",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/robotwin_root/script/eval_policy.py": "ef48df057b23f67830d59882655874e2603966bded420723ff2fe345f93aaa79",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/robotwin_root/script/test_render.py": "8cee3e7082f6ffa225fb67af23e540c093254f9093488d4dae1ce395dad92c5f",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/runner.py": "f8b6f5b511b47d6e1a133a931d004ceea13c0576b81e73d5c6eb8b477218f9ff",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/runtime_env_sco.sh": "72340ca46d7870bd2fe7b0226e2e33dedb91e93ffc7168c2f3ca42b3d4229c32",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/scene_admission.py": "7f16d4040b09bf79ac659f2d6c5c487cbbdd6a47c0f235ba6fe35461373b15c3",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/sr_adapter.py": "58f7d8f842e9ff95e47bdeeaad0e8d23122897d37a5dc1e91d5fa713d4560771",
+    "/data/code/FastWAM/audit_runs/dynamic50_10scenes_20261126_v1/worker.sh": "0b90540b91b2c565cc4b34b140ba62707b227122d7b63117082e15be5fa8d79a"
+  },
+  "scope": "50 native tasks x 10 canonical scenes x 3 frozen dynamic-study arms"
+}

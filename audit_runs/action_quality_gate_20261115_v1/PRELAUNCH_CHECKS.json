@@ -1,0 +1,9 @@
+{
+  "ast": true,
+  "shell_syntax": true,
+  "data_audit_states": 42,
+  "cpu_executor_tests_passed": true,
+  "cpu_analysis_tests_passed": 8,
+  "source_binding_checked": true,
+  "scope": "CPU structural and dataset checks; actual native GPU equality required during collection"
+}

@@ -1,0 +1,31 @@
+{
+  "harness_manifest_sha256": "fb07057689877682bde274cc3ff3777d2edda39323c43b73c079733daa6ea11b",
+  "checks": [
+    {
+      "name": "observer and independent replay unit tests",
+      "command": "MPLCONFIGDIR=/tmp/head-v2-plot-test UV_CACHE_DIR=/data/code/FastWAM/.uv-cache uv run --no-project --offline --python /data/code/FastWAM/.venv/bin/python python -m pytest -q audit_runs/action_head_interaction_20260927_v2/test_observer.py",
+      "result": "6 passed in 37.14s",
+      "exit_code": 0
+    },
+    {
+      "name": "frozen syntax",
+      "command": "python -m py_compile audit_runs/action_head_interaction_20260927_v2/frozen_v2/*.py && bash -n audit_runs/action_head_interaction_20260927_v2/frozen_v2/run.sh",
+      "result": "passed",
+      "exit_code": 0
+    },
+    {
+      "name": "frozen input and source hashes",
+      "command": "uv run --no-project --offline --python /data/code/FastWAM/.venv/bin/python python audit_runs/action_head_interaction_20260927_v2/prepare.py",
+      "result": "108 states verified; source and v1 eager archives hash verified",
+      "exit_code": 0
+    },
+    {
+      "name": "144-record analysis/report integration smoke",
+      "command": "MPLCONFIGDIR=/tmp/head-v2-plot-test UV_CACHE_DIR=/data/code/FastWAM/.uv-cache uv run --no-project --offline --python /data/code/FastWAM/.venv/bin/python python audit_runs/action_head_interaction_20260927_v2/smoke_pipeline.py",
+      "result": "synthetic 108+36 archives, fixed discovery pair, paired overhead: analysis complete; report generated; 17 figures; no scientific inference",
+      "exit_code": 0
+    }
+  ],
+  "gpu_preflight": "pending new job authorization",
+  "full_results": "pending new job authorization"
+}

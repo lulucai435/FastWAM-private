@@ -1,0 +1,155 @@
+[
+  {
+    "id": 6,
+    "file": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/inputs/motus_state_006.npz",
+    "sha256": "1beff0effe9343e8b4aafaeab7ceb036bb1eee21fe295558f53e923d15395314",
+    "source": {
+      "state_id": 6,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 460,
+      "episode_length": 145,
+      "rollout_phase": "early",
+      "frame_index": 14,
+      "frame_fraction": 0.09722222222222222,
+      "instruction": "Lift the hand-sized soda bottle off the table and hold it upright.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000460.mp4"
+      },
+      "initial_noise_seed": 20260935,
+      "id": 6,
+      "key": [
+        "robotwin",
+        0,
+        460,
+        14
+      ],
+      "episode_rank": 2,
+      "file": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/frozen_inputs_v1/state_006.npz",
+      "observation_sha256": "c8b040ea5914174c5f0b12f75593a2390d83ca7dc8e211462481b0bfcc6a56b7"
+    },
+    "raw_state": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.20643769204616547,
+        0.6593865752220154,
+        0.6212425827980042,
+        -0.37900063395500183,
+        0.025274934247136116,
+        -0.13212881982326508,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "file": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/inputs/motus_state_015.npz",
+    "sha256": "fd025eaad1b3bf017ecce6eaa3130a6f67d21f8554c5ffebd778c7e90b09d9a6",
+    "source": {
+      "state_id": 15,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1460,
+      "episode_length": 452,
+      "rollout_phase": "early",
+      "frame_index": 45,
+      "frame_fraction": 0.09977827050997783,
+      "instruction": "First, place red block, then green block beside it, and finally blue block next to green block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001460.mp4"
+      },
+      "initial_noise_seed": 20260944,
+      "id": 15,
+      "key": [
+        "robotwin",
+        1,
+        1460,
+        45
+      ],
+      "episode_rank": 2,
+      "file": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/frozen_inputs_v1/state_015.npz",
+      "observation_sha256": "5cd82c8139ba40bb9e56559752674fd6b5126aa0d169d6f360f9cf2fd436d7d7"
+    },
+    "raw_state": [
+      [
+        -0.21890567243099213,
+        2.2293128967285156,
+        1.474887490272522,
+        -0.8106048703193665,
+        0.0033389651216566563,
+        -0.3622686266899109,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "file": "/data/code/FastWAM/audit_runs/next_wam_20261022_v1/inputs/motus_state_024.npz",
+    "sha256": "6fad882f85a84024f9ada2893451bbeda86405fbd237574f0edcdacb0bb7ec89",
+    "source": {
+      "state_id": 24,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1960,
+      "episode_length": 463,
+      "rollout_phase": "early",
+      "frame_index": 46,
+      "frame_fraction": 0.09956709956709957,
+      "instruction": "Arrange large block, medium block, and small block by size at the center.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001960.mp4"
+      },
+      "initial_noise_seed": 20260953,
+      "id": 24,
+      "key": [
+        "robotwin",
+        2,
+        1960,
+        46
+      ],
+      "episode_rank": 2,
+      "file": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/frozen_inputs_v1/state_024.npz",
+      "observation_sha256": "10cd32d6e1b6c43ffc1361ccafd5211c150e83425a4f25ce38b20caa2c9c5551"
+    },
+    "raw_state": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.35947757959365845,
+        2.08819580078125,
+        1.2482854127883911,
+        -0.7306045293807983,
+        0.0020835723262280226,
+        -0.6861338019371033,
+        1.0
+      ]
+    ]
+  }
+]

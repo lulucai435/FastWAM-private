@@ -1,0 +1,27 @@
+{
+  "skill": {
+    "scored": 30,
+    "success": 30,
+    "fixed68_success": 29,
+    "gains": 1,
+    "losses": 0,
+    "plans": 827,
+    "layer_calls": 53044,
+    "model_selector_ms": 25193.51965561509,
+    "wall_s": 2662.2406433988363
+  },
+  "random": {
+    "scored": 20,
+    "success": 20,
+    "fixed68_success": 19,
+    "gains": 1,
+    "losses": 0,
+    "plans": 281,
+    "layer_calls": 18204,
+    "model_selector_ms": 8587.49621361494,
+    "wall_s": 914.0187549181283,
+    "wins_vs_skill": 0,
+    "losses_vs_skill": 0,
+    "excess_over_68_calls_vs_skill": 0
+  }
+}

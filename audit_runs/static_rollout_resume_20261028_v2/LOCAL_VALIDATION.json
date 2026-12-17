@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "checks": [
+    "Global25 consumer launched only after producer success AND all20 canonical pair paths exist",
+    "Producer failure stops consumer and emits explicit dependency failure",
+    "Successful producer exit with incomplete canonical pairs also blocks consumer",
+    "Global75 launches only its own fixed arm and never writes canonical scenes"
+  ]
+}

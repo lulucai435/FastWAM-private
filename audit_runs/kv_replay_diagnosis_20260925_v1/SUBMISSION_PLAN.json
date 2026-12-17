@@ -1,0 +1,38 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "gpus": 1,
+  "quota": "SPOT",
+  "priority": "NORMAL",
+  "mounts": [
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/L202500128",
+      "mount_path": "/data"
+    },
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/share-folder",
+      "mount_path": "/share"
+    }
+  ],
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "authorized": true,
+  "display_name": "fastwam-kv-replay-diagnosis-0925-v1",
+  "command": "bash /data/code/FastWAM/audit_runs/kv_replay_diagnosis_20260925_v1/frozen_v1/run.sh",
+  "timeout_seconds": 3600,
+  "retries": 0,
+  "output": "/data/ckpt/FastWAM/audits/20260925_kv_replay_diagnosis_v1",
+  "harness_content_sha256": "5a93a7ae5ec90096bd0fd049cdf0149ce57b0d7ece6e312ef99b50388b6c9970",
+  "harness_manifest_sha256": "0ddbc4f31f92665dab28a55c21cdc386948e032799dcdf28c247a6e2e02fd80c",
+  "unique_frozen_states": 2,
+  "isolated_processes": 4,
+  "joint_prefills_total": 44,
+  "action_nfe_total": 560,
+  "environment_steps": 0,
+  "training_steps": 0,
+  "source_of_resource_settings": "Verified prior job pt-gfoemmuj; recheck before submission"
+}

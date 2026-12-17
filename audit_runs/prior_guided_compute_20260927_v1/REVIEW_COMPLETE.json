@@ -1,0 +1,32 @@
+{
+  "scientific_review_complete": true,
+  "goal_requirements_complete": true,
+  "verdict": "PARTIAL",
+  "objective_sha256": "55ddf9eeea4d539542db16609c854c4e73b6fa4c4562fbe31e41b7088cc2b4d4",
+  "job": "pt-6s9idvd9",
+  "states": 772,
+  "tasks": 28,
+  "episodes": 84,
+  "thresholds": [
+    0.01,
+    0.005,
+    0.02,
+    0.04
+  ],
+  "measured_nfe": 42460,
+  "warmup_nfe_metadata": 30,
+  "total_nfe": 42490,
+  "raw": "/data/ckpt/FastWAM/audits/20260927_prior_guided_compute_v1",
+  "numerical_review_sha256": "51d15f2f55ac1c860d506fa85ed3d621fe91aa2211ee0d525d211abaff0ada66",
+  "report_tables_checked": true,
+  "report_links_checked": true,
+  "artifacts": {
+    "RESULTS.md": "c3ede2c9d201fba177e02be269ede2536b3b444865e5476d380ce01f2e868754",
+    "INDEPENDENT_REVIEW.json": "f00b2c03d8d0952a5ed04e079cccce7130e845473c27a19d60bf31a7f3c80af8",
+    "JOB_COMPLETE.json": "ad36643859b422ba4cd01c42f62715667e85d2d23a5ef73329593400fde713bf",
+    "FROZEN_RECORD.json": "34a34d4434888853aae86a9519be88d09f3f0cb95e2d55b5fa5e3965adfd059e",
+    "scientific_review.py": "f6a2829e70d01842d4dfeb7a9324b159894ac2b58d1674a845672bdd520e627d",
+    "finalize_audit.py": "f987f96692ecc0a9190f00c6fc5f81886e84dd3dc316472b8d711d97a1c0a23e",
+    "COMPLETION_CHECKLIST.md": "09fae6eb2aab92ff9973de360a2f71ec24ee9931a585496e85c5b2f811c9cf34"
+  }
+}

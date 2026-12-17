@@ -1,0 +1,20 @@
+{
+  "task": "grab_roller",
+  "input_fingerprint": "68d218aef8b30dd3c4a797265197405ce0e8d23604a4958ae2b95a8d31d34778",
+  "state_receipts_sha256": "2f3e4684b32c7449bb888878b95ff8c71f0b4d6e344a222ae85fab6be3244a02",
+  "inputs_manifest_sha256": "b6034833522c3cb01a36ab712c7286623109fff73f485f288120546c0be0b93e",
+  "episodes": [
+    4017,
+    4043,
+    4053,
+    4273,
+    4333,
+    4349,
+    4351,
+    4392
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "0d6211f3b0e195f623a7f80355be1b1d23a0282a46caff281a87a1e5ee1860cb",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

@@ -1,0 +1,20 @@
+{
+  "task": "hanging_mug",
+  "input_fingerprint": "4f5b52a9b1b278136200c3c2dd208afc41d2438b347a0cc7274b42da6901ce55",
+  "state_receipts_sha256": "0aca9337745ef893b6ab49d08e9440df6cfda0b768cbcb06dfe05dbd9df65f1c",
+  "inputs_manifest_sha256": "53f3c6c91dac74dfa9aa5adbeec74f6345ce40f668e1cad08502e37bbc41daee",
+  "episodes": [
+    5562,
+    5578,
+    5603,
+    5618,
+    5714,
+    5726,
+    5729,
+    5864
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "5ed1e5692f6385c273f55d419e6b1e9debd3a517c01a8dace50ef9c2f384db2d",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

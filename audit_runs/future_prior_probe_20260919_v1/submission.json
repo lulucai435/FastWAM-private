@@ -1,0 +1,66 @@
+{
+  "job_id": "pt-b8hsfias",
+  "state_at_submission_verification": "STARTING",
+  "create_time": "2026-09-19T12:14:58+08:00",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "source_sha256": "0c3d38ef1248a053566f0c08a00fbf7b56fdee18c35a2650167558eca50c5a25",
+  "source_snapshot": "/data/code/FastWAM/audit_runs/future_prior_probe_20260919_v1/source",
+  "roles": [
+    {
+      "image_path": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+      "name": "Worker",
+      "resource_spec": [
+        {
+          "description": "1XN6lS-80GB",
+          "limits": {
+            "cpu": "22",
+            "device": "1",
+            "memory": "230",
+            "nvidia.com/gpu": "1"
+          },
+          "name": "N6lS.Iu.I10.1",
+          "replicas": 0,
+          "requests": {
+            "cpu": "22",
+            "device": "1",
+            "memory": "230",
+            "nvidia.com/gpu": "1"
+          }
+        }
+      ],
+      "startup_script": "timeout --signal=TERM --kill-after=30s 1200 bash /data/code/FastWAM/audit_runs/future_prior_probe_20260919_v1/source/scripts/run_future_probe_validation.sh /data/code/FastWAM/audit_runs/future_prior_probe_20260919_v1/source /data/code/FastWAM/audit_runs/future_prior_probe_20260919_v1/inputs /data/code/FastWAM/audit_runs/fixed_n_closed_loop_20260917_assets /data/ckpt/FastWAM/audits/20260919_future_probe_validation_v1",
+      "total_replicas": 1
+    }
+  ],
+  "mount": [
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/data",
+      "name": "",
+      "region": "",
+      "subdir": "/L202500128",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    }
+  ],
+  "scheduling": {
+    "priority": "NORMAL",
+    "quota_type": "SPOT",
+    "scoring_strategy": {
+      "type": "LEAST_ALLOCATED"
+    }
+  },
+  "resource_pool": {
+    "display_name": "computing_cluster_01e_02",
+    "name": "computing-cluster-01e-02",
+    "vpc_id": "01984147-90dc-76cb-8daa-b7dbf2d35ef1",
+    "zone": "cn-sh-01e"
+  },
+  "automatic_retries": 0,
+  "output": "/data/ckpt/FastWAM/audits/20260919_future_probe_validation_v1",
+  "experiment_B_complete": false
+}

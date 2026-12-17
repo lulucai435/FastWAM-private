@@ -1,0 +1,45 @@
+{
+  "job_id": "pt-12iepuu5",
+  "platform_state": "SUCCEEDED",
+  "artifact_check_passed": true,
+  "source_root": "audit_runs/robotwin_h64/gpu_finetune_preflight_v1_spot",
+  "scope": "Single H100 80GB, H32 release to H64, BF16, microbatch8 accumulation8 effective64, ZeRO2 CPU optimizer offload, online frozen T5, two training iterations plus full-state resume to step3",
+  "configuration_verified_from": ["train/config.yaml", "resume/config.yaml", "train/initialization.json", "runtime.json", "train_console.log", "resume_console.log"],
+  "initialization_source_step": 29355,
+  "loaded_before_optimizer": true,
+  "initial_optimizer_restored": false,
+  "steps": [1, 2, 3],
+  "losses": [0.4064, 0.2713, 1.3636],
+  "checkpoint_batch_in_epoch": [16, 24],
+  "resume_restored_model_optimizer_scheduler_rng_sampler": true,
+  "sampled_weight_change_check": {
+    "method": "Read release and step2 weights with mmap; compare full action input/head projection and proprio tensors only, require finite values and changed elements",
+    "changed_elements": {
+      "mot.mixtures.action.action_encoder.weight": 196,
+      "mot.mixtures.action.action_encoder.bias": 10,
+      "mot.mixtures.action.head.weight": 2999,
+      "mot.mixtures.action.head.bias": 3,
+      "proprio_encoder.weight": 789,
+      "proprio_encoder.bias": 47
+    },
+    "max_abs_delta_each_tensor": 0.0000152587890625,
+    "full_tensor_integrity_scan": false,
+    "full_master_weight_equality_check": false
+  },
+  "timing": {
+    "train_step1_log_time": "2026-09-27 01:33:53 Asia/Shanghai",
+    "train_step2_log_time": "2026-09-27 01:36:37 Asia/Shanghai",
+    "step2_seconds": 164,
+    "effective_samples_per_step": 64,
+    "step2_samples_per_second": 0.3902439024390244,
+    "limits": "One measured interval, including real data and online T5; not a long-run throughput benchmark"
+  },
+  "reporting_corrections": {
+    "original_completion_marker": "Preserved unchanged; its microbatch-1 scope string was hardcoded and stale. Actual resolved configs use microbatch8 and accumulation8.",
+    "original_samples_per_second": "Underreported by factor8 because the logger omitted gradient accumulation. Raw logs preserved; mutable logger corrected.",
+    "regression_tests": "29 passed; finetune_reporting_cpu_tests.xml"
+  },
+  "long_training_started": false,
+  "policy_quality_verified": false,
+  "next_stage_requires_authorization": true
+}

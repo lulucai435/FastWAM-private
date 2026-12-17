@@ -1,0 +1,14 @@
+[
+  {
+    "split": "test",
+    "source": "/aoss/robot_benchmark_data/robotseg/source/test.zip",
+    "partial": "/data/code/FastWAM/test.zip.part",
+    "bytes": 65011712
+  },
+  {
+    "split": "train",
+    "source": "/aoss/robot_benchmark_data/robotseg/source/train.zip",
+    "partial": "/data/code/FastWAM/train.zip.part",
+    "bytes": 35651584
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "job_id": "pt-utxdoafo",
+  "display_name": "fastwam-previous-action-refinement-0922-v1",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e-02",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "gpus": 1,
+  "quota_type": "SPOT",
+  "automatic_retries": 0,
+  "timeout_seconds": 14400,
+  "create_time": "2026-09-22T14:46:03+08:00",
+  "initial_observed_state": "STARTING",
+  "harness_sha256": "a04f83947a895cf79e093a5624816e27d8e3151e141c40bcd26be4bff51ffe20",
+  "protected_source_sha256": "c73d737887edf870752086a491479cb6c477a85afc0a2710eacdeeab79ed12bb",
+  "command": "bash /data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/run.sh",
+  "output": "/data/ckpt/FastWAM/audits/20260922_previous_action_refinement_v1",
+  "new_episodes": 108,
+  "old_baseline_offline_inputs": 558,
+  "baseline_environment_episodes_rerun": 0,
+  "resolved_mount_verified": true,
+  "resolved_resources_and_retry_settings_verified": true
+}

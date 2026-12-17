@@ -1,0 +1,148 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-10-31T18:58:04.731644+00:00",
+  "scope": "CPU-only input, schedule, and historical archive compatibility; no fresh GPU actions, success rate, or latency evaluated.",
+  "counts": {
+    "rows": 26,
+    "screen_states": 24,
+    "reproduction_gates": 2,
+    "screen_tasks": 12,
+    "unique_episodes": 26,
+    "arms": 23,
+    "bfloat16_arms": 16,
+    "float32_delta_arms": 7,
+    "prior_cpu_inputs_reused": 12,
+    "checked_source_pin_files": 64
+  },
+  "checks": {
+    "load_rows": true,
+    "load_arms": true,
+    "all_input_hashes": true,
+    "all_input_shapes_dtypes_and_finiteness": true,
+    "all_cpu_receipt_rows_and_current_source_config_hashes": true,
+    "screen_selection_matches_predeclared_rule": true,
+    "no_screen_episode_in_checked_historical_inputs": true,
+    "precision_arm_masks_and_calls_match": true,
+    "historical_archive_checksums_and_actions": true,
+    "historical_decode_gates_exact": true,
+    "torch_imported": false
+  },
+  "inputs_note": "Seeded noise and prompt semantics were checked by the pinned producer CPU receipts; this independent review verifies their pinned files and all numeric array shapes, dtypes, finiteness, and pixel range. Reused prior images/proprio were not decoded again.",
+  "identity": {
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/COHORT.json": "419bd7039bc090664f605b1bc7f8a9f6de52eca1279db2e5fa0dbda5309d1b79",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/INPUT_SOURCE_PINS.json": "a1e656d9c91a4cfc68540c563f604f46cb3b2e7c4c23993af255e7e2f6634bbf",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/SCHEDULES.json": "05b9a2f60768afdd05cdba6560932a8b7ed9c869a33adb88f24b9fec4abdbd45",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/collect.py": "571de87780d22c5239baf40090f757039c6334535f787fc98398aa2f9c83dd96",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/runtime_controls.py": "202884cd55b3ccb2fba962d11d5dbd69e1fb0852a35b53d0fff7d91427e31f1d",
+    "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/prepare_inputs.py": "89e999b21648ae0df2932b6c6d51abf7b79ced8c70dbcf1a29a4ea20162ef891"
+  },
+  "arm_calls": {
+    "full": 300,
+    "global50": 165,
+    "global60": 138,
+    "exchange1": 138,
+    "restore1": 139,
+    "global65": 124,
+    "qfixed_plain_b138": 138,
+    "qfixed_weighted_b138": 138,
+    "qfree_plain_b138": 138,
+    "qfree_weighted_b138": 138,
+    "terminal_plain_b138": 138,
+    "qfixed_plain_b124": 124,
+    "qfixed_weighted_b124": 124,
+    "qfree_plain_b124": 124,
+    "qfree_weighted_b124": 124,
+    "terminal_plain_b124": 124,
+    "global50_fp32": 165,
+    "global60_fp32": 138,
+    "exchange1_fp32": 138,
+    "qfixed_plain_b138_fp32": 138,
+    "qfixed_weighted_b138_fp32": 138,
+    "qfree_plain_b138_fp32": 138,
+    "qfree_weighted_b138_fp32": 138
+  },
+  "archive_compatibility": [
+    {
+      "id": 25,
+      "archive_id": 0,
+      "split": "test",
+      "archive_receipt_sha256": "1ae8f5ac613ba4e5d238c638bdcfc18ab78fd50792af63be21056bb5e5820055",
+      "actions_shape": [
+        3,
+        32,
+        14
+      ],
+      "actions_finite": true,
+      "full_equals_archived_reference": true,
+      "decode_gate": {
+        "id": 25,
+        "archive_id": 0,
+        "split": "test",
+        "image_max_abs": 0.0,
+        "proprio_max_abs": 0.0,
+        "initial_noise_max_abs": 0.0,
+        "current_frame_prompt_equal": true,
+        "historical_prompt_equal": true,
+        "prompt_source_frame_index": 0,
+        "decoded_current_prompt": "A video recorded from a robot's point of view executing the following instruction: Raise the dark drink bottle with logo from the table using the correct arm, the right arm.",
+        "archived_prompt": "A video recorded from a robot's point of view executing the following instruction: Raise the dark drink bottle with logo from the table using the correct arm, the right arm.",
+        "image_shape": [
+          1,
+          3,
+          384,
+          320
+        ],
+        "proprio_shape": [
+          1,
+          14
+        ],
+        "initial_noise_shape": [
+          1,
+          32,
+          14
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "archive_id": 18,
+      "split": "validation",
+      "archive_receipt_sha256": "bcb388ab9ad3f5cb267b07deefbc16ef279728b3b301138cd860978d1211b29a",
+      "actions_shape": [
+        3,
+        32,
+        14
+      ],
+      "actions_finite": true,
+      "full_equals_archived_reference": true,
+      "decode_gate": {
+        "id": 24,
+        "archive_id": 18,
+        "split": "validation",
+        "image_max_abs": 0.0,
+        "proprio_max_abs": 0.0,
+        "initial_noise_max_abs": 0.0,
+        "current_frame_prompt_equal": false,
+        "historical_prompt_equal": true,
+        "prompt_source_frame_index": 13,
+        "decoded_current_prompt": "A video recorded from a robot's point of view executing the following instruction: Grab the Coca-Cola bottle from the table with the right arm",
+        "archived_prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the long thin bottle from the table using the right arm.",
+        "image_shape": [
+          1,
+          3,
+          384,
+          320
+        ],
+        "proprio_shape": [
+          1,
+          14
+        ],
+        "initial_noise_shape": [
+          1,
+          32,
+          14
+        ]
+      }
+    }
+  ]
+}

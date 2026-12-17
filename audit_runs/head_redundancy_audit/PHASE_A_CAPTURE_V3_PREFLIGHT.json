@@ -1,0 +1,14 @@
+{
+  "checked_at_utc": "2026-10-09T03:59:51Z",
+  "plan": "PHASE_A_CAPTURE_V3_PLAN.json",
+  "source_manifest_sha256": "97c245e722e5cb2492cfd653d9c8556dd53267eb2c0be5005b5a8bb26cefa5cd",
+  "checks": {
+    "source_manifest_files": "passed",
+    "shell_syntax": "passed",
+    "python_syntax": "passed",
+    "output_and_log_paths_absent": "passed",
+    "job_name_unused_at_last_sco_check": "passed",
+    "synthetic_action_tensor_cache_observer_dispatch": "passed: 2 steps x 30 layers, output preservation, capture shape, and method restoration"
+  },
+  "submission_status": "waiting_for_explicit_authorization"
+}

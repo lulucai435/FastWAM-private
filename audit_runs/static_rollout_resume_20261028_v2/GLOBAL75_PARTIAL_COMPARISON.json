@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-10-28T06:04:47.629029+00:00",
+  "complete": false,
+  "job": "pt-kpmo89yz",
+  "state": "STARTING",
+  "completed_episodes": 142,
+  "target_episodes": 240,
+  "paired_subset": true,
+  "episode_records_pair_hashes_and_videos_verified": true,
+  "methods": {
+    "global75_cg": {
+      "successes": 2,
+      "n": 142,
+      "sr": 0.014084507042253521,
+      "mean_model_ms": 33.90668653214685
+    },
+    "global50_cg": {
+      "successes": 122,
+      "n": 142,
+      "sr": 0.8591549295774648,
+      "mean_model_ms": 42.578645372469346
+    },
+    "full_cg": {
+      "successes": 121,
+      "n": 142,
+      "sr": 0.852112676056338,
+      "mean_model_ms": 57.738986125783995
+    }
+  },
+  "limitations": [
+    "Partial task coverage: seven complete tasks plus two episodes of place_a2b_left",
+    "Model planning latency excludes warmup, preprocessing, simulation and video encoding; not whole rollout wall time"
+  ]
+}

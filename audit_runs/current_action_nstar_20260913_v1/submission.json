@@ -1,0 +1,19 @@
+{
+  "job_name": "pt-cim5pn1e",
+  "display_name": "fastwam-current-action-nstar-0913-v1",
+  "workspace": "share-space-01e",
+  "profile": "loop",
+  "copied_from": "pt-xza3z47w",
+  "resource_pool": "computing-cluster-01e-02",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "worker_nodes": 1,
+  "quota_type": "SPOT",
+  "output": "/data/ckpt/FastWAM/audits/20260913_current_action_nstar_v1",
+  "source": "/data/code/FastWAM/audit_runs/current_action_nstar_20260913_v1/source",
+  "source_content_sha256": "80524c77b71083a01a50829a52fbc9497d26ffdcdf7e2a9f911c9d61f6a4b2f7",
+  "label_csv_sha256": "ed35b4b406fc84febdb5f3013252e4849ef349626299d5c988f44f5bd6f4b49d",
+  "timeout_seconds": 3600,
+  "final_state": "SUCCEEDED",
+  "started_at": "2026-09-13T10:24:34Z",
+  "completed_at": "2026-09-13T10:30:17Z"
+}

@@ -1,0 +1,39 @@
+{
+  "objective": "Test whether full-feature candidate quality improves when supervised by both actual97 and165 outcomes",
+  "single_model_change_from_v2": "Quality-head training includes actual high165 candidates and labels from training scenes, in addition to low97 and optional ordinary97; independent paid ranker unchanged",
+  "scope": "CPU-only exploratory offline screen; no new features, GPU rollouts or success labels",
+  "source": {
+    "paired_root": "action_quality_gate_20261115_v1",
+    "supplement_root": "action_quality_gate_20261116_v2",
+    "states": 42,
+    "paired_candidates": 84,
+    "ordinary_candidates": 32,
+    "augmented_candidates": 116,
+    "augmented_success_candidates": 35,
+    "merged_scene_groups": 15,
+    "labels": "Actual source first8 actions followed by fixed97 continuation; never assign source labels to differing replay actions"
+  },
+  "features": "Same full112 action, phase/proprio, optional full2048 prefix and full27648 world; no new feature selection",
+  "training": {
+    "families": ["phase_action", "prefix_action", "world_action"],
+    "datasets": ["paired_only", "augmented"],
+    "loss": "Same scene-equal BCE+L2 as v2",
+    "l2": 0.1,
+    "quality_kernel": "Frozen v2 complete linear and context-action product kernel",
+    "ranking": "Frozen v2 antisymmetric independent ranker, unchanged paired labels and normalization",
+    "folds": "Same leave-one-scene-out as v2; both budgets and ordinary samples from held-out scene excluded together"
+  },
+  "causality": "A training-scene high candidate can train shared quality. At held-out inference acquisition reads only low97 and its current-state encoding; high score and pair preference are unavailable until acquisition is paid.",
+  "thresholds": {"primary": 0.5, "descriptive_only": [0.25, 0.75], "paid_rank_preference": "greater than0.5+1e-12"},
+  "metrics": ["all and subsequent-plan rescue/harm/net", "all acquisitions and232 costs", "low-quality Brier against per-fold training prior", "same-state q165-q97 magnitude and direction", "quality-head pair ranking versus unchanged paid ranker", "single-sample CPU head latency", "matched-count random expectations"],
+  "auc_caution": "Pooled OOF AUC is descriptive and may include fold-prior differences. Do not select models by AUC or flip scores after inspecting results.",
+  "cost": {"low": 97, "paid_pair": 232},
+  "rollout_entry": {
+    "reported_primary": "augmented/world_action",
+    "exploratory_candidate_priority": ["world_action", "prefix_action", "phase_action"],
+    "required": ["augmented mode", "primary threshold0.5", "all-state net rescue>0", "subsequent-plan net rescue>0", "saved-state mean blocks<165"],
+    "meaning": "Exploratory shortlist only; any passing candidate requires separately frozen fresh-scene closed-loop validation"
+  },
+  "diagnostic_folds": "FOLDS_DIAGNOSTIC.json is a future grouping proposal and is not executed or substituted for LOSO in this experiment",
+  "limits": ["Old development states reused", "Only14 discordant pairs", "Not deployment sampling prevalence", "Fixed97 continuation outcome includes later execution", "No closed-loop SR or end-to-end speed claim"]
+}

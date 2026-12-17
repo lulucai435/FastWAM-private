@@ -1,0 +1,22 @@
+{
+  "jobs": {
+    "profile": "pt-q4j6kdff",
+    "reuse": "pt-jhfgqblx",
+    "predict": "pt-wa20sz0k"
+  },
+  "platform_states": {
+    "profile": "SUCCEEDED",
+    "reuse": "SUCCEEDED",
+    "predict": "SUCCEEDED"
+  },
+  "profile_wall_ms": [
+    78.30621674656868,
+    60.68128254264593,
+    42.05943721656998
+  ],
+  "profile_total_wall_reduction": 0.46288508161884867,
+  "video_compile_action_rmse_vs_eager_video_global50": 0.0024952696015437445,
+  "text_cache_additional_action_difference": 0,
+  "interpretation": "Execution optimization has substantial measured benefit. Periodic stale KV has appreciable action deviation; tested linear/damped predictors do not consistently improve first8-action error and add cost. Reuse/prediction measured with eager video prefill; their percent savings must NOT be applied to the optimized 42ms baseline. No JEPA or SR result.",
+  "sr_measured": false
+}

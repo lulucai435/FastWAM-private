@@ -1,0 +1,9 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/plan1_value_discovery_20261122_v2/analyze_clean.py": "d40387fad076e9005dd04201bbb5434cc9d88a79c78390ddcc4040d5675320dc",
+    "/data/code/FastWAM/audit_runs/plan1_value_discovery_20261122_v2/MANIFEST.json": "54d1dbb66797452bc264f7b154adc2e2353d60643062443152cef885c93d65e0",
+    "/data/code/FastWAM/audit_runs/plan1_value_discovery_20261122_v2/PROTOCOL.json": "b91bc114ed5162fbff36c1cc43e7db63e01a4d6410f2e6995c0bdd6491e90b58"
+  },
+  "reason": "Do not let standardized models learn roundoff at fresh locations; only203 true reuse positions enter relative-error diagnostic features.",
+  "changes": "Only diagnostic similarity and diagnostic scalar-screen feature matrices change; early feature families, labels, thresholds and validation are unchanged."
+}

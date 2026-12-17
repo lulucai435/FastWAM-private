@@ -1,0 +1,40 @@
+{
+  "objective": "Compare shared calibration ACS with a same-input Full-trajectory cosine profile at exactly equal per-layer recompute budgets",
+  "methods": [
+    "global36",
+    "input_full_profile"
+  ],
+  "budgets": [
+    50,
+    60,
+    75
+  ],
+  "actual_calls": {
+    "50": 165,
+    "60": 138,
+    "75": 97
+  },
+  "inputs": "Same142 recorded states across12tasks/12episodes as prior indicator and task-specific diagnostics; fixed observation and initial noise",
+  "profile": "Full trace residual[step,layer,batch,token,hidden]; original similarity_metrics produces cosine[layer,anchor,target]; no averaging across other states",
+  "solver": "Exact frozen global ACS solver; unchanged per-layer quotas, mandatory step0 and step1 first3layers, no all-cached denoise step",
+  "metric": "RMSE on normalized first8 action time steps x14dimensions relative to same-input eager Full",
+  "privileged": true,
+  "online_method": false,
+  "sr_measured": false,
+  "deployment_latency_measured": false,
+  "gates": [
+    "Full exact vs native and archived Full",
+    "Traced Full exactly equals untraced Full for every input",
+    "Shared actions exact vs archived outputs for all budgets",
+    "Input-specific masks preserve every layer recompute count",
+    "Repeat inference and A/B/A cache-reset parity per episode"
+  ],
+  "analysis": "Paired input-specific-minus-global RMSE; per-task means and task-cluster bootstrap; report schedule cell changes and own-profile cosine objective scores",
+  "limitations": [
+    "Profile consumes future Full residuals from the evaluated input; deliberately privileged offline diagnostic, not deployable acceleration",
+    "Not an action-RMSE-optimal oracle or a rigorous upper bound; cosine objective and constrained solver can miss better schedules",
+    "Reused exploratory episodes, not fresh blind test; one episode/task and correlated states",
+    "Full pass, tracing and CPU ACS costs are not hidden in a speed claim: no speed claim is made",
+    "Negative results do not rule out other objectives or dynamic refresh methods"
+  ]
+}

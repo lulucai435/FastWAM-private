@@ -1,0 +1,150 @@
+{
+  "task": "hanging_mug",
+  "default_budget": 97,
+  "one_based": true,
+  "excluded_no_lift": [
+    7
+  ],
+  "interventions": [
+    {
+      "scene": 1,
+      "baseline_case_id": 0,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0000.json",
+      "baseline_sha256": "90941e47c920a50e0576e4db9680093ea2a5ab82f9b912e425f68030c91b45b4",
+      "baseline_success": true,
+      "seed": 2081134100,
+      "event": 30,
+      "plans150": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "scene": 2,
+      "baseline_case_id": 4,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0004.json",
+      "baseline_sha256": "011a16824488e31caa89326b7d16b3465c2edb4e2c928defd21b80df0137e6e9",
+      "baseline_success": true,
+      "seed": 2081134200,
+      "event": 31,
+      "plans150": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "scene": 3,
+      "baseline_case_id": 8,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0008.json",
+      "baseline_sha256": "1c3b166923ef02dd8721eeb528f8be31029b98457df682e6e2d5add00aab7b54",
+      "baseline_success": true,
+      "seed": 2081134300,
+      "event": 31,
+      "plans150": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "scene": 4,
+      "baseline_case_id": 12,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0012.json",
+      "baseline_sha256": "fb37ce526b89690e83e15cf622596bc9f3d6cf2cf30dbfa436199354f988c6cf",
+      "baseline_success": false,
+      "seed": 2081134400,
+      "event": 33,
+      "plans150": [
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "scene": 5,
+      "baseline_case_id": 16,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0016.json",
+      "baseline_sha256": "861dcc2cb3317690a165e2145243f50ef9d2ec671782665bf3a8a462fd844945",
+      "baseline_success": true,
+      "seed": 2081134500,
+      "event": 29,
+      "plans150": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "scene": 6,
+      "baseline_case_id": 20,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0020.json",
+      "baseline_sha256": "ee390e457ee957eceef6f8514e083d234b5c479ab1e38ded4596b0d389e151b3",
+      "baseline_success": true,
+      "seed": 2081134601,
+      "event": 29,
+      "plans150": [
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "scene": 8,
+      "baseline_case_id": 28,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0028.json",
+      "baseline_sha256": "022ce24221def12a7495cc31421fdc7ab77261d05b41b1057bd743c2b2b63c97",
+      "baseline_success": true,
+      "seed": 2081134800,
+      "event": 30,
+      "plans150": [
+        27,
+        28,
+        29
+      ]
+    },
+    {
+      "scene": 9,
+      "baseline_case_id": 32,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0032.json",
+      "baseline_sha256": "4542235ce993131473d122657fafdd53d51860bc43d05dcbb222894b093b8929",
+      "baseline_success": true,
+      "seed": 2081134901,
+      "event": 31,
+      "plans150": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "scene": 10,
+      "baseline_case_id": 36,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0036.json",
+      "baseline_sha256": "7bb325799323c1dcc40782e54499ff7d480a05ba66a4df42d1712e953de7421f",
+      "baseline_success": false,
+      "seed": 2081135000,
+      "event": 31,
+      "plans150": [
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "scene": 11,
+      "baseline_case_id": 40,
+      "baseline_file": "/data/code/FastWAM/audit_runs/phase_budget_closed_loop_20261125_v1/runs/hanging_mug/search/episodes/0040.json",
+      "baseline_sha256": "c4123e8d76a413ef0af5c761facbadd823fd725652fa3d86c7159a5a847ef148",
+      "baseline_success": false,
+      "seed": 2081135100,
+      "event": 31,
+      "plans150": [
+        28,
+        29,
+        30
+      ]
+    }
+  ]
+}

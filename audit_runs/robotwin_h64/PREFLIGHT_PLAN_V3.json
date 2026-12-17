@@ -1,0 +1,47 @@
+{
+  "status": "approved_ready_for_one_shot_submission",
+  "scope": "One finite GPU job only: real data validation, on-demand frozen text encoding for consumed batches, two training steps, one resumed step. No full text-cache precompute, formal training or evaluation allocation.",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "job_name": "fastwam-h64-preflight-v3",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "requested_gpus": 1,
+  "priority": "NORMAL",
+  "quota_type": "reserved",
+  "automatic_fault_tolerance": false,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "bash /data/code/FastWAM/audit_runs/robotwin_h64/preflight_source_v3/scripts/robotwin_h64_preflight_worker.sh",
+  "environment": {
+    "H64_SOURCE_ARCHIVE": "/data/code/FastWAM/audit_runs/robotwin_h64/preflight_source_v3.tar.gz",
+    "H64_SOURCE_SHA256": "797d132e163ffde9d46ce35b67969af55d094a737c157ac21e71083c70362d5f",
+    "H64_PREFLIGHT_OUTPUT": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_preflight_v3",
+    "FASTWAM_ROBOTWIN_DATA": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0",
+    "FASTWAM_ROBOTWIN_STATS": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384_dataset_stats.json",
+    "FASTWAM_ACTION_BACKBONE": "/share/L202500128/ckpt/MemoryWAM/formal_prep_1e235d2/ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt",
+    "DIFFSYNTH_MODEL_BASE_PATH": "/share/L202500128/ckpt/MemoryWAM/models"
+  },
+  "source": {
+    "base_commit": "7faa71108368fbb3b6885649f112af607427a2d4",
+    "files": 240,
+    "content_sha256": "2cad3819bac3cc110b9885bf867a5fe010d9120733a81b47b7e212cd0a3610a8",
+    "archive_sha256": "797d132e163ffde9d46ce35b67969af55d094a737c157ac21e71083c70362d5f"
+  },
+  "pre_submission_gates": [
+    "Explicit user approval of this exact one-GPU target",
+    "Completed download manifest, checksum verification, dataset extraction and resolved actual dataset root",
+    "Current quota/capacity check; pool occupancy is not member quota",
+    "No active duplicate preflight job, no existing output directory",
+    "Re-verify frozen source manifest and archive SHA256",
+    "Confirm input paths and installed SCO create help before submitting"
+  ],
+  "post_submission_gates": [
+    "Describe returned job ID and verify image, one worker, mount types/subdirectories and command",
+    "Record actual GPU model and memory from hardware.csv/runtime.json",
+    "Observe finite real losses at steps 1,2 and resumed step 3",
+    "Require PREFLIGHT_PASSED.json, data_validation.json and full checkpoints before calling the smoke passed"
+  ],
+  "dispatch_directory": "dispatch_v3"
+}

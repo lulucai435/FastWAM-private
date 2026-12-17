@@ -1,0 +1,62 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "command": [
+        "/data/code/FastWAM/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1",
+        "-p",
+        "test_*.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.329s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/data/code/FastWAM/.venv/bin/python",
+        "/data/code/FastWAM/audit_runs/prior_guided_compute_20260927_v1/frozen_v1/test_model_prior.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 1.150s\n\nOK\n"
+    },
+    {
+      "command": [
+        "bash",
+        "-n",
+        "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1/run_a.sh"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "gpu_used": false,
+  "model_weights_loaded": false,
+  "synthetic_results_only": true,
+  "scientific_audit_complete": false,
+  "source_files": {
+    "analyze_a.py": "c050d65df323015d5f53d2a537ef46d6a359dcf56dd6380565bf505314f330c0",
+    "check_extended_cpu.py": "f19452e688a17b2d3b943eb4d8fd8678385d2b0814cb1805d291d29b60a9e6d5",
+    "collect_a.py": "a642a74b0321a745a87b5d87efbf049430cf53650f02c26a3f51834efb7c1859",
+    "definitions.py": "06e0692f48cf0c61d047d5442a2cc153e5dea1899734ee9954cedf99dd950c52",
+    "io_utils.py": "a0a55262416b6b4f4ad358cd16b0260c1b0e1d3af7539e33e48c6a8ad32a8faa",
+    "mapping.py": "7174aaf09f4f42e06ec11d5f57a469caed3e8e701092327e376349cda103cbfd",
+    "prepare.py": "b4a755d00a32536de75f324071f2beb76a249444d1c8b25e26586ab2796bc284",
+    "refinement.py": "a26e124af2e2cf78e136c61ff5112a03115f1c8f3a93c92e5f5aa5b55addb0d9",
+    "review_a.py": "5a7245143fa0c42a316aefee08c7f715c2bb5385922bfae0209402259a6285c0",
+    "sweep_a.py": "586587f1306cbd757da5a7eb701b03d1754d88eca612ff54c353bc99f969d792",
+    "test_analysis_a.py": "934af5a711123687757b50c0f1a917e65b3b028707a1b3054ada4362874f2e3c",
+    "test_definitions.py": "01eae1c69678c41beb8078dafdfc23fb42a9ce1cfdd66d3fdc1eb710d4eab0f4",
+    "test_refinement.py": "92d9d403fae440a5e13370b3be25eed58e3374300253ca307db5d0d2af18cab1",
+    "test_review_a.py": "6a0f9423641339758354a072b48537f28877cba2c1040027b16927e423b850f1",
+    "test_sampler.py": "27d67d18a380e6173432bf354c52dc4546e3c592111b0acc242299801b5be3b6",
+    "verify_preparation.py": "ff6b3c2f028c24be2acd5df82210e9ccc8a9a7d2363513f0a89f7e148901ae11"
+  },
+  "prepared_plan_sha256": "467ca8a51194e33182261658bbdad20d015077657829b9c3729e52d053b07dbb"
+}

@@ -1,0 +1,22 @@
+{
+  "source_manifest_sha256": "54d1dbb66797452bc264f7b154adc2e2353d60643062443152cef885c93d65e0",
+  "files": {
+    "REPORT_ZH.md": "056374c6b89d184761b6ec7339d58b89e6dae77fc57ae30f93f984c1f50dc328",
+    "analyze_clean_v2.py": "8ba5006a0b0b0c9f7e831fc32e52b01945ecbd79dda2934f0f3634adc3563083",
+    "centered_followup.py": "dbc45baa737599fa350a08f4e631f3cc00c36349e4851ef7d6ae8938e9c1dbbc",
+    "world_pool_baseline.py": "95a48a85b9de61ffdce066dfd983bf5ebd841f1b3d73e0eb60f40da9959680f3",
+    "features/COMPLETE.json": "d8e294692bf2a891c491dc23a7971dd54ee9d3bc98ff975283f6b30575b78723",
+    "results_clean_v2/RESULTS.json": "f40e364bd025efc1f03f9207545eb80f013292f7f77e0bd259882b7e4fd5f962",
+    "results_clean_v2/COMPLETE.json": "f795a0bcfe7e83b78f9fbc0febdc381d53ecd0cbad8e93a1a4aa0b79efa9afcf",
+    "results/CENTERED_FOLLOWUP.json": "87ecfe301e67a6377ce3def5d2359f5fd7f7c088ef89c2d8227cc67a1b3abd7f",
+    "results/WORLD_POOL_BASELINE.json": "3a60c95ea9951d94f6dfbaa4bd0ccd8e3554be9b65ffb84a64a409494435329f",
+    "results_clean_v2/CANDIDATE_SCENE_SELECTIONS.csv": "0135da824a02d4b358a5813edf8a0d6521700b9905cb5f86928ff077d18d0da0",
+    "results_clean_v2/DESCRIPTIVE_THRESHOLD_CURVES.csv": "db74129fef214445ad21b1c2a48fbe758ca863377c91697d6bacdfd25bebc2f1",
+    "results_clean_v2/THRESHOLD_CAVEAT.json": "c446a52db1dbf4d147959c594145d0fe2c29d80599856a3ac860b7377c1ff5a4"
+  },
+  "main_comparisons": 144,
+  "centered_comparisons": 20,
+  "world_pool_comparisons": 8,
+  "new_rollouts": 0,
+  "note": "Derived analyses complete; original auto-worker analysis failed, recovered with separate clean script; original sealed code unchanged."
+}

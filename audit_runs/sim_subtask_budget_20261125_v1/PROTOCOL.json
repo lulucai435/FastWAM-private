@@ -1,0 +1,30 @@
+{
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "method": "search",
+  "arms": [
+    "fixed97",
+    "stage_budget"
+  ],
+  "scenes_per_task": 1,
+  "maximum_rollouts": 4,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "seed_stride": 100,
+  "max_seed_candidates": 100,
+  "task_method_timeout_seconds": 5400,
+  "phase_timeout_seconds": 7200,
+  "first_plan_budget": 97,
+  "low_budget": 70,
+  "high_budget": 150,
+  "purpose": "Closed-loop budget routing smoke on frozen simulator scenes",
+  "task_seed_starts": {
+    "handover_block": 2081124000,
+    "hanging_mug": 2081134000
+  }
+}

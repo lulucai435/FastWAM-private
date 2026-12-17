@@ -1,0 +1,35 @@
+{
+  "profile": {
+    "stages": 3,
+    "passed": true,
+    "numerics": {
+      "global50": {
+        "mean_rmse32_vs_global50": 0.0,
+        "max_abs_vs_global50": 0.0
+      },
+      "video_cg": {
+        "mean_rmse32_vs_global50": 0.0024952696015437445,
+        "max_abs_vs_global50": 0.03125
+      },
+      "video_cg_textcache": {
+        "mean_rmse32_vs_global50": 0.0024952696015437445,
+        "max_abs_vs_global50": 0.03125
+      }
+    },
+    "textcache_bitwise_equal": true
+  },
+  "reuse": {
+    "stages": 2,
+    "passed": true,
+    "states": 409,
+    "rows": 4908
+  },
+  "predict": {
+    "stages": 2,
+    "passed": true,
+    "states": 409,
+    "rows": 12270
+  },
+  "cross_job_reference_and_hold_outputs_identical": true,
+  "sr_measured": false
+}

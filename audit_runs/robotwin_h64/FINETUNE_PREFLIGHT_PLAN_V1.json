@@ -1,0 +1,57 @@
+{
+  "status": "approved_ready_for_one_shot_submission",
+  "scope": "One finite single-GPU Spot H32-release-to-H64 warm-start preflight, microbatch8 accumulation8 effective64, BF16 ZeRO2 CPU optimizer offload, LR1e-5, online frozen T5; two steps/full checkpoint plus full-state resume to step3, bounded to 90 minutes; no long training, evaluation or automatic resubmission.",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "job_name": "fastwam-h64-finetune-preflight-v1-spot",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "requested_gpus": 1,
+  "priority": "NORMAL",
+  "quota_type": "spot",
+  "automatic_fault_tolerance": false,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "bash /data/code/FastWAM/audit_runs/robotwin_h64/finetune_preflight_source_v1/scripts/robotwin_h64_finetune_preflight_worker.sh",
+  "environment": {
+    "H64_SOURCE_ARCHIVE": "/data/code/FastWAM/audit_runs/robotwin_h64/finetune_preflight_source_v1.tar.gz",
+    "H64_SOURCE_SHA256": "1e5da5d1dc864176187b862f8cc03d219c236b1060f3fa1a0cba823ed45094e9",
+    "H64_PREFLIGHT_OUTPUT": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_finetune_preflight_v1_spot",
+    "FASTWAM_ROBOTWIN_DATA": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0",
+    "FASTWAM_ROBOTWIN_STATS": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384_dataset_stats.json",
+    "FASTWAM_ACTION_BACKBONE": "/share/L202500128/ckpt/MemoryWAM/formal_prep_1e235d2/ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt",
+    "DIFFSYNTH_MODEL_BASE_PATH": "/share/L202500128/ckpt/MemoryWAM/models",
+    "FASTWAM_ROBOTWIN_INIT_CHECKPOINT": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384.pt",
+    "H64_INIT_CHECKPOINT_SHA256": "776475b22566a791854ecf31cf3b50f25e7d8d94c343132ec16eb94994aa9e63"
+  },
+  "source": {
+    "base_commit": "7faa71108368fbb3b6885649f112af607427a2d4",
+    "files": 246,
+    "content_sha256": "0132f14bd5294fe32d66d9d0e82d29a8391e5fafb3cc3aa7dc2f8afd94290dc9",
+    "archive_sha256": "1e5da5d1dc864176187b862f8cc03d219c236b1060f3fa1a0cba823ed45094e9"
+  },
+  "pre_submission_gates": [
+    "Explicit user approval of this exact one-GPU target",
+    "Completed download manifest, checksum verification, dataset extraction and resolved actual dataset root",
+    "Current quota/capacity check; pool occupancy is not member quota",
+    "No active duplicate preflight job, no existing output directory",
+    "Re-verify frozen source manifest and archive SHA256",
+    "Confirm input paths and installed SCO create help before submitting"
+  ],
+  "post_submission_gates": [
+    "Verify resolved one-GPU Spot target/image/AFS mounts/command",
+    "Verify actual hardware and CUDA",
+    "Verify release checksum, strict weights-only initialization before optimizer creation",
+    "Require finite step1/2, nonempty full-state checkpoint, and resume to step3",
+    "Require PREFLIGHT_PASSED.json; do not infer policy quality or authorize a long training run"
+  ],
+  "dispatch_directory": "dispatch_v6",
+  "authorization": {
+    "approach_approved": true,
+    "submission_approved": true,
+    "submission_user_message": "提交",
+    "approach_user_message": "ok，可以从这个ckpt开始训练,不需要复现,复现的计算资源太大了",
+    "scope": "Reviewed 90-minute single-GPU warm-start preflight only; no long training or automatic resubmission"
+  }
+}

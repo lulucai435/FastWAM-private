@@ -1,0 +1,42 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "gpus": 1,
+  "quota": "SPOT",
+  "priority": "NORMAL",
+  "mounts": [
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/L202500128",
+      "mount_path": "/data"
+    },
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/share-folder",
+      "mount_path": "/share"
+    }
+  ],
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "authorized": true,
+  "display_name": "fastwam-heldout-task-generalization-0926-v1",
+  "command": "bash /data/code/FastWAM/audit_runs/heldout_task_generalization_20260926_v1/frozen_v1/run.sh",
+  "output": "/data/ckpt/FastWAM/audits/20260926_heldout_task_generalization_v1",
+  "timeout_seconds": 14400,
+  "kill_grace_seconds": 30,
+  "retries": 0,
+  "tasks": 28,
+  "episodes": 84,
+  "initial_states_per_task": [
+    0,
+    1,
+    2
+  ],
+  "training_steps": 0,
+  "action_nfe_total": "Data-dependent: original rollout N10 plus fixed replay N10 for four seeds per nonterminal state and seed71 per terminal state; three replay warmups.",
+  "harness_content_sha256": "6a79e9ddf18477b21d5b9637a105f79eb8e2e68cd1211d6eb798c38c709e16c8",
+  "harness_manifest_sha256": "98b8444b07da8e736f6f4309daa18bbc66165f0b78067dca685a9de566abec71",
+  "source_of_resource_settings": "Prior verified 01e single-GPU SPOT jobs; recheck before submission"
+}

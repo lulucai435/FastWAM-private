@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "unique_rescued_scenes": 14,
+  "tasks": 7,
+  "original120_rescued_scenes": 10,
+  "extra_scenes": 4,
+  "first_plan_rescued_scenes": 10,
+  "deduplicated_interventions": 184,
+  "classifier_training": false,
+  "threshold_fitting": false,
+  "new_rollouts": 0,
+  "limitations": "Outcome-selected mechanism cases; source batches differ; same scene multiple windows are not independent. Does not estimate deployed SR.",
+  "report": "/data/code/FastWAM/audit_runs/rescue_case_analysis_20261123_v1/REPORT_ZH.md",
+  "source_records_verified": true
+}

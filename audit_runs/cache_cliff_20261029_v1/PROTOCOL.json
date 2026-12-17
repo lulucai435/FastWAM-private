@@ -1,0 +1,35 @@
+{
+  "purpose": "Separate compute reduction from refresh-layout changes around Global50–60.",
+  "authorization": "User: 你去做吧; accepted fine budgets, nested deletions, and targeted restore/swap diagnostics.",
+  "metrics": [
+    "normalized first8 x14 action RMSE versus same-backend Full",
+    "median/P90/P99",
+    "per-state error ratio to Global50",
+    "task-cluster bootstrap of paired task-mean differences"
+  ],
+  "standard_budgets": [
+    50,
+    52,
+    54,
+    56,
+    58,
+    60
+  ],
+  "calibration": "Only original36 calibration states and their frozen residual cosine similarities.",
+  "nested": "Greedy least similarity-loss deletion from Global50; equal total calls to standard ACS, layer quotas may differ.",
+  "interventions": "Predeclared G60 restorations and equal-cost swaps toward G50; step-group restoration localization.",
+  "protections": "All step0 layers, step1 first3 layers, and at least one update per denoising step.",
+  "evaluation": "All arms on all selected validation and reused test states; no test-selected deployment winner.",
+  "gates": "Verify input hashes; fresh Full/G50/G60 match archive exactly; count actual executed updates; finite outputs; resume hashes.",
+  "limits": [
+    "Reused episodes, exploratory only; one episode/task/split.",
+    "Layer calls exclude upstream, feature and scheduling costs; no speedup claim.",
+    "No closed-loop SR is measured; RMSE is not a success threshold.",
+    "Restoration adds compute unless explicitly labeled equal-cost swap.",
+    "Failure of the tested nested schedule does not prove a universal compute lower bound."
+  ],
+  "training": false,
+  "rollout": false,
+  "production_changes": false,
+  "max_running_seconds": 14400
+}

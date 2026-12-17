@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    "Existing global mask bank used unchanged:60=138 calls",
+    "Unknown fixed method rejected rather than silently falling back to Full",
+    "Actual native evaluator replays success and failure episodes without expert admission",
+    "Failed native step-limit episodes counted and durable",
+    "Complete episodes skipped and incomplete episodes replay canonical scenes",
+    "Changed initial observations fail before execution",
+    "Missing canonical scenes fail; existing parent pairs never modified",
+    "Four shards partition12tasks without overlap",
+    "All Python syntax and worker shell syntax passed",
+    "Adapter,scene restoration and native evaluator byte-identical to fixed25/75 extension",
+    "223existing canonical scenes validated, including3dustbin scenes with v3admission provenance"
+  ],
+  "gpu_validation": "Existing deployment runtime reused; CUDA initialization, finite repeated-action equality and no steady-state compilation are worker gates"
+}

@@ -1,0 +1,8 @@
+{
+  "new_rollouts": 120,
+  "reused_control_records": 240,
+  "canonical_scenes": 120,
+  "evaluator_unchanged": true,
+  "no_refit": true,
+  "source_schedule_sha256": "9d3fffac1fc8b45d0387231272de8b6d33efefe1d14320bd4c15315b920fad38"
+}

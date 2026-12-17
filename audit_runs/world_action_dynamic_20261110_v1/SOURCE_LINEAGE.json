@@ -1,0 +1,8 @@
+{
+  "validation_manifest": "/data/code/FastWAM/audit_runs/world_action_value_validation_20261108_v1/MANIFEST.json",
+  "validation_manifest_sha256": "25d6effcbf458415904dd1cb9bccac82573b59974c61cf798a3c3f35a347cf58",
+  "sr_template_manifest": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/MANIFEST.json",
+  "sr_template_manifest_sha256": "bfb621b660fe6f10dd6c8786998389ac27e2a08ce05a606e87a65865d091d5f8",
+  "gpu_initially_free": true,
+  "local_static_replica_interrupted_again": true
+}

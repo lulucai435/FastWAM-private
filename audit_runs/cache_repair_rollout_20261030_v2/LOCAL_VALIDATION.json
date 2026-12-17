@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "cpu_tests": 15,
+  "python": "3.10.21",
+  "checks": [
+    "Old runtime install failure reproduced using actual adapt_infer",
+    "New binding first/repeated/new prompt and exception restoration passed",
+    "Original paired evaluator tests passed",
+    "Real-GPU receipt missing/corrupt/count/exit checks passed",
+    "analyze --self-test passed",
+    "All Python source AST and worker bash syntax passed",
+    "Other shards rejected before any scheduler call when GPU preflight is missing",
+    "Actual evaluator script module discovery regression passed",
+    "runpy exit restores complete sys.path/argv/cwd"
+  ],
+  "gpu_validation": "Not yet run: shard0 will use real model and scene for both arms before scored rollout and before releasing other shards",
+  "existing_results": "Original valid records preserved; no repair results existed in v1; existing Global50 writer retained and not duplicated",
+  "global60_recovery": "CPU source-path/config/pair/16 recorded episodes verified; only missing16..19 may be recomputed",
+  "pre_submission_revision": "Initial seal archived before any GPU submission; independent review fixed script import path; complete CPU suite rerun"
+}

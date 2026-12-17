@@ -1,0 +1,24 @@
+{
+  "audit_type": "pre_execution_source_and_replay_feasibility",
+  "gpu_launched": false,
+  "training_performed": false,
+  "selection": "Three existing development states; low0/high0/low1, no added controls",
+  "native_gpu_required": ["SapienRenderer initialization", "aloha-agilex curobo planner initialization"],
+  "no_wam_inference_required": true,
+  "proposed_prestate_tolerances": {
+    "pose_translation_max_abs": 1e-7,
+    "quaternion_sign_invariant_max_abs": 1e-7,
+    "actual_qpos_max_abs": 1e-7,
+    "drive_targets_max_abs": 1e-7,
+    "linear_angular_velocity_and_qvel_max_abs": 1e-6,
+    "matched_contact_position_max_abs": 1e-6,
+    "discrete_state_rng_contact_pair_count": "exact",
+    "scope": "Engineering replay consistency only, not a quality label; root must adopt before execution"
+  },
+  "repeated_low": "Compare full traces at equal physics-step indices; exact action/step counts, same prestate tolerances for continuous values; report all differences and event disagreements",
+  "quality_thresholds": "None; do not train or derive binary quality from these selected three states",
+  "source_state_limit": "Original midstate full physics/solver state was not saved; matching original observations and new branch physics does not prove hidden original state identity",
+  "ffmpeg": "May omit pipe/file output while retaining native render/get_obs cadence; no RNG or physics in frame serialization",
+  "processor": "Use native CPU float32 denormalizer and native CUDA bfloat16 image preprocessing; no action delta rebasing",
+  "no_extra_settle": "Native first8 execution stops on native success; no continued stability claim beyond actual trace"
+}

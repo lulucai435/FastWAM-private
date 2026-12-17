@@ -1,0 +1,317 @@
+{
+  "complete": true,
+  "files": [
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task00_episode000.json",
+      "sha256": "9621c8901c16a90488382d13cc3f531a7c9efd8cb5b77c9b0e5f3bfa9677b403"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task00_episode001.json",
+      "sha256": "d5d1bb10670dd265d5a49d9af3395c1c8363ef01eb47908c506594b0f6318879"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task00_episode002.json",
+      "sha256": "04f47556907153e1f1d5518f34c522a8e407cb13a0e0e882039de7c8c09b7c2a"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task01_episode000.json",
+      "sha256": "429572d84c863c66f3fcb64b3719b489a8200277bb5e401a984afdfd25b27c33"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task01_episode001.json",
+      "sha256": "854a2cddc4ccb2dccdf697f9d65ae4d6e20966c145baba1f6d141700272a6bfb"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task01_episode002.json",
+      "sha256": "8f3de8964a3de72532231b6274fa0be9848b89bd80f4fdb8262d83b8876f48d2"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task02_episode000.json",
+      "sha256": "6abe759d9535c20c546b32abca3a33b7c617758fc596e3fae7c1ef285d5f2359"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task02_episode001.json",
+      "sha256": "f4ba2e83bb88e31698d693800cf33eaad2691153fb07be026c555ba1b69e901e"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_10_task02_episode002.json",
+      "sha256": "cbe648fa9a4122ff92e1e9bc1034d5bfca33beafb78b104897f0609f21b3e9ea"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task00_episode000.json",
+      "sha256": "dc384bd1733370fa0696d828916b7ef4885c49d306896dab6ba2da8081fa7127"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task00_episode001.json",
+      "sha256": "9755e18f853c55c7ac8d65560173309fb89f0b69adbc1e84c0740a7a91f61326"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task00_episode002.json",
+      "sha256": "0e822ec9e6cd2439aa4e579b495155ed98e4438223938749bf3f9536fb65f267"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task01_episode000.json",
+      "sha256": "e7dfabb426ca18937d6356b053b3b7db99d1af0771d52be01497302426e8a677"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task01_episode001.json",
+      "sha256": "a6d174ffd1976c73efafd9d1e780105937cba14cd7d1251d15da583c31bf40e7"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task01_episode002.json",
+      "sha256": "8b30ed0e49437d9fa026af23c8b524ecbcd79419ee4680494d5459aae3f6357b"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task02_episode000.json",
+      "sha256": "55fa71acf4351654a0c90bf508cafdea784568959d6d28cf20a5e936f9709c08"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task02_episode001.json",
+      "sha256": "7a880f93b47e1e906e72e6b7d9b83f098f36693b9a917a6afc67a8ea9a754bf6"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_goal_task02_episode002.json",
+      "sha256": "54ffba3fca81fae9a1bcafba01b27d75358d2795b4cc7c3194eb63b3fae12ff9"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task00_episode000.json",
+      "sha256": "75fb3eaa9a6e020dcf88ab817f806e26d61e38ef3d73cf89a0222d117783ee43"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task00_episode001.json",
+      "sha256": "399721eadf1bb87c1e271a073368aca910d099138439cd1503b089d3ce1ac175"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task00_episode002.json",
+      "sha256": "3acce90bcebefa4af2f00669c07633ef80d8114d086b2540fe7e2f2844d7aed4"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task01_episode000.json",
+      "sha256": "9ff813d2e2ace8bf452fbc3397a124c80983076afc26f6d6c266f1073f1364e3"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task01_episode001.json",
+      "sha256": "1547ff11f468d3e51348d36a38062879f0dfc2f20cb7facc7f385cc3110dc7cf"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task01_episode002.json",
+      "sha256": "d52beae0d7f00f336484b319b27e71e40a811411d58908d208bf01d5c03ba426"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task02_episode000.json",
+      "sha256": "b57b215fb852eeabaa8609f942f66d05af1193cb3fdb27521a13748176bcf4ba"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task02_episode001.json",
+      "sha256": "aa89b1065c12760fd5c043443c26120f7107b3c46f3f9e1e727681caa001022d"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_object_task02_episode002.json",
+      "sha256": "4fce7dcd6b89d4759cf4ff2a8bb73f1915af7e8d31f3b6a3db5810018474fbe0"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task00_episode000.json",
+      "sha256": "24c7857ca6066d1b04b865c32024c8f5cd3d0879c1665170449b0fa2fe427dc3"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task00_episode001.json",
+      "sha256": "ea754d61252df36202f98bbc864300fb2775aef381105f0e5ca48b494adefe81"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task00_episode002.json",
+      "sha256": "6af52e6121afb2fc40f3be935ec7157243f81f8a167495f23a4b281f60bb2490"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task01_episode000.json",
+      "sha256": "865db0f764eefe8eb01146c386f744d105917ccc48b842debca5a9e1353ac1da"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task01_episode001.json",
+      "sha256": "c9cbdf59abcdda06709e5d2b0f8ec9f9f355c0cd61ded128c73fb441900faa0b"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task01_episode002.json",
+      "sha256": "4e060ccc1af8a59ee133399c0a87ef82f253540092498d392fc7402b6a49155c"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task02_episode000.json",
+      "sha256": "19396c8e6d0e79baa89832225208e3939a560ce72e6ec1bf2f9dbe00d27d7147"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task02_episode001.json",
+      "sha256": "c6350c11a6b24aba6f21658f1a06347a85f55b8a909599cb914b246261fbb20a"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/baseline/libero_spatial_task02_episode002.json",
+      "sha256": "21c618ace91134024d4f3096cdc532d54d79392a6dd6d07909a74557168dafb5"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task00_episode000.json",
+      "sha256": "4ac32098c38ee0fc166472fc464a6adc6aeaaebe40a43ef232af531763041760"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task00_episode001.json",
+      "sha256": "fcd6490736c0c44110c7ffc250be533cb329816ffe3e0d6a86331c8af91ace5d"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task00_episode002.json",
+      "sha256": "6bcb1686dd0349693c93b2e9a72bfbacd17b189c13f323bbe5d4fddb724b6608"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task01_episode000.json",
+      "sha256": "d9eb627697f1bd745022b988216ab324822201156edd4824684ee69694a23dc9"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task01_episode001.json",
+      "sha256": "c05082754946b1d17033c33c2a4f6d85a19d021a66a083d7877a1cc4eb7b7383"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task01_episode002.json",
+      "sha256": "6dd6b8a6a493b646c1fae4dff8f8c1ec0c1d11888d3e0b3505c1c4b6c7f49e52"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task02_episode000.json",
+      "sha256": "b1e0f9a0709d90d365b440e8a3325c4d0eed31c1d4e2c6ba61aa89803c565a7d"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task02_episode001.json",
+      "sha256": "101b086861b6b382745d5818de0e60c89ba795a32bee842b617b5b6a164649e2"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_10_task02_episode002.json",
+      "sha256": "2837c2aa4ed485864ad8ec78bb59019eec44b34a301a521202857b78ccbfbc6b"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task00_episode000.json",
+      "sha256": "c9050beffad3e027b10e263cd57e8f93043d920723446ca015500aab7a7710d7"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task00_episode001.json",
+      "sha256": "60083d0c0e3e40291f53858d7f6eba9dc92e7cac6560ce7088a84cd6a8521e48"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task00_episode002.json",
+      "sha256": "a38672b9d5d535bd64919eb06a4f221a1a0e29671f97c3cf805655006bc7339c"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task01_episode000.json",
+      "sha256": "a1cd77feaa1dcf6fbab43b3466337b7ea37d7ce254efc1dc2d3f77c41aa93c1f"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task01_episode001.json",
+      "sha256": "43cfe5ae978c6675f30008ed80264c94c507b8a49713b02cc8870fe32acabdb8"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task01_episode002.json",
+      "sha256": "8b1bba2831542a280a7e067e3155c736b07eaf8b2c74b2432d29ecf3c59dd5e4"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task02_episode000.json",
+      "sha256": "e7c43755c8fe6224c39e9b6cd225af3cef6d9a26719064e9da42670ee53f068c"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task02_episode001.json",
+      "sha256": "4a2cef4577a9018279496aae4506878e7abdbfeed0ccf3dbf1078be79bee3fee"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_goal_task02_episode002.json",
+      "sha256": "49c366369fbfa3db71b0bcb9f4727cf9e9f2ea578ebdb1a539273f68f3fd51da"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task00_episode000.json",
+      "sha256": "5d9ebd9031fae41c6eb66b5e5c1f273b77e85840258e63564eb36b27953aa68d"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task00_episode001.json",
+      "sha256": "15f50781c45d70201403c2c2adfdcef2bfa96652c8aac41dd843113e0c0c925b"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task00_episode002.json",
+      "sha256": "a51a79f52d886bbf3a287b5635a59d626cb7b7005988a1fb419c1b08686f7cf3"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task01_episode000.json",
+      "sha256": "e3edeb6210179bd3b47f6c0674971ff5bbacf389739e2d75e5ec5bec52410fdd"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task01_episode001.json",
+      "sha256": "b1687c5b748c4879a851918a8bfe9d65bb58a502c8569bfd5888df1f5e3d6ba6"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task01_episode002.json",
+      "sha256": "a30cef337f345d2c0dc4cc0e9e793fb11d837970a86f6e23b7dcb41f61b21ebc"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task02_episode000.json",
+      "sha256": "863a7b44d63b6289f1a104afecffde59dc83958478f2595d3b23aa1bad621151"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task02_episode001.json",
+      "sha256": "c17b698b4abde6c8eff58e0f8a56384535c52b1a902673f61a26b63a6e87d47e"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_object_task02_episode002.json",
+      "sha256": "59d75fc4f5e2d1649d44411e7f34e665e5f033ada6068062493bcc6aa4915733"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task00_episode000.json",
+      "sha256": "b6b1b51c0fae21d558e11c285c28f5564b3a416e490a935daee27c20d4d96b4c"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task00_episode001.json",
+      "sha256": "77db7a4788526589a2490eaa992c0a8ece87f741db5617703cf9762b67c4f70d"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task00_episode002.json",
+      "sha256": "2057990de903c4e39c9a727bb71628588ef934ab8b79fce71fe12c0bfff19696"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task01_episode000.json",
+      "sha256": "56ab1c278938370deb04f143c90b556c35c8f27431a65d9406c1c84ed38fffd1"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task01_episode001.json",
+      "sha256": "4782e269a92b2fb93cc4316be7bc897458d43cd55108b1a099029596c044b313"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task01_episode002.json",
+      "sha256": "df7d44e98a3c25339d92ac954a9dde766ed09a4a58654a83f08e2a34a822eb07"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task02_episode000.json",
+      "sha256": "4231688c6db2feec15df54aed65f8f0f5de5e601b54709a80d56a2161198c5d2"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task02_episode001.json",
+      "sha256": "88ffee7b65281a4257a94854dfbace95a6e1dc183dad9d138122560c40227d0c"
+    },
+    {
+      "file": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1/joint/libero_spatial_task02_episode002.json",
+      "sha256": "d19debea8966976fd8fcb75acc829f72b49ebf733ab1e1374292ae7f96200385"
+    }
+  ],
+  "episodes_verified": {
+    "baseline": 36,
+    "joint": 36
+  },
+  "plans_verified": {
+    "baseline": 391,
+    "joint": 367
+  },
+  "matched_outcomes": {
+    "both_success": 34,
+    "baseline_only": 0,
+    "joint_only": 1,
+    "both_fail": 1
+  },
+  "first_plan_action_rmse": {
+    "n": 36,
+    "mean": 0.002048268543101238,
+    "median": 0.0019281562873862484,
+    "p90": 0.0022642522596258126,
+    "p95": 0.0024372066648305764,
+    "maximum": 0.005580160603723647
+  },
+  "policy_sanity": "PASS",
+  "summary_sha256": "70f15379b205c3b75499432d76ab856803d914d28ef1d19822422da573118c23"
+}

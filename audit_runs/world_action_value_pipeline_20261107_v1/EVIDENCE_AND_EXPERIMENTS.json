@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-07",
+  "status": "仅旧数据轻量CPU诊断与首轮实验建议；没有提交GPU，没有新SR结果",
+  "research_definition": "同一rollout每次inference，在共享前缀后依据当前世界—动作交互估计额外计算价值，在冻结ACS候选中选择预算。外部deadline、跨inference世界KV复用和严格prefix ledger都不是当前定义。",
+  "relationship_to_pipeline": "与同目录PIPELINE.json一致；本文件记录证据、精确旧数据诊断及建议冻结的实验协议，不代表实验已完成。",
+  "evidence_catalog": [
+    {
+      "id": "已有动态执行基础",
+      "sources": [
+        "audit_runs/global_dynamic_rollout_20261026_v1/sr_adapter.py",
+        "audit_runs/global_dynamic_rollout_20261026_v1/PARTIAL_VERIFIED.json",
+        "audit_runs/dynamic_budget_system_20261029_v1/SYSTEM_DESIGN.md"
+      ],
+      "status": "可直接复用但需新信号接入验证",
+      "findings": {
+        "router": "sr_adapter使用OnlineRouter逐次选择预算，记录planning_index/budget/features；共同前缀33次后续接已捕获后缀的框架已有。",
+        "historical_partial_rollouts": 389,
+        "historical_target_rollouts": 960,
+        "historical_complete": false,
+        "fully_paired_tasks": {
+          "beat_block_hammer": {
+            "n": 20,
+            "full": 20,
+            "global50": 20,
+            "dynamic005": 20,
+            "dynamic003": 20
+          },
+          "blocks_ranking_rgb": {
+            "n": 20,
+            "full": 20,
+            "global50": 20,
+            "dynamic005": 20,
+            "dynamic003": 20
+          },
+          "click_alarmclock": {
+            "n": 20,
+            "full": 13,
+            "global50": 13,
+            "dynamic005": 13,
+            "dynamic003": 14
+          },
+          "hanging_mug": {
+            "n": 20,
+            "full": 11,
+            "global50": 12,
+            "dynamic005": 10,
+            "dynamic003": 11
+          }
+        }
+      },
+      "claim_boundary": "历史上存在动态闭环尝试及部分结果。新的世界—动作价值门控尚无SR；不能把旧路由器的结果归给新信号，也不能称历史从未有动态闭环。旧CPU特征拷贝和选择并非现成GPU读出。"
+    },
+    {
+      "id": "首轮静态执行候选",
+      "sources": [
+        "audit_runs/cache_repair_rollout_20261030_v2/results/REPORT_ZH.md",
+        "audit_runs/weighted138_sr_20261104_v1/results/REPORT_ZH.md"
+      ],
+      "status": "可直接复用原始exchange1与原始global50",
+      "findings": {
+        "full_240_successes": 212,
+        "global50_240_successes": 214,
+        "global60_240_successes": 181,
+        "exchange1_240_successes": 211,
+        "restore1_240_successes": 209,
+        "paired_120": {
+          "weighted138": 104,
+          "exchange138": 104,
+          "global50": 108
+        },
+        "weighted_minus_exchange_pp": 0,
+        "weighted_minus_exchange_95ci_pp": [
+          -5.83,
+          5.0
+        ]
+      },
+      "claim_boundary": "这些是固定预算SR。weighted138离线RMSE优于exchange的证据没有在这120场景体现出SR优势。新门控首轮冻结138/165原始两档；不默认沿用旧weighted124/138/165 bank。跨历史设备的SR运行耗时不能作为同机延迟对照。"
+    },
+    {
+      "id": "位置与积分步长",
+      "sources": [
+        "audit_runs/alternative_directions_20261031_v1/REPORT_ZH.md",
+        "audit_runs/acs_allocation_20261101_v1/results/REPORT_ZH.md"
+      ],
+      "status": "机制证据可复用，执行主线仍为ACS",
+      "findings": {
+        "N10_shift5_bf16_last_first_delta_ratio": 16.449,
+        "last_three_steps_abs_integration_fraction": 0.6818,
+        "screen_states": 24,
+        "rmse8": {
+          "global50": 0.0044052,
+          "global60": 0.0109733,
+          "exchange1": 0.0041076,
+          "qfixed_weighted138": 0.0033312,
+          "qfixed_plain138": 0.0110172,
+          "global60_fp32": 0.0109914,
+          "exchange1_fp32": 0.0040974
+        }
+      },
+      "claim_boundary": "同调用数的位置分配影响动作；步长加权有离线证据，但不是WAM独有贡献，也不是误差定理。FP32残差修复没有消除原Global60问题。不要把预算价值问题重新变成无限搜索静态mask。"
+    },
+    {
+      "id": "世界与动作分解",
+      "sources": [
+        "audit_runs/alternative_directions_20261031_v1/REPORT_ZH.md"
+      ],
+      "status": "可复用分解及干预接口",
+      "findings": {
+        "decomposition": "O_joint=alpha*O_world+(1-alpha)*O_action，alpha由两分支log-normalizer决定；I=O_joint-O_action=alpha*(O_world-O_action)。",
+        "mean_adjacent_read_relative_L2": {
+          "world": 0.054,
+          "action": 0.1794
+        },
+        "crosschunk_world_KV_hold2_rmse8": 0.043547,
+        "crosschunk_world_KV_hold2_P90": 0.142925
+      },
+      "claim_boundary": "固定世界KV不代表固定世界读取，动作Q变化会改变读取。旧分支干预先计算fresh attention再替换，仅是机制诊断。跨inference世界KV复用没有显示足够保真，且本轮信号不需要它。"
+    },
+    {
+      "id": "世界分支刷新负结果",
+      "sources": [
+        "audit_runs/world_action_model_20261107_v1/attempts/attempt1/REPORT_ZH.md"
+      ],
+      "status": "不支持直接替换ACS执行基础；可复用测量方法",
+      "findings": {
+        "exposed_dev_states": 8,
+        "action_wall_ms": {
+          "no_mask_full": 36.382,
+          "worldcache2_terminal": 36.173,
+          "worldcache4_terminal": 35.69,
+          "global50": 21.125,
+          "exchange138": 17.827
+        },
+        "whole_wall_ms": {
+          "no_mask_full": 129.397,
+          "worldcache2_terminal": 136.342,
+          "worldcache4_terminal": 133.614,
+          "global50": 120.256,
+          "exchange138": 117.991
+        }
+      },
+      "claim_boundary": "世界分支缓存的action时间小幅下降未转化为全模型收益，整体验证未过扩大门禁。8状态及延迟波动限制结论；不代表世界信息没有预测价值。新probe必须计入实际全路径时间，且不能改变主attention路径。"
+    },
+    {
+      "id": "旧动态价值数据",
+      "sources": [
+        "audit_runs/dynamic_budget_value_20261103_v1/results/REPORT_ZH.md",
+        "audit_runs/dynamic_budget_value_20261103_v1/development_dataset/DATASET.json",
+        "audit_runs/dynamic_budget_value_20261103_v1/test_dataset/DATASET.json"
+      ],
+      "status": "数据及前缀续接可复用；预测能力仍弱",
+      "findings": {
+        "states": {
+          "train": 96,
+          "validation": 48,
+          "exposed_test": 24,
+          "reproduction_gates": 2
+        },
+        "input_dimensions": 14,
+        "prefix_plus_motion_dimensions": 27,
+        "world_dimensions": 960,
+        "world150_actual_calls": 153.6666666667,
+        "world150_rmse8": 0.0034324,
+        "diagnostic_eager_feature_median_ms": 6.417,
+        "diagnostic_transfer_median_ms": 0.141,
+        "all_eight_CPU_decisions_median_ms": 1.082,
+        "new_world_gate_SR_measured": false,
+        "new_world_gate_deployment_wall_measured": false
+      },
+      "claim_boundary": "170状态稀疏且不连续，不是连续rollout；当前同次inference step0→1信号可在孤立状态开发，无需历史世界KV。旧test已多次分析，不能重新当新盲测。world960不是query-conditioned交互。旧目标调用和实际调用漂移不能说严格同预算。"
+    },
+    {
+      "id": "预算顺序诊断",
+      "sources": [
+        "audit_runs/budget_order_mechanism_20261105_v1/REPORT_ZH.md",
+        "audit_runs/dynamic_budget_strict_20261104_v1/REPORT_ZH.md"
+      ],
+      "status": "可复用反例；不预设前缀ledger",
+      "findings": {
+        "weighted_world_gain_train_Pearson": 1.0,
+        "weighted_world_gain_validation_Pearson": 0.209,
+        "weighted_world_gain_test_Pearson": 0.14,
+        "weighted_world_gain_test_pair_concordance": 0.547,
+        "world150_original": {
+          "calls": 146.333,
+          "rmse8": 0.0034726
+        },
+        "world150_interleaved": {
+          "calls": 148.042,
+          "rmse8": 0.0036217
+        },
+        "weighted_test150_grab_roller_policy_gap_contribution_fraction": 0.7988,
+        "weighted_test150_grab_roller_gain_underprediction_factor": 8.52,
+        "same_histogram_predicted_utility_reallocation_original_rmse8": 0.0035472,
+        "same_histogram_true_oracle_original_rmse8": 0.0033209
+      },
+      "claim_boundary": "旧ledger实验揭示弱预测与顺序耦合，随机排列不增加独立样本。同直方图随机即使满足前缀额度也使用离线未来信息，不等于在线等成本策略。grab_roller机制属于旧weighted bank，不能移植为新exchange/global50 bank的结论。动态预算本身无需默认严格prefix ledger。"
+    },
+    {
+      "id": "非单调的计算收益",
+      "sources": [
+        "audit_runs/budget_bank_diagnostic_20261105_v1/REPORT_ZH.md",
+        "audit_runs/dynamic_budget_system_20261029_v1/INTERPRETABLE_FEATURES.md"
+      ],
+      "status": "可直接复用有符号标签约束",
+      "findings": {
+        "weighted_138_to_165_position_changes": {
+          "add": 51,
+          "remove": 24
+        },
+        "weighted_higher_tier_worse_count": {
+          "train": 20,
+          "validation": 14,
+          "test": 5
+        },
+        "weighted_any_adjacent_nonmonotone_count": {
+          "train": 48,
+          "validation": 29,
+          "test": 9
+        }
+      },
+      "claim_boundary": "更多calls不保证每状态误差更低；保留负gain。非嵌套和非单调共存不证明因果；嵌套也不能保证非线性动作误差单调。旧ridge已经预测signed gain，不能把标签改成gain本身当新修复。"
+    },
+    {
+      "id": "早期控制特征探索",
+      "sources": [
+        "audit_runs/dynamic_budget_system_20261029_v1/SYSTEM_DESIGN.md",
+        "audit_runs/dynamic_budget_system_20261029_v1/INTERPRETABLE_FEATURES.md",
+        "audit_runs/dynamic_budget_system_20261029_v1/PREFIX_SEMANTIC_READOUT.json"
+      ],
+      "status": "复用功能价值定义；简单运动幅度路线证据不足",
+      "findings": {
+        "prefix_motion_readout_R2": {
+          "BSF": 0.61984,
+          "PCA": 0.69649,
+          "old_probe19": 0.03044,
+          "proprio": 0.00517
+        },
+        "true_Full_motion_vs_RMSE50_minus_RMSE25_Spearman": -0.00666,
+        "BSF_gain_validation_Spearman": 0.01455,
+        "BSF_gain_validation_R2": -0.31585
+      },
+      "claim_boundary": "控制信息可解码不等于能预测增加计算收益；Full未来动作只可作离线标签。早期192/232工作点基于只有G50低档的旧可行性，应由现有exchange138改变。不要把BSF、语义命名或Jacobian设为本轮先决条件。"
+    }
+  ],
+  "new_two_arm_cpu_diagnostic": {
+    "status": "已完成；读取小型DATASET.npz的rmse8/calls，不读取大型hidden tensors",
+    "sources_sha256": {
+      "audit_runs/dynamic_budget_value_20261103_v1/development_dataset/DATASET.npz": "a26cbfeb8ae2e9ea00a20d1084843d7b4d2280ad48251f028a61848565511093",
+      "audit_runs/dynamic_budget_value_20261103_v1/development_dataset/DATASET.json": "7e2ad78b38a3293eb01675a3f14ce0143d87c0c0bc8dd64746fb25bac725c395",
+      "audit_runs/dynamic_budget_value_20261103_v1/test_dataset/DATASET.npz": "94062e9fa4bd68a03b5c6f6f172bbc86c548456a8af513600dbd31874e50aef1",
+      "audit_runs/dynamic_budget_value_20261103_v1/test_dataset/DATASET.json": "f7abf70e6f99fe48af38ed0e30d4b9fa53ca3441f31954d4110742b8583052e3"
+    },
+    "candidate_bank": {
+      "low": "原始exchange1/138",
+      "high": "原始global50/165"
+    },
+    "label": "g_i=RMSE8(exchange1_i,Full_i)-RMSE8(global50_i,Full_i)，保留负值；Full只是动作保真参考",
+    "fixed_cost_reference": "固定低档138与固定高档165为两个端点，彼此不叫同成本。",
+    "matched_oracle_definition": "目标平均calls上界150；n个状态允许k=floor((150-138)*n/27)个高档。oracle把高档给signed gain最大的k个状态；随机期望在相同k/同直方图均匀重分配下精确计算。所选k均低于正gain状态数。未施加顺序、初始额度或prefix ledger约束。",
+    "formulas": {
+      "actual_mean_calls": "138+27*k/n",
+      "random_expected_rmse8": "mean(E138)-(k/n)*mean(g)",
+      "oracle_rmse8": "mean(E138)-sum(topk(g))/n",
+      "relative_oracle_space": "(random_expected_rmse8-oracle_rmse8)/random_expected_rmse8"
+    },
+    "results": {
+      "train": {
+        "n": 96,
+        "exposure": "旧数据诊断；test已经暴露，不能重新称为新held-out",
+        "fixed_low_calls": 138,
+        "fixed_low_rmse8": 0.0036534418536617133,
+        "fixed_high_calls": 165,
+        "fixed_high_rmse8": 0.0030699196747085568,
+        "signed_gain_mean": 0.0005835221789531566,
+        "high_better_count": 74,
+        "low_better_count": 22,
+        "ties_count": 0,
+        "low_better_fraction": 0.22916666666666666,
+        "signed_gain_quantiles": {
+          "0": -0.0006761097255895275,
+          "0.1": -0.00024510397278479997,
+          "0.5": 0.00036419501752964407,
+          "0.9": 0.0011391074647663486,
+          "1": 0.010911755345877676
+        },
+        "budget_150_exact_histogram": {
+          "high_count": 42,
+          "low_count": 54,
+          "actual_mean_calls": 149.8125,
+          "state_blind_random_expected_rmse8": 0.003398150900369707,
+          "offline_same_histogram_oracle_rmse8": 0.0030975851661763304,
+          "oracle_relative_improvement_over_blind": 0.08844979019639068
+        },
+        "per_task": {
+          "adjust_bottle": {
+            "n": 6,
+            "signed_gain_mean": 2.939874523079945e-05,
+            "high_better_count": 3,
+            "low_better_count": 3
+          },
+          "blocks_ranking_rgb": {
+            "n": 6,
+            "signed_gain_mean": 0.0004155406839845802,
+            "high_better_count": 6,
+            "low_better_count": 0
+          },
+          "blocks_ranking_size": {
+            "n": 6,
+            "signed_gain_mean": 7.803271334402818e-05,
+            "high_better_count": 3,
+            "low_better_count": 3
+          },
+          "click_alarmclock": {
+            "n": 6,
+            "signed_gain_mean": 0.0003382215936590205,
+            "high_better_count": 4,
+            "low_better_count": 2
+          },
+          "click_bell": {
+            "n": 6,
+            "signed_gain_mean": 0.0003123594160643442,
+            "high_better_count": 5,
+            "low_better_count": 1
+          },
+          "handover_block": {
+            "n": 6,
+            "signed_gain_mean": 0.0003570127711181438,
+            "high_better_count": 5,
+            "low_better_count": 1
+          },
+          "hanging_mug": {
+            "n": 6,
+            "signed_gain_mean": -0.0002102626617368447,
+            "high_better_count": 2,
+            "low_better_count": 4
+          },
+          "open_laptop": {
+            "n": 6,
+            "signed_gain_mean": 0.0003677308692896563,
+            "high_better_count": 5,
+            "low_better_count": 1
+          },
+          "open_microwave": {
+            "n": 6,
+            "signed_gain_mean": 0.0005229058650835293,
+            "high_better_count": 6,
+            "low_better_count": 0
+          },
+          "pick_diverse_bottles": {
+            "n": 6,
+            "signed_gain_mean": 0.0035805341834006265,
+            "high_better_count": 6,
+            "low_better_count": 0
+          },
+          "place_a2b_left": {
+            "n": 6,
+            "signed_gain_mean": 0.0013676626470479358,
+            "high_better_count": 5,
+            "low_better_count": 1
+          },
+          "place_burger_fries": {
+            "n": 6,
+            "signed_gain_mean": 0.0001688032123625296,
+            "high_better_count": 4,
+            "low_better_count": 2
+          },
+          "place_can_basket": {
+            "n": 6,
+            "signed_gain_mean": 0.0006882465370525471,
+            "high_better_count": 6,
+            "low_better_count": 0
+          },
+          "put_bottles_dustbin": {
+            "n": 6,
+            "signed_gain_mean": 0.00043251292121678875,
+            "high_better_count": 5,
+            "low_better_count": 1
+          },
+          "stack_blocks_three": {
+            "n": 6,
+            "signed_gain_mean": 0.0004836893064355555,
+            "high_better_count": 5,
+            "low_better_count": 1
+          },
+          "stack_blocks_two": {
+            "n": 6,
+            "signed_gain_mean": 0.0004039660596972666,
+            "high_better_count": 4,
+            "low_better_count": 2
+          }
+        }
+      },
+      "validation": {
+        "n": 48,
+        "exposure": "旧数据诊断；test已经暴露，不能重新称为新held-out",
+        "fixed_low_calls": 138,
+        "fixed_low_rmse8": 0.003591889537115088,
+        "fixed_high_calls": 165,
+        "fixed_high_rmse8": 0.0031129681558735634,
+        "signed_gain_mean": 0.00047892138124152467,
+        "high_better_count": 38,
+        "low_better_count": 10,
+        "ties_count": 0,
+        "low_better_fraction": 0.20833333333333334,
+        "signed_gain_quantiles": {
+          "0": -0.0005852577056864893,
+          "0.1": -0.0001618617256640436,
+          "0.5": 0.0004064221691784044,
+          "0.9": 0.001091511078209158,
+          "1": 0.0034847784164677284
+        },
+        "budget_150_exact_histogram": {
+          "high_count": 21,
+          "low_count": 27,
+          "actual_mean_calls": 149.8125,
+          "state_blind_random_expected_rmse8": 0.003382361432821921,
+          "offline_same_histogram_oracle_rmse8": 0.0031479418141537093,
+          "oracle_relative_improvement_over_blind": 0.0693064958680759
+        },
+        "per_task": {
+          "adjust_bottle": {
+            "n": 3,
+            "signed_gain_mean": 0.00026340717573051614,
+            "high_better_count": 2,
+            "low_better_count": 1
+          },
+          "blocks_ranking_rgb": {
+            "n": 3,
+            "signed_gain_mean": -5.685277905967415e-05,
+            "high_better_count": 1,
+            "low_better_count": 2
+          },
+          "blocks_ranking_size": {
+            "n": 3,
+            "signed_gain_mean": 9.520195164092295e-05,
+            "high_better_count": 2,
+            "low_better_count": 1
+          },
+          "click_alarmclock": {
+            "n": 3,
+            "signed_gain_mean": 0.00013947183952221068,
+            "high_better_count": 2,
+            "low_better_count": 1
+          },
+          "click_bell": {
+            "n": 3,
+            "signed_gain_mean": 0.0007728251366250354,
+            "high_better_count": 3,
+            "low_better_count": 0
+          },
+          "handover_block": {
+            "n": 3,
+            "signed_gain_mean": 0.0002904613391714954,
+            "high_better_count": 3,
+            "low_better_count": 0
+          },
+          "hanging_mug": {
+            "n": 3,
+            "signed_gain_mean": 8.737325642315366e-05,
+            "high_better_count": 1,
+            "low_better_count": 2
+          },
+          "open_laptop": {
+            "n": 3,
+            "signed_gain_mean": 0.0008676799338019447,
+            "high_better_count": 3,
+            "low_better_count": 0
+          },
+          "open_microwave": {
+            "n": 3,
+            "signed_gain_mean": 0.00021182793345723232,
+            "high_better_count": 2,
+            "low_better_count": 1
+          },
+          "pick_diverse_bottles": {
+            "n": 3,
+            "signed_gain_mean": 0.00213449191636121,
+            "high_better_count": 3,
+            "low_better_count": 0
+          },
+          "place_a2b_left": {
+            "n": 3,
+            "signed_gain_mean": 0.0004451646559913691,
+            "high_better_count": 2,
+            "low_better_count": 1
+          },
+          "place_burger_fries": {
+            "n": 3,
+            "signed_gain_mean": 0.0005821681231333694,
+            "high_better_count": 3,
+            "low_better_count": 0
+          },
+          "place_can_basket": {
+            "n": 3,
+            "signed_gain_mean": 0.0007560562981710686,
+            "high_better_count": 3,
+            "low_better_count": 0
+          },
+          "put_bottles_dustbin": {
+            "n": 3,
+            "signed_gain_mean": 0.0004338043095428172,
+            "high_better_count": 3,
+            "low_better_count": 0
+          },
+          "stack_blocks_three": {
+            "n": 3,
+            "signed_gain_mean": 0.00010426770515075973,
+            "high_better_count": 3,
+            "low_better_count": 0
+          },
+          "stack_blocks_two": {
+            "n": 3,
+            "signed_gain_mean": 0.0005353933042009628,
+            "high_better_count": 2,
+            "low_better_count": 1
+          }
+        }
+      },
+      "test": {
+        "n": 24,
+        "exposure": "旧数据诊断；test已经暴露，不能重新称为新held-out",
+        "fixed_low_calls": 138,
+        "fixed_low_rmse8": 0.003961197203201352,
+        "fixed_high_calls": 165,
+        "fixed_high_rmse8": 0.0034289996328601877,
+        "signed_gain_mean": 0.0005321975703411641,
+        "high_better_count": 19,
+        "low_better_count": 5,
+        "ties_count": 0,
+        "low_better_fraction": 0.20833333333333334,
+        "signed_gain_quantiles": {
+          "0": -0.0006808069239042291,
+          "0.1": -0.00024281610443244568,
+          "0.5": 0.0005038461771070903,
+          "0.9": 0.0013950036896716244,
+          "1": 0.002167072284197174
+        },
+        "budget_150_exact_histogram": {
+          "high_count": 10,
+          "low_count": 14,
+          "actual_mean_calls": 149.25,
+          "state_blind_random_expected_rmse8": 0.0037394482155592005,
+          "offline_same_histogram_oracle_rmse8": 0.0034843582939640427,
+          "oracle_relative_improvement_over_blind": 0.06821592569025894
+        },
+        "per_task": {
+          "dump_bin_bigbin": {
+            "n": 4,
+            "signed_gain_mean": 0.00020462208913937048,
+            "high_better_count": 2,
+            "low_better_count": 2
+          },
+          "grab_roller": {
+            "n": 4,
+            "signed_gain_mean": -8.246124241633639e-06,
+            "high_better_count": 1,
+            "low_better_count": 3
+          },
+          "lift_pot": {
+            "n": 4,
+            "signed_gain_mean": 0.0008082784938410041,
+            "high_better_count": 4,
+            "low_better_count": 0
+          },
+          "move_can_pot": {
+            "n": 4,
+            "signed_gain_mean": 0.0012847594831171699,
+            "high_better_count": 4,
+            "low_better_count": 0
+          },
+          "move_pillbottle_pad": {
+            "n": 4,
+            "signed_gain_mean": 0.0004943683026133368,
+            "high_better_count": 4,
+            "low_better_count": 0
+          },
+          "move_playingcard_away": {
+            "n": 4,
+            "signed_gain_mean": 0.0004094031775777376,
+            "high_better_count": 4,
+            "low_better_count": 0
+          }
+        }
+      }
+    },
+    "interpretation": [
+      "在实际平均约149.25至149.81calls，train/validation/旧test存在约8.84%/6.93%/6.82%的同直方图oracle改善空间，说明新两档有可研究的分配余地；不是已实现模型收益。",
+      "旧test低档更好5/24；grab_roller高档仅胜1/4且平均gain略负，进一步证明旧weighted-bank瓶颈不能原样套用。",
+      "只有138与165两档时，平均138上界只能全部选低档；首轮150附近才有非退化分配空间。",
+      "离线同直方图oracle和随机期望知道整批分配数量；不是在线SR、不是部署wall，也不是独立新数据上的确认。"
+    ]
+  },
+  "first_experiment_matrix": [
+    {
+      "stage": "A_接口与开销烟测",
+      "data": "预先固定8个已暴露development状态；不用于新效果声明",
+      "arms": [
+        "固定exchange138",
+        "固定global50",
+        "强制138且probe开启",
+        "强制165且probe开启",
+        "同输入A-B-A后缀重放"
+      ],
+      "must_measure": [
+        "33次公共前缀只执行一次，分支总调用分别138/165",
+        "eager下probe开关动作精确一致；compiled按预先声明容差检查并与同后端固定mask比较",
+        "全部分支预热和图捕获完成后，同机交错测量全infer_action及probe/归约/同步/选择器/分派开销",
+        "主attention继续原后端、mask、精度；旁路统计不能偷偷切换整个执行器"
+      ]
+    },
+    {
+      "stage": "B_主信号筛查",
+      "bank": "固定原始exchange138/global50",
+      "primary_signal": "同次inference、0-based layer2、step0与step1的I_s=O_joint,s-O_action_only,s；以I_1-I_0的低维归一化统计预测signed gain；完整公式服从SIGNAL_DESIGN.json。",
+      "features": [
+        "旧prefix probe+motion作为基础",
+        "基础+等维度world-only读取漂移/强度",
+        "基础+world-action interaction drift",
+        "基础+同站点普通residual drift"
+      ],
+      "fairness": "同样训练样本、标准化、ridge正则网格及读出容量。新增信号维度匹配；world960仅作为旧失败设置参照，不把960维与少量交互标量的不公平比较当机制证据。",
+      "data": "旧96train/48validation可用于开发和接口试验；旧24test只保留本次已暴露诊断，不再用它选特征、阈值或宣称确认。",
+      "labels": "同观察、提示、proprio、噪声的Full/138/165前8动作误差；signed gain不得截断；task_id及候选输出不进入在线特征。"
+    },
+    {
+      "stage": "C_新连续状态确认",
+      "proposed_initial_size": "8个已见任务族，每任务4个从未用于本轮设计的新episode，共32episode；每任务2train/1validation/1锁定test，整episode分组。可先用每episode前32次连续replanning作为成本受控pilot，自然提前终止须保留。",
+      "trajectory_collection": "第一轮用冻结global50行为策略执行，逐次记录连续inference，Full/138/165仅反事实标签，不能由误差决定走哪条轨迹；自然失败与提前结束同样保留。新门控改变状态分布的问题必须后续闭环确认。",
+      "claim": "此规模首先检验已见任务的新episode，不是未见任务泛化，也不足以证明SR提升。另做真正任务留出时先审计全部历史暴露，再以task为组冻结train/validation/test；若没有从未暴露任务，不称新任务盲测。",
+      "frozen_items": [
+        "episode/场景种子清单及划分",
+        "信号公式、尺度归一化及下限",
+        "候选mask和模型权重hash",
+        "读出容量、正则选择规则",
+        "验证集阈值或随机概率",
+        "指标及继续/停止规则"
+      ],
+      "non_independence": "相邻inference不能作为独立统计样本；按episode及task聚类报告不确定性，不把排列次数当样本数。"
+    },
+    {
+      "stage": "D_单个冻结候选的动态闭环",
+      "entry": "只有低维交互相对prefix+motion增量与实际全路径成本均过门禁后进入",
+      "arms": [
+        "固定exchange138",
+        "固定global50",
+        "验证集冻结概率的状态无关138/165混合",
+        "一个冻结的交互门控"
+      ],
+      "pilot_size": "建议8任务×10个相同初态/种子×4策略=320episode；这是初筛规模，是否扩大依据预声明误差/时延与配对SR区间，而非看某一任务成功后挑选报告。",
+      "report": [
+        "每次inference预算轨迹及episode内切换",
+        "实际均值与分布calls",
+        "含probe和同步的完整infer_action中位/尾时延",
+        "每任务及配对SR差值区间",
+        "同场景运行完整性、超时和失败原因"
+      ]
+    }
+  ],
+  "same_cost_controls": {
+    "online_causal_baseline": "138/165两档状态无关混合，目标150对应p_high=4/9；概率只在验证前确定或验证集冻结，随机种子在测试前冻结。报告测试真实高档比例与真实时延，不能假设有限样本或不同长度rollout恰好150。",
+    "feature_baseline": "prefix+motion与交互门控分别只在验证校准阈值，以冻结预算—质量曲线和实际成本比较；不为追平测试calls而用测试误差反复调阈值。",
+    "offline_diagnostics": "对同一已存状态、相同实际候选直方图进行随机分配和true-gain oracle；这是分配价值上界与状态选择诊断，不自动构成线上等成本对照。",
+    "if_cost_mismatched": "明确报告偏差，比较预先冻结的成本—质量曲线并给插值假设；需要更严格因果配额时另行声明窗口和同样约束的随机基线。不得事后默认prefix ledger或用未来直方图实现在线匹配。",
+    "latency": "新probe虽额外fresh block calls为0，仍有额外attention/投影/归约/同步。按实际部署时延核算，不把calls当最终系统成本。"
+  },
+  "continue_stop_rules": {
+    "status": "以下是建议在新确认前冻结的工程门槛，不是从旧test调出的显著性标准。",
+    "numerical_gate": "动作一致性、前缀单次执行、重放状态和真实标签隔离任一失败，先修实现，不扩大实验。",
+    "headroom_gate": "以新train/validation计算同成本oracle空间；空间接近0时停止该bank/工作点的预测器扩张。旧约6.8%空间不能支撑预设10%以上改善目标。",
+    "signal_continue": "交互门控在留出episode上相对容量匹配的prefix+motion及状态无关混合有一致改善，且在验证集捕获至少约30%的同成本oracle空间；改善应跨多数任务而非单任务极端值。此30%是预先可改的工程筛选阈值，不是统计定律。",
+    "signal_stop": "若世界-only或普通residual drift即可解释收益，则不保留交互专属贡献；若交互没有增量，不扩大预测器维度或反复调已暴露test。",
+    "latency_continue": "必须实测全infer_action含门控后有正收益。建议probe+选择额外开销低于实测低档/高档后缀差的10%，同时验证低档选择频率足以支付每次固定开销；该10%为优化目标，全路径实测为最终判据。",
+    "latency_stop": "若分配误差有效但probe成本吞掉节省，仅做有边界的实现缩减和重测，不能宣称整体加速。",
+    "SR_gate": "离线RMSE改善不推定SR改善；冻结后用配对场景闭环确认。样本不足的区间如跨过预声明退化容忍度，结论是不确定，不能称等效。",
+    "tail_gate": "报告episode聚类均值及逐任务分布、P90/P95/max；小样本极端分位只作描述，不宣称安全或尾部稳定。"
+  },
+  "executed_in_this_audit": {
+    "CPU_small_arrays_only": true,
+    "new_GPU_jobs_submitted": 0,
+    "historical_files_modified": false,
+    "only_new_written_file": "audit_runs/world_action_value_pipeline_20261107_v1/EVIDENCE_AND_EXPERIMENTS.json"
+  }
+}

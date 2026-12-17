@@ -1,0 +1,9 @@
+{
+  "approved": true,
+  "user_message": "提交",
+  "scope": "After pt-vf3r8uly SUCCEEDED and100-step artifacts verify, submit one single-GPU Spot evaluation preflight, worker limit2hours. Full-weight H64 KV/40-action-tail audit and click_alarmclock H32/H64 matched E24 N10 sigma5, one clean and one randomized episode each (four rollouts). No automatic retry, additional training or full task-suite evaluation.",
+  "plan_file": "audit_runs/robotwin_h64/EVAL_PREFLIGHT_PLAN_V1.json",
+  "plan_sha256": "77b6ebd90ad8d0074beab711514fadb306a68a8f936bbd724f292c328ddd77be",
+  "submission_attempt_limit": 1,
+  "conditional_submission": true
+}

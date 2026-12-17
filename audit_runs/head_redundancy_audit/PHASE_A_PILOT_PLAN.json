@@ -1,0 +1,52 @@
+{
+  "status": "prepared_pending_exact_target_authorization",
+  "purpose": "One frozen RoboTwin state pilot for same-query attention cosine and projected head-output cosine, with bitwise baseline parity and no edge ablation. This validates the missing Phase A instrumentation before a 36-state development capture.",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "job_name": "fastwam-robotwin-head-redundancy-phase-a-pilot-v1-spot",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "requested_gpus": 1,
+  "priority": "NORMAL",
+  "quota_type": "spot",
+  "automatic_fault_tolerance": false,
+  "max_create_attempts": 1,
+  "worker_timeout": "1h",
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "source": "/data/code/FastWAM/audit_runs/head_redundancy_audit/source_v1",
+  "source_manifest_sha256": "d1e5a07d766676ca76710c2ccd091cc42c4be2d7fad5ac3ff9e279b624ff1574",
+  "reused_model_source": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/source_causal_v1",
+  "reused_model_source_manifest_sha256": "3a5ada9d8bf193945180485093cdf6d9a2ef0679a32897de8ab22d9387a3cd9c",
+  "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_pilot_v1",
+  "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_v1/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_pilot_v1 --state-ids 0",
+  "state_ids": [
+    0
+  ],
+  "layers": [
+    0,
+    5,
+    10,
+    14,
+    15,
+    17,
+    20,
+    23,
+    25,
+    27,
+    28,
+    29
+  ],
+  "expected_output": "DIVERSITY_CAPTURE_COMPLETE.json, state_000.npz, resolved_config.yaml",
+  "training": false,
+  "weight_changes": false,
+  "environment_rollouts": 0,
+  "pairwise_interventions": 0,
+  "pre_submit_checks": [
+    "Check current SCO create help and workspace target",
+    "Verify new source manifest and reused frozen source manifest",
+    "Refuse duplicate job name or existing output directory",
+    "Submit exactly once, then describe and verify resource spec, image, mount and command"
+  ]
+}

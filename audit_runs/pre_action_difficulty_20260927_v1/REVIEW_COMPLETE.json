@@ -1,0 +1,82 @@
+{
+  "goal_requirements_complete": true,
+  "states": 772,
+  "tasks": 28,
+  "layers": 30,
+  "primary_candidates": 180,
+  "controls": 2,
+  "action_nfe": 0,
+  "environment_steps": 0,
+  "verdict": "WEAK",
+  "incremental_information": "NO",
+  "evidence_by_requirement": {
+    "same_772_states_28_tasks_and_original_s_labels": [
+      "all_layers/frozen_v1/INPUTS.json",
+      "all_layers/load_data.py",
+      "all_layers/FEATURE_REVIEW.json"
+    ],
+    "zero_action_nfe_pre_action_availability": [
+      "all_layers/frozen_v1/source_v1/src/fastwam/models/wan22/fastwam.py",
+      "all_layers/frozen_v1/collect.py",
+      "all_layers/CPU_TESTS.json",
+      "all_layers/FEATURE_REVIEW.json"
+    ],
+    "all_30_layers_six_training_free_statistics": [
+      "all_layers/frozen_v1/PROTOCOL.md",
+      "all_layers/FEATURE_REVIEW.json"
+    ],
+    "all_candidate_correlations_and_per_task_signs": [
+      "all_layers/analysis_v1/candidate_summary.csv",
+      "all_layers/analysis_v1/per_task_correlations.csv",
+      "all_layers/STATISTICAL_REVIEW.json"
+    ],
+    "s_c_sc_task_heldout_and_inner_selection": [
+      "all_layers/analysis_v1/FOLDS.json",
+      "all_layers/analysis_v1/OOF.npz",
+      "all_layers/STATISTICAL_REVIEW.json"
+    ],
+    "within_s_variance_spread_and_compute_separation": [
+      "all_layers/analysis_v1/within_s_bins.csv",
+      "all_layers/analysis_v1/descriptive_2d.csv",
+      "RESULTS.md"
+    ],
+    "old_tail_controls_not_primary": [
+      "all_layers/frozen_v1/PROTOCOL.md",
+      "all_layers/analysis_v1/candidate_summary.csv"
+    ],
+    "english_report_strongest_signal_and_verdicts": [
+      "RESULTS.md",
+      "FINAL_SUMMARY.json"
+    ],
+    "no_environment_action_sweep_or_final_allocator": [
+      "all_layers/frozen_v1/collect.py",
+      "all_layers/analyze_layers.py",
+      "all_layers/FEATURE_REVIEW.json"
+    ]
+  },
+  "artifacts": {
+    "COMPLETION_CHECKLIST.md": "483eb2757502d94e122e3bfaa3f33bbd2dae4f501775f8b70fca7648013b0b72",
+    "FINAL_SUMMARY.json": "f586bbe8ec37022c2d2f9d62475ee11906279ba03d7963801a7bcad059b273fd",
+    "RESULTS.md": "0b9c5316365313e58d5954a07af199232d2a5598c691ab8b45241e22cf2adade",
+    "STATUS.md": "e148a9a6462d4fc3a7cefe8c08e05738d9c34e51e329efb7501334b66c2d7d06",
+    "all_layers/CPU_TESTS.json": "8ea6cd6bd621aa8d19bee006dea10eadbc50324d508c818e04c356e80b80067f",
+    "all_layers/FEATURE_REVIEW.json": "86f6f156adeb4dfda4934b0b5a80a14e5e5cf8a4f5a7223d86d552b1e0ab27d7",
+    "all_layers/JOB_COMPLETE.json": "19f339ac365254cf371bde0eaeada13d4f858123672ad4b2c91391f0b907bf77",
+    "all_layers/STATISTICAL_REVIEW.json": "f23392bef239a8319fb8873ec3c5709bc7a65736b646a847db105b9eccce89c6",
+    "all_layers/SUBMISSION_VERIFIED.json": "39ca7d728f2bcdcc839f31c52aee9a4b3963a58b83cb9c2e6a4162d3b92903fd",
+    "all_layers/analysis_v1/FOLDS.json": "243a7e7de7f8e351c9833498fd22a08f8dd3a36c19efc8273340ea63a0a067d7",
+    "all_layers/analysis_v1/OOF.npz": "7fd4d3768378adc8694550409a1ec10459470ff190b054c19e57b5870d664091",
+    "all_layers/analysis_v1/candidate_summary.csv": "a91ffc27e1e09fbc4109513dced59a9afa11d6ae54b73404f620622406654423",
+    "all_layers/analysis_v1/descriptive_2d.csv": "a98cd85a54d159006214a4a48f4288951d02feaca0d9d8b72629956b7be7bbd5",
+    "all_layers/analysis_v1/per_task_correlations.csv": "dcb428d4856c7f39c56439beb6d147b71164470e549de0a60339f245d60c90dc",
+    "all_layers/analysis_v1/within_s_bins.csv": "a0362983af01f9fdb6c2fc78687add5c0ceaf4360c4108037e912ae5d8814ae6",
+    "all_layers/analyze_layers.py": "02d6efcb7e8e455289d3ddb2168a11d74fdb1e64eff345b276f17a681f7deca8",
+    "all_layers/frozen_v1/INPUTS.json": "2b721d473e85fa1878415d0b3619a9d15d252582365f36ba090fc868e4c6c25a",
+    "all_layers/frozen_v1/PROTOCOL.md": "bdf280079cf1afbe4b59ad0d33d2ec7a7ac1f0ddd48a857a70285fd176895bf7",
+    "all_layers/frozen_v1/collect.py": "e8864fcb62e3dfe21cbfd5576cca0a9cbd323930fdda171354bf613fdbd7e01d",
+    "all_layers/frozen_v1/source_v1/src/fastwam/models/wan22/fastwam.py": "3a14f941a62c3ccdf9633d2888aca751e9a81d2808810aabe85d314cd2576f5b",
+    "all_layers/load_data.py": "339df5070cd13cf6a3d8231bb60dc490da2f302f0f3af62dbf1fdb7e73fae5ca"
+  },
+  "raw_complete_sha256": "e8ed729d39ae6d53f8765029fbf68bc8af2c141c49502139b1e7a2704b25defc",
+  "finalizer_sha256": "29a30382fcb292874ee29a570b7acbf52fb4b78f1bef95ea8d0e89941b4217ca"
+}

@@ -1,0 +1,15 @@
+{
+  "source": "user-provided console FailedScheduling events",
+  "reason_code": "5501",
+  "matching_nodes": "23/25",
+  "cordoned_nodes": 2,
+  "diagnostic": "insufficient nodeSpec quota",
+  "reported_resources": [
+    "cpu18000m,memory190.00Gi",
+    "cpu22000m,memory310.00Gi",
+    "cpu18000m,memory131.00Gi",
+    "cpu22000m",
+    "cpu18000m"
+  ],
+  "interpretation": "Scheduler specifically reports CPU/memory nodeSpec quota insufficiency. Resource amounts are not assumed to be free capacity or a precise per-job deficit. Exact quota scope and per-node available capacity not exposed."
+}

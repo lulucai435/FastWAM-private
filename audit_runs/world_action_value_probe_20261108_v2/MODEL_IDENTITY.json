@@ -1,0 +1,22 @@
+{
+  "source": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/BASE_EXECUTION_MANIFEST.json",
+  "source_sha256": "89ffbb13247115f02e347e121cd71a2433b0f5d31d6c6fe9d00962d564afc99d",
+  "assets": {
+    "checkpoint": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384.pt",
+    "checkpoint_sha": "776475b22566a791854ecf31cf3b50f25e7d8d94c343132ec16eb94994aa9e63",
+    "stats": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384_dataset_stats.json",
+    "stats_sha": "7a02c46cfc8c5e746c0afbe41fca73f723eda34cbc083f8ca54f76d8f7468095",
+    "prototype": "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/results_v1/calibration_query_prototypes.pt",
+    "prototype_sha": "1c29dd70bcb5c5d661267f9723ab26af52ea97d3dc4f0fa731976d4cf3e29f2e"
+  },
+  "checkpoint_size": 12041813092,
+  "checkpoint_digest_scope": "Expected digest pinned here; model_io.load_model verifies full checkpoint digest again in worker before load",
+  "source_manifest_sha256": "83b4d7a759d19c64dd2408d00077b0426237817442f429db8cf5a919cc70456b",
+  "experiment_manifest_sha256": "40458147a98eeba70a569ce2b28f4dd3748129e175647c0ef2b1aaaa218a90f5",
+  "native_frozen_source": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source",
+  "action_horizon": 32,
+  "executed_horizon": 8,
+  "num_inference_steps": 10,
+  "sigma_shift": 5.0,
+  "dtype": "bfloat16"
+}

@@ -1,0 +1,169 @@
+{
+  "handover_block": [
+    {
+      "scene": 0,
+      "arm": "continuous",
+      "plans150": [
+        18,
+        19,
+        20
+      ],
+      "state": "completed"
+    },
+    {
+      "scene": 0,
+      "arm": "progress",
+      "plans150": [
+        18,
+        26,
+        27
+      ],
+      "state": "completed"
+    },
+    {
+      "scene": 1,
+      "arm": "continuous",
+      "plans150": [
+        20,
+        21,
+        22
+      ],
+      "state": "completed"
+    },
+    {
+      "scene": 1,
+      "arm": "progress",
+      "plans150": [
+        20,
+        25,
+        26
+      ],
+      "state": "completed"
+    }
+  ],
+  "handover_mic": [
+    {
+      "scene": 0,
+      "arm": "continuous",
+      "plans150": [
+        20,
+        21,
+        22
+      ],
+      "state": "completed"
+    },
+    {
+      "scene": 0,
+      "arm": "progress",
+      "plans150": [
+        20,
+        24,
+        25
+      ],
+      "state": "completed"
+    },
+    {
+      "scene": 1,
+      "arm": "continuous",
+      "plans150": [
+        21,
+        22,
+        23
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 1,
+      "arm": "progress",
+      "plans150": [
+        21,
+        24
+      ],
+      "state": "inside"
+    }
+  ],
+  "move_pillbottle_pad": [
+    {
+      "scene": 0,
+      "arm": "continuous",
+      "plans150": [
+        15,
+        16,
+        17
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 0,
+      "arm": "progress",
+      "plans150": [
+        15,
+        19,
+        20
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 1,
+      "arm": "continuous",
+      "plans150": [
+        15,
+        16,
+        17
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 1,
+      "arm": "progress",
+      "plans150": [
+        15,
+        18,
+        19
+      ],
+      "state": "inside"
+    }
+  ],
+  "move_stapler_pad": [
+    {
+      "scene": 0,
+      "arm": "continuous",
+      "plans150": [
+        15,
+        16,
+        17
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 0,
+      "arm": "progress",
+      "plans150": [
+        15,
+        19,
+        20
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 1,
+      "arm": "continuous",
+      "plans150": [
+        12,
+        13,
+        14
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 1,
+      "arm": "progress",
+      "plans150": [
+        12,
+        18,
+        19
+      ],
+      "state": "inside"
+    }
+  ]
+}

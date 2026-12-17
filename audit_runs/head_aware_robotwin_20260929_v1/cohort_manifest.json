@@ -1,0 +1,1979 @@
+{
+  "protocol": "RoboTwin frozen H32 Action-DiT head-functionality audit",
+  "dataset_root": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0",
+  "metadata_sha256": "7489b3636f8960d04491df4319711f6f12d38f72b8a775408a5d7af4689070b9",
+  "selection": {
+    "task_blocks": [
+      0,
+      2,
+      3,
+      5,
+      9,
+      11,
+      18,
+      19,
+      22,
+      27,
+      42,
+      49
+    ],
+    "episodes_per_task": 3,
+    "states_per_episode": 3,
+    "episode_offsets": [
+      20,
+      240,
+      460
+    ],
+    "phase_fractions": [
+      0.1,
+      0.5,
+      0.85
+    ]
+  },
+  "states": [
+    {
+      "state_id": 0,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 20,
+      "episode_length": 143,
+      "rollout_phase": "early",
+      "frame_index": 14,
+      "frame_fraction": 0.09859154929577464,
+      "instruction": "Using the left arm, pick the dark drink bottle with logo upright",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000020.mp4"
+      },
+      "initial_noise_seed": 20260929
+    },
+    {
+      "state_id": 1,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 20,
+      "episode_length": 143,
+      "rollout_phase": "middle",
+      "frame_index": 71,
+      "frame_fraction": 0.5,
+      "instruction": "Using the left arm, pick the dark drink bottle with logo upright",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000020.mp4"
+      },
+      "initial_noise_seed": 20260930
+    },
+    {
+      "state_id": 2,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 20,
+      "episode_length": 143,
+      "rollout_phase": "late",
+      "frame_index": 121,
+      "frame_fraction": 0.852112676056338,
+      "instruction": "Using the left arm, pick the dark drink bottle with logo upright",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000020.mp4"
+      },
+      "initial_noise_seed": 20260931
+    },
+    {
+      "state_id": 3,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 240,
+      "episode_length": 135,
+      "rollout_phase": "early",
+      "frame_index": 13,
+      "frame_fraction": 0.09701492537313433,
+      "instruction": "Use the right arm to pick up the Coca-Cola bottle in the correct orientation",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000240.mp4"
+      },
+      "initial_noise_seed": 20260932
+    },
+    {
+      "state_id": 4,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 240,
+      "episode_length": 135,
+      "rollout_phase": "middle",
+      "frame_index": 67,
+      "frame_fraction": 0.5,
+      "instruction": "Use the right arm to pick up the Coca-Cola bottle in the correct orientation",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000240.mp4"
+      },
+      "initial_noise_seed": 20260933
+    },
+    {
+      "state_id": 5,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 240,
+      "episode_length": 135,
+      "rollout_phase": "late",
+      "frame_index": 114,
+      "frame_fraction": 0.8507462686567164,
+      "instruction": "Use the right arm to pick up the Coca-Cola bottle in the correct orientation",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000240.mp4"
+      },
+      "initial_noise_seed": 20260934
+    },
+    {
+      "state_id": 6,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 460,
+      "episode_length": 145,
+      "rollout_phase": "early",
+      "frame_index": 14,
+      "frame_fraction": 0.09722222222222222,
+      "instruction": "Lift the hand-sized soda bottle off the table and hold it upright.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000460.mp4"
+      },
+      "initial_noise_seed": 20260935
+    },
+    {
+      "state_id": 7,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 460,
+      "episode_length": 145,
+      "rollout_phase": "middle",
+      "frame_index": 72,
+      "frame_fraction": 0.5,
+      "instruction": "Lift the hand-sized soda bottle off the table and hold it upright.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000460.mp4"
+      },
+      "initial_noise_seed": 20260936
+    },
+    {
+      "state_id": 8,
+      "task_block": 0,
+      "task_index": 0,
+      "episode_index": 460,
+      "episode_length": 145,
+      "rollout_phase": "late",
+      "frame_index": 122,
+      "frame_fraction": 0.8472222222222222,
+      "instruction": "Lift the hand-sized soda bottle off the table and hold it upright.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000460.mp4"
+      },
+      "initial_noise_seed": 20260937
+    },
+    {
+      "state_id": 9,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1020,
+      "episode_length": 108,
+      "rollout_phase": "early",
+      "frame_index": 11,
+      "frame_fraction": 0.102803738317757,
+      "instruction": "Use the medium-sized metal hammer to hammer the block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001020.mp4"
+      },
+      "initial_noise_seed": 20260938
+    },
+    {
+      "state_id": 10,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1020,
+      "episode_length": 108,
+      "rollout_phase": "middle",
+      "frame_index": 54,
+      "frame_fraction": 0.5046728971962616,
+      "instruction": "Use the medium-sized metal hammer to hammer the block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001020.mp4"
+      },
+      "initial_noise_seed": 20260939
+    },
+    {
+      "state_id": 11,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1020,
+      "episode_length": 108,
+      "rollout_phase": "late",
+      "frame_index": 91,
+      "frame_fraction": 0.8504672897196262,
+      "instruction": "Use the medium-sized metal hammer to hammer the block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001020.mp4"
+      },
+      "initial_noise_seed": 20260940
+    },
+    {
+      "state_id": 12,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1240,
+      "episode_length": 448,
+      "rollout_phase": "early",
+      "frame_index": 45,
+      "frame_fraction": 0.10067114093959731,
+      "instruction": "Pick up red block using the left arm, set it on the left, repeat the placement with the right arm for green block, and the left arm for blue block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001240.mp4"
+      },
+      "initial_noise_seed": 20260941
+    },
+    {
+      "state_id": 13,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1240,
+      "episode_length": 448,
+      "rollout_phase": "middle",
+      "frame_index": 224,
+      "frame_fraction": 0.5011185682326622,
+      "instruction": "Pick up red block using the left arm, set it on the left, repeat the placement with the right arm for green block, and the left arm for blue block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001240.mp4"
+      },
+      "initial_noise_seed": 20260942
+    },
+    {
+      "state_id": 14,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1240,
+      "episode_length": 448,
+      "rollout_phase": "late",
+      "frame_index": 380,
+      "frame_fraction": 0.8501118568232662,
+      "instruction": "Pick up red block using the left arm, set it on the left, repeat the placement with the right arm for green block, and the left arm for blue block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001240.mp4"
+      },
+      "initial_noise_seed": 20260943
+    },
+    {
+      "state_id": 15,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1460,
+      "episode_length": 452,
+      "rollout_phase": "early",
+      "frame_index": 45,
+      "frame_fraction": 0.09977827050997783,
+      "instruction": "First, place red block, then green block beside it, and finally blue block next to green block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001460.mp4"
+      },
+      "initial_noise_seed": 20260944
+    },
+    {
+      "state_id": 16,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1460,
+      "episode_length": 452,
+      "rollout_phase": "middle",
+      "frame_index": 226,
+      "frame_fraction": 0.5011086474501109,
+      "instruction": "First, place red block, then green block beside it, and finally blue block next to green block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001460.mp4"
+      },
+      "initial_noise_seed": 20260945
+    },
+    {
+      "state_id": 17,
+      "task_block": 2,
+      "task_index": 1,
+      "episode_index": 1460,
+      "episode_length": 452,
+      "rollout_phase": "late",
+      "frame_index": 383,
+      "frame_fraction": 0.8492239467849224,
+      "instruction": "First, place red block, then green block beside it, and finally blue block next to green block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001460.mp4"
+      },
+      "initial_noise_seed": 20260946
+    },
+    {
+      "state_id": 18,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1520,
+      "episode_length": 465,
+      "rollout_phase": "early",
+      "frame_index": 46,
+      "frame_fraction": 0.09913793103448276,
+      "instruction": "Pick up red block using the right arm, set it on the left, repeat the placement with the left arm for green block, and the right arm for blue block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001520.mp4"
+      },
+      "initial_noise_seed": 20260947
+    },
+    {
+      "state_id": 19,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1520,
+      "episode_length": 465,
+      "rollout_phase": "middle",
+      "frame_index": 232,
+      "frame_fraction": 0.5,
+      "instruction": "Pick up red block using the right arm, set it on the left, repeat the placement with the left arm for green block, and the right arm for blue block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001520.mp4"
+      },
+      "initial_noise_seed": 20260948
+    },
+    {
+      "state_id": 20,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1520,
+      "episode_length": 465,
+      "rollout_phase": "late",
+      "frame_index": 394,
+      "frame_fraction": 0.8491379310344828,
+      "instruction": "Pick up red block using the right arm, set it on the left, repeat the placement with the left arm for green block, and the right arm for blue block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001520.mp4"
+      },
+      "initial_noise_seed": 20260949
+    },
+    {
+      "state_id": 21,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1740,
+      "episode_length": 467,
+      "rollout_phase": "early",
+      "frame_index": 47,
+      "frame_fraction": 0.10085836909871244,
+      "instruction": "Arrange large block, medium block, and small block by size at the center.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001740.mp4"
+      },
+      "initial_noise_seed": 20260950
+    },
+    {
+      "state_id": 22,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1740,
+      "episode_length": 467,
+      "rollout_phase": "middle",
+      "frame_index": 233,
+      "frame_fraction": 0.5,
+      "instruction": "Arrange large block, medium block, and small block by size at the center.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001740.mp4"
+      },
+      "initial_noise_seed": 20260951
+    },
+    {
+      "state_id": 23,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1740,
+      "episode_length": 467,
+      "rollout_phase": "late",
+      "frame_index": 396,
+      "frame_fraction": 0.8497854077253219,
+      "instruction": "Arrange large block, medium block, and small block by size at the center.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001740.mp4"
+      },
+      "initial_noise_seed": 20260952
+    },
+    {
+      "state_id": 24,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1960,
+      "episode_length": 463,
+      "rollout_phase": "early",
+      "frame_index": 46,
+      "frame_fraction": 0.09956709956709957,
+      "instruction": "Arrange large block, medium block, and small block by size at the center.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001960.mp4"
+      },
+      "initial_noise_seed": 20260953
+    },
+    {
+      "state_id": 25,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1960,
+      "episode_length": 463,
+      "rollout_phase": "middle",
+      "frame_index": 231,
+      "frame_fraction": 0.5,
+      "instruction": "Arrange large block, medium block, and small block by size at the center.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001960.mp4"
+      },
+      "initial_noise_seed": 20260954
+    },
+    {
+      "state_id": 26,
+      "task_block": 3,
+      "task_index": 2,
+      "episode_index": 1960,
+      "episode_length": 463,
+      "rollout_phase": "late",
+      "frame_index": 393,
+      "frame_fraction": 0.8506493506493507,
+      "instruction": "Arrange large block, medium block, and small block by size at the center.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001960.mp4"
+      },
+      "initial_noise_seed": 20260955
+    },
+    {
+      "state_id": 27,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2520,
+      "episode_length": 78,
+      "rollout_phase": "early",
+      "frame_index": 8,
+      "frame_fraction": 0.1038961038961039,
+      "instruction": "Touch the black alarm-clock's button on the top side.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002520.mp4"
+      },
+      "initial_noise_seed": 20260956
+    },
+    {
+      "state_id": 28,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2520,
+      "episode_length": 78,
+      "rollout_phase": "middle",
+      "frame_index": 38,
+      "frame_fraction": 0.4935064935064935,
+      "instruction": "Touch the black alarm-clock's button on the top side.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002520.mp4"
+      },
+      "initial_noise_seed": 20260957
+    },
+    {
+      "state_id": 29,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2520,
+      "episode_length": 78,
+      "rollout_phase": "late",
+      "frame_index": 65,
+      "frame_fraction": 0.8441558441558441,
+      "instruction": "Touch the black alarm-clock's button on the top side.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002520.mp4"
+      },
+      "initial_noise_seed": 20260958
+    },
+    {
+      "state_id": 30,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2740,
+      "episode_length": 80,
+      "rollout_phase": "early",
+      "frame_index": 8,
+      "frame_fraction": 0.10126582278481013,
+      "instruction": "Locate and press the top button on the rounded square-shaped alarm clock",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002740.mp4"
+      },
+      "initial_noise_seed": 20260959
+    },
+    {
+      "state_id": 31,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2740,
+      "episode_length": 80,
+      "rollout_phase": "middle",
+      "frame_index": 40,
+      "frame_fraction": 0.5063291139240507,
+      "instruction": "Locate and press the top button on the rounded square-shaped alarm clock",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002740.mp4"
+      },
+      "initial_noise_seed": 20260960
+    },
+    {
+      "state_id": 32,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2740,
+      "episode_length": 80,
+      "rollout_phase": "late",
+      "frame_index": 67,
+      "frame_fraction": 0.8481012658227848,
+      "instruction": "Locate and press the top button on the rounded square-shaped alarm clock",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002740.mp4"
+      },
+      "initial_noise_seed": 20260961
+    },
+    {
+      "state_id": 33,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2960,
+      "episode_length": 76,
+      "rollout_phase": "early",
+      "frame_index": 8,
+      "frame_fraction": 0.10666666666666667,
+      "instruction": "Press the specified top area of the white and black colored bell.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002960.mp4"
+      },
+      "initial_noise_seed": 20260962
+    },
+    {
+      "state_id": 34,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2960,
+      "episode_length": 76,
+      "rollout_phase": "middle",
+      "frame_index": 38,
+      "frame_fraction": 0.5066666666666667,
+      "instruction": "Press the specified top area of the white and black colored bell.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002960.mp4"
+      },
+      "initial_noise_seed": 20260963
+    },
+    {
+      "state_id": 35,
+      "task_block": 5,
+      "task_index": 3,
+      "episode_index": 2960,
+      "episode_length": 76,
+      "rollout_phase": "late",
+      "frame_index": 64,
+      "frame_fraction": 0.8533333333333334,
+      "instruction": "Press the specified top area of the white and black colored bell.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002960.mp4"
+      },
+      "initial_noise_seed": 20260964
+    },
+    {
+      "state_id": 36,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4520,
+      "episode_length": 281,
+      "rollout_phase": "early",
+      "frame_index": 28,
+      "frame_fraction": 0.1,
+      "instruction": "Grab the red block on the table with the left arm, switch to the right arm, and drop it on the blue pad.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004520.mp4"
+      },
+      "initial_noise_seed": 20260965
+    },
+    {
+      "state_id": 37,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4520,
+      "episode_length": 281,
+      "rollout_phase": "middle",
+      "frame_index": 140,
+      "frame_fraction": 0.5,
+      "instruction": "Grab the red block on the table with the left arm, switch to the right arm, and drop it on the blue pad.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004520.mp4"
+      },
+      "initial_noise_seed": 20260966
+    },
+    {
+      "state_id": 38,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4520,
+      "episode_length": 281,
+      "rollout_phase": "late",
+      "frame_index": 238,
+      "frame_fraction": 0.85,
+      "instruction": "Grab the red block on the table with the left arm, switch to the right arm, and drop it on the blue pad.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004520.mp4"
+      },
+      "initial_noise_seed": 20260967
+    },
+    {
+      "state_id": 39,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4740,
+      "episode_length": 281,
+      "rollout_phase": "early",
+      "frame_index": 28,
+      "frame_fraction": 0.1,
+      "instruction": "Grab the red block on the table with the left arm, switch to the right arm, and drop it on the blue pad.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004740.mp4"
+      },
+      "initial_noise_seed": 20260968
+    },
+    {
+      "state_id": 40,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4740,
+      "episode_length": 281,
+      "rollout_phase": "middle",
+      "frame_index": 140,
+      "frame_fraction": 0.5,
+      "instruction": "Grab the red block on the table with the left arm, switch to the right arm, and drop it on the blue pad.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004740.mp4"
+      },
+      "initial_noise_seed": 20260969
+    },
+    {
+      "state_id": 41,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4740,
+      "episode_length": 281,
+      "rollout_phase": "late",
+      "frame_index": 238,
+      "frame_fraction": 0.85,
+      "instruction": "Grab the red block on the table with the left arm, switch to the right arm, and drop it on the blue pad.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004740.mp4"
+      },
+      "initial_noise_seed": 20260970
+    },
+    {
+      "state_id": 42,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4960,
+      "episode_length": 221,
+      "rollout_phase": "early",
+      "frame_index": 22,
+      "frame_fraction": 0.1,
+      "instruction": "Hold the handheld teal microphone and shift it to the other arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004960.mp4"
+      },
+      "initial_noise_seed": 20260971
+    },
+    {
+      "state_id": 43,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4960,
+      "episode_length": 221,
+      "rollout_phase": "middle",
+      "frame_index": 110,
+      "frame_fraction": 0.5,
+      "instruction": "Hold the handheld teal microphone and shift it to the other arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004960.mp4"
+      },
+      "initial_noise_seed": 20260972
+    },
+    {
+      "state_id": 44,
+      "task_block": 9,
+      "task_index": 4,
+      "episode_index": 4960,
+      "episode_length": 221,
+      "rollout_phase": "late",
+      "frame_index": 187,
+      "frame_fraction": 0.85,
+      "instruction": "Hold the handheld teal microphone and shift it to the other arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004960.mp4"
+      },
+      "initial_noise_seed": 20260973
+    },
+    {
+      "state_id": 45,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5520,
+      "episode_length": 343,
+      "rollout_phase": "early",
+      "frame_index": 34,
+      "frame_fraction": 0.09941520467836257,
+      "instruction": "Pick the medium mug with smooth texture using your left arm, turn it, set it on the table, and hang it on the dark gray angled rack with the right arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005520.mp4"
+      },
+      "initial_noise_seed": 20260974
+    },
+    {
+      "state_id": 46,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5520,
+      "episode_length": 343,
+      "rollout_phase": "middle",
+      "frame_index": 171,
+      "frame_fraction": 0.5,
+      "instruction": "Pick the medium mug with smooth texture using your left arm, turn it, set it on the table, and hang it on the dark gray angled rack with the right arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005520.mp4"
+      },
+      "initial_noise_seed": 20260975
+    },
+    {
+      "state_id": 47,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5520,
+      "episode_length": 343,
+      "rollout_phase": "late",
+      "frame_index": 291,
+      "frame_fraction": 0.8508771929824561,
+      "instruction": "Pick the medium mug with smooth texture using your left arm, turn it, set it on the table, and hang it on the dark gray angled rack with the right arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005520.mp4"
+      },
+      "initial_noise_seed": 20260976
+    },
+    {
+      "state_id": 48,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5740,
+      "episode_length": 333,
+      "rollout_phase": "early",
+      "frame_index": 33,
+      "frame_fraction": 0.09939759036144578,
+      "instruction": "Grab the cylindrical mug with curved handle, rotate it, place it in the middle, and hang it onto the angled rack with long and short rods.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005740.mp4"
+      },
+      "initial_noise_seed": 20260977
+    },
+    {
+      "state_id": 49,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5740,
+      "episode_length": 333,
+      "rollout_phase": "middle",
+      "frame_index": 166,
+      "frame_fraction": 0.5,
+      "instruction": "Grab the cylindrical mug with curved handle, rotate it, place it in the middle, and hang it onto the angled rack with long and short rods.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005740.mp4"
+      },
+      "initial_noise_seed": 20260978
+    },
+    {
+      "state_id": 50,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5740,
+      "episode_length": 333,
+      "rollout_phase": "late",
+      "frame_index": 282,
+      "frame_fraction": 0.8493975903614458,
+      "instruction": "Grab the cylindrical mug with curved handle, rotate it, place it in the middle, and hang it onto the angled rack with long and short rods.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005740.mp4"
+      },
+      "initial_noise_seed": 20260979
+    },
+    {
+      "state_id": 51,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5960,
+      "episode_length": 334,
+      "rollout_phase": "early",
+      "frame_index": 33,
+      "frame_fraction": 0.0990990990990991,
+      "instruction": "Take the ceramic mug, rotate it, place it in the center, then hang it on the metallic angular rack with rod pair.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005960.mp4"
+      },
+      "initial_noise_seed": 20260980
+    },
+    {
+      "state_id": 52,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5960,
+      "episode_length": 334,
+      "rollout_phase": "middle",
+      "frame_index": 166,
+      "frame_fraction": 0.4984984984984985,
+      "instruction": "Take the ceramic mug, rotate it, place it in the center, then hang it on the metallic angular rack with rod pair.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005960.mp4"
+      },
+      "initial_noise_seed": 20260981
+    },
+    {
+      "state_id": 53,
+      "task_block": 11,
+      "task_index": 5,
+      "episode_index": 5960,
+      "episode_length": 334,
+      "rollout_phase": "late",
+      "frame_index": 283,
+      "frame_fraction": 0.8498498498498499,
+      "instruction": "Take the ceramic mug, rotate it, place it in the center, then hang it on the metallic angular rack with rod pair.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005960.mp4"
+      },
+      "initial_noise_seed": 20260982
+    },
+    {
+      "state_id": 54,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9020,
+      "episode_length": 227,
+      "rollout_phase": "early",
+      "frame_index": 23,
+      "frame_fraction": 0.10176991150442478,
+      "instruction": "Use the right arm to raise the black laptop with red Toshiba logo.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009020.mp4"
+      },
+      "initial_noise_seed": 20260983
+    },
+    {
+      "state_id": 55,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9020,
+      "episode_length": 227,
+      "rollout_phase": "middle",
+      "frame_index": 113,
+      "frame_fraction": 0.5,
+      "instruction": "Use the right arm to raise the black laptop with red Toshiba logo.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009020.mp4"
+      },
+      "initial_noise_seed": 20260984
+    },
+    {
+      "state_id": 56,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9020,
+      "episode_length": 227,
+      "rollout_phase": "late",
+      "frame_index": 192,
+      "frame_fraction": 0.8495575221238938,
+      "instruction": "Use the right arm to raise the black laptop with red Toshiba logo.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009020.mp4"
+      },
+      "initial_noise_seed": 20260985
+    },
+    {
+      "state_id": 57,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9240,
+      "episode_length": 264,
+      "rollout_phase": "early",
+      "frame_index": 26,
+      "frame_fraction": 0.09885931558935361,
+      "instruction": "Push the black plastic laptop with blue display's lid upward using the right arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009240.mp4"
+      },
+      "initial_noise_seed": 20260986
+    },
+    {
+      "state_id": 58,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9240,
+      "episode_length": 264,
+      "rollout_phase": "middle",
+      "frame_index": 132,
+      "frame_fraction": 0.5019011406844106,
+      "instruction": "Push the black plastic laptop with blue display's lid upward using the right arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009240.mp4"
+      },
+      "initial_noise_seed": 20260987
+    },
+    {
+      "state_id": 59,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9240,
+      "episode_length": 264,
+      "rollout_phase": "late",
+      "frame_index": 224,
+      "frame_fraction": 0.8517110266159695,
+      "instruction": "Push the black plastic laptop with blue display's lid upward using the right arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009240.mp4"
+      },
+      "initial_noise_seed": 20260988
+    },
+    {
+      "state_id": 60,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9460,
+      "episode_length": 457,
+      "rollout_phase": "early",
+      "frame_index": 46,
+      "frame_fraction": 0.10087719298245613,
+      "instruction": "Engage the gray microwave's handle and open it.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009460.mp4"
+      },
+      "initial_noise_seed": 20260989
+    },
+    {
+      "state_id": 61,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9460,
+      "episode_length": 457,
+      "rollout_phase": "middle",
+      "frame_index": 228,
+      "frame_fraction": 0.5,
+      "instruction": "Engage the gray microwave's handle and open it.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009460.mp4"
+      },
+      "initial_noise_seed": 20260990
+    },
+    {
+      "state_id": 62,
+      "task_block": 18,
+      "task_index": 6,
+      "episode_index": 9460,
+      "episode_length": 457,
+      "rollout_phase": "late",
+      "frame_index": 388,
+      "frame_fraction": 0.8508771929824561,
+      "instruction": "Engage the gray microwave's handle and open it.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009460.mp4"
+      },
+      "initial_noise_seed": 20260991
+    },
+    {
+      "state_id": 63,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9520,
+      "episode_length": 564,
+      "rollout_phase": "early",
+      "frame_index": 56,
+      "frame_fraction": 0.0994671403197158,
+      "instruction": "Grip the gray appliance with transparent glass top's handle and pull it open.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009520.mp4"
+      },
+      "initial_noise_seed": 20260992
+    },
+    {
+      "state_id": 64,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9520,
+      "episode_length": 564,
+      "rollout_phase": "middle",
+      "frame_index": 282,
+      "frame_fraction": 0.5008880994671403,
+      "instruction": "Grip the gray appliance with transparent glass top's handle and pull it open.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009520.mp4"
+      },
+      "initial_noise_seed": 20260993
+    },
+    {
+      "state_id": 65,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9520,
+      "episode_length": 564,
+      "rollout_phase": "late",
+      "frame_index": 479,
+      "frame_fraction": 0.8507992895204263,
+      "instruction": "Grip the gray appliance with transparent glass top's handle and pull it open.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009520.mp4"
+      },
+      "initial_noise_seed": 20260994
+    },
+    {
+      "state_id": 66,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9740,
+      "episode_length": 421,
+      "rollout_phase": "early",
+      "frame_index": 42,
+      "frame_fraction": 0.1,
+      "instruction": "Pull the handle of the microwave with textured top panel with the left arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009740.mp4"
+      },
+      "initial_noise_seed": 20260995
+    },
+    {
+      "state_id": 67,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9740,
+      "episode_length": 421,
+      "rollout_phase": "middle",
+      "frame_index": 210,
+      "frame_fraction": 0.5,
+      "instruction": "Pull the handle of the microwave with textured top panel with the left arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009740.mp4"
+      },
+      "initial_noise_seed": 20260996
+    },
+    {
+      "state_id": 68,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9740,
+      "episode_length": 421,
+      "rollout_phase": "late",
+      "frame_index": 357,
+      "frame_fraction": 0.85,
+      "instruction": "Pull the handle of the microwave with textured top panel with the left arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009740.mp4"
+      },
+      "initial_noise_seed": 20260997
+    },
+    {
+      "state_id": 69,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9960,
+      "episode_length": 117,
+      "rollout_phase": "early",
+      "frame_index": 12,
+      "frame_fraction": 0.10344827586206896,
+      "instruction": "Grab the medium bottle with colorful label using one arm and the red bottle using the other.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009960.mp4"
+      },
+      "initial_noise_seed": 20260998
+    },
+    {
+      "state_id": 70,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9960,
+      "episode_length": 117,
+      "rollout_phase": "middle",
+      "frame_index": 58,
+      "frame_fraction": 0.5,
+      "instruction": "Grab the medium bottle with colorful label using one arm and the red bottle using the other.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009960.mp4"
+      },
+      "initial_noise_seed": 20260999
+    },
+    {
+      "state_id": 71,
+      "task_block": 19,
+      "task_index": 7,
+      "episode_index": 9960,
+      "episode_length": 117,
+      "rollout_phase": "late",
+      "frame_index": 99,
+      "frame_fraction": 0.853448275862069,
+      "instruction": "Grab the medium bottle with colorful label using one arm and the red bottle using the other.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009960.mp4"
+      },
+      "initial_noise_seed": 20261000
+    },
+    {
+      "state_id": 72,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11020,
+      "episode_length": 148,
+      "rollout_phase": "early",
+      "frame_index": 15,
+      "frame_fraction": 0.10204081632653061,
+      "instruction": "Use the right arm to move the cardboard-like coffee-box to the left of the rounded rectangular blue soap bar.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011020.mp4"
+      },
+      "initial_noise_seed": 20261001
+    },
+    {
+      "state_id": 73,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11020,
+      "episode_length": 148,
+      "rollout_phase": "middle",
+      "frame_index": 74,
+      "frame_fraction": 0.5034013605442177,
+      "instruction": "Use the right arm to move the cardboard-like coffee-box to the left of the rounded rectangular blue soap bar.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011020.mp4"
+      },
+      "initial_noise_seed": 20261002
+    },
+    {
+      "state_id": 74,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11020,
+      "episode_length": 148,
+      "rollout_phase": "late",
+      "frame_index": 125,
+      "frame_fraction": 0.8503401360544217,
+      "instruction": "Use the right arm to move the cardboard-like coffee-box to the left of the rounded rectangular blue soap bar.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011020.mp4"
+      },
+      "initial_noise_seed": 20261003
+    },
+    {
+      "state_id": 75,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11240,
+      "episode_length": 151,
+      "rollout_phase": "early",
+      "frame_index": 15,
+      "frame_fraction": 0.1,
+      "instruction": "With the right arm, position the computer mouse left of the rubikscube",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011240.mp4"
+      },
+      "initial_noise_seed": 20261004
+    },
+    {
+      "state_id": 76,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11240,
+      "episode_length": 151,
+      "rollout_phase": "middle",
+      "frame_index": 75,
+      "frame_fraction": 0.5,
+      "instruction": "With the right arm, position the computer mouse left of the rubikscube",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011240.mp4"
+      },
+      "initial_noise_seed": 20261005
+    },
+    {
+      "state_id": 77,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11240,
+      "episode_length": 151,
+      "rollout_phase": "late",
+      "frame_index": 128,
+      "frame_fraction": 0.8533333333333334,
+      "instruction": "With the right arm, position the computer mouse left of the rubikscube",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011240.mp4"
+      },
+      "initial_noise_seed": 20261006
+    },
+    {
+      "state_id": 78,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11460,
+      "episode_length": 142,
+      "rollout_phase": "early",
+      "frame_index": 14,
+      "frame_fraction": 0.09929078014184398,
+      "instruction": "Using the left arm, put the medium-sized coffee box on left of the miniature bright green toycar",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011460.mp4"
+      },
+      "initial_noise_seed": 20261007
+    },
+    {
+      "state_id": 79,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11460,
+      "episode_length": 142,
+      "rollout_phase": "middle",
+      "frame_index": 70,
+      "frame_fraction": 0.49645390070921985,
+      "instruction": "Using the left arm, put the medium-sized coffee box on left of the miniature bright green toycar",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011460.mp4"
+      },
+      "initial_noise_seed": 20261008
+    },
+    {
+      "state_id": 80,
+      "task_block": 22,
+      "task_index": 8,
+      "episode_index": 11460,
+      "episode_length": 142,
+      "rollout_phase": "late",
+      "frame_index": 120,
+      "frame_fraction": 0.851063829787234,
+      "instruction": "Using the left arm, put the medium-sized coffee box on left of the miniature bright green toycar",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011460.mp4"
+      },
+      "initial_noise_seed": 20261009
+    },
+    {
+      "state_id": 81,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13520,
+      "episode_length": 242,
+      "rollout_phase": "early",
+      "frame_index": 24,
+      "frame_fraction": 0.0995850622406639,
+      "instruction": "Pick the small rounded hamburg, then the Red fries box, and place them on the medium dark brown tray.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013520.mp4"
+      },
+      "initial_noise_seed": 20261010
+    },
+    {
+      "state_id": 82,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13520,
+      "episode_length": 242,
+      "rollout_phase": "middle",
+      "frame_index": 120,
+      "frame_fraction": 0.4979253112033195,
+      "instruction": "Pick the small rounded hamburg, then the Red fries box, and place them on the medium dark brown tray.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013520.mp4"
+      },
+      "initial_noise_seed": 20261011
+    },
+    {
+      "state_id": 83,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13520,
+      "episode_length": 242,
+      "rollout_phase": "late",
+      "frame_index": 205,
+      "frame_fraction": 0.8506224066390041,
+      "instruction": "Pick the small rounded hamburg, then the Red fries box, and place them on the medium dark brown tray.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013520.mp4"
+      },
+      "initial_noise_seed": 20261012
+    },
+    {
+      "state_id": 84,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13740,
+      "episode_length": 240,
+      "rollout_phase": "early",
+      "frame_index": 24,
+      "frame_fraction": 0.100418410041841,
+      "instruction": "Using dual arms, lift the smooth hamburg box and the French fries in red packaging and drop them on the single-piece dark green tray.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013740.mp4"
+      },
+      "initial_noise_seed": 20261013
+    },
+    {
+      "state_id": 85,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13740,
+      "episode_length": 240,
+      "rollout_phase": "middle",
+      "frame_index": 120,
+      "frame_fraction": 0.502092050209205,
+      "instruction": "Using dual arms, lift the smooth hamburg box and the French fries in red packaging and drop them on the single-piece dark green tray.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013740.mp4"
+      },
+      "initial_noise_seed": 20261014
+    },
+    {
+      "state_id": 86,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13740,
+      "episode_length": 240,
+      "rollout_phase": "late",
+      "frame_index": 203,
+      "frame_fraction": 0.8493723849372385,
+      "instruction": "Using dual arms, lift the smooth hamburg box and the French fries in red packaging and drop them on the single-piece dark green tray.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013740.mp4"
+      },
+      "initial_noise_seed": 20261015
+    },
+    {
+      "state_id": 87,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13960,
+      "episode_length": 242,
+      "rollout_phase": "early",
+      "frame_index": 24,
+      "frame_fraction": 0.0995850622406639,
+      "instruction": "Take the red can with gold illustrations with the left arm, drop it into the handheld basket, and lift the handheld basket using another arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013960.mp4"
+      },
+      "initial_noise_seed": 20261016
+    },
+    {
+      "state_id": 88,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13960,
+      "episode_length": 242,
+      "rollout_phase": "middle",
+      "frame_index": 120,
+      "frame_fraction": 0.4979253112033195,
+      "instruction": "Take the red can with gold illustrations with the left arm, drop it into the handheld basket, and lift the handheld basket using another arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013960.mp4"
+      },
+      "initial_noise_seed": 20261017
+    },
+    {
+      "state_id": 89,
+      "task_block": 27,
+      "task_index": 9,
+      "episode_index": 13960,
+      "episode_length": 242,
+      "rollout_phase": "late",
+      "frame_index": 205,
+      "frame_fraction": 0.8506224066390041,
+      "instruction": "Take the red can with gold illustrations with the left arm, drop it into the handheld basket, and lift the handheld basket using another arm.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013960.mp4"
+      },
+      "initial_noise_seed": 20261018
+    },
+    {
+      "state_id": 90,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21020,
+      "episode_length": 531,
+      "rollout_phase": "early",
+      "frame_index": 53,
+      "frame_fraction": 0.1,
+      "instruction": "Pick up the bottle with small ridged green cap, the hand-sized bottle, and the black soda bottle with white top, moving them one by one into the plastic dustbin.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021020.mp4"
+      },
+      "initial_noise_seed": 20261019
+    },
+    {
+      "state_id": 91,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21020,
+      "episode_length": 531,
+      "rollout_phase": "middle",
+      "frame_index": 265,
+      "frame_fraction": 0.5,
+      "instruction": "Pick up the bottle with small ridged green cap, the hand-sized bottle, and the black soda bottle with white top, moving them one by one into the plastic dustbin.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021020.mp4"
+      },
+      "initial_noise_seed": 20261020
+    },
+    {
+      "state_id": 92,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21020,
+      "episode_length": 531,
+      "rollout_phase": "late",
+      "frame_index": 450,
+      "frame_fraction": 0.8490566037735849,
+      "instruction": "Pick up the bottle with small ridged green cap, the hand-sized bottle, and the black soda bottle with white top, moving them one by one into the plastic dustbin.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021020.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021020.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021020.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021020.mp4"
+      },
+      "initial_noise_seed": 20261021
+    },
+    {
+      "state_id": 93,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21240,
+      "episode_length": 574,
+      "rollout_phase": "early",
+      "frame_index": 57,
+      "frame_fraction": 0.09947643979057591,
+      "instruction": "Grab the cylindrical yellow bottle for holding liquids, place it in the black bin with white liner, then grab the bottle with turquoise cap and the rounded bottle with a white neck for the black bin with white liner.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021240.mp4"
+      },
+      "initial_noise_seed": 20261022
+    },
+    {
+      "state_id": 94,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21240,
+      "episode_length": 574,
+      "rollout_phase": "middle",
+      "frame_index": 286,
+      "frame_fraction": 0.49912739965095987,
+      "instruction": "Grab the cylindrical yellow bottle for holding liquids, place it in the black bin with white liner, then grab the bottle with turquoise cap and the rounded bottle with a white neck for the black bin with white liner.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021240.mp4"
+      },
+      "initial_noise_seed": 20261023
+    },
+    {
+      "state_id": 95,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21240,
+      "episode_length": 574,
+      "rollout_phase": "late",
+      "frame_index": 487,
+      "frame_fraction": 0.849912739965096,
+      "instruction": "Grab the cylindrical yellow bottle for holding liquids, place it in the black bin with white liner, then grab the bottle with turquoise cap and the rounded bottle with a white neck for the black bin with white liner.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021240.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021240.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021240.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021240.mp4"
+      },
+      "initial_noise_seed": 20261024
+    },
+    {
+      "state_id": 96,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21460,
+      "episode_length": 273,
+      "rollout_phase": "early",
+      "frame_index": 27,
+      "frame_fraction": 0.09926470588235294,
+      "instruction": "Put the phone with camera lens at back into the cabinet with gray sides's drawer once it is opened.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021460.mp4"
+      },
+      "initial_noise_seed": 20261025
+    },
+    {
+      "state_id": 97,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21460,
+      "episode_length": 273,
+      "rollout_phase": "middle",
+      "frame_index": 136,
+      "frame_fraction": 0.5,
+      "instruction": "Put the phone with camera lens at back into the cabinet with gray sides's drawer once it is opened.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021460.mp4"
+      },
+      "initial_noise_seed": 20261026
+    },
+    {
+      "state_id": 98,
+      "task_block": 42,
+      "task_index": 10,
+      "episode_index": 21460,
+      "episode_length": 273,
+      "rollout_phase": "late",
+      "frame_index": 231,
+      "frame_fraction": 0.8492647058823529,
+      "instruction": "Put the phone with camera lens at back into the cabinet with gray sides's drawer once it is opened.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021460.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021460.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021460.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021460.mp4"
+      },
+      "initial_noise_seed": 20261027
+    },
+    {
+      "state_id": 99,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24520,
+      "episode_length": 475,
+      "rollout_phase": "early",
+      "frame_index": 47,
+      "frame_fraction": 0.09915611814345991,
+      "instruction": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024520.mp4"
+      },
+      "initial_noise_seed": 20261028
+    },
+    {
+      "state_id": 100,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24520,
+      "episode_length": 475,
+      "rollout_phase": "middle",
+      "frame_index": 237,
+      "frame_fraction": 0.5,
+      "instruction": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024520.mp4"
+      },
+      "initial_noise_seed": 20261029
+    },
+    {
+      "state_id": 101,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24520,
+      "episode_length": 475,
+      "rollout_phase": "late",
+      "frame_index": 403,
+      "frame_fraction": 0.8502109704641351,
+      "instruction": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024520.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024520.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024520.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024520.mp4"
+      },
+      "initial_noise_seed": 20261030
+    },
+    {
+      "state_id": 102,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24740,
+      "episode_length": 481,
+      "rollout_phase": "early",
+      "frame_index": 48,
+      "frame_fraction": 0.1,
+      "instruction": "Centralize red block, green block, and blue block before stacking blue block on green block and green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024740.mp4"
+      },
+      "initial_noise_seed": 20261031
+    },
+    {
+      "state_id": 103,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24740,
+      "episode_length": 481,
+      "rollout_phase": "middle",
+      "frame_index": 240,
+      "frame_fraction": 0.5,
+      "instruction": "Centralize red block, green block, and blue block before stacking blue block on green block and green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024740.mp4"
+      },
+      "initial_noise_seed": 20261032
+    },
+    {
+      "state_id": 104,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24740,
+      "episode_length": 481,
+      "rollout_phase": "late",
+      "frame_index": 408,
+      "frame_fraction": 0.85,
+      "instruction": "Centralize red block, green block, and blue block before stacking blue block on green block and green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024740.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024740.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024740.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024740.mp4"
+      },
+      "initial_noise_seed": 20261033
+    },
+    {
+      "state_id": 105,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24960,
+      "episode_length": 302,
+      "rollout_phase": "early",
+      "frame_index": 30,
+      "frame_fraction": 0.09966777408637874,
+      "instruction": "Place red block and green block at the center and then put green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024960.mp4"
+      },
+      "initial_noise_seed": 20261034
+    },
+    {
+      "state_id": 106,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24960,
+      "episode_length": 302,
+      "rollout_phase": "middle",
+      "frame_index": 150,
+      "frame_fraction": 0.4983388704318937,
+      "instruction": "Place red block and green block at the center and then put green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024960.mp4"
+      },
+      "initial_noise_seed": 20261035
+    },
+    {
+      "state_id": 107,
+      "task_block": 49,
+      "task_index": 11,
+      "episode_index": 24960,
+      "episode_length": 302,
+      "rollout_phase": "late",
+      "frame_index": 256,
+      "frame_fraction": 0.8504983388704319,
+      "instruction": "Place red block and green block at the center and then put green block on red block.",
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024960.parquet",
+      "video_paths": {
+        "cam_high": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024960.mp4",
+        "cam_left_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024960.mp4",
+        "cam_right_wrist": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024960.mp4"
+      },
+      "initial_noise_seed": 20261036
+    }
+  ]
+}

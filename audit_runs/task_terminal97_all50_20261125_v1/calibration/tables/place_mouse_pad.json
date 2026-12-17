@@ -1,0 +1,20 @@
+{
+  "task": "place_mouse_pad",
+  "input_fingerprint": "7bde89f1ef87d1c5c93475b99f59016c82c4aa204dd6ad87beb9183e9e8b783b",
+  "state_receipts_sha256": "173cd0c6c1fa7dc6c4c759084a271382cf114f97e1799f76a6e2162a6dc6c728",
+  "inputs_manifest_sha256": "d06e89cd3855440e40d6a623136d5f3066a394ee796cc00fb1aa47bce89786ca",
+  "episodes": [
+    17095,
+    17096,
+    17103,
+    17111,
+    17230,
+    17291,
+    17445,
+    17452
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "9ff3b562abaf5814e502749f74c44b72115cae537ff24c928fa2ca7de92db558",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

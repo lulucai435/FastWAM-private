@@ -1,0 +1,9 @@
+{
+  "previous_manifest_sha": "b5ebb44b703e1c9668b4f6f3b6a3499a8a959dc65483487bcea9a394062c9c05",
+  "manifest_sha": "deaf2a7cb879ccfb4a205d49ba8198e745dc2188d7124100f3bae590c6c14c46",
+  "reason": "Strictly handle verified No jobs found CLI response; no create request had been issued",
+  "changed_files": [
+    "submit.py",
+    "test_experiment.py"
+  ]
+}

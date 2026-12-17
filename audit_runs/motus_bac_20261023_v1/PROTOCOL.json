@@ -1,0 +1,66 @@
+{
+  "calibration": {
+    "states": 24,
+    "tasks": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "episodes_per_task": 1,
+    "phases": [
+      "early",
+      "middle",
+      "late"
+    ]
+  },
+  "evaluation": {
+    "states": 36,
+    "seen_task_states": 24,
+    "unseen_task_states": 12,
+    "unseen_tasks": [
+      8,
+      9,
+      10,
+      11
+    ],
+    "episode_disjoint": true
+  },
+  "method": "BAC-style ACS only; no BUA; no inference-time oracle; all schedules frozen before evaluation",
+  "shared_joint_attention": "Skip one invocation and reuse gated residuals of all 3 modalities together; similarity averages modality cosine matrices equally",
+  "scopes": [
+    "video_cross_attention_and_ffn",
+    "shared_joint_attention",
+    "combined"
+  ],
+  "schedules": [
+    "ACS 7/10 updates (30% skip)",
+    "ACS 5/10 updates (50% skip)",
+    "Uniform 5/10 updates (50% skip)"
+  ],
+  "first_step": "Always refresh",
+  "cache_lifetime": "Single inference input; reset between calls",
+  "baselines": [
+    "native",
+    "fresh_hook_overhead_control"
+  ],
+  "decode_modes": [
+    "native_decode",
+    "no_decode_after_exact_action_and_latent_check"
+  ],
+  "metrics": [
+    "action RMSE / relative L2 / max absolute deviation vs native",
+    "video latent deviation excluding fixed condition frame",
+    "steady get_action wall time including cache reset"
+  ],
+  "repeats": 3,
+  "methods": 11,
+  "total_timed_inferences": 2376,
+  "sr_measured": false,
+  "compilation": false,
+  "max_running_seconds": 10800
+}

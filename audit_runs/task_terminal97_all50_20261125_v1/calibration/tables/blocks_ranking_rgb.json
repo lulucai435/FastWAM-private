@@ -1,0 +1,20 @@
+{
+  "task": "blocks_ranking_rgb",
+  "input_fingerprint": "413203cbe92be6f5cbb2296a28026b4a5d929edd01910404d6d973866689fde2",
+  "state_receipts_sha256": "4060cd663d15bfbfe76de21b7a4dd74f635f360f4965b8163be656c6b3019c30",
+  "inputs_manifest_sha256": "612ab2cce158b823416735bd07e9637da822f944690f16d56d391c3180ed7e3c",
+  "episodes": [
+    1218,
+    1418,
+    1509,
+    1512,
+    1521,
+    1523,
+    1555,
+    1556
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "ec8b6016442ecefa9420d94945dc78321a6ad82e704799852dc8db61422dd437",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

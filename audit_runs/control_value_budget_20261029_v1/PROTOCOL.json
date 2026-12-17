@@ -1,0 +1,61 @@
+{
+  "objective": "Test whether prefix control representations and function-weighted drift predict the value of extra action computation.",
+  "authorization": "User: 提交啊",
+  "lanes": {
+    "readout": "Frozen BSF/SAE/PCA prefix representations; token segments, semantic readouts and cross-layer disagreement; budget error/gain regression.",
+    "functional": "Train-only finite-difference action sensitivity in BSF decoder directions; observed first/second step layer3 feature drift; mean-Q and diagonal/unweighted controls."
+  },
+  "data": {
+    "source": "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1",
+    "train_states": 253,
+    "validation_states": 142,
+    "test_states": 142,
+    "task_count": 12,
+    "episode_offsets": {
+      "train": 20,
+      "validation": 240,
+      "test": 400
+    },
+    "reused_test": true,
+    "scope": "Exploratory reused data, not new blind validation or heldout tasks"
+  },
+  "budgets": [
+    0,
+    25,
+    50,
+    75
+  ],
+  "calls": [
+    300,
+    232,
+    165,
+    97
+  ],
+  "primary_mean_call_targets": [
+    192,
+    232
+  ],
+  "diagnostic_target": 165,
+  "reference": "Same-input same-initial-noise eager BF16 Full, first8 normalized actions x14dimensions; model fidelity not GT error or success.",
+  "decision_prefix": "Step1 all30 layers + step2 first3 layers. No later or Full reference outputs in online features.",
+  "selection": "Representations already frozen on original train; new models fit train; validation chooses hyperparameters and penalty before test processing. Test has been previously explored.",
+  "functional_calibration": "12 predetermined training states, one per task; all32 BSF groups x3coordinates; central +/-1% hiddenRMS perturbations, actual BF16 input projection recorded.",
+  "interpretation": "Q is a local Full-suffix metric for uniform-token decoder-direction perturbations; pooled drift matches it, tokenwise quadratic is an approximation. Early drift is not identical to future caching error.",
+  "controls": [
+    "fixed Full/G25/G50/G75",
+    "probe19",
+    "proprio",
+    "PCA",
+    "SAE",
+    "BSF pooled and segmented",
+    "same budget histogram random permutation",
+    "offline oracle"
+  ],
+  "limitations": [
+    "No new closed-loop SR or deployed latency",
+    "No semantic labels for contact/successful grasp/recovery",
+    "No assumption that more computation lowers every state error",
+    "Full/G50 gain equals E50; renaming risk is not novelty"
+  ],
+  "runtime": "Per-state and calibration-state durable receipts; verify manifest and resume identity; separate attempts; finite outer timeout; no automatic create retry."
+}

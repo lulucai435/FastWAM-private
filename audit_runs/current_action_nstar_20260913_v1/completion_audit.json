@@ -1,0 +1,35 @@
+{
+  "status": "complete",
+  "requirements": {
+    "exact_295_existing_states": "proven_by_verification_json",
+    "unchanged_experiment_c_labels_delta_0_01": "proven_by_295_metadata_and_prediction_label_matches",
+    "no_oracle_rerun": "proven_by_extractor_scope_raw_marker_and_verifier",
+    "current_absolute_video_features": "proven_by_analyzer_feature_loading_without_temporal_pairs_or_subtraction",
+    "first_action_forward_sigma_1": "proven_for_295_metadata_records",
+    "same_observation_conditioning_noise": "proven_by_observation_and_noise_hashes_and_zero_replay_rmse",
+    "compact_action_layers_no_full_tokens": "proven_by_295_npz_schemas",
+    "lightweight_linear_probes": "proven_by_ridge_only_feature_catalog",
+    "video_action_proprio_fixed_controls": "proven_by_aggregate_metrics_csv",
+    "task_only_cross_validation": "proven_by_4425_predictions_and_180_fold_checks",
+    "required_ordinal_metrics": "proven_by_aggregate_fold_and_task_csvs",
+    "easy_medium_hard_metrics": "proven_by_coarse_metrics_and_prediction_classes",
+    "questions_q1_to_q4_answered": "proven_by_report_and_summary_conclusions",
+    "no_adaptive_sampler": "proven_by_code_scope_api_test_and_verifier"
+  },
+  "runtime": {
+    "job": "pt-cim5pn1e",
+    "terminal_state": "SUCCEEDED",
+    "states": 295,
+    "max_full_nfe_replay_rmse": 0.0
+  },
+  "verification": {
+    "passed": true,
+    "predictions_checked": 4425,
+    "folds_checked": 180,
+    "tests": "15 passed",
+    "source_snapshots_verified": 2,
+    "plots_visually_checked": 2,
+    "git_diff_check": "passed"
+  },
+  "remaining_required_work": []
+}

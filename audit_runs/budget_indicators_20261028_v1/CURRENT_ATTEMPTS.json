@@ -1,0 +1,33 @@
+{
+  "world": {
+    "job": "pt-myu8nuda",
+    "state": "SUCCEEDED",
+    "checked_at": "2026-10-28T04:51:43.382054+00:00",
+    "results_complete": true
+  },
+  "sensitivity": {
+    "job": "pt-ik7u4d9g",
+    "state": "SUCCEEDED",
+    "checked_at": "2026-10-28T16:21:10.943263+00:00",
+    "results_complete": true,
+    "submission_root": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/retry_sensitivity_20261028_v2/jobs/sensitivity",
+    "runtime_root": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/jobs/sensitivity",
+    "resources_verified": true,
+    "gpu_progress_confirmed": false,
+    "previous_attempts": [
+      {
+        "job": "pt-f26evyhh",
+        "state": "FAILED",
+        "checked_at": "2026-10-28T04:51:43.382054+00:00",
+        "results_complete": false
+      }
+    ],
+    "results_hashes_verified": true
+  },
+  "action": {
+    "job": "pt-hc8k0z6k",
+    "state": "SUCCEEDED",
+    "checked_at": "2026-10-28T04:51:43.382054+00:00",
+    "results_complete": true
+  }
+}

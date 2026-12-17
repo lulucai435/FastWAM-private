@@ -1,0 +1,9 @@
+{
+  "job_id": "pt-dv9fg2yk",
+  "state": "STARTING",
+  "configuration_verified": true,
+  "pool": "computing-cluster-01e",
+  "replicas": 0,
+  "retries": 0,
+  "max_running_seconds": 10800
+}

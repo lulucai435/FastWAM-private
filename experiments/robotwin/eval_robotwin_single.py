@@ -156,7 +156,6 @@ def main(cfg: DictConfig):
     ckpt_path = _resolve_path(str(cfg.ckpt), base=PROJECT_ROOT)
     if not ckpt_path.exists():
         raise FileNotFoundError(f"Checkpoint not found: {ckpt_path}")
-    ckpt_tag = _resolve_ckpt_tag(ckpt_path)
 
     robotwin_root = _resolve_path(str(cfg.EVALUATION.robotwin_root), base=PROJECT_ROOT)
     if not robotwin_root.exists():
@@ -168,29 +167,17 @@ def main(cfg: DictConfig):
 
     _ensure_policy_symlink(robotwin_root=robotwin_root, policy_source_dir=policy_source_dir)
 
-    output_dir = _resolve_path(str(cfg.EVALUATION.output_dir), base=PROJECT_ROOT)
-    run_ts = output_dir.name
-    if run_ts == "":
-        raise ValueError(f"Invalid EVALUATION.output_dir (missing run_ts): {output_dir}")
-    run_output_dir = (
-        PROJECT_ROOT
-        / "evaluate_results"
-        / "robotwin"
-        / ckpt_tag
-        / run_ts
-    )
+    # Honor the complete path: workers may run from disposable source snapshots
+    # while logs/results must go to an explicitly selected durable directory.
+    run_output_dir = _resolve_path(str(cfg.EVALUATION.output_dir), base=PROJECT_ROOT)
+    if not run_output_dir.name:
+        raise ValueError("EVALUATION.output_dir must name a run directory, not a filesystem root")
     run_output_dir.mkdir(parents=True, exist_ok=True)
     log_file = run_output_dir / (
-        f"eval_{str(cfg.EVALUATION.task_name)}_{datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
+        f"eval_{cfg.EVALUATION.task_name}_{cfg.EVALUATION.task_config}_"
+        f"{datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
     )
-    robotwin_eval_base = (
-        PROJECT_ROOT
-        / "evaluate_results"
-        / "robotwin"
-        / ckpt_tag
-        / run_ts
-        / str(cfg.EVALUATION.task_name)
-    )
+    robotwin_eval_base = run_output_dir / str(cfg.EVALUATION.task_name)
 
     sim_cfg_path = (PROJECT_ROOT / "configs" / "sim_robotwin.yaml").resolve()
     sim_task = HydraConfig.get().runtime.choices.get("task")
@@ -221,6 +208,7 @@ def main(cfg: DictConfig):
     _append_override(overrides, "rand_device", cfg.EVALUATION.rand_device)
     _append_override(overrides, "tiled", cfg.EVALUATION.tiled)
     _append_override(overrides, "timing_enabled", cfg.EVALUATION.timing_enabled)
+    _append_override(overrides, "horizon_audit_enabled", cfg.EVALUATION.horizon_audit_enabled)
     _append_override(
         overrides,
         "skip_get_obs_within_replan",
@@ -265,7 +253,7 @@ def main(cfg: DictConfig):
     print(f"Evaluation finished successfully. Log saved to: {log_file}")
     OmegaConf.save(
         config=cfg,
-        f=str(run_output_dir / f"eval_config_{str(cfg.EVALUATION.task_name)}.yaml"),
+        f=str(run_output_dir / f"eval_config_{cfg.EVALUATION.task_name}_{cfg.EVALUATION.task_config}.yaml"),
     )
 
 

@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-11-09T16:52:24.808317+00:00",
+  "attempt": "local_20261110_01",
+  "supervisor_pid": 7469,
+  "command": [
+    "timeout",
+    "--signal=TERM",
+    "--kill-after=60s",
+    "51000",
+    "bash",
+    "/data/code/FastWAM/audit_runs/world_action_dynamic_20261110_v1/worker.sh",
+    "local_20261110_01"
+  ],
+  "gpu_inventory": "GPU-453e7144-542c-1295-521f-1705030cd61f, 0, 580.95.05, Disabled",
+  "manifest_sha256": "d688efd394b6814b23c466be0667df799fcf9b1b6eb5f56b4d15e517a1842772",
+  "stages": [
+    "collect144_same_backend_97_165_labels",
+    "fit_and_freeze_prespecified_controllers",
+    "per_plan_dynamic_closed_loop120_rollouts",
+    "automatic_paired_analysis"
+  ],
+  "input_policy": "same exposed development rows, no test access",
+  "root": "/data/code/FastWAM/audit_runs/world_action_dynamic_20261110_v1",
+  "dynamic_sr_started_at_launch": false,
+  "status_source_collection": "/data/code/FastWAM/audit_runs/world_action_dynamic_20261110_v1/attempts/development/PROGRESS.json",
+  "status_source_rollout": "/data/code/FastWAM/audit_runs/world_action_dynamic_20261110_v1/jobs/0/PROGRESS.json"
+}

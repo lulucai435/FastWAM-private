@@ -1,0 +1,25 @@
+{
+  "job": "pt-plu1owkh",
+  "state": "QUEUEING",
+  "resource_verified": true,
+  "checked_at": "2026-10-27T11:56:34.409046+00:00",
+  "scope": "12tasks,36episodes,537states; feature dictionaries, budget predictors and offline causal interventions",
+  "states": {
+    "development": 395,
+    "test": 142
+  },
+  "current_stage": "waiting_for_scheduling",
+  "gpu_progress_confirmed": false,
+  "sr_measured": false,
+  "outputs": {
+    "protocol": "audit_runs/control_feature_budget_20261027_v1/PROTOCOL.json",
+    "planned_report": "audit_runs/control_feature_budget_20261027_v1/REPORT.md"
+  },
+  "previous_attempts": [
+    {
+      "job": "pt-5ouxl2an",
+      "state": "FAILED"
+    }
+  ],
+  "submission_root": "audit_runs/recovery_batch_20261027_v1/jobs/bsf"
+}

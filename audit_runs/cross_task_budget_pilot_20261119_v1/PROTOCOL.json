@@ -1,0 +1,43 @@
+{
+  "tasks": [
+    "stamp_seal",
+    "turn_switch",
+    "move_playingcard_away",
+    "press_stapler"
+  ],
+  "arms": [
+    "fixed97",
+    "fixed165"
+  ],
+  "method": "search",
+  "scenes_per_task": 2,
+  "maximum_rollouts": 16,
+  "task_seed_starts": {
+    "stamp_seal": 2026200000,
+    "turn_switch": 2026210000,
+    "move_playingcard_away": 2026220000,
+    "press_stapler": 2026230000
+  },
+  "seed_stride": 100,
+  "max_seed_candidates": 100,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "task_method_timeout_seconds": 10800,
+  "phase_timeout_seconds": 43200,
+  "selection": "Ascending seeds in predeclared scene intervals; native expert admission and reconstruction only; no policy outcome filtering",
+  "experiment": "New-task fixed-budget transfer and current-physics event collection; no dynamic budget claim",
+  "constant_budgets": {
+    "fixed97": 97,
+    "fixed165": 165
+  },
+  "first_plan_budget": "same as its fixed arm, no forced97 for fixed165",
+  "timing": "Model, diagnostic observer, controller, warmup, and total rollout recorded separately; no deployment speedup claim",
+  "prior_static_tasks_source": "audit_runs/corrected_budget_sr_20261109_v1/TASKS.json",
+  "physical_events": "Current geometry, measured joints and actual contacts; not inferred semantic subtask ground truth",
+  "missed_or_failed": "Retain every admitted scene; runtime errors stop; both-policy failure not evidence budget is irrelevant",
+  "predecessor": "audit_runs/stage_timing_shift_20261118_v1",
+  "reference": "fixed165 is a comparison compute allocation, not ground truth actions or an SR upper bound"
+}

@@ -1,0 +1,8 @@
+{
+  "job": "pt-oit8718w",
+  "state": "RUNNING",
+  "allocated_replicas": 1,
+  "verified": true,
+  "pool": "computing-cluster-01e-02",
+  "scope": "Two Full baselines and six Compile+Graph skips"
+}

@@ -1,0 +1,21 @@
+{
+  "objective": "Spatial visual novelty aligned to action attention; new candidate discovery",
+  "n_states": 12,
+  "counts": {
+    "positive": 2,
+    "harmful": 6,
+    "tie": 4
+  },
+  "additional_simulator_rollouts": 0,
+  "common_prefix_calls": 33,
+  "additional_full_action_blocks": 0,
+  "features": "Layer2 attention location paired with camera-local layer0 visual feature matching",
+  "calibration": [
+    "same current image zero event",
+    "synthetic one-cell motion direction and camera isolation",
+    "32 within-camera fixed-seed permutations"
+  ],
+  "seed": 20261113,
+  "interpretation": "Outcome-selected exploration; no independent validation, no deployment success or latency claim",
+  "max_gpu_seconds": 1200
+}

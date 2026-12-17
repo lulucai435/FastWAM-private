@@ -1,0 +1,31 @@
+{
+  "kind": "postcollection_precision_review_correction",
+  "raw_data_mutated": false,
+  "initial_worker_job": "pt-8yrto9l0",
+  "initial_worker_state": "FAILED after RAW_COMPLETE.json",
+  "original_failure": "direct FP64 probability versus saved FP32 probability exceeded an unprotocolled 5e-6 reviewer comparison (observed 2.2826487449778554e-5 at first failing snapshot)",
+  "correction": "independent NumPy FP32 arithmetic checked against stored FP32 probability at 1e-6; separate FP64 arithmetic and input-specific score-roundoff bound reported; no frozen numerical gate changed",
+  "files": {
+    "frozen_v2_fix1/independent_review.py": "26690bab4c7b39f0d5e32eb0e685e82dec4b6f6bf4a59816debd1dd00d973815",
+    "independent_review_fix2.py": "d6c8e4275b86e97d85543a678d8cc73da78603a9c58b7ee3e28a8b9c65b0dff1",
+    "frozen_v2_fix1/analyze.py": "9a003f24581a82dcb85cb13581917696c02d12b12c309fedba13293cb1b236e5",
+    "report_fix2.py": "027cc806dea3ffc9d2afbef2958a21e36c189099d7a13ae58690d17f3a7ee6ed",
+    "frozen_v2_fix1/completion_audit.py": "d9413d0a7955ea388149fc8bd92f2132e4870eafa68540ddf26fa22bd5cc7e85",
+    "WORKER.log": "3edb6d17b746b7040e58f46ff1a462fbc208f13edcdc3345ca95be088720d8dd",
+    "REVIEW_FIX2.log": "83074d6dd14107a106048dfed70823e74ad8963c3037541f20a2ca0465d987cf",
+    "ANALYSIS.log": "4c6cd1a3f56692d58299c330944a342ee2d309061829d40511f96321e1ce56c4"
+  },
+  "result_sha256": {
+    "RAW_COMPLETE.json": "764efccc9e14fec3c9695f4c724dfb74095a3d5bee59c1186db450d52daf5798",
+    "INDEPENDENT_REVIEW.json": "722a043f7d79b4db403061fcc86c6a685e8fd25888f0bf23be151cec39ff9d21",
+    "ANALYSIS_COMPLETE.json": "2b7858475598df5df808123855381ffeafc3360845cf7a6bd2550191f4256ded",
+    "REPORT.md": "2e7407cbdb8aff7531cbe084f66530b1b426600eac25767a5c49d6b4c3796bbc",
+    "COMPLETION.json": "294858fe25e1c59fff8eaf0a4344dc8d20c5b32a86b67dbf029813f12a4b044a"
+  },
+  "offline_commands": [
+    "OPENBLAS_NUM_THREADS=8 /data/code/FastWAM/.venv/bin/python -u audit_runs/action_head_interaction_20260927_v2/independent_review_fix2.py audit_runs/action_head_interaction_20260927_v2/results_v2",
+    "OPENBLAS_NUM_THREADS=8 MPLCONFIGDIR=/tmp/head-v2-mpl /data/code/FastWAM/.venv/bin/python -u audit_runs/action_head_interaction_20260927_v2/frozen_v2_fix1/analyze.py audit_runs/action_head_interaction_20260927_v2/results_v2",
+    "/data/code/FastWAM/.venv/bin/python audit_runs/action_head_interaction_20260927_v2/report_fix2.py audit_runs/action_head_interaction_20260927_v2/results_v2",
+    "/data/code/FastWAM/.venv/bin/python audit_runs/action_head_interaction_20260927_v2/frozen_v2_fix1/completion_audit.py audit_runs/action_head_interaction_20260927_v2/results_v2"
+  ]
+}

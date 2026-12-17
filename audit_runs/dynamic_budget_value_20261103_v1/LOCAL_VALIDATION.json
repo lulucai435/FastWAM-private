@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "checked_at_utc": "2026-11-03T16:16:39.435914+00:00",
+  "tests": 18,
+  "python_syntax_files": 15,
+  "shell_syntax_passed": true,
+  "counts": {
+    "total": 170,
+    "development": 146,
+    "train": 96,
+    "validation": 48,
+    "test": 24,
+    "test_unseen_phase": 24,
+    "reproduction_gates": 2,
+    "development_tasks": 16,
+    "test_tasks": 6,
+    "development_episodes": 48,
+    "test_episodes": 12,
+    "arms": 11,
+    "new_decoded_observations": 24,
+    "reused_observations": 146,
+    "verified_pin_files": 351
+  },
+  "evidence": {
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/LOCAL_TESTS.log": "17455219baeecf8de5de2fcad9d52f2cd7b62beb78b9dc9e7f39c48d7f1fb3bc",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/FINAL_INPUT_VALIDATION.json": "861c1afed3c9db150e18908353aae32e757f62a6aae0c205898c91bcc4675530",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/TASK_IDENTITY_AUDIT.json": "fd69ba27740010cd54ffd0f7539974a634f6acc5fad7d3d3d094766fab0dd97e",
+    "/data/code/FastWAM/audit_runs/dynamic_budget_value_20261103_v1/TASK_EXPOSURE_CHECK.json": "d77e7d8c449428f45cc0601a04be3d117a2e8fd074699dd591124457209bc5f7"
+  },
+  "gpu_inference_validated": false,
+  "remaining_runtime_gates": [
+    "sealed inputs/source/model identities",
+    "historical Full/G50/G60 exact actions",
+    "native and captured Full exact",
+    "prefix/suffix equals independent fixed-mask execution",
+    "exact33 prefix and actual total/per-step fresh-call counts",
+    "initial noise and reusable prefix unchanged",
+    "frozen selector identity before test",
+    "actual chosen suffix matches fixed candidate and recorded calls"
+  ]
+}

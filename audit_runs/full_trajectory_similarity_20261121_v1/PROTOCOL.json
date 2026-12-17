@@ -1,0 +1,16 @@
+{
+  "states": 457,
+  "episodes": 12,
+  "source": "Same12 calibration dataset episodes, every8 frames from frame0 to last available input; not simulated closed-loop execution",
+  "noise": "torch.randn((1,32,14),CPU generator seed42), identical for all states and budgets",
+  "budget_masks": "Frozen original terminal97 andglobal50/165",
+  "metrics": [
+    "full-path residual cosine30x10x10",
+    "schedule score97/165",
+    "first8 action RMSE versus eagerFull",
+    "firstplan score rank within each trajectory",
+    "firstplan versus laterplans, task-equal aggregate"
+  ],
+  "interpretation": "Offline data trajectories, not the rescued SR canonical scenes. Similarity computation requiresFull and is diagnostic, not free online gate.",
+  "existing_calibration_noise": "Prior36 calibration states used different stored seeds; this scan fixes noise to isolate observation differences"
+}

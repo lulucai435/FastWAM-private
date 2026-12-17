@@ -1,0 +1,20 @@
+{
+  "status": "cpu_and_static_review_passed_gpu_gates_pending",
+  "reviewer": "independent_cpu_contract_review",
+  "scope": "v2 shared main-prefix and independent probe contract using v1 tiny BF16 CPU fixture; no CUDA, GPU compile, CUDA Graph, or job submission",
+  "cpu_checks": {
+    "tests_run": 3,
+    "failures": 0,
+    "errors": 0,
+    "cases": [
+      "11-tensor probe payload and seven-item continuation remain unchanged; two sidecar attentions per feature call, finite 18-feature output, prefix visits exactly 0..29 then 0,1,2",
+      "shared main prefix feeds both diagnostic routes; exchange1/global50 suffix masks match independent fixed ActionLoop exactly and preserve prefix",
+      "runner uses one GraphLoop prefix object, records plain-compiled and graph-replay probe comparisons separately, and atomically checkpoints arrays before numerical gates"
+    ]
+  },
+  "gpu_executed_by_reviewer": false,
+  "limitations": [
+    "CPU fixture cannot validate torch.compile GPU numerics or GraphLoop replay exactness",
+    "full model checkpoint and actual cluster run not exercised"
+  ]
+}

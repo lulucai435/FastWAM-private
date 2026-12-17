@@ -1,0 +1,1612 @@
+{
+  "seed": 20261126,
+  "draws": [
+    {
+      "episodes": {
+        "adjust_bottle": 436,
+        "blocks_ranking_rgb": 1555,
+        "handover_block": 4906,
+        "hanging_mug": 5726,
+        "move_playingcard_away": 8098,
+        "pick_dual_bottles": 10585,
+        "place_a2b_left": 11147,
+        "place_a2b_right": 11738,
+        "place_bread_skillet": 12788,
+        "place_container_plate": 15313,
+        "place_phone_stand": 19450,
+        "stamp_seal": 26594
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 487,
+        "blocks_ranking_rgb": 1555,
+        "click_alarmclock": 2542,
+        "handover_block": 4891,
+        "move_can_pot": 6702,
+        "place_a2b_right": 11742,
+        "place_can_basket": 14149,
+        "place_cans_plasticbox": 14671,
+        "place_object_stand": 19118,
+        "shake_bottle": 23275,
+        "stack_bowls_three": 25755,
+        "stamp_seal": 26549
+      },
+      "relocations": 4,
+      "change_cells": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "gain_over_reference": 0.0002586179309673753
+    },
+    {
+      "episodes": {
+        "hanging_mug": 5714,
+        "lift_pot": 6246,
+        "move_pillbottle_pad": 7351,
+        "pick_diverse_bottles": 10305,
+        "place_can_basket": 14149,
+        "place_cans_plasticbox": 14805,
+        "place_empty_cup": 16038,
+        "place_mouse_pad": 17230,
+        "place_object_scale": 18418,
+        "rotate_qrcode": 22475,
+        "shake_bottle_horizontally": 23850,
+        "stack_blocks_two": 25269
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_alarmclock": 2543,
+        "move_can_pot": 6869,
+        "pick_dual_bottles": 10876,
+        "place_bread_skillet": 13058,
+        "place_container_plate": 15226,
+        "place_dual_shoes": 15859,
+        "place_fan": 16691,
+        "place_object_basket": 17631,
+        "place_object_stand": 18985,
+        "place_phone_stand": 19362,
+        "place_shoe": 20133,
+        "rotate_qrcode": 22088
+      },
+      "relocations": 3,
+      "change_cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          20
+        ]
+      ],
+      "gain_over_reference": 0.0005320459604263306
+    },
+    {
+      "episodes": {
+        "click_bell": 2966,
+        "handover_block": 4919,
+        "lift_pot": 6297,
+        "move_can_pot": 6706,
+        "move_pillbottle_pad": 7487,
+        "open_microwave": 9663,
+        "place_burger_fries": 13623,
+        "place_cans_plasticbox": 14805,
+        "place_mouse_pad": 17445,
+        "put_object_cabinet": 21618,
+        "shake_bottle_horizontally": 23831,
+        "stack_blocks_two": 25142
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_alarmclock": 2625,
+        "hanging_mug": 5729,
+        "lift_pot": 6163,
+        "move_stapler_pad": 8741,
+        "pick_diverse_bottles": 10214,
+        "pick_dual_bottles": 10549,
+        "place_a2b_right": 11785,
+        "place_fan": 17011,
+        "place_mouse_pad": 17230,
+        "place_object_scale": 18511,
+        "place_shoe": 20033,
+        "stack_blocks_two": 25269
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 1075,
+        "blocks_ranking_rgb": 1555,
+        "click_alarmclock": 2724,
+        "grab_roller": 4273,
+        "handover_mic": 5019,
+        "lift_pot": 6522,
+        "place_can_basket": 14288,
+        "place_container_plate": 15176,
+        "rotate_qrcode": 22288,
+        "stack_bowls_two": 26197,
+        "stamp_seal": 26549,
+        "turn_switch": 27342
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 127,
+        "blocks_ranking_size": 1665,
+        "click_alarmclock": 2724,
+        "dump_bin_bigbin": 3772,
+        "grab_roller": 4273,
+        "lift_pot": 6522,
+        "place_container_plate": 15313,
+        "put_object_cabinet": 21755,
+        "rotate_qrcode": 22342,
+        "stack_blocks_two": 25235,
+        "stack_bowls_three": 25476,
+        "turn_switch": 27428
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "dump_bin_bigbin": 3721,
+        "open_microwave": 9860,
+        "place_bread_basket": 12375,
+        "place_dual_shoes": 15574,
+        "place_empty_cup": 16279,
+        "place_fan": 16691,
+        "place_mouse_pad": 17103,
+        "place_object_scale": 18242,
+        "put_object_cabinet": 21944,
+        "stack_blocks_three": 24615,
+        "stack_blocks_two": 25169,
+        "stack_bowls_three": 25353
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_alarmclock": 2724,
+        "grab_roller": 4053,
+        "move_can_pot": 6681,
+        "move_stapler_pad": 8741,
+        "pick_diverse_bottles": 10114,
+        "place_a2b_right": 11671,
+        "place_container_plate": 15098,
+        "place_empty_cup": 16349,
+        "place_object_basket": 17846,
+        "place_object_stand": 18702,
+        "stack_blocks_three": 24643,
+        "stack_blocks_two": 24915
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_rgb": 1555,
+        "grab_roller": 4351,
+        "move_pillbottle_pad": 7394,
+        "pick_diverse_bottles": 10114,
+        "place_bread_basket": 12520,
+        "place_bread_skillet": 13148,
+        "place_dual_shoes": 15859,
+        "place_object_stand": 18971,
+        "rotate_qrcode": 22224,
+        "shake_bottle": 23254,
+        "stack_blocks_two": 24989,
+        "stack_bowls_three": 25567
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 1027,
+        "blocks_ranking_size": 1687,
+        "click_alarmclock": 2260,
+        "grab_roller": 4349,
+        "handover_mic": 5002,
+        "open_microwave": 9438,
+        "place_bread_skillet": 12746,
+        "place_cans_plasticbox": 14805,
+        "place_object_scale": 18418,
+        "put_object_cabinet": 21944,
+        "shake_bottle": 23349,
+        "turn_switch": 27342
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "dump_bin_bigbin": 3721,
+        "grab_roller": 4351,
+        "move_playingcard_away": 8098,
+        "move_stapler_pad": 8593,
+        "place_bread_skillet": 13058,
+        "place_burger_fries": 13640,
+        "place_can_basket": 14191,
+        "place_mouse_pad": 17452,
+        "put_bottles_dustbin": 21026,
+        "put_object_cabinet": 21692,
+        "scan_object": 22757,
+        "stack_bowls_two": 26191
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "dump_bin_bigbin": 3505,
+        "move_pillbottle_pad": 7351,
+        "move_stapler_pad": 8593,
+        "place_a2b_left": 11009,
+        "place_a2b_right": 11738,
+        "place_bread_skillet": 12972,
+        "place_burger_fries": 13713,
+        "place_fan": 17036,
+        "place_mouse_pad": 17445,
+        "press_stapler": 20498,
+        "put_bottles_dustbin": 21364,
+        "stack_bowls_three": 25708
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_size": 1928,
+        "dump_bin_bigbin": 3411,
+        "open_laptop": 9103,
+        "open_microwave": 9663,
+        "pick_diverse_bottles": 10213,
+        "pick_dual_bottles": 10585,
+        "place_a2b_right": 11785,
+        "place_cans_plasticbox": 14671,
+        "place_container_plate": 15226,
+        "shake_bottle_horizontally": 23693,
+        "stack_blocks_two": 24915,
+        "stack_bowls_two": 26051
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_alarmclock": 2724,
+        "dump_bin_bigbin": 3408,
+        "grab_roller": 4333,
+        "lift_pot": 6246,
+        "place_burger_fries": 13399,
+        "place_can_basket": 14288,
+        "place_mouse_pad": 17111,
+        "put_bottles_dustbin": 21364,
+        "put_object_cabinet": 21638,
+        "shake_bottle_horizontally": 23676,
+        "stamp_seal": 26669,
+        "turn_switch": 27342
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 788,
+        "hanging_mug": 5618,
+        "lift_pot": 6223,
+        "move_pillbottle_pad": 7487,
+        "open_microwave": 9778,
+        "place_bread_basket": 12375,
+        "place_burger_fries": 13560,
+        "place_dual_shoes": 15460,
+        "place_phone_stand": 19470,
+        "put_object_cabinet": 21613,
+        "scan_object": 22589,
+        "stack_blocks_two": 24915
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 1027,
+        "click_alarmclock": 2543,
+        "grab_roller": 4333,
+        "handover_mic": 5444,
+        "lift_pot": 6223,
+        "move_can_pot": 6706,
+        "place_cans_plasticbox": 14416,
+        "place_object_scale": 18286,
+        "place_shoe": 19933,
+        "put_object_cabinet": 21638,
+        "rotate_qrcode": 22224,
+        "scan_object": 22894
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 436,
+        "click_bell": 3105,
+        "dump_bin_bigbin": 3772,
+        "hanging_mug": 5603,
+        "place_can_basket": 14174,
+        "place_container_plate": 14894,
+        "place_mouse_pad": 17111,
+        "rotate_qrcode": 22475,
+        "shake_bottle_horizontally": 23943,
+        "stack_blocks_three": 24502,
+        "stack_bowls_two": 25868,
+        "turn_switch": 27428
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_bell": 2786,
+        "handover_mic": 5496,
+        "move_stapler_pad": 8741,
+        "pick_diverse_bottles": 10305,
+        "place_burger_fries": 13713,
+        "place_cans_plasticbox": 14316,
+        "place_container_plate": 15237,
+        "place_object_basket": 17814,
+        "place_shoe": 20133,
+        "shake_bottle_horizontally": 23676,
+        "stack_blocks_three": 24643,
+        "stamp_seal": 26795
+      },
+      "relocations": 1,
+      "change_cells": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "gain_over_reference": 0.00047955579231029333
+    },
+    {
+      "episodes": {
+        "click_bell": 3024,
+        "grab_roller": 4392,
+        "lift_pot": 6163,
+        "pick_diverse_bottles": 10308,
+        "place_burger_fries": 13399,
+        "place_dual_shoes": 15495,
+        "place_shoe": 20271,
+        "put_bottles_dustbin": 21364,
+        "scan_object": 23079,
+        "shake_bottle": 23254,
+        "shake_bottle_horizontally": 23982,
+        "stamp_seal": 26919
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 714,
+        "blocks_ranking_rgb": 1512,
+        "grab_roller": 4392,
+        "hanging_mug": 5562,
+        "move_stapler_pad": 8699,
+        "pick_dual_bottles": 10549,
+        "place_a2b_left": 11361,
+        "place_burger_fries": 13399,
+        "place_object_scale": 18212,
+        "place_object_stand": 18985,
+        "rotate_qrcode": 22288,
+        "turn_switch": 27306
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 788,
+        "move_stapler_pad": 8389,
+        "open_microwave": 9438,
+        "place_burger_fries": 13623,
+        "place_can_basket": 13952,
+        "place_cans_plasticbox": 14586,
+        "place_dual_shoes": 15920,
+        "place_object_stand": 19118,
+        "scan_object": 22757,
+        "shake_bottle": 23393,
+        "shake_bottle_horizontally": 23982,
+        "turn_switch": 27342
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 796,
+        "click_alarmclock": 2543,
+        "move_playingcard_away": 8026,
+        "place_a2b_left": 11361,
+        "place_a2b_right": 11738,
+        "place_burger_fries": 13716,
+        "place_fan": 16616,
+        "put_object_cabinet": 21475,
+        "scan_object": 23079,
+        "stack_blocks_three": 24615,
+        "stamp_seal": 26669,
+        "turn_switch": 27196
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 4,
+        "beat_block_hammer": 1025,
+        "handover_block": 4906,
+        "move_pillbottle_pad": 7351,
+        "move_stapler_pad": 8741,
+        "open_laptop": 9253,
+        "pick_diverse_bottles": 10214,
+        "place_burger_fries": 13623,
+        "place_container_plate": 15256,
+        "put_bottles_dustbin": 21026,
+        "shake_bottle_horizontally": 23676,
+        "stack_blocks_three": 24502
+      },
+      "relocations": 4,
+      "change_cells": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "gain_over_reference": 0.00010675854156261266
+    },
+    {
+      "episodes": {
+        "blocks_ranking_size": 1741,
+        "click_alarmclock": 2543,
+        "click_bell": 2786,
+        "dump_bin_bigbin": 3505,
+        "move_pillbottle_pad": 7351,
+        "place_a2b_right": 11807,
+        "scan_object": 22757,
+        "shake_bottle": 23600,
+        "shake_bottle_horizontally": 23776,
+        "stack_blocks_three": 24246,
+        "stack_bowls_three": 25594,
+        "stamp_seal": 26669
+      },
+      "relocations": 2,
+      "change_cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "gain_over_reference": 0.00028975639077089
+    },
+    {
+      "episodes": {
+        "blocks_ranking_rgb": 1509,
+        "click_bell": 3299,
+        "dump_bin_bigbin": 3431,
+        "hanging_mug": 5729,
+        "lift_pot": 6522,
+        "move_pillbottle_pad": 7487,
+        "open_laptop": 9253,
+        "put_bottles_dustbin": 21389,
+        "put_object_cabinet": 21638,
+        "rotate_qrcode": 22088,
+        "shake_bottle_horizontally": 23982,
+        "turn_switch": 27437
+      },
+      "relocations": 4,
+      "change_cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "gain_over_reference": 5.8434075754121295e-05
+    },
+    {
+      "episodes": {
+        "click_alarmclock": 2542,
+        "grab_roller": 4043,
+        "handover_mic": 5002,
+        "hanging_mug": 5578,
+        "lift_pot": 6246,
+        "move_stapler_pad": 8699,
+        "pick_diverse_bottles": 10347,
+        "place_bread_basket": 12533,
+        "place_bread_skillet": 12689,
+        "place_burger_fries": 13716,
+        "press_stapler": 20710,
+        "stack_blocks_three": 24615
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_bell": 3259,
+        "dump_bin_bigbin": 3408,
+        "handover_mic": 5199,
+        "move_playingcard_away": 8025,
+        "open_microwave": 9438,
+        "place_bread_basket": 12235,
+        "place_empty_cup": 16349,
+        "place_fan": 17036,
+        "place_mouse_pad": 17445,
+        "rotate_qrcode": 22256,
+        "stack_bowls_three": 25567,
+        "stamp_seal": 26919
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_bell": 3299,
+        "dump_bin_bigbin": 3411,
+        "grab_roller": 4017,
+        "hanging_mug": 5714,
+        "move_can_pot": 6894,
+        "pick_dual_bottles": 10549,
+        "place_a2b_left": 11092,
+        "place_bread_basket": 12520,
+        "place_burger_fries": 13689,
+        "shake_bottle": 23254,
+        "shake_bottle_horizontally": 23776,
+        "stack_blocks_two": 25235
+      },
+      "relocations": 2,
+      "change_cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "gain_over_reference": 0.00011380844648556376
+    },
+    {
+      "episodes": {
+        "blocks_ranking_size": 1741,
+        "handover_block": 4919,
+        "handover_mic": 5043,
+        "move_stapler_pad": 8593,
+        "open_laptop": 9037,
+        "pick_dual_bottles": 10846,
+        "place_a2b_right": 12092,
+        "place_bread_basket": 12177,
+        "place_cans_plasticbox": 14586,
+        "press_stapler": 20899,
+        "scan_object": 22732,
+        "shake_bottle_horizontally": 23982
+      },
+      "relocations": 3,
+      "change_cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          20
+        ]
+      ],
+      "gain_over_reference": 0.0005666034089131244
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 1027,
+        "blocks_ranking_size": 2178,
+        "click_alarmclock": 2724,
+        "move_pillbottle_pad": 7514,
+        "move_stapler_pad": 8527,
+        "place_bread_basket": 12235,
+        "place_cans_plasticbox": 14805,
+        "place_empty_cup": 16429,
+        "place_object_basket": 17905,
+        "place_shoe": 20159,
+        "scan_object": 23079,
+        "stack_blocks_three": 24502
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_rgb": 1509,
+        "click_alarmclock": 2724,
+        "grab_roller": 4053,
+        "handover_block": 4888,
+        "open_laptop": 9064,
+        "open_microwave": 9799,
+        "place_a2b_right": 11738,
+        "place_burger_fries": 13640,
+        "place_mouse_pad": 17103,
+        "place_object_basket": 17819,
+        "place_object_stand": 18702,
+        "place_phone_stand": 19263
+      },
+      "relocations": 4,
+      "change_cells": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "gain_over_reference": 0.0004889633920015513
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 473,
+        "dump_bin_bigbin": 3410,
+        "grab_roller": 4351,
+        "handover_block": 4891,
+        "lift_pot": 6444,
+        "pick_dual_bottles": 10585,
+        "place_a2b_right": 11797,
+        "place_container_plate": 15237,
+        "place_dual_shoes": 15859,
+        "place_mouse_pad": 17095,
+        "stack_bowls_three": 25708,
+        "stack_bowls_two": 25868
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_size": 2091,
+        "handover_block": 4906,
+        "move_can_pot": 6702,
+        "pick_diverse_bottles": 10214,
+        "pick_dual_bottles": 10482,
+        "place_container_plate": 15237,
+        "place_object_basket": 17819,
+        "put_bottles_dustbin": 21249,
+        "rotate_qrcode": 22031,
+        "stack_blocks_three": 24480,
+        "stack_blocks_two": 25216,
+        "stack_bowls_two": 26051
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "hanging_mug": 5562,
+        "move_pillbottle_pad": 7514,
+        "open_microwave": 9596,
+        "pick_diverse_bottles": 10400,
+        "pick_dual_bottles": 10876,
+        "place_a2b_left": 11038,
+        "place_can_basket": 13813,
+        "place_container_plate": 15098,
+        "press_stapler": 20717,
+        "put_object_cabinet": 21618,
+        "stack_blocks_two": 24989,
+        "turn_switch": 27306
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "grab_roller": 4333,
+        "handover_block": 4919,
+        "move_can_pot": 6894,
+        "place_bread_basket": 12177,
+        "place_empty_cup": 16429,
+        "place_fan": 17036,
+        "press_stapler": 20832,
+        "put_object_cabinet": 21692,
+        "rotate_qrcode": 22256,
+        "stack_blocks_two": 25142,
+        "stack_bowls_three": 25476,
+        "stamp_seal": 26690
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 714,
+        "blocks_ranking_size": 1741,
+        "handover_block": 4891,
+        "open_laptop": 9062,
+        "place_a2b_right": 11742,
+        "place_bread_skillet": 12738,
+        "place_dual_shoes": 15460,
+        "place_object_stand": 18889,
+        "place_shoe": 20133,
+        "press_stapler": 20516,
+        "scan_object": 22757,
+        "shake_bottle_horizontally": 23776
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "grab_roller": 4043,
+        "handover_block": 4891,
+        "move_can_pot": 7081,
+        "move_stapler_pad": 8389,
+        "place_a2b_right": 11738,
+        "place_bread_skillet": 12689,
+        "place_burger_fries": 13536,
+        "place_fan": 16524,
+        "place_mouse_pad": 17230,
+        "place_object_basket": 17631,
+        "scan_object": 22894,
+        "stack_blocks_two": 24915
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_bell": 2966,
+        "move_can_pot": 6702,
+        "move_pillbottle_pad": 7342,
+        "move_stapler_pad": 8593,
+        "open_laptop": 9157,
+        "place_a2b_right": 11738,
+        "place_dual_shoes": 15790,
+        "place_shoe": 20271,
+        "rotate_qrcode": 22088,
+        "shake_bottle": 23601,
+        "shake_bottle_horizontally": 23676,
+        "stack_blocks_two": 24989
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_size": 2091,
+        "handover_block": 4919,
+        "handover_mic": 5392,
+        "place_bread_skillet": 12746,
+        "place_object_basket": 17779,
+        "place_shoe": 19933,
+        "press_stapler": 20498,
+        "scan_object": 22976,
+        "stack_blocks_two": 25169,
+        "stack_bowls_three": 25512,
+        "stamp_seal": 26549,
+        "turn_switch": 27306
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 487,
+        "blocks_ranking_rgb": 1509,
+        "click_alarmclock": 2669,
+        "click_bell": 2960,
+        "handover_mic": 5444,
+        "pick_diverse_bottles": 10308,
+        "place_a2b_left": 11038,
+        "place_a2b_right": 11742,
+        "place_bread_skillet": 13058,
+        "place_fan": 16691,
+        "place_mouse_pad": 17230,
+        "stack_blocks_three": 24502
+      },
+      "relocations": 2,
+      "change_cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "gain_over_reference": 0.00016734169588517034
+    },
+    {
+      "episodes": {
+        "blocks_ranking_size": 2178,
+        "click_alarmclock": 2643,
+        "click_bell": 3299,
+        "handover_mic": 5392,
+        "place_bread_basket": 12167,
+        "place_mouse_pad": 17230,
+        "place_object_scale": 18212,
+        "place_object_stand": 18702,
+        "press_stapler": 20519,
+        "put_object_cabinet": 21944,
+        "scan_object": 23079,
+        "stack_bowls_three": 25476
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_rgb": 1218,
+        "click_alarmclock": 2543,
+        "handover_mic": 5435,
+        "lift_pot": 6297,
+        "pick_dual_bottles": 10876,
+        "place_a2b_left": 11147,
+        "place_bread_basket": 12375,
+        "place_cans_plasticbox": 14671,
+        "place_object_stand": 18889,
+        "put_object_cabinet": 21618,
+        "stack_blocks_three": 24502,
+        "stack_blocks_two": 25235
+      },
+      "relocations": 4,
+      "change_cells": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "gain_over_reference": 9.526312351226807e-05
+    },
+    {
+      "episodes": {
+        "blocks_ranking_size": 1665,
+        "lift_pot": 6522,
+        "move_can_pot": 6702,
+        "open_microwave": 9860,
+        "pick_dual_bottles": 10876,
+        "place_bread_basket": 12108,
+        "place_burger_fries": 13623,
+        "place_cans_plasticbox": 14306,
+        "place_mouse_pad": 17452,
+        "place_phone_stand": 19450,
+        "place_shoe": 20271,
+        "shake_bottle_horizontally": 23776
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 1075,
+        "blocks_ranking_rgb": 1418,
+        "click_alarmclock": 2724,
+        "handover_block": 4805,
+        "hanging_mug": 5729,
+        "place_cans_plasticbox": 14568,
+        "place_dual_shoes": 15825,
+        "place_object_basket": 17819,
+        "put_bottles_dustbin": 21249,
+        "rotate_qrcode": 22088,
+        "stack_blocks_three": 24480,
+        "stack_bowls_three": 25594
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_rgb": 1555,
+        "blocks_ranking_size": 1928,
+        "click_alarmclock": 2724,
+        "click_bell": 3105,
+        "move_can_pot": 6894,
+        "pick_diverse_bottles": 10305,
+        "place_a2b_left": 11162,
+        "place_bread_skillet": 13148,
+        "place_burger_fries": 13623,
+        "press_stapler": 20710,
+        "put_object_cabinet": 21475,
+        "stack_bowls_two": 26051
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_rgb": 1218,
+        "blocks_ranking_size": 1665,
+        "lift_pot": 6141,
+        "move_can_pot": 6894,
+        "place_bread_skillet": 12689,
+        "place_cans_plasticbox": 14416,
+        "place_fan": 17011,
+        "place_mouse_pad": 17445,
+        "put_bottles_dustbin": 21031,
+        "shake_bottle": 23349,
+        "stack_blocks_three": 24669,
+        "stamp_seal": 26903
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 4,
+        "click_alarmclock": 2542,
+        "handover_block": 4805,
+        "open_laptop": 9037,
+        "open_microwave": 9778,
+        "place_bread_skillet": 12746,
+        "place_container_plate": 15176,
+        "place_mouse_pad": 17230,
+        "scan_object": 22894,
+        "stack_blocks_three": 24555,
+        "stack_blocks_two": 25142,
+        "stack_bowls_three": 25353
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 127,
+        "click_alarmclock": 2260,
+        "click_bell": 3013,
+        "move_can_pot": 6793,
+        "move_playingcard_away": 8012,
+        "open_microwave": 9860,
+        "pick_diverse_bottles": 10114,
+        "place_a2b_right": 12092,
+        "place_bread_basket": 12375,
+        "place_dual_shoes": 15790,
+        "put_object_cabinet": 21501,
+        "stack_bowls_two": 26165
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 796,
+        "open_microwave": 9860,
+        "place_bread_skillet": 12972,
+        "place_burger_fries": 13560,
+        "place_dual_shoes": 15574,
+        "place_shoe": 20159,
+        "rotate_qrcode": 22342,
+        "shake_bottle": 23393,
+        "shake_bottle_horizontally": 23776,
+        "stack_blocks_two": 25142,
+        "stack_bowls_three": 25476,
+        "stamp_seal": 26594
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "dump_bin_bigbin": 3411,
+        "move_stapler_pad": 8593,
+        "open_microwave": 9778,
+        "place_bread_skillet": 12788,
+        "place_can_basket": 14288,
+        "place_container_plate": 15313,
+        "place_empty_cup": 16307,
+        "place_object_scale": 18593,
+        "put_bottles_dustbin": 21026,
+        "stack_blocks_three": 24748,
+        "stack_blocks_two": 25216,
+        "turn_switch": 27437
+      },
+      "relocations": 4,
+      "change_cells": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "gain_over_reference": 0.001727476716041565
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 1027,
+        "grab_roller": 4017,
+        "hanging_mug": 5864,
+        "move_stapler_pad": 8672,
+        "place_a2b_right": 11671,
+        "place_bread_basket": 12533,
+        "place_bread_skillet": 12689,
+        "place_burger_fries": 13640,
+        "place_container_plate": 15237,
+        "place_fan": 16691,
+        "scan_object": 23073,
+        "stamp_seal": 26690
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 290,
+        "blocks_ranking_rgb": 1521,
+        "blocks_ranking_size": 1741,
+        "click_alarmclock": 2543,
+        "grab_roller": 4273,
+        "move_pillbottle_pad": 7342,
+        "pick_dual_bottles": 10521,
+        "place_fan": 16616,
+        "place_object_scale": 18212,
+        "press_stapler": 20899,
+        "shake_bottle_horizontally": 23776,
+        "turn_switch": 27437
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 290,
+        "blocks_ranking_size": 1799,
+        "click_alarmclock": 2669,
+        "handover_mic": 5199,
+        "place_a2b_left": 11147,
+        "place_a2b_right": 11807,
+        "place_bread_basket": 12262,
+        "place_can_basket": 13952,
+        "place_cans_plasticbox": 14671,
+        "place_object_basket": 17905,
+        "put_bottles_dustbin": 21249,
+        "rotate_qrcode": 22342
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 290,
+        "beat_block_hammer": 796,
+        "blocks_ranking_rgb": 1418,
+        "place_fan": 17049,
+        "place_object_scale": 18593,
+        "place_object_stand": 18971,
+        "rotate_qrcode": 22288,
+        "shake_bottle": 23275,
+        "shake_bottle_horizontally": 23895,
+        "stack_blocks_two": 25269,
+        "stack_bowls_three": 25708,
+        "stack_bowls_two": 25868
+      },
+      "relocations": 6,
+      "change_cells": [
+        [
+          2,
+          6
+        ],
+        [
+          2,
+          7
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          20
+        ],
+        [
+          5,
+          3
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          20
+        ],
+        [
+          7,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          20
+        ],
+        [
+          8,
+          3
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "gain_over_reference": 0.001531889041245904
+    },
+    {
+      "episodes": {
+        "adjust_bottle": 163,
+        "dump_bin_bigbin": 3721,
+        "hanging_mug": 5714,
+        "place_a2b_right": 11742,
+        "place_bread_basket": 12167,
+        "place_object_basket": 17814,
+        "put_bottles_dustbin": 21249,
+        "scan_object": 22732,
+        "shake_bottle": 23393,
+        "shake_bottle_horizontally": 23831,
+        "stack_bowls_two": 25891,
+        "stamp_seal": 26549
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "click_alarmclock": 2591,
+        "dump_bin_bigbin": 3829,
+        "open_microwave": 9799,
+        "pick_dual_bottles": 10521,
+        "place_a2b_right": 11807,
+        "place_bread_basket": 12520,
+        "place_container_plate": 15399,
+        "put_object_cabinet": 21944,
+        "rotate_qrcode": 22288,
+        "stack_blocks_two": 25142,
+        "stack_bowls_three": 25708,
+        "stack_bowls_two": 26051
+      },
+      "relocations": 2,
+      "change_cells": [
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "gain_over_reference": 0.0004295474953437406
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 1025,
+        "click_bell": 2966,
+        "grab_roller": 4053,
+        "lift_pot": 6141,
+        "move_pillbottle_pad": 7394,
+        "open_microwave": 9799,
+        "place_mouse_pad": 17103,
+        "put_object_cabinet": 21944,
+        "shake_bottle": 23500,
+        "stack_blocks_three": 24669,
+        "stack_blocks_two": 25235,
+        "turn_switch": 27272
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "move_can_pot": 6869,
+        "move_stapler_pad": 8732,
+        "pick_diverse_bottles": 10347,
+        "place_can_basket": 13813,
+        "place_cans_plasticbox": 14306,
+        "place_empty_cup": 16038,
+        "place_object_basket": 17631,
+        "place_object_stand": 18971,
+        "place_shoe": 19933,
+        "put_bottles_dustbin": 21031,
+        "scan_object": 23079,
+        "shake_bottle": 23500
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 714,
+        "click_alarmclock": 2542,
+        "click_bell": 3105,
+        "lift_pot": 6163,
+        "pick_dual_bottles": 10482,
+        "place_a2b_left": 11015,
+        "place_cans_plasticbox": 14671,
+        "place_container_plate": 15313,
+        "place_object_scale": 18593,
+        "place_object_stand": 18889,
+        "shake_bottle_horizontally": 23850,
+        "stack_bowls_three": 25755
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "beat_block_hammer": 1025,
+        "click_alarmclock": 2669,
+        "lift_pot": 6057,
+        "open_laptop": 9037,
+        "open_microwave": 9438,
+        "pick_diverse_bottles": 10400,
+        "place_bread_basket": 12108,
+        "place_empty_cup": 16103,
+        "place_fan": 17049,
+        "place_object_basket": 17718,
+        "place_object_scale": 18418,
+        "stack_blocks_two": 25086
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "dump_bin_bigbin": 3431,
+        "move_pillbottle_pad": 7394,
+        "open_laptop": 9157,
+        "open_microwave": 9596,
+        "pick_diverse_bottles": 10305,
+        "place_burger_fries": 13640,
+        "place_fan": 16714,
+        "place_phone_stand": 19688,
+        "press_stapler": 20498,
+        "put_object_cabinet": 21944,
+        "scan_object": 22976,
+        "stack_bowls_three": 25567
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    },
+    {
+      "episodes": {
+        "blocks_ranking_size": 1687,
+        "click_alarmclock": 2543,
+        "dump_bin_bigbin": 3772,
+        "handover_block": 4805,
+        "move_playingcard_away": 7838,
+        "pick_dual_bottles": 10877,
+        "place_a2b_left": 11361,
+        "place_can_basket": 13952,
+        "place_fan": 16524,
+        "place_object_basket": 17779,
+        "place_phone_stand": 19491,
+        "shake_bottle": 23275
+      },
+      "relocations": 0,
+      "change_cells": [],
+      "gain_over_reference": 0.0
+    }
+  ],
+  "relocations": {
+    "0": 50,
+    "1": 1,
+    "2": 4,
+    "3": 2,
+    "4": 6,
+    "6": 1
+  },
+  "conditions": "12 of the 50 tasks, 1 of 8 episodes per task, all 3 states per episode",
+  "constraints": {
+    "total_calls": 97,
+    "prefix_layers": 3,
+    "require_step_coverage": true,
+    "terminal_anchor": true,
+    "require_optimal": true,
+    "time_limit_seconds": 300.0
+  }
+}

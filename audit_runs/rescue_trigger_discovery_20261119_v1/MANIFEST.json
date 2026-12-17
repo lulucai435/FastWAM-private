@@ -1,0 +1,22 @@
+{
+  "files": {
+    "CANDIDATE_STATES.csv": "f970ba7a48f7a4a9a560cdb5176bff488f1eca2b6e678abcf52537057298f91b",
+    "PAIRS.json": "9ebd9d32039dee9d2d403af8d53d2b7d5130a90d6d9b6b907e058b03f29a63a5",
+    "PROTOCOL.json": "3711c77a5b32622b1d3ea55c577c33d44372d504022c0707aa57d8530af1ca24",
+    "REPORT_ZH.md": "b1789236e55e1cfa53f5af0ad736047a59fbd96decf397908077f9bd3cd11bef",
+    "RESULTS.json": "fbf96bdaa57401ee4fe9ded5d21dc2d8be2bcbc784f234e18e6f466dad9ccf28",
+    "build_pairs.py": "8c4ef52816917a557ff8b98958890ce9b1c38953b13ecf12fff1c05515d0fb5b",
+    "evaluate.py": "4d9ad7686f786d6c036a2b83d730a480b4703e150e6e76796e227062053d8dfb",
+    "features.py": "b38b3b677502e05199588b38147aa34b6ad0d1a423eb2e0c0234c4a87bc67d57",
+    "freeze_window_predictions.py": "1e9b198409c46e0b4d25e6d827f8594e937a74f251c9b6fc196996a6f48b596a",
+    "round1/CANDIDATE_STATES.csv": "9d6ace6e828b8bdc5466774029a41ad0422441a700b49693282e92b927f2b6dd",
+    "round1/PAIRS.json": "18b45ed865c488714989f05c0cdcd8d9b509098f0753cc9cd30d0127e6cb49d7",
+    "round1/PROTOCOL.json": "f28aa01c9a845d85bf46ce39cf8cd7fa69ed2614968c1c87b077d3cc4d4b9f9f",
+    "round1/REPORT_ZH.md": "f503e4ae2808d35059873db6fe9042434dad38875c40d39de7323ed092488f7b",
+    "round1/RESULTS.json": "4761fd49d89fbcf8e89a7b57e9e480a7aefb62f1e12e1b614441b6f50f62a9bc",
+    "round1/evaluate.py": "713ea3cb7933686a86b3ee4b7286fd2f976eba0864553d2b9a242d21aa638776",
+    "round1/features.py": "353fbdba6377ddc8424480a71e7a79b8a844c56d8bbd45837c9883710f76175b",
+    "score_window_predictions.py": "ff3c39f7b5e6ee77e7db55e4ae63303e6605e8bed198c3079d52f74ebaaaf0ed",
+    "test_analysis.py": "fe98ebc4387ac8a624632cb3ac89ea14eeb1d8de41a93d128f400bb26963987b"
+  }
+}

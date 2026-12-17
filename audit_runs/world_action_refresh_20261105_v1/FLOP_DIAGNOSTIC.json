@@ -1,0 +1,9 @@
+{
+  "action_qkv": 603979776,
+  "self_attention_output_projection": 201326592,
+  "ffn_two_linear": 536870912,
+  "joint_qk_and_pv": 59768832,
+  "world_qk_and_pv": 47185920,
+  "core_denominator_without_context": 1401946112,
+  "world_fraction_of_that_denominator": 0.033657442034405384
+}

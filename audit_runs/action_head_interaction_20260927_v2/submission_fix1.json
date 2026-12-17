@@ -1,0 +1,10 @@
+{
+  "job_id": "pt-8yrto9l0",
+  "display_name": "fastwam-action-head-interaction-0927-v2-fix1",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "command": "bash /data/code/FastWAM/audit_runs/action_head_interaction_20260927_v2/frozen_v2_fix1/run.sh",
+  "harness_manifest_sha256": "76192916cff5614d60c3fbacf4e0e16c8e7a275b1d505dc1cd98f81f1d5719f1",
+  "submitted_at_utc": "2026-09-27T07:42:17.260819+00:00",
+  "predecessor_failed_job": "pt-z8rztyll"
+}

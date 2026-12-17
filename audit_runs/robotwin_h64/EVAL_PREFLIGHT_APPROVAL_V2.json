@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "ok，你可以用现在这个ckpt跑下eval，但是我觉得可能还是需要至少训练1个epoch",
+  "scope": "One revised submission of the same single-GPU Spot two-hour evaluation preflight using stage1 step100 checkpoint. Full-weight KV/tail audit plus H32/H64 click_alarmclock clean/randomized four rollouts. Environment transport fix only; no automatic retry or full-epoch training allocation.",
+  "plan_file": "audit_runs/robotwin_h64/EVAL_PREFLIGHT_PLAN_V2.json",
+  "plan_sha256": "ab75ceb8023f4f0a17a107a5b2ce46d3eee6abdc9312e4f54e64cfb28d101394",
+  "submission_attempt_limit": 1
+}

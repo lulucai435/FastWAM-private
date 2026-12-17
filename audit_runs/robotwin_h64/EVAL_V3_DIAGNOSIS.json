@@ -1,0 +1,30 @@
+{
+  "job_id": "pt-6zmtcjbx",
+  "platform_state": "FAILED",
+  "authoritative_recheck": "SCO profile loop jobs describe in share-space-01e confirmed FAILED on continuation",
+  "completed_stage": "Full-weight H64 KV/tail audit passed",
+  "prior_audit_evidence": "gpu_eval_preflight_v3_spot/prior_audit/result.json",
+  "action_equivalence": {"rmse": 0.0, "max_abs": 0.0, "bitwise_equal": true},
+  "tail_shape": [40, 14],
+  "future_slots": 4,
+  "future_kv_scope": "Noisy sigma1 one-pass future KV, not denoised future predictions or evidence of prior usefulness",
+  "rollouts_completed": 0,
+  "failure_stage": "H32 clean simulator import before any rollout",
+  "fatal_error": "ModuleNotFoundError: No module named h5py",
+  "nonfatal_warning": "SAPIEN Vulkan ICD discovery warning; GPU rendering remains unverified",
+  "local_remediation": {
+    "package": "h5py==3.14.0",
+    "source": "https://pypi.org/project/h5py/3.14.0/",
+    "directory": "/data/code/FastWAM/data/robotwin_h64_assets/runtime_extra_deps_v1",
+    "record_sha256": "432af7cddaba98010c3b19641aab752aa6b80827488dccc86ffe8ab52016b6bf",
+    "shared_venv_changed": false,
+    "frozen_runtime_changed": false,
+    "entrypoint_import": "PASS: runpy.run_path(script/eval_policy.py, run_name=robotwin_import_check) with extra directory first on PYTHONPATH",
+    "task_import": "Not passed on CPU CCI: CuRobo JIT CUDA architecture discovery has no visible GPU, followed by missing CuroboPlanner",
+    "optional_pytorch3d": "Missing, but guarded import and pointcloud=false in both evaluation conditions; no pointcloud sampling required",
+    "remaining": "Pin and wire extra dependency directory into a new worker snapshot, reverify installed RECORD files, then actual CuRobo CUDA/render smoke on approved GPU"
+  },
+  "new_gpu_job_submitted": false,
+  "automatic_resubmission": false,
+  "policy_quality_verified": false
+}

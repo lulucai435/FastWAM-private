@@ -1,0 +1,189 @@
+{
+  "tasks": {
+    "stamp_seal": [
+      {
+        "task": "stamp_seal",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "new_task_static_transfer",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 0,
+        "seed_interval_start": 2026200000,
+        "seed_interval_end_exclusive": 2026200100
+      },
+      {
+        "task": "stamp_seal",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "new_task_static_transfer",
+        "name": "fixed165",
+        "arm": "fixed165",
+        "control_index": 0,
+        "seed_interval_start": 2026200000,
+        "seed_interval_end_exclusive": 2026200100
+      },
+      {
+        "task": "stamp_seal",
+        "case_id": 2,
+        "scene_id": 1,
+        "kind": "new_task_static_transfer",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 2,
+        "seed_interval_start": 2026200100,
+        "seed_interval_end_exclusive": 2026200200
+      },
+      {
+        "task": "stamp_seal",
+        "case_id": 3,
+        "scene_id": 1,
+        "kind": "new_task_static_transfer",
+        "name": "fixed165",
+        "arm": "fixed165",
+        "control_index": 2,
+        "seed_interval_start": 2026200100,
+        "seed_interval_end_exclusive": 2026200200
+      }
+    ],
+    "turn_switch": [
+      {
+        "task": "turn_switch",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "new_task_static_transfer",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 0,
+        "seed_interval_start": 2026210000,
+        "seed_interval_end_exclusive": 2026210100
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "new_task_static_transfer",
+        "name": "fixed165",
+        "arm": "fixed165",
+        "control_index": 0,
+        "seed_interval_start": 2026210000,
+        "seed_interval_end_exclusive": 2026210100
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 2,
+        "scene_id": 1,
+        "kind": "new_task_static_transfer",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 2,
+        "seed_interval_start": 2026210100,
+        "seed_interval_end_exclusive": 2026210200
+      },
+      {
+        "task": "turn_switch",
+        "case_id": 3,
+        "scene_id": 1,
+        "kind": "new_task_static_transfer",
+        "name": "fixed165",
+        "arm": "fixed165",
+        "control_index": 2,
+        "seed_interval_start": 2026210100,
+        "seed_interval_end_exclusive": 2026210200
+      }
+    ],
+    "move_playingcard_away": [
+      {
+        "task": "move_playingcard_away",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "new_task_static_transfer",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 0,
+        "seed_interval_start": 2026220000,
+        "seed_interval_end_exclusive": 2026220100
+      },
+      {
+        "task": "move_playingcard_away",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "new_task_static_transfer",
+        "name": "fixed165",
+        "arm": "fixed165",
+        "control_index": 0,
+        "seed_interval_start": 2026220000,
+        "seed_interval_end_exclusive": 2026220100
+      },
+      {
+        "task": "move_playingcard_away",
+        "case_id": 2,
+        "scene_id": 1,
+        "kind": "new_task_static_transfer",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 2,
+        "seed_interval_start": 2026220100,
+        "seed_interval_end_exclusive": 2026220200
+      },
+      {
+        "task": "move_playingcard_away",
+        "case_id": 3,
+        "scene_id": 1,
+        "kind": "new_task_static_transfer",
+        "name": "fixed165",
+        "arm": "fixed165",
+        "control_index": 2,
+        "seed_interval_start": 2026220100,
+        "seed_interval_end_exclusive": 2026220200
+      }
+    ],
+    "press_stapler": [
+      {
+        "task": "press_stapler",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "new_task_static_transfer",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 0,
+        "seed_interval_start": 2026230000,
+        "seed_interval_end_exclusive": 2026230100
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "new_task_static_transfer",
+        "name": "fixed165",
+        "arm": "fixed165",
+        "control_index": 0,
+        "seed_interval_start": 2026230000,
+        "seed_interval_end_exclusive": 2026230100
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 2,
+        "scene_id": 1,
+        "kind": "new_task_static_transfer",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 2,
+        "seed_interval_start": 2026230100,
+        "seed_interval_end_exclusive": 2026230200
+      },
+      {
+        "task": "press_stapler",
+        "case_id": 3,
+        "scene_id": 1,
+        "kind": "new_task_static_transfer",
+        "name": "fixed165",
+        "arm": "fixed165",
+        "control_index": 2,
+        "seed_interval_start": 2026230100,
+        "seed_interval_end_exclusive": 2026230200
+      }
+    ]
+  },
+  "policy_outcome_used_for_selection": false
+}

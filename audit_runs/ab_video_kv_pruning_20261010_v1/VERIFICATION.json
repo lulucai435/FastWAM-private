@@ -1,0 +1,31 @@
+{
+  "job_id": "pt-f2wtjydi",
+  "sco_state": "SUCCEEDED",
+  "csv_rows": 864,
+  "unique_paired_rows": 864,
+  "calibration_states": 36,
+  "confirmation_states": 72,
+  "null_checks": 338,
+  "null_max_errors": 0,
+  "real_qkv_checks": 72,
+  "real_qkv_worst_by_dtype": {
+    "torch.float32": {
+      "max_abs": 1.6689300537109375e-06,
+      "relative_l2": 2.0369203923564783e-07
+    },
+    "torch.bfloat16": {
+      "max_abs": 0.0078125,
+      "relative_l2": 0.000410592183470726
+    }
+  },
+  "prototype_hash_verified": true,
+  "executed_source_files_verified": 229,
+  "production_models_unchanged": true,
+  "finite_csv_metrics": true,
+  "action_mask_archives": 864,
+  "units": "normalized model actions",
+  "compiled": false,
+  "training": false,
+  "rollouts": 0,
+  "note": "Post-run file/metadata integrity review only; all unit tests, calibration, inference and statistical summaries executed on SCO."
+}

@@ -1,0 +1,584 @@
+{
+  "tasks": {
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "case_id": 0,
+        "scene_id": 0,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 0,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124000,
+        "seed_interval_end_exclusive": 2081124100
+      },
+      {
+        "task": "handover_block",
+        "case_id": 1,
+        "scene_id": 1,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 3,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124100,
+        "seed_interval_end_exclusive": 2081124200
+      },
+      {
+        "task": "handover_block",
+        "case_id": 2,
+        "scene_id": 2,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 6,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124200,
+        "seed_interval_end_exclusive": 2081124300
+      },
+      {
+        "task": "handover_block",
+        "case_id": 3,
+        "scene_id": 3,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 9,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124300,
+        "seed_interval_end_exclusive": 2081124400
+      },
+      {
+        "task": "handover_block",
+        "case_id": 4,
+        "scene_id": 4,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 12,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124400,
+        "seed_interval_end_exclusive": 2081124500
+      },
+      {
+        "task": "handover_block",
+        "case_id": 5,
+        "scene_id": 5,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 15,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124500,
+        "seed_interval_end_exclusive": 2081124600
+      },
+      {
+        "task": "handover_block",
+        "case_id": 6,
+        "scene_id": 6,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 18,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124600,
+        "seed_interval_end_exclusive": 2081124700
+      },
+      {
+        "task": "handover_block",
+        "case_id": 7,
+        "scene_id": 7,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 21,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124700,
+        "seed_interval_end_exclusive": 2081124800
+      },
+      {
+        "task": "handover_block",
+        "case_id": 8,
+        "scene_id": 8,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 24,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124800,
+        "seed_interval_end_exclusive": 2081124900
+      },
+      {
+        "task": "handover_block",
+        "case_id": 9,
+        "scene_id": 9,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 27,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081124900,
+        "seed_interval_end_exclusive": 2081125000
+      },
+      {
+        "task": "handover_block",
+        "case_id": 10,
+        "scene_id": 10,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 30,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081125000,
+        "seed_interval_end_exclusive": 2081125100
+      },
+      {
+        "task": "handover_block",
+        "case_id": 11,
+        "scene_id": 11,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 33,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        },
+        "seed_interval_start": 2081125100,
+        "seed_interval_end_exclusive": 2081125200
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "case_id": 0,
+        "scene_id": 0,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 0,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134000,
+        "seed_interval_end_exclusive": 2081134100
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 1,
+        "scene_id": 1,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 3,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134100,
+        "seed_interval_end_exclusive": 2081134200
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 2,
+        "scene_id": 2,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 6,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134200,
+        "seed_interval_end_exclusive": 2081134300
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 3,
+        "scene_id": 3,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 9,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134300,
+        "seed_interval_end_exclusive": 2081134400
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 4,
+        "scene_id": 4,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 12,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134400,
+        "seed_interval_end_exclusive": 2081134500
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 5,
+        "scene_id": 5,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 15,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134500,
+        "seed_interval_end_exclusive": 2081134600
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 6,
+        "scene_id": 6,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 18,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134600,
+        "seed_interval_end_exclusive": 2081134700
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 7,
+        "scene_id": 7,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 21,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134700,
+        "seed_interval_end_exclusive": 2081134800
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 8,
+        "scene_id": 8,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 24,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134800,
+        "seed_interval_end_exclusive": 2081134900
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 9,
+        "scene_id": 9,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 27,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081134900,
+        "seed_interval_end_exclusive": 2081135000
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 10,
+        "scene_id": 10,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 30,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081135000,
+        "seed_interval_end_exclusive": 2081135100
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 11,
+        "scene_id": 11,
+        "arm": "plan1_once",
+        "name": "plan1_once",
+        "kind": "all_24_scene_followup",
+        "control_index": 33,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        },
+        "seed_interval_start": 2081135100,
+        "seed_interval_end_exclusive": 2081135200
+      }
+    ]
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "complete": false,
+  "completed_rollouts": 362,
+  "target_rollouts": 480,
+  "jobs": {
+    "global25_cg": {
+      "job": "pt-5f8957fo",
+      "state": "QUEUEING",
+      "submission_root": "/data/code/FastWAM/audit_runs/static_rollout_resume_20261028_v2/retry_global25_20261028_v3/jobs/global25",
+      "runtime_progress": "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/jobs/0/PROGRESS.json",
+      "runtime_stage": "/data/code/FastWAM/audit_runs/static_rollout_resume_20261028_v2/jobs/global25/STAGE.json",
+      "resource_verified": true,
+      "target_rollouts": 240,
+      "resume_verified_rollouts": 220,
+      "completed_rollouts": 220,
+      "checked_at": "2026-10-28T12:12:19.496584+00:00",
+      "gpu_progress_confirmed": false
+    },
+    "global75_cg": {
+      "job": "pt-kpmo89yz",
+      "state": "STARTING",
+      "submission_root": "/data/code/FastWAM/audit_runs/static_rollout_resume_20261028_v2/jobs/global75",
+      "runtime_progress": "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/jobs/1/PROGRESS.json",
+      "resource_verified": true,
+      "target_rollouts": 240,
+      "resume_verified_rollouts": 142,
+      "completed_rollouts": 142,
+      "checked_at": "2026-10-28T06:04:47.629029+00:00"
+    }
+  },
+  "checked_at": "2026-10-28T12:12:19.496584+00:00",
+  "canonical_scene_producer": "pt-5f8957fo",
+  "canonical_scene_producer_state": "QUEUEING",
+  "gpu_progress_confirmed": false,
+  "previous_attempts": [
+    {
+      "job": "pt-qdebbcqx",
+      "state": "FAILED",
+      "submission_root": "audit_runs/global_static25_75_rollout_20261027_v1/jobs/0",
+      "resource_verified": true,
+      "target_rollouts": 240
+    },
+    {
+      "job": "pt-dv76bjjf",
+      "state": "FAILED",
+      "submission_root": "audit_runs/recovery_batch_20261027_v1/jobs/global25",
+      "runtime_progress": "audit_runs/global_static25_75_rollout_20261027_v1/jobs/0/PROGRESS.json",
+      "resource_verified": true,
+      "target_rollouts": 240
+    },
+    {
+      "job": "pt-71akfqdc",
+      "state": "FAILED",
+      "submission_root": "/data/code/FastWAM/audit_runs/global25_resume_20261028_v1/jobs/global25",
+      "runtime_progress": "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/jobs/0/PROGRESS.json",
+      "resource_verified": true,
+      "target_rollouts": 240,
+      "resume_verified_rollouts": 33,
+      "checked_at": "2026-10-28T04:51:43.382054+00:00",
+      "completed_rollouts": 220,
+      "reason": "Timed out waiting for canonical put_bottles_dustbin scenes"
+    },
+    {
+      "job": "pt-rd31os81",
+      "state": "FAILED",
+      "submission_root": "audit_runs/global_static25_75_rollout_20261027_v1/jobs/1",
+      "resource_verified": true,
+      "target_rollouts": 240,
+      "completed_rollouts": 142,
+      "checked_at": "2026-10-28T04:51:43.382054+00:00",
+      "reason": "FAILED; cause not yet diagnosed in this status check"
+    },
+    {
+      "job": "pt-r5btrrte",
+      "state": "FAILED",
+      "submission_root": "/data/code/FastWAM/audit_runs/static_rollout_resume_20261028_v2/jobs/global25",
+      "runtime_progress": "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/jobs/0/PROGRESS.json",
+      "resource_verified": true,
+      "target_rollouts": 240,
+      "resume_verified_rollouts": 220,
+      "completed_rollouts": 220,
+      "checked_at": "2026-10-28T12:04:25.437018+00:00",
+      "reason": "Stopped during canonical_full dependency phase after two dustbin Full episodes; exact platform cause unconfirmed"
+    }
+  ],
+  "global25_updated_at": "2026-10-27T17:33:11.817849+00:00",
+  "canonical_scene_producer_scope": "Resume put_bottles_dustbin/full_cg only, then Global25; unchanged sealed v2 runtime"
+}

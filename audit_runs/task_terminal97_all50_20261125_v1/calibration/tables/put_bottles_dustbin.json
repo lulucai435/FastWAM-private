@@ -1,0 +1,20 @@
+{
+  "task": "put_bottles_dustbin",
+  "input_fingerprint": "c11c90ebb32840a87f1eee7a74e217707ec1a5d9b296e356bc4459f7c74a71b3",
+  "state_receipts_sha256": "e86492a45e9e40df545e825fd91b152669dc5958adee13ce82b7304f6637c022",
+  "inputs_manifest_sha256": "62094a99b43dba571bc60df8236925116b2bceadca415c226ffe82b63d968a26",
+  "episodes": [
+    21026,
+    21031,
+    21249,
+    21315,
+    21364,
+    21389,
+    21394,
+    21422
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "19db67285864ade652ab75d44b327fed725ff74c853de68adcd02366b30cbe47",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

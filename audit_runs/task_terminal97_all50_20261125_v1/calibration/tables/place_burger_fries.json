@@ -1,0 +1,20 @@
+{
+  "task": "place_burger_fries",
+  "input_fingerprint": "a71e203eec7de5162adcc5cae96ecc7d325a6f673eee300fec8494fa40cff80e",
+  "state_receipts_sha256": "5c52f452050852c1e4740255d878c71d72f456d25a4ca1c08f1ea528129bef1e",
+  "inputs_manifest_sha256": "ee834826480ed02a3737f97fb4007c02988d695c2e904c673c6f0bfb92934d32",
+  "episodes": [
+    13399,
+    13536,
+    13560,
+    13623,
+    13640,
+    13689,
+    13713,
+    13716
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "c62b0e9483f96f2251c5ac889af1813683c7f9cbbd489a4c779174edc6b2ea13",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

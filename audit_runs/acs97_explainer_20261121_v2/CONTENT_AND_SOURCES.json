@@ -1,0 +1,22 @@
+[
+  {
+    "title": "① 从一次去噪的 30 层，得到每层跨 10 步的相似度表",
+    "source": "来源：action_residual_acs_20261019_v1/runtime.py；cache_cliff_20261029_v1/schedules.py:236",
+    "notes": "BAC缓存粒度是SA/CA/FFN等残差子模块。本图为FastWAM整层适配。热图使用真实36状态平均第8层sim，旁边公式定义单样本到平均过程。原108状态按episode_rank分cal/val/test，各36，12任务全部参与校准。"
+  },
+  {
+    "title": "② 相同相似度目标：固定各层额度 → 固定全局总预算",
+    "source": "来源：BAC 官方 optimal_cache_scheduler.py；acs_allocation_20261101_v1/schedule_solver.py",
+    "notes": "BAC官方按同一num_caches为SA/CA/FFN子模块加载调度，之后BUA可追加上游刷新，因此不能声称完整BAC最终次数绝对一致。图中以FastWAM整层类比。相似度目标最优不意味着动作质量/SR最优。第二步3层不是BAC必要约束，是历史33prefix设计。"
+  },
+  {
+    "title": "③ 从相似度到执行表：每层选一个模式，合起来恰好 97 次",
+    "source": "来源：schedule_solver.py:57–185；corrected_budget_frontier_20261108_v1/SCHEDULES.json（terminal_plain_b97）",
+    "notes": "p表仅展示第8层4个可行模式，不表示只枚举4个；实际完整枚举每层所有满足mandatory的模式。layer8实际选中1,3,8,10，表中最后一行。已有旧global75为固定23层3次+7层4次。"
+  },
+  {
+    "title": "④ 真正执行：连续两次去噪，各层只读写自己的缓存",
+    "source": "来源：action_residual_acs_20261019_v1/runtime.py:38；terminal_plain_b97 真实 mask",
+    "notes": "每次inference cache=[None]*30。fresh更新r，reuse将当前hin与该层最近fresh的r逐元素相加。首步缓存用浅绿色小块展示；前3条橙色带叉说明该缓存不被复用，而是本步fresh替换。前缀消融是20261121同状态离线RMSE，不是SR。"
+  }
+]

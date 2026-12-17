@@ -1,0 +1,20 @@
+{
+  "task": "press_stapler",
+  "input_fingerprint": "9181e09463cb8a9189c7215001b7cc21989124f97a3eb38d7e8fed988280d3e7",
+  "state_receipts_sha256": "fce0c648e83a05a8312a8677dcab68981df8ce4514c1cadd6b68a5c7d306ead6",
+  "inputs_manifest_sha256": "d9ad3fcdf2c9206a1b7c88b4aafbe5864647008751a269f408342fdd42ebdeee",
+  "episodes": [
+    20377,
+    20498,
+    20516,
+    20519,
+    20710,
+    20717,
+    20832,
+    20899
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "90c787d94545e4dbe02547fa7da9d9a85962037dbc8660e6be15179dc0b02e5e",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

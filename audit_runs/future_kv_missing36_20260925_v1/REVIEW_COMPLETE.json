@@ -1,0 +1,44 @@
+{
+  "specificity": "PASS",
+  "scientific_review_complete": true,
+  "scope": "Descriptive frozen-cohort specificity under the user-revised missing36 supplement policy",
+  "transitions": 372,
+  "recovered_initial_current": 36,
+  "untouched_B": 336,
+  "A_C_unchanged": true,
+  "fixed_signal": "l19/V/relative_l2",
+  "wrong_pair_assignments": 64,
+  "same_task_different_episode_checks": 23808,
+  "all_aggregate_and_per_task_statistics_independently_checked": true,
+  "environment_steps": 0,
+  "training_steps": 0,
+  "overlap_controls": 0,
+  "exact_replay_gate": false,
+  "requirements": {
+    "A_B_C": true,
+    "K4_and_demeaned_rho": true,
+    "full16_rho": true,
+    "both_class_AUROC_AP": true,
+    "per_task_signs": true,
+    "wrong_pair_mean_std": true,
+    "matched_full_cohort": true,
+    "compact_main_table": true,
+    "reviewed_verdict": true
+  },
+  "artifacts": {
+    "RESULTS.md": "ce9e2f51f7578e4919edd41ce65feaa38416056d63824fccf3e2ecaeec9ca201",
+    "FULL_SUMMARY.json": "23f3648a38c1c448417898c5c3494ee3201271ededec51c1ab8d5ac176151e7e",
+    "COMPARISONS.json": "0dfef6bcc84a16698873387ea0557637981f75c5b61a19854a046873ec0e3563",
+    "complete_B.npz": "36e22651a25f106c4a246a5f6f59f2a64598d4ed3cfbce5cd74fc2dcb10d7b68",
+    "JOB_COMPLETE.json": "a994b00139018f11a6bf9b9af51ce14c826142625c423bdc05513bec24ebed0c",
+    "collect_missing.py": "ab25a12f0e8d4707bcc5291715e65771a2efe02f1be62a9d9f0463bb3e0acd8f",
+    "publish_results.py": "0d99b06359d1f6cfdd6f42a5bef81200bd0cbc4d08fc2a5e59a3e5b49b5d7c0a"
+  },
+  "limitations": [
+    "in-sample layer selection",
+    "dependent transitions",
+    "separate-process supplement without overlap equivalence",
+    "some task-level exceptions",
+    "signal requires future-realized current KV"
+  ]
+}

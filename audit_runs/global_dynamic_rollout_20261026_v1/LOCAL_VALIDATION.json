@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "checks": [
+    "Real patched native eval loop: full admission and three paired replay methods",
+    "Native unsuccessful step-limit episodes counted in denominator",
+    "Exact shared scene hashes and instructions across methods",
+    "Completed episodes resume without new inference",
+    "Partial episode resumes canonical scene without expert reselection",
+    "Changed initial observation rejected before execution"
+  ]
+}

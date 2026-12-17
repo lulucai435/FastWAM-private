@@ -1,0 +1,110 @@
+[
+  {
+    "slide": 1,
+    "title": "先从 FastWAM 的 300 次动作层计算开始",
+    "source": "",
+    "notes": ""
+  },
+  {
+    "slide": 2,
+    "title": "怎么复用？保存同一层的 residual 更新量",
+    "source": "action_residual_acs_20261019_v1/runtime.py:38",
+    "notes": ""
+  },
+  {
+    "slide": 3,
+    "title": "每一层都有 10 个 r，也都有自己的表",
+    "source": "BAC official: ky-ji/BAC · optimal_cache_scheduler.py / diffusion_cache_wrapper.py",
+    "notes": "BAC 的实际缓存模块通常为 SA、CA、FFN 残差子模块。此处为便于理解使用我们 FastWAM 整层缓存粒度。"
+  },
+  {
+    "slide": 4,
+    "title": "相似度表怎么标定，又怎么用于部署？",
+    "source": "cache_cliff_20261029_v1/schedules.py:236 · action_residual_acs_20261019_v1/README.md",
+    "notes": "原108状态按episode_rank0/1/2分为calibration/validation/test，各36。12任务均参与校准；后续开发状态已暴露。不能声称未见任务泛化。缓存r不跨样本复用。"
+  },
+  {
+    "slide": 5,
+    "title": "表里的一个数表示：旧更新量能替代当前更新量吗？",
+    "source": "BAC official: ky-ji/BAC · optimal_cache_scheduler.py / diffusion_cache_wrapper.py",
+    "notes": ""
+  },
+  {
+    "slide": 6,
+    "title": "原 ACS：先给 4 次额度，再选 4 个刷新步",
+    "source": "BAC official: ky-ji/BAC · optimal_cache_scheduler.py / diffusion_cache_wrapper.py",
+    "notes": ""
+  },
+  {
+    "slide": 7,
+    "title": "怎样给一套刷新安排打分？",
+    "source": "BAC official: ky-ji/BAC · optimal_cache_scheduler.py / diffusion_cache_wrapper.py",
+    "notes": ""
+  },
+  {
+    "slide": 8,
+    "title": "ACS 用动态规划寻找总分最高的分段",
+    "source": "BAC official: ky-ji/BAC · optimal_cache_scheduler.py / diffusion_cache_wrapper.py",
+    "notes": ""
+  },
+  {
+    "slide": 9,
+    "title": "原 BAC 怎么分次数？ACS 统一额度，BUA 再修正",
+    "source": "BAC official: ky-ji/BAC · optimal_cache_scheduler.py / diffusion_cache_wrapper.py",
+    "notes": ""
+  },
+  {
+    "slide": 10,
+    "title": "我们最初的 global75：各层先分到 3 或 4 次",
+    "source": "corrected_budget_frontier_20261108_v1/SCHEDULES.json · terminal_plain_b97",
+    "notes": ""
+  },
+  {
+    "slide": 11,
+    "title": "为什么把“每层算几次”也交给优化？",
+    "source": "acs_allocation_20261101_v1/schedule_solver.py · corrected_budget_frontier_20261108_v1/prepare_schedules.py",
+    "notes": ""
+  },
+  {
+    "slide": 12,
+    "title": "怎么实现？每层列出不同成本的刷新方案",
+    "source": "acs_allocation_20261101_v1/schedule_solver.py · corrected_budget_frontier_20261108_v1/prepare_schedules.py",
+    "notes": ""
+  },
+  {
+    "slide": 13,
+    "title": "联合求解：每层选一个方案，总成本恰好 97",
+    "source": "acs_allocation_20261101_v1/schedule_solver.py · corrected_budget_frontier_20261108_v1/prepare_schedules.py",
+    "notes": ""
+  },
+  {
+    "slide": 14,
+    "title": "真实 terminal97：97 次具体花在这些位置",
+    "source": "corrected_budget_frontier_20261108_v1/SCHEDULES.json · terminal_plain_b97",
+    "notes": ""
+  },
+  {
+    "slide": 15,
+    "title": "第二步前 3 层：历史公共前缀，不是已证实的精度保护",
+    "source": "acs_allocation_20261101_v1/schedule_solver.py · corrected_budget_frontier_20261108_v1/prepare_schedules.py",
+    "notes": "前缀消融目录 terminal97_prefix_ablation_20261121_v1。截止制作时不把未完成GPU结果当结论。旧terminal97真实mask保持展示。"
+  },
+  {
+    "slide": 16,
+    "title": "已有证据：同样预算，刷新布局很重要",
+    "source": "cache_repair_rollout_20261030_v2/results/REPORT_ZH.md；corrected_budget_frontier_20261108_v1/REPORT_ZH.md",
+    "notes": ""
+  },
+  {
+    "slide": 17,
+    "title": "97 已可用，但还没有追平 165 的成功率",
+    "source": "corrected_budget_sr_20261109_v1/results/REPORT_ZH.md；corrected_budget_frontier_20261108_v1/REPORT_ZH.md",
+    "notes": ""
+  },
+  {
+    "slide": 18,
+    "title": "请评价这一改进，再讨论下一步动态预算",
+    "source": "acs_allocation_20261101_v1/schedule_solver.py · corrected_budget_frontier_20261108_v1/prepare_schedules.py",
+    "notes": ""
+  }
+]

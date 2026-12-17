@@ -1,0 +1,8 @@
+{
+  "status": "complete",
+  "states": 120,
+  "comparisons": 100,
+  "new_rollouts": 0,
+  "worker_exit": 0,
+  "report": "/data/code/FastWAM/audit_runs/plan1_late_world_read_20261122_v1/REPORT_ZH.md"
+}

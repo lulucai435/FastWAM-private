@@ -1,0 +1,77 @@
+{
+  "source": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_v1/RUN_RESULT.json",
+  "source_sha256": "22a8b5b975a352382ea939e52b5de1d990665d335c0acae18b44a833d6317e07",
+  "production_source_sha256": "ca66b3052f13c28c27f9636d00da2dbaa84dae3ed9500df9cdf32be48b52eed3",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.7.1+cu128",
+  "cuda": "12.8",
+  "checkpoint_sha256": "1000437cfcf55c000094f79a2600634c502bcb5b492476b94bf8509883a49579",
+  "stats_sha256": "30f81ad7d5076e97323e3328bce003e01a04cb21327b5bacd21bb72846768638",
+  "mode": "compiled BF16, production precision path",
+  "current_slots": 1,
+  "joint_slots": 3,
+  "samples_per_path": 120,
+  "warmup_pairs_per_state": 5,
+  "states": [
+    {
+      "state": [
+        "libero_10",
+        0,
+        0,
+        0
+      ],
+      "current_only_ms": 7.112336034576098,
+      "joint_ms": 9.647120287021002
+    },
+    {
+      "state": [
+        "libero_goal",
+        0,
+        0,
+        0
+      ],
+      "current_only_ms": 7.122009371717771,
+      "joint_ms": 9.760325898726782
+    },
+    {
+      "state": [
+        "libero_object",
+        0,
+        0,
+        0
+      ],
+      "current_only_ms": 7.154639437794685,
+      "joint_ms": 9.794103602568308
+    },
+    {
+      "state": [
+        "libero_spatial",
+        0,
+        0,
+        0
+      ],
+      "current_only_ms": 7.150966549913089,
+      "joint_ms": 9.663531805078188
+    }
+  ],
+  "current_ms": 7.134987848500411,
+  "joint_ms": 9.71627039834857,
+  "ratio": 1.3617781283805097,
+  "relative_overhead": 0.36177812838050977,
+  "additional_ms": 2.581282549848159,
+  "definition": "Prepared Video-DiT transformer prefill core; excludes VAE/text/preparation, cache copying/export, video output head, and Action-DiT.",
+  "historical_action_rmse": {
+    "n": 4,
+    "samples": [
+      0.0020747825037688017,
+      0.0016457679448649287,
+      0.0018263438250869513,
+      0.0021597675513476133
+    ],
+    "mean": 0.0019266654562670738,
+    "median": 0.0019505631644278765,
+    "min": 0.0016457679448649287,
+    "max": 0.0021597675513476133,
+    "scope": "Four frozen states, seed 71; NOT a rollout-state distribution."
+  }
+}

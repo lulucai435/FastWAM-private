@@ -32,6 +32,7 @@ EVALUATION:
   rand_device: cpu
   tiled: false
   timing_enabled: false
+  horizon_audit_enabled: false
   skip_get_obs_within_replan: true
 
   # Runtime inputs

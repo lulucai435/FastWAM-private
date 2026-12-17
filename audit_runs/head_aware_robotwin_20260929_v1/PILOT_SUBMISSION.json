@@ -1,0 +1,45 @@
+{
+  "job_id": "pt-d876npqo",
+  "state_at_submission": "STARTING",
+  "worker_phase_at_submission": "Pending",
+  "plan": {
+    "status": "prepared_pending_new_roboTwin_GPU_authorization",
+    "purpose": "One bounded SCO job: finish decoding the 108 RoboTwin frozen inputs on the worker, then profile state 0 with the frozen H32 model and archive raw Action-DiT attention.",
+    "profile": "loop",
+    "workspace": "share-space-01e",
+    "pool": "computing-cluster-01e",
+    "job_name": "fastwam-robotwin-head-profile-pilot-v1-spot",
+    "worker_spec": "N6lS.Iu.I10.1",
+    "workers": 1,
+    "requested_gpus": 1,
+    "priority": "NORMAL",
+    "quota_type": "spot",
+    "automatic_fault_tolerance": false,
+    "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+    "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+    "source": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/source_profile_v1",
+    "source_manifest_sha256": "4105fe26ce2d0110c6653a01200c0122df65fc0c1d2b2b107c6b43d567074fbb",
+    "output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/gpu_profile_pilot_v1",
+    "command": "bash /data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/source_profile_v1/worker_profile.sh /data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/gpu_profile_pilot_v1 --state-ids 0",
+    "time_limit": "2h hard timeout covers both CPU input preparation and one-state GPU profiling",
+    "training": false,
+    "weight_changes": false,
+    "environment_rollouts": 0,
+    "pre_submission_checks": [
+      "Current SCO create help and quota must be checked on CLI-enabled host; SCO is absent in this CPU container",
+      "No existing job or output with same name"
+    ],
+    "post_submission_checks": [
+      "Worker confirms one live CUDA GPU",
+      "Source/checkpoint/stats hashes match",
+      "One raw archive and 7200 head-step rows are produced",
+      "Profiled action exactly equals eager baseline"
+    ]
+  },
+  "submission_authorization": "User explicitly requested SCO submission after reviewing pilot target",
+  "submission_time_local": "2026-09-29T17:24:20+08:00",
+  "result": "FAILED",
+  "failure_stage": "state_000 camera segmentation after successful model inference and attention capture",
+  "failure_cause": "camera_ids() asserted a hard-coded 480 video-token grid, while the checkpoint emitted 120 video tokens (12x10)",
+  "frozen_input_cohort_complete": true
+}

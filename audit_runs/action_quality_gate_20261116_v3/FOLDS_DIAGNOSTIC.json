@@ -1,0 +1,525 @@
+{
+  "status": "predeclared_future_diagnostic_only_not_executed_in_v3",
+  "primary_unchanged": "LOSO, same as v2",
+  "eligible_for_primary_selection": false,
+  "purpose": "Evaluate within-fold low-candidate discrimination while keeping both success and failure scenes per fold; not an independent confirmation dataset",
+  "assignment_rule": "Stratify scenes by their constant source97 continuation label; sort each stratum by (task, integer scene, scene_seed); fold i = positive[i] + negative[i] + negative[i+5], i=0..4",
+  "assignment_uses_high_candidate_outcomes": false,
+  "assignment_uses_v3_features_or_predictions": false,
+  "strata": {
+    "positive_groups": [
+      "handover_block/21",
+      "handover_block/22",
+      "hanging_mug/0",
+      "hanging_mug/3",
+      "hanging_mug/21"
+    ],
+    "negative_groups": [
+      "click_alarmclock/0",
+      "click_alarmclock/4",
+      "handover_block/3",
+      "handover_block/20",
+      "hanging_mug/8",
+      "hanging_mug/9",
+      "hanging_mug/20",
+      "place_burger_fries/4",
+      "put_bottles_dustbin/4",
+      "stack_blocks_three/9"
+    ]
+  },
+  "folds": [
+    {
+      "fold": 0,
+      "test_groups": [
+        "handover_block/21",
+        "click_alarmclock/0",
+        "hanging_mug/9"
+      ],
+      "train_groups": [
+        "click_alarmclock/4",
+        "handover_block/3",
+        "handover_block/20",
+        "handover_block/22",
+        "hanging_mug/0",
+        "hanging_mug/3",
+        "hanging_mug/8",
+        "hanging_mug/20",
+        "hanging_mug/21",
+        "place_burger_fries/4",
+        "put_bottles_dustbin/4",
+        "stack_blocks_three/9"
+      ],
+      "test_97_success_scenes": 1,
+      "test_97_failure_scenes": 2,
+      "train_97_success_scenes": 4,
+      "train_97_failure_scenes": 8,
+      "test_low_candidates": 24,
+      "test_low_successes": 4,
+      "test_paired_states": 17,
+      "test_supplement_candidates": 7,
+      "train_scene_equal_97_prior": 0.3333333333333333,
+      "train_scene_equal_shared_quality_prior": 0.4653679653679654
+    },
+    {
+      "fold": 1,
+      "test_groups": [
+        "handover_block/22",
+        "click_alarmclock/4",
+        "hanging_mug/20"
+      ],
+      "train_groups": [
+        "click_alarmclock/0",
+        "handover_block/3",
+        "handover_block/20",
+        "handover_block/21",
+        "hanging_mug/0",
+        "hanging_mug/3",
+        "hanging_mug/8",
+        "hanging_mug/9",
+        "hanging_mug/21",
+        "place_burger_fries/4",
+        "put_bottles_dustbin/4",
+        "stack_blocks_three/9"
+      ],
+      "test_97_success_scenes": 1,
+      "test_97_failure_scenes": 2,
+      "train_97_success_scenes": 4,
+      "train_97_failure_scenes": 8,
+      "test_low_candidates": 9,
+      "test_low_successes": 4,
+      "test_paired_states": 1,
+      "test_supplement_candidates": 8,
+      "train_scene_equal_97_prior": 0.3333333333333333,
+      "train_scene_equal_shared_quality_prior": 0.4653679653679654
+    },
+    {
+      "fold": 2,
+      "test_groups": [
+        "hanging_mug/0",
+        "handover_block/3",
+        "place_burger_fries/4"
+      ],
+      "train_groups": [
+        "click_alarmclock/0",
+        "click_alarmclock/4",
+        "handover_block/20",
+        "handover_block/21",
+        "handover_block/22",
+        "hanging_mug/3",
+        "hanging_mug/8",
+        "hanging_mug/9",
+        "hanging_mug/20",
+        "hanging_mug/21",
+        "put_bottles_dustbin/4",
+        "stack_blocks_three/9"
+      ],
+      "test_97_success_scenes": 1,
+      "test_97_failure_scenes": 2,
+      "train_97_success_scenes": 4,
+      "train_97_failure_scenes": 8,
+      "test_low_candidates": 20,
+      "test_low_successes": 7,
+      "test_paired_states": 15,
+      "test_supplement_candidates": 5,
+      "train_scene_equal_97_prior": 0.3333333333333333,
+      "train_scene_equal_shared_quality_prior": 0.4891774891774892
+    },
+    {
+      "fold": 3,
+      "test_groups": [
+        "hanging_mug/3",
+        "handover_block/20",
+        "put_bottles_dustbin/4"
+      ],
+      "train_groups": [
+        "click_alarmclock/0",
+        "click_alarmclock/4",
+        "handover_block/3",
+        "handover_block/21",
+        "handover_block/22",
+        "hanging_mug/0",
+        "hanging_mug/8",
+        "hanging_mug/9",
+        "hanging_mug/20",
+        "hanging_mug/21",
+        "place_burger_fries/4",
+        "stack_blocks_three/9"
+      ],
+      "test_97_success_scenes": 1,
+      "test_97_failure_scenes": 2,
+      "train_97_success_scenes": 4,
+      "train_97_failure_scenes": 8,
+      "test_low_candidates": 11,
+      "test_low_successes": 6,
+      "test_paired_states": 6,
+      "test_supplement_candidates": 5,
+      "train_scene_equal_97_prior": 0.3333333333333333,
+      "train_scene_equal_shared_quality_prior": 0.4880952380952381
+    },
+    {
+      "fold": 4,
+      "test_groups": [
+        "hanging_mug/21",
+        "hanging_mug/8",
+        "stack_blocks_three/9"
+      ],
+      "train_groups": [
+        "click_alarmclock/0",
+        "click_alarmclock/4",
+        "handover_block/3",
+        "handover_block/20",
+        "handover_block/21",
+        "handover_block/22",
+        "hanging_mug/0",
+        "hanging_mug/3",
+        "hanging_mug/9",
+        "hanging_mug/20",
+        "place_burger_fries/4",
+        "put_bottles_dustbin/4"
+      ],
+      "test_97_success_scenes": 1,
+      "test_97_failure_scenes": 2,
+      "train_97_success_scenes": 4,
+      "train_97_failure_scenes": 8,
+      "test_low_candidates": 10,
+      "test_low_successes": 4,
+      "test_paired_states": 3,
+      "test_supplement_candidates": 7,
+      "train_scene_equal_97_prior": 0.3333333333333333,
+      "train_scene_equal_shared_quality_prior": 0.4534632034632034
+    }
+  ],
+  "inventory": [
+    {
+      "group": "click_alarmclock/0",
+      "task": "click_alarmclock",
+      "scene": 0,
+      "scene_seed": 4300000,
+      "pair_sha256": "bc4f1f12d725d66683a489b3ba04dd23b1bf889d9cf24ad496148bb598ba5471",
+      "paired_state_ids": [
+        "click_alarmclock_0000_p0000_5688e32fe30a4c49c5a6"
+      ],
+      "supplement_state_ids": [],
+      "low_label": false,
+      "low_candidates": 1,
+      "shared_quality_candidates": 2,
+      "shared_quality_successes": 1,
+      "shared_quality_scene_prevalence": 0.5
+    },
+    {
+      "group": "click_alarmclock/4",
+      "task": "click_alarmclock",
+      "scene": 4,
+      "scene_seed": 4300005,
+      "pair_sha256": "557f04f550521cbc53ece6f56c3e286b95a59721e76e379ed4f99386afc7658c",
+      "paired_state_ids": [
+        "click_alarmclock_0004_p0000_8f89de3d9035540d6bed"
+      ],
+      "supplement_state_ids": [],
+      "low_label": false,
+      "low_candidates": 1,
+      "shared_quality_candidates": 2,
+      "shared_quality_successes": 1,
+      "shared_quality_scene_prevalence": 0.5
+    },
+    {
+      "group": "handover_block/3",
+      "task": "handover_block",
+      "scene": 3,
+      "scene_seed": 4300003,
+      "pair_sha256": "95f5da0b5c733b9df0c2ea45b3678debbe7fdda3312d0f318c9a84ecd6eb7f82",
+      "paired_state_ids": [
+        "handover_block_0003_p0000_6390c29103bfd694a71f",
+        "handover_block_0003_p0005_e0124d318ee8b5b82865",
+        "handover_block_0003_p0010_794c1ef45002ed3fbfb5",
+        "handover_block_0003_p0015_e5463a0d590257822ff9",
+        "handover_block_0003_p0021_0cd764b922074451d3ef",
+        "handover_block_0003_p0026_14d5d7137a8b6225b38b",
+        "handover_block_0003_p0031_1e1af1d21277e20167da",
+        "handover_block_0003_p0036_d22b6d35a3bbaf1a239f",
+        "handover_block_0003_p0001_17e4c5a03b2322d9de46"
+      ],
+      "supplement_state_ids": [
+        "handover_block_0003_p0024_1aa9e178e668f2b07e77",
+        "handover_block_0003_p0049_97f8bfdfbaf627e9e4e4",
+        "handover_block_0003_p0074_1a134785417277426430"
+      ],
+      "low_label": false,
+      "low_candidates": 12,
+      "shared_quality_candidates": 21,
+      "shared_quality_successes": 1,
+      "shared_quality_scene_prevalence": 0.047619047619047616
+    },
+    {
+      "group": "handover_block/20",
+      "task": "handover_block",
+      "scene": 20,
+      "scene_seed": 7300000,
+      "pair_sha256": "e8fb453a82fd21e44d2f187e483e1d92f6fb78d8f4911eae58003d407211c2d6",
+      "paired_state_ids": [],
+      "supplement_state_ids": [
+        "handover_block_0020_p0000_5d2f0895fec4936f912c",
+        "handover_block_0020_p0024_8d48ab3531454f3a1ccd",
+        "handover_block_0020_p0049_e197027e9526a5366bca",
+        "handover_block_0020_p0074_24754f007a2237f4f9aa"
+      ],
+      "low_label": false,
+      "low_candidates": 4,
+      "shared_quality_candidates": 4,
+      "shared_quality_successes": 0,
+      "shared_quality_scene_prevalence": 0.0
+    },
+    {
+      "group": "handover_block/21",
+      "task": "handover_block",
+      "scene": 21,
+      "scene_seed": 7300001,
+      "pair_sha256": "a7596472b02a1812194ed0210d23124405c49f389e726cfb2665e4c32b69f8a7",
+      "paired_state_ids": [],
+      "supplement_state_ids": [
+        "handover_block_0021_p0000_62142cb48aee9d05cb4d",
+        "handover_block_0021_p0008_3af28ac597b5201f5b54",
+        "handover_block_0021_p0016_e390c34e1912d5388ada",
+        "handover_block_0021_p0024_78a5a7c110a1155f84d9"
+      ],
+      "low_label": true,
+      "low_candidates": 4,
+      "shared_quality_candidates": 4,
+      "shared_quality_successes": 4,
+      "shared_quality_scene_prevalence": 1.0
+    },
+    {
+      "group": "handover_block/22",
+      "task": "handover_block",
+      "scene": 22,
+      "scene_seed": 7300002,
+      "pair_sha256": "9196046b8bce048db7eb3537c5be8001629b5fb4be3c962dc6e0e02351466f6f",
+      "paired_state_ids": [],
+      "supplement_state_ids": [
+        "handover_block_0022_p0000_ddf63bc2fac177f6a1cd",
+        "handover_block_0022_p0007_18f78f1e945deaa403ca",
+        "handover_block_0022_p0015_4be8022ad02e95d86435",
+        "handover_block_0022_p0023_c872e3403142ec5c445c"
+      ],
+      "low_label": true,
+      "low_candidates": 4,
+      "shared_quality_candidates": 4,
+      "shared_quality_successes": 4,
+      "shared_quality_scene_prevalence": 1.0
+    },
+    {
+      "group": "hanging_mug/0",
+      "task": "hanging_mug",
+      "scene": 0,
+      "scene_seed": 4300002,
+      "pair_sha256": "bf8dbb735c698098df8a629d08b67e6be39818ca7abc4ed2dada69e3ec6f6c65",
+      "paired_state_ids": [
+        "hanging_mug_0000_p0000_7fa733a969426658e429",
+        "hanging_mug_0000_p0001_235b1dd09152d8c5e546",
+        "hanging_mug_0000_p0010_3980cc3ac26eb6255c3f",
+        "hanging_mug_0000_p0020_7704e0ac16cc59419cbd",
+        "hanging_mug_0000_p0029_a68b27f6e30ac3a0aa58"
+      ],
+      "supplement_state_ids": [
+        "hanging_mug_0000_p0009_db92e1f818df1e92b5c0",
+        "hanging_mug_0000_p0019_f42f16449d00d5c5185c"
+      ],
+      "low_label": true,
+      "low_candidates": 7,
+      "shared_quality_candidates": 12,
+      "shared_quality_successes": 8,
+      "shared_quality_scene_prevalence": 0.6666666666666666
+    },
+    {
+      "group": "hanging_mug/3",
+      "task": "hanging_mug",
+      "scene": 3,
+      "scene_seed": 4300008,
+      "pair_sha256": "77572d2d5a4c7b3972f40ad0fba271ec06126fbcc487e99374c95cfc3820d40d",
+      "paired_state_ids": [
+        "hanging_mug_0003_p0000_7e551ede2ca4ee2a8783",
+        "hanging_mug_0003_p0001_5dc037064ef13edc8d15",
+        "hanging_mug_0003_p0010_31eeae9a93254e190f94",
+        "hanging_mug_0003_p0021_31cfdc343c7476bff1aa",
+        "hanging_mug_0003_p0032_416a5204608105893c7d"
+      ],
+      "supplement_state_ids": [
+        "hanging_mug_0003_p0031_a6ec84915db723ef45e1"
+      ],
+      "low_label": true,
+      "low_candidates": 6,
+      "shared_quality_candidates": 11,
+      "shared_quality_successes": 8,
+      "shared_quality_scene_prevalence": 0.7272727272727273
+    },
+    {
+      "group": "hanging_mug/8",
+      "task": "hanging_mug",
+      "scene": 8,
+      "scene_seed": 4300013,
+      "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+      "paired_state_ids": [
+        "hanging_mug_0008_p0000_55f657ae7f30b7ef46ec",
+        "hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb"
+      ],
+      "supplement_state_ids": [
+        "hanging_mug_0008_p0028_2795691b0f4a7eb250a6",
+        "hanging_mug_0008_p0056_3bc82790e231b80db263",
+        "hanging_mug_0008_p0084_c152dc7e0d694690d2bf"
+      ],
+      "low_label": false,
+      "low_candidates": 5,
+      "shared_quality_candidates": 7,
+      "shared_quality_successes": 1,
+      "shared_quality_scene_prevalence": 0.14285714285714285
+    },
+    {
+      "group": "hanging_mug/9",
+      "task": "hanging_mug",
+      "scene": 9,
+      "scene_seed": 4300014,
+      "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+      "paired_state_ids": [
+        "hanging_mug_0009_p0000_a7a463a1c11f926f5771",
+        "hanging_mug_0009_p0006_ec77de6b4baacb148dbf",
+        "hanging_mug_0009_p0011_d4d28ade14649f8b8f90",
+        "hanging_mug_0009_p0017_afec1920fc7ad7e8bbec",
+        "hanging_mug_0009_p0023_d4691604d885ec0e99a3",
+        "hanging_mug_0009_p0029_0dffa8abceff20d4ab67",
+        "hanging_mug_0009_p0034_cb13cd0f51cb83ed22d5",
+        "hanging_mug_0009_p0040_27252c2417a1427f6b00",
+        "hanging_mug_0009_p0001_0e9a955cd0226f148cfe",
+        "hanging_mug_0009_p0007_1d12006647f5c343a3c6",
+        "hanging_mug_0009_p0012_815f097f10a900c646e4",
+        "hanging_mug_0009_p0018_f2fd443c4e249bc52120",
+        "hanging_mug_0009_p0024_591aa2be398e56d312eb",
+        "hanging_mug_0009_p0030_4fe0357889311bb80fff",
+        "hanging_mug_0009_p0035_d927240f774b95783727",
+        "hanging_mug_0009_p0041_2836bdca95ca5833381d"
+      ],
+      "supplement_state_ids": [
+        "hanging_mug_0009_p0028_0e1fc5ad60a4bdb7f483",
+        "hanging_mug_0009_p0056_35e46c6dd648d29c4155",
+        "hanging_mug_0009_p0084_eb0a87e684edbe92e62b"
+      ],
+      "low_label": false,
+      "low_candidates": 19,
+      "shared_quality_candidates": 35,
+      "shared_quality_successes": 0,
+      "shared_quality_scene_prevalence": 0.0
+    },
+    {
+      "group": "hanging_mug/20",
+      "task": "hanging_mug",
+      "scene": 20,
+      "scene_seed": 7300001,
+      "pair_sha256": "857bff61ccaf0c982988581bce49b484ba543f11af00c333d891034eae698934",
+      "paired_state_ids": [],
+      "supplement_state_ids": [
+        "hanging_mug_0020_p0000_1d4f6ca339bd0fc38350",
+        "hanging_mug_0020_p0028_6826effb05343bd5083b",
+        "hanging_mug_0020_p0056_10b15fa4f11a41fd1425",
+        "hanging_mug_0020_p0084_5a47fd34c974c5519c47"
+      ],
+      "low_label": false,
+      "low_candidates": 4,
+      "shared_quality_candidates": 4,
+      "shared_quality_successes": 0,
+      "shared_quality_scene_prevalence": 0.0
+    },
+    {
+      "group": "hanging_mug/21",
+      "task": "hanging_mug",
+      "scene": 21,
+      "scene_seed": 7300002,
+      "pair_sha256": "a0f9e3cb2e38e15727d36f48854288cde22db786b379b3d0e4e1a89a3068b346",
+      "paired_state_ids": [],
+      "supplement_state_ids": [
+        "hanging_mug_0021_p0000_f4f1515ddb0d31fdacba",
+        "hanging_mug_0021_p0009_45e1ee35d6eb954f678b",
+        "hanging_mug_0021_p0018_1812685debecccf50465",
+        "hanging_mug_0021_p0027_3536458b6404f01394ff"
+      ],
+      "low_label": true,
+      "low_candidates": 4,
+      "shared_quality_candidates": 4,
+      "shared_quality_successes": 4,
+      "shared_quality_scene_prevalence": 1.0
+    },
+    {
+      "group": "place_burger_fries/4",
+      "task": "place_burger_fries",
+      "scene": 4,
+      "scene_seed": 4300004,
+      "pair_sha256": "31818756e62e1df54035e537a7b302f6ba330b63dde1021cf5d8fd27eed34b01",
+      "paired_state_ids": [
+        "place_burger_fries_0004_p0000_f87053bfab996e3e51cb"
+      ],
+      "supplement_state_ids": [],
+      "low_label": false,
+      "low_candidates": 1,
+      "shared_quality_candidates": 2,
+      "shared_quality_successes": 1,
+      "shared_quality_scene_prevalence": 0.5
+    },
+    {
+      "group": "put_bottles_dustbin/4",
+      "task": "put_bottles_dustbin",
+      "scene": 4,
+      "scene_seed": 4300005,
+      "pair_sha256": "bcc648a5d5f038adbb60132586c35850f2af2eff896a9f71c2e204c6ff386606",
+      "paired_state_ids": [
+        "put_bottles_dustbin_0004_p0000_25213828dd0ab150e756"
+      ],
+      "supplement_state_ids": [],
+      "low_label": false,
+      "low_candidates": 1,
+      "shared_quality_candidates": 2,
+      "shared_quality_successes": 1,
+      "shared_quality_scene_prevalence": 0.5
+    },
+    {
+      "group": "stack_blocks_three/9",
+      "task": "stack_blocks_three",
+      "scene": 9,
+      "scene_seed": 4300009,
+      "pair_sha256": "13c61f816b278407acd3fc1f1d9f3f03bfc5406bc8fd4c5984260b1b848b8765",
+      "paired_state_ids": [
+        "stack_blocks_three_0009_p0000_b65253d0c45d4649dd35"
+      ],
+      "supplement_state_ids": [],
+      "low_label": false,
+      "low_candidates": 1,
+      "shared_quality_candidates": 2,
+      "shared_quality_successes": 1,
+      "shared_quality_scene_prevalence": 0.5
+    }
+  ],
+  "source_files": {
+    "/data/code/FastWAM/audit_runs/action_quality_gate_20261115_v1/CASES.json": "e1bde18c7524d896a27b5262a0b4645eef156347817197b8722912a32e81e0c8",
+    "/data/code/FastWAM/audit_runs/action_quality_gate_20261116_v2/SUPPLEMENT_CASES.json": "d86bb028c6b743d165c528d4573903ac24c596b82c2d8d1238c575036f79baec",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0000.json": "a5b948b1f59635289adc8a02480191ed456355cce72af16faf3ea90d904bfdc0",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/click_alarmclock/search/episodes/0021.json": "9c7f626b642715a218f8d9186bd0a2752edbcf92ec567efb151939e43704fb8d",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/handover_block/search/episodes/0000.json": "5e7c540ae822a0c7756242043d3075025abf900a2186ff10dcf44f0a19c0105c",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0000.json": "cfe16b306053117e0379854d744b82500ed96e173b296a41c41f5d7f768de55f",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/hanging_mug/search/episodes/0022.json": "c976809a83804788adbc49264696307443612ef5170f2c8c8e184a4682d6844b",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/place_burger_fries/search/episodes/0000.json": "bae7748c3d122b9312abb9728628d7978bb26993fc4d2f7b5655884221688999",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/put_bottles_dustbin/search/episodes/0000.json": "5a4eb5f0dcb0b8a0a350ea00d465d8248b467dee377a1159c1837cfc12dca809",
+    "/data/code/FastWAM/audit_runs/low97_rescue_20261112_v2/runs/stack_blocks_three/search/episodes/0000.json": "c70ecc60c64347f6c749608d043a5f083f44da935d18352d92742d9312b9baa9",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0000.json": "0b02fbe76035c3200ac7393920de5c13a208d2502a0673e6239c3c30d980d2a4",
+    "/data/code/FastWAM/audit_runs/rescue_signal_guards_20261112_v1/runs/hanging_mug/search/episodes/0007.json": "76dda3b639f0926014a17c250d1e3b701b05d303662b354cdc633cfae0369e5e",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/runs/handover_block/search/episodes/0000.json": "fe4fe62e6610be0c96420c5d90f55f4a6ad6fa00caf179aa8d5739ab1de8eac5",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/runs/handover_block/search/episodes/0009.json": "a9571885253a0be0a5c456deda2570b7937a90652c6ccc19525a390f8cb119a1",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/runs/handover_block/search/episodes/0013.json": "f5ab1ec22eea01e19a27116801e958fb19557affe05b185f4914d8a3e2d56818",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/runs/hanging_mug/search/episodes/0004.json": "3d355b85ca925ca6b7f09ec3a6783d60bd4dcbd819d15e0ab452cda543406df7",
+    "/data/code/FastWAM/audit_runs/cluster_budget_validation_20261115_v1/runs/hanging_mug/search/episodes/0008.json": "20045f608aa574970bcc9264c9ba16176495cff8c8e93672d14e3fdf73565539"
+  },
+  "caveats": [
+    "All candidates, both budgets, and ordinary samples from a scene stay together",
+    "The old42 paired-only subset need not contain both low labels in every fold; its per-fold AUC may be undefined",
+    "Shared97+165 training priors are no longer exactly balanced by97 outcome strata; report measured training priors",
+    "No threshold tuning, candidate substitution, or inference-time high features from this split",
+    "Source identities are metadata for grouping only, never predictor inputs",
+    "This split does not create new independent scenes and is not run in v3"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-10-24T06:04:55.063974+00:00",
+  "jobs": {
+    "full": {
+      "job": "pt-f44yi3wz",
+      "state": "SUCCEEDED",
+      "display_name": "fastwam-joint-full-20261024-v1",
+      "progress": [
+        "COARSE_DONE full p4",
+        "COMPLETE full /data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/full/attempts/cfe48351-41e2-4af4-86f0-4b8ceb19a453",
+        "ANALYSIS_PENDING_OTHER_JOBS"
+      ],
+      "log": "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/full/logs/cfe48351-41e2-4af4-86f0-4b8ceb19a453.log",
+      "result": {
+        "attempt": "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/full/attempts/cfe48351-41e2-4af4-86f0-4b8ceb19a453",
+        "status": "complete",
+        "sr_measured": false
+      }
+    },
+    "global25": {
+      "job": "pt-c5n5qjhz",
+      "state": "SUCCEEDED",
+      "display_name": "fastwam-joint-global25-20261024-v1",
+      "progress": [
+        "COARSE_DONE global25 p4",
+        "COMPLETE global25 /data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/global25/attempts/c10c2883-6f83-443a-b317-5ac46769ff97",
+        "ANALYSIS_PENDING_OTHER_JOBS"
+      ],
+      "log": "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/global25/logs/c10c2883-6f83-443a-b317-5ac46769ff97.log",
+      "result": {
+        "attempt": "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/global25/attempts/c10c2883-6f83-443a-b317-5ac46769ff97",
+        "status": "complete",
+        "sr_measured": false
+      }
+    },
+    "global50": {
+      "job": "pt-qh7xbn9p",
+      "state": "SUCCEEDED",
+      "display_name": "fastwam-joint-global50-20261024-v1",
+      "progress": [
+        "COARSE_DONE global50 p4",
+        "COMPLETE global50 /data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/global50/attempts/a7c4e922-6b9f-4993-a4fc-5fd26758433a",
+        "ANALYSIS_COMPLETE /data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/RESULTS.json"
+      ],
+      "log": "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/global50/logs/a7c4e922-6b9f-4993-a4fc-5fd26758433a.log",
+      "result": {
+        "attempt": "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/jobs/global50/attempts/a7c4e922-6b9f-4993-a4fc-5fd26758433a",
+        "status": "complete",
+        "sr_measured": false
+      }
+    }
+  },
+  "analysis_ready": true
+}

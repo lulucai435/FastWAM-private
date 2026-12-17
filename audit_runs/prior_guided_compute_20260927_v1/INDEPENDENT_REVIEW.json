@@ -1,0 +1,19 @@
+{
+  "independent_review_complete": true,
+  "measured_states": 772,
+  "tasks": 28,
+  "episodes": 84,
+  "all_7720_action_errors_checked": true,
+  "all_3088_labels_checked": true,
+  "frozen_signal_values_checked": true,
+  "all_task_and_bin_statistics_checked": true,
+  "raw_error_csv_checked": true,
+  "local_summary_identical_to_worker": true,
+  "primary_per_task_rho_quartiles": [
+    0.2516947681633061,
+    0.47359292808415365,
+    0.5362232382191495
+  ],
+  "scientific_verdict": "PARTIAL",
+  "interpretation": "Useful cross-task ranking association, but task-dependent and not a calibrated allocator"
+}

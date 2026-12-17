@@ -1,0 +1,104 @@
+{
+  "tasks": {
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "phase_budget_smoke",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 0,
+        "seed_interval_start": 2081124000,
+        "seed_interval_end_exclusive": 2081124100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "phase_budget_smoke",
+        "name": "stage_budget",
+        "arm": "stage_budget",
+        "control_index": 0,
+        "seed_interval_start": 2081124000,
+        "seed_interval_end_exclusive": 2081124100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "phase_budget_smoke",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 0,
+        "seed_interval_start": 2081134000,
+        "seed_interval_end_exclusive": 2081134100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "phase_budget_smoke",
+        "name": "stage_budget",
+        "arm": "stage_budget",
+        "control_index": 0,
+        "seed_interval_start": 2081134000,
+        "seed_interval_end_exclusive": 2081134100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      }
+    ]
+  }
+}

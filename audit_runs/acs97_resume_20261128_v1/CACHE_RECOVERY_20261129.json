@@ -1,0 +1,25 @@
+{
+  "observed": "2026-11-29T00:34:52.616347+08:00",
+  "donor": "audit_runs/acs50_10scenes_20261126_v1/cache/s2/torch_extensions/geom_cu/geom_cu.so",
+  "build_ninja_sha256": "918acee8584573516e6f8a25e1580f213a68a5357371b0b411e47c58ce9a5270",
+  "shared_object_sha256": "5ba14fb936cfc69455c8097988582785dcde3df16c1bfb1be111ddf918d6a8f1",
+  "repairs": [
+    {
+      "shard": 0,
+      "binary_added": true,
+      "binary_sha256": "5ba14fb936cfc69455c8097988582785dcde3df16c1bfb1be111ddf918d6a8f1",
+      "archived": [
+        "audit_runs/acs50_10scenes_20261126_v1/cache/s0/torch_extensions/geom_cu/.ninja_lock.orphaned-20261129T003452",
+        "audit_runs/acs50_10scenes_20261126_v1/cache/s0/torch_extensions/geom_cu/lock.orphaned-20261129T003452"
+      ]
+    },
+    {
+      "shard": 1,
+      "binary_added": false,
+      "binary_sha256": "00c51a364549255d69106a4a702ed6120b31d3bf05e7144fa5451444500c6146",
+      "archived": [
+        "audit_runs/acs50_10scenes_20261126_v1/cache/s1/torch_extensions/geom_cu/lock.orphaned-20261129T003452"
+      ]
+    }
+  ]
+}

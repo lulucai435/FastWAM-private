@@ -1,0 +1,21 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/CHECKS_PRELAUNCH.json": "1ca5f82d54eeffb0bfbe3cd2ab6960a0b5ed128f43cc6dff30ad6a6e7a9f73a5",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/LABELS.json": "62c43c2845efd682c5e12cb919f5ca193ceba3a24eb51ebaa60cc5e541da11bb",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/PERMUTATIONS.json": "ce266343c044164c5ebe1b1b8091d8c226db1f669e06ad619b693e4042422e5d",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/PROTOCOL.json": "931847a413e5a38effe6acf463966206cd6f7e2ba770f9b0a4fe1d32c459ec49",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/SNAPSHOT.json": "ca98474bf953451275f926dafb763f5829b60e176b2b2c6c8d8471059608a5bc",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/STATES.json": "bfebd6d21b5dee2e246085b258b899c88ca10f297dffc6aa7cd65c716428283d",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/VIDEO_INPUTS.json": "6cf2bad3272b003980cb160a933072f8a6f3e9330575e04ab34f205ee3c07068",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/action_probe.py": "0ad38e73ac6cc41854bdb6f56d2c4a2b77ee75812490c9ebfbed9a23417197c1",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/analyze.py": "dc154dc3d4c12cc7317d85594d745fbf79bfd97516ca387aaaee4391fdc0f25b",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/collect.py": "b583135ee8d937eb6e014a8c11268fc38ea11ae7d29c21fdd9eef62666e86724",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/cpu_probe_check.py": "c75ad1e7522b509bf74643d30b16c438a4cb5fc3b96611a7efd1a39e177743f5",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/legacy_features.py": "367a863cc0c19ab3adee2ca768defed5e53f1b2b043c0db64133c59dd2610c4c",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/rescue_common.py": "d52d3add7edfd13693be678d2989bdeb8630e294b6a6b2c1f68ddaeafa389fb7",
+    "/data/code/FastWAM/audit_runs/rescue_signal_video_action_20261114_v1/worker.sh": "6f3ebd31a9ffa2f775b714b37d6697b823a8bafa52972bf2d3d55334dff94fe0"
+  },
+  "frozen_unix": 1794594506.2427623,
+  "scope": "Native first-step attention capture and fixed preregistered development analysis",
+  "new_rollouts": 0
+}

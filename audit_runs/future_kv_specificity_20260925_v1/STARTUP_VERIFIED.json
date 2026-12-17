@@ -1,0 +1,16 @@
+{
+  "job_id": "pt-gfoemmuj",
+  "worker": "pt-fcfbb9d092bd43b99ff3798a54783242-worker-0",
+  "source": "bounded read-only SCO worker startup log",
+  "actual_gpu_count": 1,
+  "gpu_name": "NVIDIA H100 80GB HBM3",
+  "gpu_memory_MiB": 81559,
+  "gpu_uuid": "GPU-3c7bcdd6-104c-9661-981d-c8a87e26b72d",
+  "pytorch_cuda_available": true,
+  "pytorch_gpu_name": "NVIDIA H100 80GB HBM3",
+  "recovery_cpu_preflight_passed": true,
+  "expected_missing_states": 36,
+  "expected_overlap_controls": 12,
+  "warmup_or_extraction_not_yet_verified": true,
+  "monitor_agent": "/root/monitor_future_kv_reliability"
+}

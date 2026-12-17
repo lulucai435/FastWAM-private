@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "arms": [
+    "fixed_plan4_once"
+  ],
+  "method": "search",
+  "case_order": {
+    "handover_block": [
+      2,
+      0,
+      1
+    ],
+    "hanging_mug": [
+      0,
+      1,
+      2
+    ]
+  },
+  "case_order_reason": "Run the one structurally different trigger-position case first; all6 required regardless of results",
+  "maximum_rollouts": 6,
+  "scenes_per_task": 3,
+  "first_plan_budget": 97,
+  "trigger_plan_index0": 3,
+  "trigger_plan_number1": 4,
+  "low_budget": 97,
+  "high_budget": 165,
+  "max_upgrades": 1,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "seed": 42,
+  "task_method_timeout_seconds": 10800,
+  "phase_timeout_seconds": 21600,
+  "selection": "All6 original canonical scenes, no admission, no policy-outcome filtering",
+  "decision": "Only plan index; current simulator state is diagnostic",
+  "same_schedule_expected_cases": 5,
+  "different_schedule_case": {
+    "task": "handover_block",
+    "scene_id": 2,
+    "stage_trigger_index0": 2,
+    "fixed_trigger_index0": 3
+  },
+  "timing": "New GPU allocation; latency is ancillary. Diagnostic observation time separated from pure position selection.",
+  "scope": "Follow-up fixed-position control on pilot scenes; not a held-out generalization result"
+}

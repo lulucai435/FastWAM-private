@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-09-26T06:21:31Z",
+  "status": "v2_retired_revision_v3_approved",
+  "dispatcher_pid": 7202,
+  "dispatcher_session": 50675,
+  "dispatcher_process_state": "terminated exact paused local PID7202 with SIGKILL; no GPU allocation stopped",
+  "do_not_resume_v2_unchanged": true,
+  "gpu_create_attempted": false,
+  "dataset_extraction_status": "extracted",
+  "dataset_extraction_manifest": "data/robotwin_h64_assets/dataset_extraction.json",
+  "observed_task_rows": 921032,
+  "observed_unique_task_texts": 921032,
+  "context_len": 128,
+  "text_hidden_dimension": 4096,
+  "bf16_context_bytes_before_file_overhead": 965772050432,
+  "reason": "The approved short 2-step-plus-resume preflight would first precompute every task text. Newly extracted metadata reveals about 966 GB of embeddings and substantial GPU preprocessing, not a short smoke test.",
+  "suggested_revision_pending_approval": "Same one-GPU target and 2+1 real steps; use the existing frozen text encoder on demand for actual training batches, without modifying prompts, trainable model, loss, sampling or the formal training recipe. Prepare and review a new immutable source/plan before submitting.",
+  "original_plan_and_approval_unchanged": true,
+  "resolved_at": "2026-09-26 06:40:50 UTC",
+  "resolved_by_user_message": "提交",
+  "revised_plan": "audit_runs/robotwin_h64/PREFLIGHT_PLAN_V3.json"
+}

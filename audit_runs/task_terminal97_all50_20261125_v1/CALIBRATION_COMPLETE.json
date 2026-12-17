@@ -1,0 +1,8 @@
+{
+  "schedules_sha256": "779fb29ea9f14559b5324673e0bf38baa590ddcb113a6d96dc2df5f77ec5da30",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983",
+  "states": 1200,
+  "episodes": 400,
+  "task_tables": 50,
+  "shared_tables": 1
+}

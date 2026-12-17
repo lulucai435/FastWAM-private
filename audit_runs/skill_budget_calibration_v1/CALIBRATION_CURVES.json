@@ -1,0 +1,287 @@
+{
+  "metrics": [
+    "left_arm_rmse",
+    "right_arm_rmse",
+    "gripper_bit_disagreement",
+    "gripper_transition_time"
+  ],
+  "by_skill": {
+    "grasp_lift_proxy": {
+      "coverage": {
+        "states": 159,
+        "episodes": 158,
+        "tasks": 30
+      },
+      "budgets": {
+        "60": {
+          "left_arm_rmse": 0.006090986503142018,
+          "right_arm_rmse": 0.00547165646488736,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "68": {
+          "left_arm_rmse": 0.006293724207453382,
+          "right_arm_rmse": 0.005824497894919928,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "97": {
+          "left_arm_rmse": 0.005348203587136914,
+          "right_arm_rmse": 0.005566519350002584,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "150": {
+          "left_arm_rmse": 0.0038840719324636248,
+          "right_arm_rmse": 0.0038907763140088,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        }
+      }
+    },
+    "transport_proxy": {
+      "coverage": {
+        "states": 370,
+        "episodes": 309,
+        "tasks": 41
+      },
+      "budgets": {
+        "60": {
+          "left_arm_rmse": 0.004194580177834569,
+          "right_arm_rmse": 0.004415374052705322,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "68": {
+          "left_arm_rmse": 0.0043346942810271885,
+          "right_arm_rmse": 0.004537936914299923,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "97": {
+          "left_arm_rmse": 0.004281988011359886,
+          "right_arm_rmse": 0.0045525208439248285,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "150": {
+          "left_arm_rmse": 0.003484200053529997,
+          "right_arm_rmse": 0.003611936109907801,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        }
+      }
+    },
+    "handover_proxy": {
+      "coverage": {
+        "states": 8,
+        "episodes": 8,
+        "tasks": 1
+      },
+      "budgets": {
+        "60": {
+          "left_arm_rmse": 0.003103678830288608,
+          "right_arm_rmse": 0.002977448876016912,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "68": {
+          "left_arm_rmse": 0.0032147540172661445,
+          "right_arm_rmse": 0.003070175879336063,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "97": {
+          "left_arm_rmse": 0.003223636630488932,
+          "right_arm_rmse": 0.0030731510899734424,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "150": {
+          "left_arm_rmse": 0.0031877483119029802,
+          "right_arm_rmse": 0.002908727558073822,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        }
+      }
+    },
+    "release_proxy": {
+      "coverage": {
+        "states": 30,
+        "episodes": 29,
+        "tasks": 7
+      },
+      "budgets": {
+        "60": {
+          "left_arm_rmse": 0.0032914711798860334,
+          "right_arm_rmse": 0.003566472738479162,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "68": {
+          "left_arm_rmse": 0.003379420752347859,
+          "right_arm_rmse": 0.0036665519999245955,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "97": {
+          "left_arm_rmse": 0.0032856701209598026,
+          "right_arm_rmse": 0.0037028848906626275,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "150": {
+          "left_arm_rmse": 0.0030066273828915843,
+          "right_arm_rmse": 0.003303726553185061,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        }
+      }
+    },
+    "unknown": {
+      "coverage": {
+        "states": 633,
+        "episodes": 400,
+        "tasks": 50
+      },
+      "budgets": {
+        "60": {
+          "left_arm_rmse": 0.004037739123609573,
+          "right_arm_rmse": 0.003919050582187012,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "68": {
+          "left_arm_rmse": 0.004183186140832333,
+          "right_arm_rmse": 0.004034344550424081,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "97": {
+          "left_arm_rmse": 0.0039334310498086115,
+          "right_arm_rmse": 0.0039252987571223525,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        },
+        "150": {
+          "left_arm_rmse": 0.003344034941478518,
+          "right_arm_rmse": 0.0031766215542499672,
+          "gripper_bit_disagreement": 0.0,
+          "gripper_transition_time": 0.0
+        }
+      }
+    }
+  },
+  "pareto": [
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 60,
+        "transport_proxy": 60,
+        "handover_proxy": 68,
+        "release_proxy": 60,
+        "unknown": 68
+      },
+      "mean_budget": 64.27333333333333,
+      "loss": 0.9820740548319729
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 60,
+        "transport_proxy": 60,
+        "handover_proxy": 68,
+        "release_proxy": 150,
+        "unknown": 68
+      },
+      "mean_budget": 66.52333333333333,
+      "loss": 0.980535276863093
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 97,
+        "transport_proxy": 60,
+        "handover_proxy": 68,
+        "release_proxy": 60,
+        "unknown": 68
+      },
+      "mean_budget": 69.17583333333333,
+      "loss": 0.972521873750249
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 97,
+        "transport_proxy": 60,
+        "handover_proxy": 68,
+        "release_proxy": 150,
+        "unknown": 68
+      },
+      "mean_budget": 71.42583333333333,
+      "loss": 0.9709830957813692
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 150,
+        "transport_proxy": 60,
+        "handover_proxy": 68,
+        "release_proxy": 60,
+        "unknown": 68
+      },
+      "mean_budget": 76.19833333333334,
+      "loss": 0.9257175042622624
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 150,
+        "transport_proxy": 60,
+        "handover_proxy": 68,
+        "release_proxy": 150,
+        "unknown": 68
+      },
+      "mean_budget": 78.44833333333334,
+      "loss": 0.9241787262933828
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 97,
+        "transport_proxy": 150,
+        "handover_proxy": 68,
+        "release_proxy": 60,
+        "unknown": 68
+      },
+      "mean_budget": 96.92583333333333,
+      "loss": 0.9200131319533559
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 97,
+        "transport_proxy": 150,
+        "handover_proxy": 68,
+        "release_proxy": 150,
+        "unknown": 68
+      },
+      "mean_budget": 99.17583333333333,
+      "loss": 0.918474353984476
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 150,
+        "transport_proxy": 150,
+        "handover_proxy": 68,
+        "release_proxy": 60,
+        "unknown": 68
+      },
+      "mean_budget": 103.94833333333334,
+      "loss": 0.8732087624653693
+    },
+    {
+      "by_skill": {
+        "grasp_lift_proxy": 150,
+        "transport_proxy": 150,
+        "handover_proxy": 68,
+        "release_proxy": 150,
+        "unknown": 68
+      },
+      "mean_budget": 106.19833333333334,
+      "loss": 0.8716699844964895
+    }
+  ]
+}

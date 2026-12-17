@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "dataset": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0",
+  "episodes": 27500,
+  "frames": 6075103,
+  "camera_keys": [
+    "observation.images.cam_high",
+    "observation.images.cam_left_wrist",
+    "observation.images.cam_right_wrist"
+  ],
+  "video_files": 82500,
+  "parquet_files": 27500,
+  "checked_nonempty_files": 110000,
+  "checked_file_bytes": 79510119474,
+  "min_episode_frames": 74,
+  "max_episode_frames": 1084,
+  "starts_without_full_h64": 1732500,
+  "scope": "Streamed episode metadata: contiguous unique episode IDs, positive lengths, exact total frame count, and every expected parquet/three-camera video file present and nonempty. Not full training-loader or GPU validation.",
+  "process_exit_code": 0
+}

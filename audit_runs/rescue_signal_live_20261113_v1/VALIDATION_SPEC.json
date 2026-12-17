@@ -1,0 +1,11 @@
+{
+  "rules": "/data/code/FastWAM/audit_runs/rescue_signal_20261112_v1/FROZEN_RULES.json",
+  "frozen_rules_sha256": "0f4fb67e16215ccf8a1af7da23588dc0607ba0b15273d9d0e789ac52c2d4eb12",
+  "primary_world": "world_over_revision_top3",
+  "primary_nonworld": "inverse_revision_top3",
+  "no_refit": true,
+  "discovery_states_excluded_from_confirmation": true,
+  "first_plan": "abstain: history absent",
+  "source_count": 2,
+  "consolidated_model_load": true
+}

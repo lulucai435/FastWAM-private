@@ -1,0 +1,15 @@
+{
+  "cpu_tests": 4,
+  "status": "passed",
+  "syntax_files": 17,
+  "gpu_capture_regression": {
+    "passed": true,
+    "baseline_compiled_capture_and_replay_exact": true,
+    "slice_summary_matches_original_indexing": true,
+    "revision_capture_and_replay_exact": true,
+    "device": "NVIDIA H100 80GB HBM3",
+    "torch": "2.7.1+cu128"
+  },
+  "full_model_checks": "pending",
+  "fit_unchanged": true
+}

@@ -1,0 +1,5 @@
+{
+  "frozen_rules_sha256": "0f4fb67e16215ccf8a1af7da23588dc0607ba0b15273d9d0e789ac52c2d4eb12",
+  "motivation": "Add low-budget-success examples; unchanged outcomes are not automatically evidence of no local action improvement",
+  "selection_before_new_outcomes": true
+}

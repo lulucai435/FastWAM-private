@@ -19,6 +19,7 @@ from .utils.fs import ensure_dir
 from .utils.logging_config import get_logger, setup_logging
 from .utils.pytorch_utils import set_global_seed
 from .utils.samplers import ResumableEpochSampler
+from .utils.training_initialization import initialize_training_weights
 from .utils.video_io import save_mp4
 from .utils.video_metrics import pil_frames_to_video_tensor, video_psnr, video_ssim
 
@@ -48,6 +49,12 @@ class Wan22Trainer:
         self.seed = int(cfg.seed)
         
         self.resume = cfg.resume
+        self.initialization_metadata = initialize_training_weights(
+            self.model, cfg.get("init_checkpoint"), resume=self.resume
+        )
+        if self.initialization_metadata is not None:
+            logger.info("Loaded strict warm-start weights before optimizer creation: %s",
+                        self.initialization_metadata)
         self.mixed_precision = str(cfg.mixed_precision).strip().lower()
         if self.mixed_precision not in {"no", "fp16", "bf16"}:
             raise ValueError(
@@ -116,6 +123,9 @@ class Wan22Trainer:
         ensure_dir(self.weights_dir)
         ensure_dir(self.state_dir)
         ensure_dir(self.eval_dir)
+        if self.initialization_metadata is not None and self.accelerator.is_main_process:
+            with open(os.path.join(self.output_dir, "initialization.json"), "w") as stream:
+                json.dump(self.initialization_metadata, stream, indent=2)
 
         if bool(getattr(self.model, "compile_training_denoise", False)):
             logger.info("Compiling training denoise forward/backward before DeepSpeed initialization.")
@@ -720,6 +730,9 @@ class Wan22Trainer:
 
                     if self.log_every > 0 and self.global_step % self.log_every == 0 and self.accelerator.is_main_process:
                         eta_str, steps_per_sec = self._estimate_eta()
+                        samples_per_sec = (steps_per_sec * self.batch_size
+                                           * self.accelerator.num_processes
+                                           * self.gradient_accumulation_steps)
                         description = "[train] epoch=%d step=%d/%d loss=%.4f " % (
                             self.epoch,
                             self.global_step,
@@ -732,7 +745,7 @@ class Wan22Trainer:
                         description += "lr=%.2e speed=%.2f step/s, %.2f samples/s eta=%s" % (
                             current_lr,
                             steps_per_sec,
-                            steps_per_sec * self.batch_size * self.accelerator.num_processes,
+                            samples_per_sec,
                             eta_str,
                         )
                         logger.info(description)
@@ -742,7 +755,7 @@ class Wan22Trainer:
                             "train/grad_norm": global_grad_norm,
                             "train/lr": current_lr,
                             "performance/steps_per_sec": steps_per_sec,
-                            "performance/samples_per_sec": steps_per_sec * self.batch_size * self.accelerator.num_processes,
+                            "performance/samples_per_sec": samples_per_sec,
                         }
                         for key, value in global_loss_metrics.items():
                             wandb_payload[f"train/{key}"] = value
@@ -782,7 +795,8 @@ class Wan22Trainer:
                                 eval_payload["eval/action_l1"] = float(metrics["action_l1"])
                             self._wandb_log(eval_payload)
 
-                    if self.save_every > 0 and self.global_step % self.save_every == 0:
+                    if (self.save_every > 0 and self.global_step % self.save_every == 0
+                            and self.global_step < self.max_steps):
                         ckpt_info = self.save_checkpoint()
                         if self.accelerator.is_main_process:
                             logger.info(

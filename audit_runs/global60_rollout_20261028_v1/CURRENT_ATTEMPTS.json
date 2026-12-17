@@ -1,0 +1,62 @@
+{
+  "jobs": {
+    "0": {
+      "job": "pt-octkra0m",
+      "state": "SUCCEEDED",
+      "tasks": [
+        "adjust_bottle",
+        "handover_block",
+        "place_burger_fries"
+      ],
+      "resource_verified": true,
+      "checked_at": "2026-10-29T08:11:28.095282+00:00",
+      "target_episodes": 60
+    },
+    "1": {
+      "job": "pt-525mczqa",
+      "state": "SUCCEEDED",
+      "tasks": [
+        "beat_block_hammer",
+        "hanging_mug",
+        "stack_blocks_three"
+      ],
+      "resource_verified": true,
+      "checked_at": "2026-10-29T08:11:28.095282+00:00",
+      "target_episodes": 60
+    },
+    "2": {
+      "job": "pt-01pmwsld",
+      "state": "QUEUEING",
+      "tasks": [
+        "blocks_ranking_rgb",
+        "open_microwave",
+        "open_laptop"
+      ],
+      "resource_verified": true,
+      "checked_at": "2026-10-29T08:26:07.545810+00:00",
+      "target_episodes": 60,
+      "previous_job": "pt-d3nta2jc",
+      "retry_root": "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/retry_20261029_v2"
+    },
+    "3": {
+      "job": "pt-najk4vg5",
+      "state": "QUEUEING",
+      "tasks": [
+        "click_alarmclock",
+        "place_a2b_left",
+        "put_bottles_dustbin"
+      ],
+      "resource_verified": true,
+      "checked_at": "2026-10-29T08:26:07.545810+00:00",
+      "target_episodes": 60,
+      "previous_job": "pt-8eaz5ow3",
+      "retry_root": "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/retry_20261029_v2"
+    }
+  },
+  "complete": false,
+  "target_rollouts": 240,
+  "canonical_scene_producer": "pt-najk4vg5",
+  "checked_at": "2026-10-29T08:26:07.545810+00:00",
+  "completed_rollouts": 191,
+  "remaining_rollouts": 49
+}

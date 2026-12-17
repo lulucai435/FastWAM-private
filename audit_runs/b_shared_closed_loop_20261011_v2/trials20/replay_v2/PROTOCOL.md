@@ -1,0 +1,9 @@
+# B_shared replay recovery v2
+
+User requested retry after failures. Keep existing Full pt-a7iiqjyt running, do not launch another Full writer. Four failed B jobs have no completed episodes. New retries use two disjoint task shards per method: task indices [0::2] on computing_cluster_01e and [1::2] on computing_cluster_01e_02. Each shard has25 tasks ×2 conditions ×20 episodes=1000. No overlapping task output across pools, no reliance on AFS flock. Check prior shard jobs are terminal before any later retry.
+
+Canonical scenes copied from the parent100-episode run must use100 language candidates, even though only20 episodes are replayed. New Full canonical scenes created in trials20 use20 candidates. Determine origin from the immutable parent canonical file and require full equality when it exists. Preserve the original language sampling call and the exact instruction equality assertion. This restores sampling configuration, not a relaxed pairing tolerance. The existing initial camera/proprio and actor equality checks remain intact. No change to policy, selector, prototype, checkpoint, H32/N10/E24 or retention60/30.
+
+Patch only a separate RoboTwin eval_policy.py overlay. Every other overlay item points to verified frozen base source. Workers verify parent manifests and MANIFEST.json. Each completed B episode adds replay_patch_sha and language_candidate_budget. CHECKS_PASSED records CPU tests and actual canonical-origin metadata checks, not GPU replay/SR success. Require real REPLAY_LANGUAGE_OK and completed episode records to establish GPU recovery.
+
+Full duplicate-writer output requires separate integrity audit. FULL_TRACE_AUDIT.json compares each existing journal runtime to its trace; it does not prove video integrity or validate policy results. Any mismatch remains a reporting issue and cannot be silently treated as a validated episode. Do not rewrite old artifacts to hide conflicts.

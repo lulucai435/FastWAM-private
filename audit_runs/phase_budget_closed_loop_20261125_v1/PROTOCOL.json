@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "method": "search",
+  "arms": [
+    "fixed97",
+    "stage_budget",
+    "action_budget",
+    "rgb_action_budget"
+  ],
+  "scenes_per_task": 11,
+  "maximum_rollouts": 88,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "seed_stride": 100,
+  "max_seed_candidates": 100,
+  "task_method_timeout_seconds": 21500,
+  "phase_timeout_seconds": 21500,
+  "first_plan_budget": 97,
+  "low_budget": 70,
+  "high_budget": 150,
+  "purpose": "Paired closed-loop SR and realized compute with fixed97, simulator stage, and two deployable selectors",
+  "task_seed_starts": {
+    "handover_block": 2081124000,
+    "hanging_mug": 2081134000
+  },
+  "testing_scenes": "Frozen source scenes 1–11 from each task; exclude smoke scene 0 and all selector-fit scenes",
+  "max_high_plans": 3
+}

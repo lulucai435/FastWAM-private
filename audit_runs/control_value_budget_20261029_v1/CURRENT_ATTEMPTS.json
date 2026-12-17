@@ -1,0 +1,23 @@
+{
+  "updated_utc": "2026-10-29T08:11:28.095282+00:00",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e-02",
+  "attempts": {
+    "readout": {
+      "job": "pt-sa5ui81k",
+      "state": "SUCCEEDED",
+      "verified": true,
+      "result": "/data/code/FastWAM/audit_runs/control_value_budget_20261029_v1/evaluation/readout/RESULTS.json",
+      "results_verified": true
+    },
+    "functional": {
+      "job": "pt-86ct5m1j",
+      "state": "SUCCEEDED",
+      "verified": true,
+      "result": "/data/code/FastWAM/audit_runs/control_value_budget_20261029_v1/evaluation/functional/RESULTS.json",
+      "results_verified": true
+    }
+  },
+  "scope": "Exploratory action RMSE indicators, not SR"
+}

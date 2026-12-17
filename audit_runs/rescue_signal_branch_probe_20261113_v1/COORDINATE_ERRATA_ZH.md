@@ -1,0 +1,7 @@
+# 归一化坐标勘误
+
+2026-11-13发现：FEATURES.npz中的proprio使用state z-score，cached_clean8使用action z-score。旧cpu_search.py的move=cached_clean8-proprio直接混用两个坐标系。所有move.*候选，以及包含这些候选的action/time_action及其world组合拟合，不能解释为正确的动作位移对照。原始FEATURES、预算纯差分和时间/纯world特征未受影响。冻结代码和旧结果保留；正确坐标的局部分析见 ../rescue_signal_branch_probe_20261113_v1/results/branch_geometry.md。
+
+因此旧报告中move.grip_signed_mean的5正0害，与刷新信号的比较只属于失效代理对比。需要先将state归一化逆变换再转换到action坐标。42个样本均没有state裁剪饱和，可纯CPU完成修正。
+
+进一步受影响项：action.move_revision_cos；denoise/temporal 的cos_move_*、along_move、orthogonal_move、moving_joint_overlap、grip_closing/opening_projection；world.layer*_change_x_motion/_x_grip及world.embedding_delta_rms_x_motion。包含这些项的拟合也应撤回其位移解释。未受影响：phase、velocity、revision、motion8、previous_motion、直接状态位置统计、world/revision比、temporal.cos_velocity、纯预算差及直接world方向。修正后control.grip_intent_mean的最高11项为2正1害8平。

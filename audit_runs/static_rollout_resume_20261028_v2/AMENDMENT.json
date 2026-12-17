@@ -1,0 +1,38 @@
+{
+  "scope": "Scheduling only: restore canonical Full scene producer inside Global25 job; preserve all accepted episodes, policy math, metrics and scene admission rules",
+  "producer_source": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/recovery_v3",
+  "fixed_source": "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1",
+  "original_remaining_arms_not_run": [
+    "global50_cg",
+    "dynamic_005",
+    "dynamic_003"
+  ],
+  "inherited_dependency_failure": "Previous producer worker Deleted before manifest/CUDA preflight; exact platform cause unknown",
+  "global25_failure": "Canonical scenes unavailable after1h wait",
+  "global75_failure": "Stopped after approximately12h; no Python traceback in worker tail",
+  "task_counts": {
+    "global25_cg": {
+      "adjust_bottle": 20,
+      "beat_block_hammer": 20,
+      "blocks_ranking_rgb": 20,
+      "click_alarmclock": 20,
+      "handover_block": 20,
+      "hanging_mug": 20,
+      "open_laptop": 20,
+      "open_microwave": 20,
+      "place_a2b_left": 20,
+      "place_burger_fries": 20,
+      "stack_blocks_three": 20
+    },
+    "global75_cg": {
+      "adjust_bottle": 20,
+      "beat_block_hammer": 20,
+      "blocks_ranking_rgb": 20,
+      "click_alarmclock": 20,
+      "handover_block": 20,
+      "hanging_mug": 20,
+      "open_microwave": 20,
+      "place_a2b_left": 2
+    }
+  }
+}

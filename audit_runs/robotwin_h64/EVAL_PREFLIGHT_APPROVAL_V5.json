@@ -1,0 +1,6 @@
+{
+  "approved": true,
+  "user_message": "提交",
+  "plan_sha256": "70ce8f83c42005e4e8f9aa56c8a21d67f6228955c9650235f1b65ab3b678b4b9",
+  "scope": "Exactly one create attempt for fastwam-h64-eval-preflight-v5-spot: one GPU Spot, hard2-hour worker bound, render/dependency checks, H64 prior audit and four H32/H64 matched E24 N10 rollouts. No automatic retry, additional training or full task-suite evaluation."
+}

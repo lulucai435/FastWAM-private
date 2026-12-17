@@ -1,0 +1,36 @@
+{
+  "files": {
+    "bac_runtime.py": "0c59c00466d238897c683f9238648f69be3a5d98adb8040b07fc8fdcdcaeada5",
+    "bac_schedule.py": "655ad471b8dd3811371bf94454b867c9fa21f85509f5aa4f88cc1564acc0a21c",
+    "benchmark.py": "59d0758855b4a7e83b796eea2623ea7acc90a3de700b19e926d15d56dce8085c",
+    "calibrate.py": "0b009a64c3a9e02d93d7c1c20b3ea7c7c515e89d7a49a76bdd132c9988e810b2",
+    "common.py": "99d0e57fc934190ac3aa91b5f60d5f0a76519ed27a4152b6c27638aecdc4c47c",
+    "evaluate.py": "ea6fe86681f10a67437be4689c8c3b2769871741a2075b8990bb220fed2eb541",
+    "run_experiment.py": "45031dd519cc97185dfcac104b9f161816a014d8751d35ef628f25afae7c3990",
+    "submit.py": "48b921f6acefd94f2c4068029be864b6bedbef702cda43aee7bbaad1011f7e1e",
+    "test_bac.py": "19a35275a28c081e903d502bf9e0c0c1266867e977c893640d84770f44caf221",
+    "README.md": "df9d9edb8786c89264932e815c37b38e55b6e5642144b0861107167091895fcf",
+    "worker.sh": "30c24a9f06fddb7359f2d3aedb1405c17cc6da8be551b641400b2b10f091362c",
+    "submission_plan.json": "41596da3c1aef38ad835150c340bdc886744ae16ef1bc3bea6600ae7883c6b4e",
+    "LOCAL_VALIDATION.json": "0c4eacc6c3f11fb9489391b6ec64eea9bbe8e25313a64219e7f0bc1badf6e926",
+    "official_reference/LICENSE": "304e99a48271e10820f71a1b86ef395c06c100d7f68dd1d308790d1064fc4d41",
+    "official_reference/ORIGIN.json": "47e7db7254ca9b93fb6259f50655c38000b7c531aa7614c742757dd53994b4d9",
+    "official_reference/README.md": "7ed0bc64d2021c2dc2c6f36a198ffb3c72ed47e56a3098d4b32972a65c0c35d3",
+    "official_reference/BACInfer/analysis/activation_analysis.py": "2b4d28f869bb055599eed0ab5115aed74f444f50828777e4df861473a4967684",
+    "official_reference/BACInfer/analysis/bu_block_selection.py": "3547374f723485bef06de6ffc466c141d10f59ee191d7111a0bb2b9ca39146ce",
+    "official_reference/BACInfer/analysis/optimal_cache_scheduler.py": "87ed908034e4b81ec0124ac349d5db266a7ba07129fcb9bf708f680d92643294",
+    "official_reference/BACInfer/core/diffusion_cache_wrapper.py": "19f41b0fe77140d9b55dccd05346eb6f1884fe7da1200940a76042e90c90f2ba"
+  },
+  "base_files": {
+    "protocol.py": "9342742eaae8dc98de1bfc52a251dec352ddf25ac93841b27611477560b13677",
+    "model_io.py": "2a5ac3df02692470783c20b7f9d8837e0cc955d6dd34ff6fc4e57bfc05cc2ba0",
+    "runtime.py": "651bc39479c8b18dc51e979e69be88bdbe38588f97fd7cba69ebb22ab581d2f3",
+    "legacy_runtime.py": "22490349ca573707ec700d49659942a2bbca5ea31b63acf29b023ca4d0375f38",
+    "source_manifest.json": "83b4d7a759d19c64dd2408d00077b0426237817442f429db8cf5a919cc70456b",
+    "experiment_manifest.json": "40458147a98eeba70a569ce2b28f4dd3748129e175647c0ef2b1aaaa218a90f5",
+    "BASE_EXECUTION_MANIFEST.json": "89ffbb13247115f02e347e121cd71a2433b0f5d31d6c6fe9d00962d564afc99d",
+    "INPUTS.json": "eb29ecc1a145a5cefbc48d88fcccf4b347af7b6a432987d389ddf3becfe7f965",
+    "skip_schedule.json": "a29a4d065521151f8c6ee66211fcbad6df1d5ffe4daab999378968c9cf21575c"
+  },
+  "whole50_schedule_sha256": "3a92f3a0de01810b1ff1b1dea27d635330d1b7226d789c3e4b34a02e92bd75bc"
+}

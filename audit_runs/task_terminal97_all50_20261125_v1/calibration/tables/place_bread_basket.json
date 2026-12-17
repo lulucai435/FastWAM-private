@@ -1,0 +1,20 @@
+{
+  "task": "place_bread_basket",
+  "input_fingerprint": "9442e9e40929fc7ebf432c5246e81b8d73d4da53195a75e25691c914e955d302",
+  "state_receipts_sha256": "eee096df3d68d86569288301485ddca4355c62d02d281257863010ee9df1423f",
+  "inputs_manifest_sha256": "eba2152743b34d936d39ae5dccfd20f91a712b9e9bef002061391c31f56f371c",
+  "episodes": [
+    12108,
+    12167,
+    12177,
+    12235,
+    12262,
+    12375,
+    12520,
+    12533
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "0fda4ec7b5c77875dcd8bd69e58d9fe8736e67fe516e2e5cf1b2ad2430de1212",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

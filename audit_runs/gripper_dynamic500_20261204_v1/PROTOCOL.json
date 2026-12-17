@@ -1,0 +1,10 @@
+{
+  "arms": ["edge", "anticipate", "random"],
+  "cohort": "RoboTwin Clean, unseen instructions, same 50 tasks x 10 scenes per arm; fixed68 control reused",
+  "budget": [68, 150],
+  "first_plan": 68,
+  "trigger": "Either hand switches using 0.3/0.7 hysteresis. At initialization classify at 0.5. Edge windows cover the transition plan and next two; overlapping windows merge. No cap.",
+  "anticipation": "Also upgrade current plan if an element of previous normalized prediction [8:16], decoded to gripper command units, crosses the opposite threshold for either current hand. No future observations.",
+  "random": "Use only paired edge run lengths and reference horizon, with independent per-scene deterministic random placement after first plan, preserving the multiset of maximal contiguous window lengths. Once reference horizon ends use 68. Early episode end can truncate actual dose. Report shortfall.",
+  "metrics": ["native SR", "paired gained/lost vs fixed68", "actual high plans", "mean budget", "selection and model ms per plan", "rollout wall seconds", "random paired dose shortfall and gained/lost vs edge"]
+}

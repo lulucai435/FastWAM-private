@@ -1,0 +1,18 @@
+{
+  "job": "pt-fhs1a0dz",
+  "state": "STARTING",
+  "checked_at": "2026-10-28T16:21:10.998770+00:00",
+  "submission_root": "/data/code/FastWAM/audit_runs/input_specific_acs_20261028_v1/jobs/main",
+  "resources_verified": true,
+  "gpu_progress_confirmed": false,
+  "completed_states": 0,
+  "target_states": 142,
+  "budgets": [
+    50,
+    60,
+    75
+  ],
+  "privileged_offline": true,
+  "results_complete": false,
+  "worker_phase": "Pending"
+}

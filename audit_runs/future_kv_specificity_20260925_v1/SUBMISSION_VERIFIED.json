@@ -1,0 +1,43 @@
+{
+  "job_id": "pt-gfoemmuj",
+  "job_uid": "fcfbb9d092bd43b99ff3798a54783242",
+  "created_at": "2026-09-25T17:49:40+08:00",
+  "start_time": "2026-09-25T09:49:48Z",
+  "complete_time": null,
+  "state": "RUNNING",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "owner": "L202500128",
+  "pool": "computing-cluster-01e",
+  "pool_display_name": "computing_cluster_01e",
+  "quota_type": "SPOT",
+  "priority": "NORMAL",
+  "workers_requested": 1,
+  "gpus_per_worker": 1,
+  "spec": "N6lS.Iu.I10.1",
+  "cpu": "22",
+  "memory_GiB": "230",
+  "image_verified": true,
+  "command_verified": true,
+  "launcher_timeout_seconds": 3600,
+  "fault_tolerance_backoff_limit": 0,
+  "lme_max_retries": 0,
+  "current_retries": 0,
+  "mounts": [
+    {
+      "type": "PV_AFS",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/L202500128",
+      "mount_path": "/data",
+      "zone": "cn-sh-01e"
+    },
+    {
+      "type": "PV_AFS",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/share-folder",
+      "mount_path": "/share",
+      "zone": "cn-sh-01e"
+    }
+  ],
+  "hardware_note": "Requested GPU count verified; actual hardware must be checked separately in worker logs/runtime."
+}

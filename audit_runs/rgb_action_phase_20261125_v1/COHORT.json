@@ -1,0 +1,86 @@
+[
+  {
+    "task": "handover_block",
+    "scene": 0,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0000.json",
+    "sha256": "d610b1b489c7d1a39f82f3250507d8a5e6f3290589cd9ef291c6629e46d39ef7",
+    "plans": 35
+  },
+  {
+    "task": "handover_block",
+    "scene": 1,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0003.json",
+    "sha256": "1764ae72bea8de717879e517c55a2d59017e891dc3e4381ef1f92f8527a95dff",
+    "plans": 100
+  },
+  {
+    "task": "handover_block",
+    "scene": 2,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0006.json",
+    "sha256": "c8157055d6f28fc902151cfedcbe4d133f88a054c54fa134e3cb1edfd2e01a86",
+    "plans": 35
+  },
+  {
+    "task": "handover_block",
+    "scene": 3,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0009.json",
+    "sha256": "2438586c60c57e64544085da3521ef55320212d42636fd144517b8758c440a57",
+    "plans": 40
+  },
+  {
+    "task": "handover_block",
+    "scene": 4,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0012.json",
+    "sha256": "284c59a7dc104a672b8f3bbbbda2dc00e33aec6ec8a708b8fa93750afde04b2c",
+    "plans": 100
+  },
+  {
+    "task": "handover_block",
+    "scene": 5,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/handover_block/search/episodes/0015.json",
+    "sha256": "19c4f4feb863d08ec4ad307dfcb3f5933f9fcf3f2c64c25ab9a0345df129dc98",
+    "plans": 36
+  },
+  {
+    "task": "hanging_mug",
+    "scene": 0,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0000.json",
+    "sha256": "aa6e47463a45e84b50d42dfad945a0624af10c63d82db6aa0cfd5f950bd0f8d8",
+    "plans": 39
+  },
+  {
+    "task": "hanging_mug",
+    "scene": 1,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0003.json",
+    "sha256": "cabe46dbb0094b31b6526ec0cf46b88951c25f4486969a8d7685e8eefcded061",
+    "plans": 113
+  },
+  {
+    "task": "hanging_mug",
+    "scene": 2,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0006.json",
+    "sha256": "c1549efca8a95c6ac5655da8b477d18cdb3c01e7a0edec2f1814b51663c3b230",
+    "plans": 113
+  },
+  {
+    "task": "hanging_mug",
+    "scene": 3,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0009.json",
+    "sha256": "f4772c7e3b2644915edbb502bedfc2cae65ee7a3d80f1ec3606b1aa1291c728d",
+    "plans": 113
+  },
+  {
+    "task": "hanging_mug",
+    "scene": 4,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0012.json",
+    "sha256": "467e72cd56a97b78bfc788fcef207a7fb07b77aec7db6c1de0619dbb90e5d0da",
+    "plans": 40
+  },
+  {
+    "task": "hanging_mug",
+    "scene": 5,
+    "file": "/data/code/FastWAM/audit_runs/stage_timing_shift_20261118_v1/runs/hanging_mug/search/episodes/0015.json",
+    "sha256": "47e6d499b2c2b68e4ad1fc98ca653da395ce5c21a5f81e4dd71191a497518d1b",
+    "plans": 39
+  }
+]

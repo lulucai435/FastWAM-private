@@ -1,0 +1,61 @@
+{
+  "complete": false,
+  "completed_rollouts": 880,
+  "target_rollouts": 960,
+  "jobs": {
+    "1": {
+      "job": "pt-km3unhiq",
+      "state": "SUCCEEDED",
+      "submission_root": "audit_runs/global_dynamic_rollout_20261026_v1/jobs/1"
+    },
+    "0": {
+      "job": "pt-6ffybsd6",
+      "state": "SUCCEEDED",
+      "submission_root": "audit_runs/global_dynamic_rollout_20261026_v1/recovery_v1/retry_20261027_a3/jobs/0",
+      "runtime_progress": "audit_runs/global_dynamic_rollout_20261026_v1/recovery_v1/jobs/0/PROGRESS.json"
+    },
+    "2": {
+      "job": "pt-573ysaoo",
+      "state": "FAILED",
+      "submission_root": "audit_runs/recovery_batch_20261027_v1/jobs/dustbin",
+      "runtime_progress": "audit_runs/global_dynamic_rollout_20261026_v1/recovery_v3/jobs/2/PROGRESS.json",
+      "checked_at": "2026-10-28T05:07:35.198783+00:00"
+    },
+    "3": {
+      "job": "pt-lerz4d8i",
+      "state": "SUCCEEDED",
+      "submission_root": "audit_runs/global_dynamic_rollout_20261026_v1/recovery_v1/retry_20261026_a2/jobs/3",
+      "runtime_progress": "audit_runs/global_dynamic_rollout_20261026_v1/recovery_v1/jobs/3/PROGRESS.json"
+    }
+  },
+  "checked_at": "2026-10-27T11:56:34.409046+00:00",
+  "fully_completed_tasks": 11,
+  "partial_report": "audit_runs/global_dynamic_rollout_20261026_v1/partial_10_tasks_20261027/REPORT.md",
+  "previous_attempts": [
+    {
+      "job": "pt-xnhexh6y",
+      "state": "FAILED",
+      "submission_root": "audit_runs/global_dynamic_rollout_20261026_v1/recovery_v2/jobs/2",
+      "runtime_progress": "audit_runs/global_dynamic_rollout_20261026_v1/recovery_v2/jobs/2/PROGRESS.json"
+    }
+  ],
+  "canonical_scene_recovery": {
+    "job": "pt-5f8957fo",
+    "state": "QUEUEING",
+    "submission_root": "/data/code/FastWAM/audit_runs/static_rollout_resume_20261028_v2/retry_global25_20261028_v3/jobs/global25",
+    "methods": [
+      "full_cg"
+    ],
+    "tasks": [
+      "put_bottles_dustbin"
+    ],
+    "resume_verified_full_episodes": 2,
+    "preserved_canonical_scenes": 3,
+    "remaining_methods_not_resubmitted": [
+      "global50_cg",
+      "dynamic_005",
+      "dynamic_003"
+    ],
+    "checked_at": "2026-10-28T12:12:19.496584+00:00"
+  }
+}

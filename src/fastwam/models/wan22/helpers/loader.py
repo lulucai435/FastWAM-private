@@ -9,7 +9,7 @@ from .io import ModelConfig, hash_model_file, load_state_dict
 from .state_dict_converters import (
     wan_video_vae_state_dict_converter,
 )
-from ..wan_video_dit import WanVideoDiT
+from ..wan_video_dit import WanVideoDiT, precompute_freqs_cis_3d
 from ..wan_video_text_encoder import HuggingfaceTokenizer, WanTextEncoder
 from ..wan_video_vae import WanVideoVAE38
 from fastwam.utils.logging_config import get_logger
@@ -138,6 +138,27 @@ def _resolve_configs(model_id: str, tokenizer_model_id: str, redirect_common_fil
     return dit_config, text_config, vae_config, tokenizer_config
 
 
+def _empty_video_dit_for_checkpoint(
+    dit_config: dict[str, Any], device: str, torch_dtype: torch.dtype
+) -> WanVideoDiT:
+    """Materialize an uninitialized DiT without allocating random full-size weights."""
+    previous_default_dtype = torch.get_default_dtype()
+    try:
+        torch.set_default_dtype(torch_dtype)
+        with torch.device("meta"):
+            dit = WanVideoDiT(**dit_config)
+    finally:
+        torch.set_default_dtype(previous_default_dtype)
+    # Bypass the model's legacy `_apply(fn)` override because torch 2.7's
+    # `to_empty` passes a `recurse` kwarg. RoPE caches are ordinary attributes,
+    # so rebuild them explicitly on the destination device afterward.
+    torch.nn.Module._apply(dit, lambda tensor: torch.empty_like(tensor, device=device))
+    dit.freqs = tuple(
+        freq.to(device=device) for freq in precompute_freqs_cis_3d(int(dit.attn_head_dim))
+    )
+    return dit
+
+
 def load_wan22_ti2v_5b_components(
     device: str = "cuda",
     torch_dtype: torch.dtype = torch.bfloat16,
@@ -170,9 +191,9 @@ def load_wan22_ti2v_5b_components(
     if skip_dit_load_from_pretrain:
         logger.info(
             "Skipping pretrained video DiT load (`skip_dit_load_from_pretrain=True`); "
-            "initializing video expert randomly and expecting checkpoint override."
+            "materializing an empty video expert and expecting a complete checkpoint override."
         )
-        dit: WanVideoDiT = WanVideoDiT(**validated_dit_config).to(device=device, dtype=torch_dtype)
+        dit = _empty_video_dit_for_checkpoint(validated_dit_config, device, torch_dtype)
         dit_path = SKIPPED_PRETRAIN_SENTINEL
     else:
         dit_model_config.download_if_necessary()

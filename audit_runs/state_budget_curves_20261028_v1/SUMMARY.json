@@ -1,0 +1,162 @@
+{
+  "states": 142,
+  "tasks": 12,
+  "budgets": [
+    0,
+    25,
+    40,
+    50,
+    60,
+    65,
+    70,
+    75
+  ],
+  "calls": [
+    300,
+    232,
+    192,
+    165,
+    138,
+    124,
+    111,
+    97
+  ],
+  "metric": "Per-state RMSE of normalized predicted first 8 action time steps x 14 dimensions versus eager Full; same observation and initial noise.",
+  "limitations": [
+    "Reused exploratory test episodes; not fresh blind validation.",
+    "One recorded episode per task; states within an episode are correlated.",
+    "Connecting lines are visual guides; unmeasured budgets are not interpolated measurements.",
+    "Nominal budget differs from actual skipped fraction because protected prefix layers are computed.",
+    "RMSE is not a validated success/safety threshold; no closed-loop SR or timing measured here."
+  ],
+  "statistics": {
+    "0": {
+      "mean": 0.0,
+      "minimum": 0.0,
+      "maximum": 0.0,
+      "quantiles_10_50_90": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "states_no_worse_than_own_global50": 142,
+      "ratio_to_own_global50_min_median_max": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "25": {
+      "mean": 0.002454396802932024,
+      "minimum": 0.0014085393631830812,
+      "maximum": 0.005673503037542105,
+      "quantiles_10_50_90": [
+        0.0017948252032510936,
+        0.0023555365623906255,
+        0.0031796399969607593
+      ],
+      "states_no_worse_than_own_global50": 121,
+      "ratio_to_own_global50_min_median_max": [
+        0.4445478916168213,
+        0.8419443964958191,
+        1.224288821220398
+      ]
+    },
+    "40": {
+      "mean": 0.002859134692698717,
+      "minimum": 0.001895602443255484,
+      "maximum": 0.0056712510995566845,
+      "quantiles_10_50_90": [
+        0.00217456566169858,
+        0.002701897523365915,
+        0.0035512080183252694
+      ],
+      "states_no_worse_than_own_global50": 87,
+      "ratio_to_own_global50_min_median_max": [
+        0.6070120930671692,
+        0.9490360021591187,
+        1.699120044708252
+      ]
+    },
+    "50": {
+      "mean": 0.003011977532878518,
+      "minimum": 0.0015433913795277476,
+      "maximum": 0.006787850987166166,
+      "quantiles_10_50_90": [
+        0.002263124845921993,
+        0.002815613988786936,
+        0.0037684995913878088
+      ],
+      "states_no_worse_than_own_global50": 142,
+      "ratio_to_own_global50_min_median_max": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "60": {
+      "mean": 0.01164991594851017,
+      "minimum": 0.005622432567179203,
+      "maximum": 0.030234772711992264,
+      "quantiles_10_50_90": [
+        0.008278841339051723,
+        0.010246949270367622,
+        0.017007164284586908
+      ],
+      "states_no_worse_than_own_global50": 0,
+      "ratio_to_own_global50_min_median_max": [
+        2.0656204223632812,
+        3.7619941234588623,
+        7.48124885559082
+      ]
+    },
+    "65": {
+      "mean": 0.035442233085632324,
+      "minimum": 0.019745981320738792,
+      "maximum": 0.07685662806034088,
+      "quantiles_10_50_90": [
+        0.022792812995612623,
+        0.03166612237691879,
+        0.05585047192871571
+      ],
+      "states_no_worse_than_own_global50": 0,
+      "ratio_to_own_global50_min_median_max": [
+        6.406466007232666,
+        10.715834617614746,
+        28.315189361572266
+      ]
+    },
+    "70": {
+      "mean": 0.052262283861637115,
+      "minimum": 0.02921324037015438,
+      "maximum": 0.11127564311027527,
+      "quantiles_10_50_90": [
+        0.03357165344059467,
+        0.04647217318415642,
+        0.08988477587699892
+      ],
+      "states_no_worse_than_own_global50": 0,
+      "ratio_to_own_global50_min_median_max": [
+        10.04621696472168,
+        15.927780151367188,
+        39.351932525634766
+      ]
+    },
+    "75": {
+      "mean": 0.05897863954305649,
+      "minimum": 0.029426289722323418,
+      "maximum": 0.14234833419322968,
+      "quantiles_10_50_90": [
+        0.03627120666205883,
+        0.051462218165397644,
+        0.1061599910259247
+      ],
+      "states_no_worse_than_own_global50": 0,
+      "ratio_to_own_global50_min_median_max": [
+        11.393446922302246,
+        17.792152404785156,
+        42.45905685424805
+      ]
+    }
+  }
+}

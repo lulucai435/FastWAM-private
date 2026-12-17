@@ -1,0 +1,22 @@
+{
+  "status": "mechanism_supported_deployment_unproven",
+  "heldout_scope": "36 historical states, same 12 tasks, different episodes; no unseen tasks",
+  "video_vs_action_weighted_adjacent_relative_l2": [
+    0.054044,
+    0.179442
+  ],
+  "global_video_partition_vs_layer_rmse_reduction": 0.21178563063672295,
+  "caveats": [
+    "Equal replaced sites are not equal computation savings",
+    "Video-only leaves action read, projections, context attention and FFN fresh",
+    "Fresh-alpha interventions recompute video scores and are oracle diagnostics",
+    "All additive interventions compute full reference attention; no optimized runtime tested",
+    "No closed-loop SR or unseen-task generalization",
+    "Global50 video-only vs entire attention advantage is small (7/12 task means improved)"
+  ],
+  "next_evidence": [
+    "Profile video read under Compile+CUDA Graph to establish latency headroom",
+    "Implement true video-read plus log-partition reuse and compare at matched wall latency",
+    "Only then evaluate frozen method on unseen tasks and closed-loop SR"
+  ]
+}

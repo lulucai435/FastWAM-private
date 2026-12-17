@@ -1,0 +1,15 @@
+{
+  "cpu_tests": 4,
+  "status": "passed",
+  "syntax_files": 16,
+  "shell_syntax": "passed",
+  "tests": [
+    "first_and_nonfinite_fallback",
+    "aligned_previous_overlap",
+    "future_scores_do_not_affect_past",
+    "commit_selected_low_action"
+  ],
+  "frozen_controller": "audit_runs/plan_revision_budget_20261111_v1/deployment/FIT.json",
+  "gpu_runtime_checks": "pending",
+  "test_sha256": "9ba6cfac149fcb6787958f9f1b5348788fa6da4aec6a3507d13e8bac2db42481"
+}

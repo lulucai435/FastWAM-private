@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-07",
+  "status": "信号与监督设计已完成；仅 CPU 代数检查，未加载模型、未运行 GPU、未验证预测收益或闭环成功率",
+  "objective": "通过世界—动作交互估计额外动作计算的价值；同一 rollout 每次 inference 选择预算，由冻结 ACS 表执行该预算。",
+  "decision": {
+    "main_signal": "同次 inference 的动作条件世界影响变化",
+    "signal_id": "world_action_influence_drift_l2_s0_s1_exec8",
+    "layer_zero_based": 2,
+    "denoising_steps_zero_based": [
+      0,
+      1
+    ],
+    "queries": "前 8 个将执行的动作 token；所有动作 K/V 和全部有效世界 K/V 仍参与 softmax。不要将后 24 个动作 key/value 丢掉。",
+    "prefix_calls": 33,
+    "prefix_structure": "step0 全部 30 层，step1 前 3 层；layer2 是决策前能对齐读取两次的最后一层，不扫描深层挑选最优点。",
+    "reason": "已有公共前缀自然给出同层两次动作 Q/K/V，世界 K/V 在同一次 inference 内固定；可直接测量动作如何读取世界，避免跨 inference 历史缺失、额外完整前向及 BF16 有限差分。只预注册一个主信号，先验证它对 signed 计算收益的增量预测能力。",
+    "not_selected": [
+      "跨 inference 历史探针暂不进入首轮",
+      "纯世界 KV 投影继续作为消融，不作为世界—动作交互创新",
+      "不加 BSF/Jacobian 或全动作反向传播分支",
+      "不替换 ACS 的缓存执行方式"
+    ]
+  },
+  "local_evidence": [
+    {
+      "path": "src/fastwam/models/wan22/mot.py",
+      "lines": [
+        151,
+        218,
+        633,
+        706
+      ],
+      "finding": "_build_expert_attention_io 返回经过 q/k norm 和 RoPE 的动作 Q/K/V；action attention 联合读取 cat(video_cache, action)。原生 post block 依次做输出投影及 gate、context attention、FFN。"
+    },
+    {
+      "path": "src/fastwam/models/wan22/wan_video_dit.py",
+      "lines": [
+        222,
+        227
+      ],
+      "finding": "GateModule 为 x + gate * residual；因此 attention 输出变化可用同一 gate 和无 bias 的输出线性映射表示。"
+    },
+    {
+      "path": "audit_runs/dynamic_budget_value_20261103_v1/runtime_features.py",
+      "finding": "FeatureSegments.prefix 已有真实 33-call 分段与续接；已有 probe19、粗动作运动量、world960。world960 只压缩 K/V，不含 action query，是需要超越的基线。当前 observer 只收 before/after/residual，主信号需要在 segment 内已有 Q/K/V 生成后新增只读旁路，而不是用 observer 事后重跑 QKV。"
+    },
+    {
+      "path": "audit_runs/world_read_diagnostic_20261020_v1/attention_probe.py",
+      "finding": "branch/decompose 已实现带 mask 的分区 softmax、log-partition 和 alpha，且采用 FP32/FP64 参考计算；可复用数学定义，不能直接复用其 intervention 输出替换逻辑。"
+    },
+    {
+      "path": "audit_runs/world_read_diagnostic_20261020_v1/attempts/diagnostic_0c2bbf26-4da3-48e3-8b5f-0eaad7f5ce9f/summary.json",
+      "finding": "36 个 held-out episode 开发状态中，weighted video read 相邻步 relative L2 均值约 0.0540，weighted action read 约 0.1794；这是分量动力学差异，不是本信号能预测预算收益的证据。既往干预包含额外重算，不是低成本部署证明。"
+    },
+    {
+      "path": "audit_runs/dynamic_budget_system_20261029_v1/SYSTEM_DESIGN.md",
+      "finding": "历史设计已要求 signed 边际误差收益、保留前 8 token 时间结构、同次前两步浅层对齐、避免把普通漂移叫计算价值；运动幅度或语义可读出性本身没有通过预算收益检验。本设计收敛到直接可测 attention 交互，暂不继续复杂表征发现。"
+    },
+    {
+      "path": "audit_runs/world_action_model_review_20261107_v1/REPORT_ZH.md",
+      "finding": "no-mask / fresh split 的后端改变已引入约 0.00225 前 8 动作 RMSE 底噪。因此主执行必须保持原生 mixed attention 和 mask 路径，不能混入 joint_no_mask 或 split 替换，再把变化归为新信号效果。"
+    }
+  ],
+  "availability_at_decision": {
+    "already_computed": [
+      "本次 prefill 的各层世界 K/V",
+      "step0 layer2 与 step1 layer2 的动作 Q/K/V",
+      "step1 layer2 attention gate G1 和输出投影参数 Wo",
+      "step1 layer2 原生完整 block residual r1",
+      "step0 原生完整预测及现有 coarse_clean0",
+      "当前观测、指令与 proprio"
+    ],
+    "not_available_without_extra_execution": [
+      "step1 layer3..29 的新 Q/K/V",
+      "任何候选 ACS suffix 的最终动作",
+      "Full reference 动作或候选误差",
+      "当前请求之后的观测/动作/成功标签",
+      "历史状态在未保存真实时序数据时不可构造"
+    ],
+    "not_free": "QKV 张量已存在不等于信号免费。最小部署版复用已有 native joint 输出，额外算两次 action-only attention，不重读世界 attention；仍有小矩阵乘、softmax、PV、输出投影和归约，必须单独计时。"
+  },
+  "mathematical_definition": {
+    "notation": "t 表 rollout inference；s=0,1 表本次 inference 的两次 denoising；此处省略 t、layer2、batch/head/query 下标。Kw,Vw 在本次 inference 内固定，Qs,Kas,Vas 随动作状态更新。所有分支使用与原生相同的有效 mask、head reshape、1/sqrt(Dh) 尺度。",
+    "world_branch": "zw_s = logsumexp(Qs Kw^T / sqrt(Dh) + Mw); Ow_s = softmax(Qs Kw^T / sqrt(Dh) + Mw) Vw",
+    "action_branch": "za_s = logsumexp(Qs Kas^T / sqrt(Dh) + Ma); Oa_s = softmax(Qs Kas^T / sqrt(Dh) + Ma) Vas",
+    "world_mass": "alpha_s = exp(zw_s - logaddexp(zw_s,za_s))",
+    "joint": "Ojoint_s = alpha_s Ow_s + (1-alpha_s) Oa_s",
+    "local_world_influence": "I_s = Ojoint_s - Oa_s = alpha_s (Ow_s - Oa_s)",
+    "deployment_estimator": "Ihat_s = float32(Ojoint_native,s[query0:8]) - float32(Oaction_only_probe,s)。Ojoint_native 是已经计算的真实输出；probe 用相同位置的 Qs[0:8]、全部 32 个动作 K/V 和原 action 分区 mask 计算 action-only attention。首轮 probe 后端采用当前 native attention wrapper 的 BF16 路径。",
+    "reference_vs_deployment": "上述显式 FP32 world/action 分区公式只作开发参考，不作为默认部署开销。训练、validation、test 均使用部署实际 Ihat 构造的信号；FP32 分解只用来报告特征偏差和预测/决策稳定性。不能用理想 FP32 信号训练，再静默改为 native-joint 差分部署。",
+    "projected_change": "D_t = G1 * linear_no_bias(concat_heads(I_1-I_0), Wo)",
+    "scalar_main_signal": "s_t = RMS(D_t[query0:8]) / max(RMS(r1[query0:8]), epsilon_train)",
+    "epsilon_train": "epsilon_train = max(1e-8, 0.01 * median_train(RMS(r1[0:8]))), 只用训练集冻结；推理前先保存 numerator/denominator 原始值，不能按测试集重新设定。",
+    "scalar_aggregation": "先在每个 token 上相减并输出投影，再对 8 个 token 的元素平方求均值及开方；不先把 token 向量取均值，避免相反方向抵消。另保存 8 个 token 的幅值仅作诊断，首轮不自动扩成 8 维新模型。",
+    "fixed_G1_choice": "两时刻影响之差统一经过 step1 的 G1 和同一 Wo，不计算 G1*Wo(I1)-G0*Wo(I0)。这样不将两个 timestep gate 本身的差异当作交互漂移；仍不是对动作终点的 Jacobian。",
+    "bias_rule": "使用无 bias 的 Wo 线性映射，因为两个 attention 输出经同一含 bias 线性层后相减时 bias 抵消。直接调用含 bias 的 self_attn.o(I1-I0) 会错误引入 bias。",
+    "scope": "I_s 是固定当前 Q/K/V 后，在该 attention 位置移去世界 keys 并重新归一化的局部对比；不是把世界从整个模型删除后的最终动作效应。I1-I0 包含动作 Q、动作 K/V 和分区权重的共同变化，不能专称纯 Q 敏感度。",
+    "claim_boundary": "该非负标量只描述局部交互变化。必须由离线 signed gain 学习它与计算价值的关系；不能直接断言信号大就必须多算、低漂移就安全、也不能命名为接触风险/不确定性。"
+  },
+  "candidate_comparison": [
+    {
+      "id": "within_request_influence_drift",
+      "selected": true,
+      "observables": "同层两步 Q/K/V；同次固定世界 K/V；G1、Wo、r1",
+      "advantage": "同时包含世界被动作读取的权重及实际 value 方向；每个 inference 含首帧都可用；只需 layer2 两个现有位置。",
+      "cost": "复用两次已有 native joint 输出，只额外算两次前 8 query 的 action-only attention，以及一次 8-token 输出线性映射；零新增完整 block call。显式分区实现仅作参考。",
+      "limitation": "局部 attention 影响不等于最终动作误差；step0 较噪必须由 raw-prefix 同容量消融排除只是普通 denoising 难度。"
+    },
+    {
+      "id": "world_attention_mass_entropy",
+      "selected": false,
+      "observables": "当前 Q 对世界和动作 keys 的 scores、alpha、world attention entropy",
+      "advantage": "只需 QK 与 softmax/logsumexp，可省 PV 与 Wo。",
+      "reason_not_main": "不读 V；同样权重下世界 value 可无效或方向相消，entropy 也不是模型不确定性。可用作廉价消融，不另立主线。"
+    },
+    {
+      "id": "cross_request_current_query_world_change",
+      "selected": false,
+      "observables": "本次同一 Q/action K/V 分别读取当前与前次世界 K/V，衡量世界变化经动作 query 后的影响",
+      "advantage": "能区分纯世界特征漂移与当前动作真正读取到的变化。",
+      "reason_not_main": "需真实相邻 inference、前次世界缓存及额外读取；历史 world 仍可能与新指令、相机、token布局不兼容，首帧缺失。现有随机抽取状态或 teacher 数据帧不能伪装成部署时连续 history。",
+      "future_reset_rules": [
+        "episode/env reset 清空",
+        "指令、相机布局、模型版本、归一化、token shape/RoPE 布局变化清空",
+        "向量环境各自保存 history，不跨 env 混用",
+        "记录前次实际执行动作数与实际观测/请求时间，缺口或乱序设 history_invalid",
+        "首帧/无效历史走固定已验证预算并置 valid=0，不能拿全零缓存冒充有效旧世界"
+      ]
+    }
+  ],
+  "supervision": {
+    "error": "E_b(x_t) = sqrt(mean((a_b(x_t)[0:8,:]-a_full(x_t)[0:8,:])^2))，沿用同一动作归一化；同时保留 32-token、关节、夹爪、P95/P99 误差诊断。",
+    "paired_control": "每个状态的所有候选与 Full 使用相同观测/指令、初始噪声、后端、sampler 和动作尺度。候选 ACS 表在训练/验证阶段冻结，测试时不重优化。",
+    "signed_marginal_targets": "首轮固定 low=exchange1/138 calls、high=global50/165 calls；y=E_low-E_high。保留负值，不 clamp 到 0，不强迫更多预算更准确。只拟合这一对 signed target，不扩展 124 或其他候选；实际 mask 与哈希以主 pipeline 冻结 manifest 为准。",
+    "density": "g_{b->b'} = y/(C_b'-C_b) 可作解释；初期 C 是含 33-call 前缀的实际 block calls，部署决策/报告使用含 probe、同步、dispatch 的 wall time。",
+    "full_reference_policy": "Full 仅离线产生训练和评估标签；本次在线决策完成之前不得读取 Full、任一候选 suffix 动作、候选误差或最终成功标签。Full 保真不等于 GT 正确性或 SR。",
+    "first_predictor": "首轮固定低容量 ridge：训练集标准化 s_t，回归一个 signed 收益 E_exchange138-E_global50；alpha 在训练集按 task/episode 分组交叉验证。预测 gain > lambda*27 时选择 high，否则 low；lambda 只在 validation 冻结，相等选 low。",
+    "capacity_control": "主增量比较使用同一 predictor/alpha 选择规则：现有 prefix 特征 vs prefix+s_t；另报告仅 s_t、raw world960、world attention mass/entropy 的消融。不要因新信号用更大模型而宣称世界—动作机制贡献。",
+    "selection_scope": "成本惩罚只在 validation 冻结，用于平均计算工作点；不是外部动态预算/剩余额度系统，不按测试未来状态排序。最终同一 rollout 的每次 inference 因当前信号而选不同档。",
+    "required_outcomes": [
+      "任务与 episode 分组留出上的 signed gain 相关、预测校准、正/负收益覆盖",
+      "实际成本匹配的固定 ACS 与无状态混合对照",
+      "同预算直方图随机及任务内打乱对照",
+      "整 rollout 因果选择的真实时序、动作与预算轨迹",
+      "包含所有开销的 wall-time / SR 前沿；离线 RMSE 改进不能替代 SR"
+    ]
+  },
+  "implementation_contract": {
+    "native_path": "原生 flash_attention(q,cat(Kw,Ka),cat(Vw,Va),原 mask) 的返回值不改变，原输出投影/gate/context attention/FFN/scheduler 顺序、dtype 和缓存保持不变。probe 输出只进入预算预测器，不回写 x、mixed、QKV、world cache 或 ACS residual cache。",
+    "hook_positions": "在 FeatureSegments.segment 的已有原生 mixed attention 之后，只在 (step,layer)=(0,2),(1,2) 读取已有 QKV 和 native mixed；可以当场只存 Ihat0 和诊断，step1 算 Ihat1 和 D；真实 r1 在 post block 完成后可得。不重新运行任何 QKV 投影。",
+    "state_lifetime": "I0/有效位属于本次 inference；每次 request 开始清空，包括同 episode 连续请求、重试和 A-B-A 重放。第一个 inference 与后续相同，不需要上一帧。prefix continuation 自身状态不得被 probe 原地修改。",
+    "prefix_accounting": "33 次真实 fresh block 调用只计算一次，所有 ACS suffix 从同一 prefix 续接；不得为提取信号重跑 step0 或 step1 前三层。原计数器只计整 block，须另列 probe attention/projection 调用和实际时间。",
+    "numeric_policy": "最小部署版 action-only probe 复用原生 BF16 attention wrapper；native joint 与 probe 输出均转换到 FP32 后相减，G1/Wo/归约以 FP32 做只读计算。开发参考显式分区使用 FP32，CPU 代数检查使用 FP64。不同 attention shapes 下的 BF16舍入会进入 Ihat，必须量化 feature误差、gain误差和budget翻转率，不以数学恒等式宣称 bit exact。主路径的无侵入门禁是同一后端、固定预算下 probe off/on 动作逐位一致。",
+    "fp32_projection_storage": "若旁路 Wo 投影使用 FP32，初始化时创建并缓存选定 layer2 的 Wo FP32 副本，计入常驻显存；不得每次 inference 转换整张权重并隐藏开销。当前 gate 可在本次 probe 中转 FP32，其转换开销计入 probe。",
+    "mask_policy": "严格保留 query0:8 对应 mask、分区 world/action mask、bool True 可见语义或 additive mask。世界分区全遮挡时 alpha=0、I=0；动作分区全遮挡时 action-only 对比无定义，该 query 标 invalid 并令请求走已验证 fallback，不用零向量硬解释。两区全遮挡、非有限值、shape不符均拒绝信号。",
+    "deployment": "特征提取和 ridge 尽量留在 GPU；若 CPU 分派 suffix，仅传预算 ID，但明确记录一次 GPU→CPU 同步。先 warmup/capture 所有档，禁止计时中 capture/recompile。首轮可以 eager 正确性采集，但不能据其代价声称最终速度。",
+    "forbidden": [
+      "joint_no_mask、fresh-split 替换原生输出",
+      "世界缓存复用方案顺手进入本次主执行",
+      "probe 附加干预 delta 到真实 mixed",
+      "根据测试误差选层、改归一化下限或选特征",
+      "随机状态之间伪造 history",
+      "把离线 oracle 的预算分配当在线选择"
+    ],
+    "fp32_projection_storage": "若探针投影使用FP32 Wo，在初始化时缓存只读FP32权重副本并计入峰值显存；禁止每次inference重新转换整块权重而遗漏转换成本。当前G1和小型探针张量的转换计入特征时间。"
+  },
+  "overhead_accounting": {
+    "extra_full_blocks": 0,
+    "extra_qkv_projections": 0,
+    "extra_attention": "部署版 2 个 denoising 位置各追加 1 次 action-only QK+softmax+PV；只取 Q=8，保留 Na=32 全 keys，不追加 world attention。",
+    "attention_flops_approx": "部署版约 2 states * 4 * B * H * Q * Na * Dh；不含 softmax。若 B=1,H=24,Q=8,Na=32,Dh=128，约 6,291,456 FLOPs；只是小矩阵乘计数，不能直接换算 ms。",
+    "reference_probe_cost": "显式 FP32 world/action 分解仅开发参考；相同形状 Nw=120 时约 29,884,416 个 QK/PV FLOPs，不能把它当部署成本，也不能隐藏计入采集时间。",
+    "extra_output_projection": "1 次 Q=8 的无 bias Wo：约 2*B*Q*(H*Dh)*Dmodel FLOPs；Wo 已驻留，不重新投影完整动作序列。",
+    "temporary_storage": "跨 step0→1 仅需保存 I0 的 8-token head 特征及诊断；当前典型 H*Dh=3072 时 FP32 I0 为 98,304 bytes，另有短时 logits/分解张量，实际 allocator 峰值须测。",
+    "latency_metrics": [
+      "prefix 原生/probe 增量 GPU event",
+      "完整请求包含同步和 dispatch 的 wall p50/p95",
+      "candidate block calls 与 probe counts 分开",
+      "显存峰值及 prefix/suffix 数值门禁"
+    ],
+    "speed_claim": "当前只有公式与代码审计，不能称零成本或已比 KV 统计更快；若新开销吃掉分配收益则停止，不因零新增 block calls 隐藏成本。",
+    "early_cost_gate": "在训练扩大前，用同机同后端/同图的固定 low/high 与 probe 开关做交错计时。平均150相对165仅省15/165=9.09%的 block calls，不是整模型9.09%。probe+归约+ridge+一次host dispatch的实际增量必须小于真实省下的后缀时间，并报告端到端净收益；旧world960约毫秒级诊断路径不可搬在线或忽略。"
+  },
+  "history_and_real_time": {
+    "main_has_cross_request_history": false,
+    "first_inference": "同样先执行33-call prefix并测信号；不用冷启动历史，不额外强制 Full。若信号无效，使用主 pipeline 事先冻结且已验证的 fallback ACS 档，并在成本/SR中计入。",
+    "closed_loop_requirement": "必须按每条真实 rollout 的实际请求顺序，利用各自当前状态在线生成特征、选择并执行一个 suffix；后续观测由真实执行动作产生。离线独立状态回放仅验证配对监督与因果可得性。",
+    "logging": [
+      "episode_id/env_id/request_index",
+      "观测时间、开始/结束时间及实际执行动作长度",
+      "信号原值、归一化分母、有效位、选定 budget 与 schedule hash",
+      "真实 prefix/suffix calls、probe/dispatch 开销",
+      "任务 reset、缓存 reset、fallback 原因"
+    ],
+    "budget_scope": "不要求在线知道 episode 长度，不使用未来预算统计；固定验证惩罚下报告每个 rollout 的实际均值及分布，不将平均工作点承诺为每条 rollout 严格等额上限。"
+  },
+  "checks": {
+    "cpu_script": "audit_runs/world_action_value_pipeline_20261107_v1/signal_probe_check.py",
+    "cpu_scope": "仅 NumPy 合成 FP64/FP32 张量，验证分解、mask、局部移除恒等式、bias抵消、固定G1设计、无原地变更、token不提前池化、signed target和BF16舍入提醒；不加载模型，不证明真实 BF16 kernel 一致性或 GPU 开销。",
+    "cpu_result": {
+      "status": "PASS",
+      "check_groups": 11,
+      "decomposition_max_abs_error": 3.191891195797325e-16,
+      "model_loaded": false,
+      "gpu_used": false
+    },
+    "required_before_training": [
+      "probe off/on 固定 ACS 输出、prefix continuation、residual cache 逐位一致",
+      "A-B-A 重放、episode/request reset 与无 stale I0",
+      "33-call计数与 suffix 独立执行匹配",
+      "所有特征收集先于 candidate/reference 误差计算",
+      "同任务真实连续数据与独立状态数据的用途分开标注"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "cpu_preflight_passed_gpu_validation_pending",
+  "recorded_utc": "2026-11-08T08:41:45.768625+00:00",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1 /data/code/FastWAM/.venv/bin/python -m unittest -v test_validation_runtime test_collector test_analysis",
+  "tests": 14,
+  "runtime_seconds": 12.223,
+  "components": {
+    "runtime": 4,
+    "collector": 3,
+    "analysis": 7
+  },
+  "python_ast": "passed",
+  "worker_shell_syntax": "passed",
+  "gpu_executed": false,
+  "input_rows": 144,
+  "train_rows": 96,
+  "validation_rows": 48,
+  "test_accessed": false,
+  "scientific_scope": "Historical exposed development screening, not independent confirmation or dynamic SR",
+  "independent_reviews": [
+    "Runtime and collector API integration tested by separate agent",
+    "Dataset grouping and input hashes audited independently",
+    "Analysis leakage and output receipts tested on synthetic data"
+  ],
+  "source_sha256": {
+    "analysis.py": "56caccdec43667ef2a80dc4c9f1c238295a990f05498b6f2f02df47c3764e4c8",
+    "collect.py": "4b54c223d004ed06cdcb6bb17c5288871d1e16da628780979d46a92efc8d7322",
+    "prepare.py": "3274a83618686016beaf231ad18f3e49d01eaee856000b754cf6b69edd91551c",
+    "seal.py": "ecb79287d62cc81a64ea4f39ec35a03ed2f8c8ba4e2b6cbe89aac2f0dd8093ae",
+    "test_analysis.py": "ca8d656189e73fcb4ecc2bc9b4ba0547b0237db473bf261a3748fd5b78be4121",
+    "test_collector.py": "f7015e61a6c391ee6e0784d76523dc3af3c34824df07b93a5e934a743b2d0fad",
+    "test_validation_runtime.py": "273af7c43e83af98d51ebd39c974206967148c3acd1d6bf0dab740cca117cdb4",
+    "validation_runtime.py": "8cbf63b434fde017254781f8034b1863ee571981c7abdd9602cbef6a68cdd7b9"
+  }
+}

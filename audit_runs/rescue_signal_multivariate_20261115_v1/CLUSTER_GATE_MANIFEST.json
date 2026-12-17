@@ -1,0 +1,10 @@
+{
+  "files": {
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/cluster_gate.py": "5e96328c6e8037a4a4d3ce2b13f044d707d1a43b2941d68978d5a381978649bc",
+    "/data/code/FastWAM/audit_runs/rescue_signal_multivariate_20261115_v1/CLUSTER_GATE_PROTOCOL.json": "f9df134bcb9838f6dca7520f863d96ba36a138451446b9151d7a4a5f47fef177"
+  },
+  "parent_manifest_sha256": "70eadc2cc45a926690ba70edebb469e2b6e04ba168048295cc2bb5123b545ea6",
+  "frozen_unix": 1794719326.5285914,
+  "scope": "Posthoc development prototype-classifier extension, fixed before its OOF results",
+  "toy_checks": "passed"
+}

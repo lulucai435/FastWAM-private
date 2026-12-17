@@ -1,0 +1,118 @@
+{
+  "subscription_name": "0197ee17-b6eb-7846-b2b4-a77c5f509b92",
+  "resource_group_name": "default",
+  "zone": "cn-sh-01z",
+  "workspace_name": "share-space-01e",
+  "name": "pt-xrpv886q",
+  "uid": "a00b9bf1ec304ca3be9572b838a642bd",
+  "display_name": "fastwam-weighted138-sr-s0-20261104-r1",
+  "id": "/subscriptions/0197ee17-b6eb-7846-b2b4-a77c5f509b92/resourceGroups/default/zones/cn-sh-01z/workspaces/share-space-01e/trainingJobs/pt-xrpv886q",
+  "ownership": {
+    "requestor_id": "",
+    "tenant_id": "0197ee17-b6eb-7846-b2b4-a77c5f509b92",
+    "user_id": "019bb190-a5dc-7d45-be4f-e7d616899101",
+    "user_name": "L202500128"
+  },
+  "framework": "PYTORCH",
+  "roles": [
+    {
+      "image_path": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+      "name": "Worker",
+      "resource_spec": [
+        {
+          "description": "1XN6lS-80GB",
+          "limits": {
+            "cpu": "8",
+            "device": "1",
+            "memory": "128",
+            "nvidia.com/gpu": "1"
+          },
+          "name": "N6lS.Iu.I10.1.8c128g",
+          "replicas": 1,
+          "requests": {
+            "cpu": "8",
+            "device": "1",
+            "memory": "128",
+            "nvidia.com/gpu": "1"
+          }
+        }
+      ],
+      "startup_script": "timeout --signal=TERM --kill-after=60s 21600 bash /data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1/jobs/0/recovery_20261104_v1/worker.sh",
+      "total_replicas": 1
+    }
+  ],
+  "env": [
+    {
+      "key": "NVIDIA_DRIVER_CAPABILITIES",
+      "value": "all"
+    }
+  ],
+  "mount": [
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/data",
+      "name": "",
+      "region": "",
+      "subdir": "/L202500128",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    },
+    {
+      "access_mode": "VOLUME_ACCESS_MODE_UNSPECIFIED",
+      "endpoint": "",
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "mount_options": "",
+      "mount_path": "/share",
+      "name": "",
+      "region": "",
+      "subdir": "/share-folder",
+      "type": "PV_AFS",
+      "zone": "cn-sh-01e"
+    }
+  ],
+  "tensorboard": {
+    "log_path": ""
+  },
+  "scheduling": {
+    "priority": "NORMAL",
+    "quota_type": "SPOT",
+    "scoring_strategy": {
+      "type": "LEAST_ALLOCATED"
+    }
+  },
+  "resource_pool": {
+    "display_name": "computing_cluster_01e_02",
+    "name": "computing-cluster-01e-02",
+    "vpc_id": "01984147-90dc-76cb-8daa-b7dbf2d35ef1",
+    "zone": "cn-sh-01e"
+  },
+  "state": "FAILED",
+  "root_mapping": false,
+  "fault_tolerance": {
+    "backoff_limit": 0,
+    "rules": []
+  },
+  "ssh": {
+    "auto_key_setup": false,
+    "config_mount_path": ""
+  },
+  "create_time": "2026-11-04T16:21:16+08:00",
+  "start_time": "2026-11-04T09:17:22Z",
+  "update_time": "2026-11-04T17:32:54.813522+08:00",
+  "complete_time": "2026-11-04T09:31:21Z",
+  "fine_tuning_specs": "",
+  "async_checkpoint": {
+    "max_ckpt_rounds": 0
+  },
+  "lme": {
+    "current_retries": 0,
+    "enable_checker": false,
+    "enable_health_monitor": false,
+    "enable_warmingup": false,
+    "max_retries": 0
+  },
+  "AdditionalProperties": {}
+}

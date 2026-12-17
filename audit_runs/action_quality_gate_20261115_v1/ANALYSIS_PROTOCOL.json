@@ -1,0 +1,27 @@
+{
+  "status": "fixed_before_feature_collection",
+  "scope": "Retrospective development-state screening; not independent rollout SR or deployed quality-gate validation",
+  "candidate_labels": "Audited observed success for actual source actions97/165, executed for eight environment steps followed by the same fixed97 continuation policy",
+  "candidate_source": "Use actual source candidate action arrays. Replayed eager actions/terminal hidden cannot inherit compiled-source outcome labels when outputs differ.",
+  "families": ["phase_action", "prefix_action", "world_action"],
+  "features": {
+    "state": "log1p(plan_index), history_available, previous_budget_available, previous_budget/165, current normalized proprio; no raw action-minus-proprio subtraction",
+    "action": "Actual source candidate first8 normalized actions, flattened; same shared scorer for both candidates; budget identity excluded",
+    "prefix": "Shared first denoising step terminal hidden, first8/all32 pooling; candidate-independent state encoding",
+    "world": "Native current videoV pooled by selected layers/cameras; candidate-independent state encoding",
+    "interactions": "Each included state modality's train-only PCA coordinates multiplied by candidate action PCA coordinates",
+    "excluded": "Candidate terminal eager hidden, candidate budget identity, high candidate features in low-score trigger, outcomes in all preprocessing"
+  },
+  "preprocessing": "Training-fold-only feature zscore, Gram PCA up to3 nonzero components per modality, train-only final design scaling; held-out scene candidate pairs remain together",
+  "model": "One shared-weight logistic quality scorer per family; L2=0.1 on non-intercept coefficients; equal scene total training mass; no class balancing or hyperparameter search. Two predeclared variants: quality_bce and quality_bce_pairwise (additional logistic ranking loss weight1 over training pairs with unequal success labels). Both always reported; no posthoc winner selection.",
+  "single_class_fallback": "Jeffreys-smoothed scene-average success prior, (sum of scene means+0.5)/(number of training scenes+1)",
+  "evaluation": "Leave one task/scene group out. No calibration using held-out labels. Main threshold0.5; predetermined sensitivity thresholds0.25 and0.75 are all reported without selecting a winner.",
+  "controller": "Acquire high candidate iff low_score<threshold; after paying high suffix cost select high iff high_score>low_score+1e-12, otherwise retain low",
+  "costs": {"low_blocks":97,"high_direct_blocks":165,"low_then_high_blocks":232,"shared_prefix_blocks":30},
+  "timing": "Block costs are hypothetical online accounting, not physical latency. Report collector timing separately; no deployable speed claim without entire scoring/transfer/runtime path measurement.",
+  "controls": ["always97", "always165_direct", "first10_plans_high_direct", "first10_plans_acquire_then_same_ranker", "same_acquisition_count_uniform_random_force_high_expected", "same_acquisition_count_uniform_random_then_same_ranker_expected", "source_label_oracle_select_with_acquisition_cost"],
+  "subgroups": ["all", "first_plan", "history_plan", "prefix_all97", "prefix_has_high"],
+  "primary_metrics": ["states", "scene_groups", "acquisitions", "selected_high", "rescue", "harm", "net_rescue", "observed_source_candidate_successes", "mean_action_blocks", "candidate_brier", "candidate_auc", "rescue_pair_rank_accuracy", "harm_pair_rank_accuracy"],
+  "entry_screen": "At fixed0.5 report positive overall net rescues and positive historical-plan net rescues as functional screening only. Mean blocks below165 is a separate selected-state cost diagnostic: this failure-enriched discovery cohort does not estimate deployment upgrade prevalence. Entire feature+scoring latency, grouped uncertainty and new closed-loop outcomes still required.",
+  "limitations": ["Prior labels already informed many discovery iterations", "Failure-enriched selected states do not calibrate deployment success probability or acquisition prevalence", "Few independent positive scenes; plan count is not independent sample size", "Outcomes belong to fixed97 continuation, not a repeatedly intervening learned gate", "Source compiled candidate actions and eager feature encoder are distinct; new online candidates require fresh closed-loop validation", "Larger modality families have more design dimensions; a gain alone is not proof of unique world-information value"]
+}

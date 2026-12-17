@@ -1,0 +1,108 @@
+{
+  "status": "succeeded_and_independently_reviewed",
+  "job_id": "pt-46sjutwc",
+  "experiment_C0_complete": true,
+  "display_name": "fastwam-future-prior-e12-c0-full-0921-v1",
+  "phase": "full",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "region": "cn-sh-01",
+  "pool": "computing-cluster-01e-02",
+  "resource_zone": "cn-sh-01e",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "worker_count": 1,
+  "gpu_count_per_worker": 1,
+  "cpu_count_per_worker": 22,
+  "memory_gib_per_worker": 230,
+  "actual_gpu_model": "must be verified inside the new worker",
+  "quota_type": "SPOT",
+  "priority": "NORMAL",
+  "execution_timeout_seconds": 14400,
+  "termination_grace_seconds": 30,
+  "automatic_retries": 0,
+  "automatic_full_submission": false,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "afs_volume": "01995896-d54c-7816-90b3-0ce73bce9936",
+  "afs_subdir": "/L202500128",
+  "afs_mount": "/data",
+  "source_snapshot": "/data/code/FastWAM/audit_runs/future_prior_e12_pilot_20260921_v1/source_v2",
+  "source_files": 213,
+  "source_sha256": "c73d737887edf870752086a491479cb6c477a85afc0a2710eacdeeab79ed12bb",
+  "passed_probe_smoke_directory": "/data/ckpt/FastWAM/audits/20260919_future_probe_validation_v2",
+  "reviewed_e16_source": "/data/code/FastWAM/audit_runs/future_prior_e16_pilot_20260919_v1/source",
+  "asset_directory": "/data/code/FastWAM/audit_runs/fixed_n_closed_loop_20260917_assets",
+  "output_directory": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1",
+  "protocol": {
+    "initial_states": [
+      0,
+      1,
+      2
+    ],
+    "episodes": 36,
+    "H": 32,
+    "E": 12,
+    "N": 10,
+    "sigma_shift": 5,
+    "seed": 42,
+    "probe_seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "realized_offsets": [
+      0,
+      4,
+      8,
+      12
+    ],
+    "representations": [
+      "rgb_rmse",
+      "frozen_single_frame_policy_vae_rmse"
+    ],
+    "signals": [
+      "R4",
+      "R8",
+      "R12",
+      "R4_12"
+    ],
+    "K4": "previous[12:16] vs current[0:4]",
+    "full20": "previous[12:32] vs current[0:20]",
+    "reliable_threshold": 0.1,
+    "global_derangements": 32,
+    "within_task_derangements": 32,
+    "adaptive_intervention": false,
+    "pilot_in_full_statistics": false,
+    "suites": [
+      "libero_10",
+      "libero_goal",
+      "libero_object",
+      "libero_spatial"
+    ],
+    "tasks_per_suite": [
+      0,
+      1,
+      2
+    ]
+  },
+  "preparation": {
+    "same_source_as_passed_pilot": true,
+    "pilot_runtime_gate": "passed",
+    "pilot_independent_recheck": "../future_prior_e12_pilot_20260921_v1/RESULT_RECHECK.json",
+    "pilot_scientific_result": "No stable useful signal established by the single-episode pilot; do not tune protocol.",
+    "pool_capacity": "Refresh read-only inventory immediately before authorized submission.",
+    "duplicate_check": "Required immediately before create.",
+    "output_absence": "Recheck immediately before create.",
+    "numeric_member_quota": "Use normal admission; no quota override.",
+    "full_dataset": "36 fixed episodes, no replacements, pilot excluded.",
+    "frozen_tests": {
+      "passed": 78,
+      "skipped": 1,
+      "failed": 0
+    }
+  },
+  "command": "bash /data/code/FastWAM/audit_runs/future_prior_e12_pilot_20260921_v1/source_v2/scripts/run_future_prior_e12_pipeline.sh /data/code/FastWAM/audit_runs/future_prior_e12_pilot_20260921_v1/source_v2 /data/code/FastWAM/audit_runs/fixed_n_closed_loop_20260917_assets /data/ckpt/FastWAM/audits/20260919_future_probe_validation_v2 /data/code/FastWAM/audit_runs/future_prior_e16_pilot_20260919_v1/source /data/ckpt/FastWAM/audits/20260921_future_prior_e12_full_v1 full /data/ckpt/FastWAM/audits/20260921_future_prior_e12_pilot_v1",
+  "authorization": "AUTHORIZATION.md",
+  "passed_pilot_directory": "/data/ckpt/FastWAM/audits/20260921_future_prior_e12_pilot_v1",
+  "pilot_job_id": "pt-331r10iv"
+}

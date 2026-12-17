@@ -1,0 +1,10 @@
+{
+  "cpu_unittests": 11,
+  "cpu_unittests_passed": 11,
+  "synthetic_data_only": true,
+  "real_dependency_imports_passed": true,
+  "python_syntax_files": 16,
+  "bash_syntax_passed": true,
+  "gpu_validation": "pending exclusive GPU after parent pilot",
+  "closed_loop_evidence": "none for new temporal signal yet"
+}

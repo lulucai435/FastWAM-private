@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "manifest_sha": "deaf2a7cb879ccfb4a205d49ba8198e745dc2188d7124100f3bae590c6c14c46",
+  "cpu_tests": 9,
+  "synthetic_fit_selection_policy": true,
+  "python_parse": true,
+  "worker_shell_parse": true,
+  "upstream_hashes_verified": true,
+  "gpu_preflight": "pending worker"
+}

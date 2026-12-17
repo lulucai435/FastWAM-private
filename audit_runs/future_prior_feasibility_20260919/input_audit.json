@@ -1,0 +1,469 @@
+{
+  "status": "protocol_decision_required_not_experiment_B_complete",
+  "episodes": 37,
+  "successful_episodes": 36,
+  "tasks": 12,
+  "suites": [
+    "libero_10",
+    "libero_goal",
+    "libero_object",
+    "libero_spatial"
+  ],
+  "replans": 582,
+  "transitions": 545,
+  "action_nfe_counts": {
+    "10": 582
+  },
+  "transition_execution_counts": {
+    "10": 545
+  },
+  "all_executed_chunks_equal_logged_full_baseline": true,
+  "reference_max_absolute_label_difference": 0.0,
+  "K4_mean": 0.06709767249113786,
+  "K4_median": 0.03185400366783142,
+  "K4_fraction_lt_0p1": 0.8954128440366973,
+  "observation_layout": {
+    "image_image": {
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8"
+    },
+    "image_wrist_image": {
+      "shape": [
+        256,
+        256,
+        3
+      ],
+      "dtype": "uint8"
+    },
+    "raw_proprio": {
+      "shape": [
+        8
+      ],
+      "dtype": "float32"
+    },
+    "normalized_proprio": {
+      "shape": [
+        1,
+        8
+      ],
+      "dtype": "float32"
+    }
+  },
+  "all_observation_layouts_identical": true,
+  "replan_endpoint_inputs_complete": true,
+  "native_future_slots": [
+    {
+      "slot": 0,
+      "new_frame_offsets": [
+        0
+      ],
+      "endpoint": 0
+    },
+    {
+      "slot": 1,
+      "new_frame_offsets": [
+        4,
+        8,
+        12,
+        16
+      ],
+      "endpoint": 16
+    },
+    {
+      "slot": 2,
+      "new_frame_offsets": [
+        20,
+        24,
+        28,
+        32
+      ],
+      "endpoint": 32
+    }
+  ],
+  "E": 10,
+  "native_future_slot_at_E": null,
+  "lossless_training_cadence_intermediate_frames_recorded": false,
+  "mp4_limitation": "libero_utils.save_rollout_video draws camera labels before lossy video encoding",
+  "exact_future_GT_reconstructible_from_saved_endpoint_npz": false,
+  "probe_model_calls_performed": 0,
+  "full_experiment_B_runnable_as_specified": false,
+  "configs": [
+    {
+      "path": "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/manager_config.yaml",
+      "num_frames": 33,
+      "action_video_freq_ratio": 4,
+      "global_sample_stride": 1,
+      "video_size": [
+        224,
+        448
+      ],
+      "concat_multi_camera": "horizontal",
+      "configured_replan_steps": 10
+    },
+    {
+      "path": "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/followup_config.yaml",
+      "num_frames": 33,
+      "action_video_freq_ratio": 4,
+      "global_sample_stride": 1,
+      "video_size": [
+        224,
+        448
+      ],
+      "concat_multi_camera": "horizontal",
+      "configured_replan_steps": 10
+    }
+  ],
+  "episode_inventory": [
+    {
+      "episode": "libero_10/task0/ep0",
+      "success": true,
+      "replans": 35,
+      "transitions": 34,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_10/videos/2026_09_12-03_49_31--episode=task0_trial0--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task0/ep1",
+      "success": true,
+      "replans": 24,
+      "transitions": 23,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_10/videos/2026_09_12-03_49_31--episode=task0_trial1--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task0/ep2",
+      "success": true,
+      "replans": 25,
+      "transitions": 24,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_10/videos/2026_09_12-03_49_31--episode=task0_trial2--success=True--task=put_both_the_alphabet_soup_and_the_tomato_sauce_in.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task0/ep0",
+      "success": true,
+      "replans": 15,
+      "transitions": 14,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_goal/videos/2026_09_12-03_49_31--episode=task0_trial0--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task0/ep1",
+      "success": true,
+      "replans": 12,
+      "transitions": 11,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_goal/videos/2026_09_12-03_49_31--episode=task0_trial1--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task0/ep2",
+      "success": true,
+      "replans": 11,
+      "transitions": 10,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_goal/videos/2026_09_12-03_49_31--episode=task0_trial2--success=True--task=open_the_middle_drawer_of_the_cabinet.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task0/ep0",
+      "success": true,
+      "replans": 13,
+      "transitions": 12,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_object/videos/2026_09_12-03_49_31--episode=task0_trial0--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task0/ep1",
+      "success": true,
+      "replans": 14,
+      "transitions": 13,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_object/videos/2026_09_12-03_49_31--episode=task0_trial1--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task0/ep2",
+      "success": true,
+      "replans": 14,
+      "transitions": 13,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_object/videos/2026_09_12-03_49_31--episode=task0_trial2--success=True--task=pick_up_the_alphabet_soup_and_place_it_in_the_bask.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task0/ep0",
+      "success": true,
+      "replans": 7,
+      "transitions": 6,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_spatial/videos/2026_09_12-03_49_31--episode=task0_trial0--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task0/ep1",
+      "success": true,
+      "replans": 10,
+      "transitions": 9,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_spatial/videos/2026_09_12-03_49_31--episode=task0_trial1--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task0/ep2",
+      "success": true,
+      "replans": 8,
+      "transitions": 7,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_034314/audit/libero_spatial/videos/2026_09_12-03_49_31--episode=task0_trial2--success=True--task=pick_up_the_black_bowl_between_the_plate_and_the_r.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task1/ep0",
+      "success": true,
+      "replans": 24,
+      "transitions": 23,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/videos/2026_09_12-12_56_49--episode=task1_trial0--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task1/ep1",
+      "success": true,
+      "replans": 25,
+      "transitions": 24,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/videos/2026_09_12-12_56_49--episode=task1_trial1--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task1/ep2",
+      "success": false,
+      "replans": 70,
+      "transitions": 69,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/videos/2026_09_12-12_56_49--episode=task1_trial2--success=False--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task1/ep3",
+      "success": true,
+      "replans": 24,
+      "transitions": 23,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/videos/2026_09_12-12_56_49--episode=task1_trial3--success=True--task=put_both_the_cream_cheese_box_and_the_butter_in_th.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task2/ep0",
+      "success": true,
+      "replans": 23,
+      "transitions": 22,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/videos/2026_09_12-12_56_49--episode=task2_trial0--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task2/ep1",
+      "success": true,
+      "replans": 23,
+      "transitions": 22,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/videos/2026_09_12-12_56_49--episode=task2_trial1--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4"
+      ]
+    },
+    {
+      "episode": "libero_10/task2/ep2",
+      "success": true,
+      "replans": 21,
+      "transitions": 20,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_10/videos/2026_09_12-12_56_49--episode=task2_trial2--success=True--task=turn_on_the_stove_and_put_the_moka_pot_on_it.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task1/ep0",
+      "success": true,
+      "replans": 9,
+      "transitions": 8,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_goal/videos/2026_09_12-12_56_49--episode=task1_trial0--success=True--task=put_the_bowl_on_the_stove.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task1/ep1",
+      "success": true,
+      "replans": 9,
+      "transitions": 8,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_goal/videos/2026_09_12-12_56_49--episode=task1_trial1--success=True--task=put_the_bowl_on_the_stove.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task1/ep2",
+      "success": true,
+      "replans": 8,
+      "transitions": 7,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_goal/videos/2026_09_12-12_56_49--episode=task1_trial2--success=True--task=put_the_bowl_on_the_stove.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task2/ep0",
+      "success": true,
+      "replans": 8,
+      "transitions": 7,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_goal/videos/2026_09_12-12_56_49--episode=task2_trial0--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task2/ep1",
+      "success": true,
+      "replans": 8,
+      "transitions": 7,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_goal/videos/2026_09_12-12_56_49--episode=task2_trial1--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4"
+      ]
+    },
+    {
+      "episode": "libero_goal/task2/ep2",
+      "success": true,
+      "replans": 10,
+      "transitions": 9,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_goal/videos/2026_09_12-12_56_49--episode=task2_trial2--success=True--task=put_the_wine_bottle_on_top_of_the_cabinet.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task1/ep0",
+      "success": true,
+      "replans": 12,
+      "transitions": 11,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_object/videos/2026_09_12-12_56_49--episode=task1_trial0--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task1/ep1",
+      "success": true,
+      "replans": 13,
+      "transitions": 12,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_object/videos/2026_09_12-12_56_49--episode=task1_trial1--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task1/ep2",
+      "success": true,
+      "replans": 11,
+      "transitions": 10,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_object/videos/2026_09_12-12_56_49--episode=task1_trial2--success=True--task=pick_up_the_cream_cheese_and_place_it_in_the_baske.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task2/ep0",
+      "success": true,
+      "replans": 11,
+      "transitions": 10,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_object/videos/2026_09_12-12_56_49--episode=task2_trial0--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task2/ep1",
+      "success": true,
+      "replans": 11,
+      "transitions": 10,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_object/videos/2026_09_12-12_56_49--episode=task2_trial1--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4"
+      ]
+    },
+    {
+      "episode": "libero_object/task2/ep2",
+      "success": true,
+      "replans": 12,
+      "transitions": 11,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_object/videos/2026_09_12-12_56_49--episode=task2_trial2--success=True--task=pick_up_the_salad_dressing_and_place_it_in_the_bas.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task1/ep0",
+      "success": true,
+      "replans": 11,
+      "transitions": 10,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_spatial/videos/2026_09_12-12_56_49--episode=task1_trial0--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task1/ep1",
+      "success": true,
+      "replans": 11,
+      "transitions": 10,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_spatial/videos/2026_09_12-12_56_49--episode=task1_trial1--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task1/ep2",
+      "success": true,
+      "replans": 11,
+      "transitions": 10,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_spatial/videos/2026_09_12-12_56_49--episode=task1_trial2--success=True--task=pick_up_the_black_bowl_next_to_the_ramekin_and_pla.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task2/ep0",
+      "success": true,
+      "replans": 10,
+      "transitions": 9,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_spatial/videos/2026_09_12-12_56_49--episode=task2_trial0--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task2/ep1",
+      "success": true,
+      "replans": 10,
+      "transitions": 9,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_spatial/videos/2026_09_12-12_56_49--episode=task2_trial1--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4"
+      ]
+    },
+    {
+      "episode": "libero_spatial/task2/ep2",
+      "success": true,
+      "replans": 9,
+      "transitions": 8,
+      "video_files": [
+        "/share/L202500128/ckpt/FastWAM/audits/20260912_followup_v1/expansion/libero_spatial/videos/2026_09_12-12_56_49--episode=task2_trial2--success=True--task=pick_up_the_black_bowl_from_table_center_and_place.mp4"
+      ]
+    }
+  ],
+  "per_task_transitions": {
+    "libero_10/task0": 81,
+    "libero_10/task1": 139,
+    "libero_10/task2": 64,
+    "libero_goal/task0": 35,
+    "libero_goal/task1": 23,
+    "libero_goal/task2": 23,
+    "libero_object/task0": 38,
+    "libero_object/task1": 33,
+    "libero_object/task2": 31,
+    "libero_spatial/task0": 22,
+    "libero_spatial/task1": 30,
+    "libero_spatial/task2": 26
+  }
+}

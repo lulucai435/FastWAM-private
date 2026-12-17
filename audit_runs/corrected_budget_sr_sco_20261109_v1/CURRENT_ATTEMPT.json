@@ -1,0 +1,8 @@
+{
+  "job": "pt-wh1xmnlu",
+  "state": "SUCCEEDED",
+  "resource_verified": true,
+  "output_root": "/data/code/FastWAM/audit_runs/corrected_budget_sr_sco_20261109_v1",
+  "observed_utc": "2026-11-09T06:36:37.588833+00:00",
+  "manifest_sha256": "242aed39089a9d6afe4716622017e535515bbc8cd4d23d6db76bf45a3d4f5d3f"
+}

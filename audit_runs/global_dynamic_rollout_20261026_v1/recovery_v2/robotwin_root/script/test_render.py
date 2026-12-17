@@ -1,0 +1,1 @@
+../../../robotwin_root/script/test_render.py

@@ -1,0 +1,21 @@
+{
+  "job": "pt-f2s5j536",
+  "state": "SUCCEEDED",
+  "configuration_verified": true,
+  "source_and_inputs_pinned": true,
+  "local_correctness_checks": "PASS",
+  "gpu_model_checks": "PASS",
+  "calibration": "COMPLETE",
+  "evaluation": "COMPLETE",
+  "gpu_count": 1,
+  "cpu": 8,
+  "memory_gib": 128,
+  "max_running_seconds": 10800,
+  "calibration_states": 24,
+  "evaluation_states": 36,
+  "held_out_task_states": 12,
+  "expected_timed_inferences": 2376,
+  "sr_measured": false,
+  "results": "/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/RESULTS.json",
+  "attempt": "/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/jobs/motus/attempts/a3e7df7d-98a3-49d7-8e2b-b5a6512bde73"
+}

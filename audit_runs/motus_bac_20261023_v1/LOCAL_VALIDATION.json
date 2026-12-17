@@ -1,0 +1,9 @@
+{
+  "python_syntax": "PASS",
+  "shell_syntax": "PASS",
+  "cpu_tests": "PASS: real-source AST targets, exact fresh arithmetic, true BF16 residual, per-input cache reset, decode removal, exhaustive ACS optimum, mask budgets",
+  "native_profile_input_parity": "PASS for IDs 6,15,24: image, raw_state, instruction",
+  "gpu_model_checks": "Pending before benchmark",
+  "flash_attention": "Reuse native-profile validated source build; no rebuild",
+  "no_active_matching_sco_job": true
+}

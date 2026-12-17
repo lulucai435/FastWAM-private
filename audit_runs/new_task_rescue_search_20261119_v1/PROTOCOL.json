@@ -1,0 +1,139 @@
+{
+  "tasks": [
+    "turn_switch",
+    "press_stapler"
+  ],
+  "arms": [
+    "window165"
+  ],
+  "method": "search",
+  "maximum_rollouts": 24,
+  "selected_independent_scenes": 2,
+  "expected_windows_per_task": 12,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "task_seed_starts": {
+    "turn_switch": 2026210000,
+    "press_stapler": 2026230100
+  },
+  "low_budget": 97,
+  "high_budget": 165,
+  "task_method_timeout_seconds": 21600,
+  "phase_timeout_seconds": 43200,
+  "selection": "Both new-task fixed97 failures from the completed 8-scene pilot; knowingly retrospective development search",
+  "window_selection": "Predeclared finite windows from source97 physical trajectories, contact approach/load/stall and cold/fixed4 anchors",
+  "all_candidates_run": true,
+  "early_stop": "None: run every declared window, including after a success",
+  "first_plan": "97 except predeclared cold-start window at plan1",
+  "control_reuse": "Pinned completed fixed97/fixed165 references; exact current input/state/97 action prefix checked for each intervention",
+  "admission": "None: immutable original canonical scene, instruction and RNG; no new seeds or expert calls",
+  "interpretation": "Feasibility/search on two selected failures, not online state selection, representative SR or global optimum",
+  "state_observation": "Same frozen task observer as source; generic physics diagnostics only, no decision input",
+  "contact_caveat": "SAPIEN contact candidates may have positive separation and zero impulse; candidate contact and nonzero impulse observed separately",
+  "requested_windows_plan_number1": {
+    "turn_switch": [
+      [
+        5,
+        1
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        4
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        4
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "press_stapler": [
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        1
+      ],
+      [
+        10,
+        1
+      ],
+      [
+        11,
+        1
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        4
+      ],
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        4
+      ],
+      [
+        4,
+        1
+      ],
+      [
+        20,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "source_completed_result_sha256": "74e2a0df206b9911406246e47262e17c95fc3a0d4a99f8358c4734f6db3f6199"
+}

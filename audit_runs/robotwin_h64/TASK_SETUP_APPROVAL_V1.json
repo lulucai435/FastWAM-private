@@ -1,0 +1,6 @@
+{
+  "submission_approved": true,
+  "user_message": "授权",
+  "plan_sha256": "0d55b849e7615865ae32a39036a63bbab6a7594a1ed6ae8b5585abdb52fc7e74",
+  "scope": "Exactly one create attempt for fastwam-robotwin-task-setup-v1-spot: one GPU Spot, 1800-second worker bound, model-free clean/randomized task initialization and camera/state observation checks, no training, policy rollout, expert admission, or automatic retry."
+}

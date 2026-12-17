@@ -1,0 +1,164 @@
+{
+  "schema_version": 1,
+  "title_zh": "RealtimeWAM 整段 Transformer 残差基线：实现与评估边界核查",
+  "audit_date": "2026-11-01",
+  "audit_kind": "read_only_paper_and_local_source_review",
+  "experiment_root": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1",
+  "execution_scope": {
+    "model_inference_executed": false,
+    "torch_imported": false,
+    "gpu_used": false,
+    "cluster_job_submitted": false,
+    "existing_schedule_bank_modified": false,
+    "current_arm_count": 23,
+    "baseline_included_in_current_protocol": false,
+    "scope_zh": "本文件仅保存核查结论；不向本轮 23 arms 添加基线，不更改当前调度、约束或运行器。"
+  },
+  "paper": {
+    "title": "RealtimeWAM: How Fast Can I Run My World Action Model?",
+    "arxiv_id": "2610.10079v1",
+    "url": "https://arxiv.org/html/2610.10079v1",
+    "sections": [
+      "Section 3.4 Motion-adaptive refinement",
+      "Appendix E.1 Sampler and motion score, equations (6) and (7)"
+    ],
+    "residual_definition": "C_i = B(h_i, s_i, c) - h_i at refresh steps; otherwise C_i = C_(i-1).",
+    "per_step_update": "v_i = Head(h_i + C_i, s_i); x_(i+1) = x_i + delta_t_i * v_i.",
+    "cache_object": "input_to_output_residual_of_the_entire_predictive_transformer",
+    "cache_is_velocity_or_output_head_prediction": false,
+    "cache_reset": "At update 0 of every request.",
+    "fastwam_cached_branch": "action_transformer",
+    "fresh_embedding_and_head_each_euler_step": true,
+    "euler_update_count": 10,
+    "fixed_schedules": [
+      {
+        "name": "2F",
+        "zero_based_refresh_steps": [0, 3],
+        "full_transformer_evaluations": 2,
+        "action_layers_per_evaluation_in_this_project": 30,
+        "action_layer_calls": 60
+      },
+      {
+        "name": "4F",
+        "zero_based_refresh_steps": [0, 3, 6, 9],
+        "full_transformer_evaluations": 4,
+        "action_layers_per_evaluation_in_this_project": 30,
+        "action_layer_calls": 120
+      }
+    ],
+    "call_count_scope_zh": "60/120 只计完整 action Transformer 层调用；不包含 video prefill、embedding、head、Euler 更新、运动门控及系统开销，不代表实测时延。",
+    "adaptive_gate_zh": "两次初始刷新共享前缀；根据粗动作预测的物理末端最大位移决定是否增加第 6、9 步刷新。关节动作 FastWAM 先做正运动学取得 XYZ。论文记录的 RoboTwin 探针使用 0.08 m 阈值；本项目尚未验证该门控或阈值。"
+  },
+  "local_source_evidence": [
+    {
+      "id": "action_loop",
+      "path": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/runtime.py",
+      "line_start": 33,
+      "line_end": 57,
+      "finding_zh": "每步 prepare 当前 action latent；每层刷新时保存 x-before，跳过时执行 x+cache[layer]；所有层处理后重新执行 expert.post(x)。"
+    },
+    {
+      "id": "euler_loop",
+      "path": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/runtime.py",
+      "line_start": 60,
+      "line_end": 73,
+      "finding_zh": "cache 在每次规划内初始化；每个给定 timestep 都产生当前 pred 并执行 scheduler.step，未直接复用旧 velocity。"
+    },
+    {
+      "id": "runtime_mask_validation",
+      "path": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/protocol.py",
+      "line_start": 115,
+      "line_end": 122,
+      "finding_zh": "mask 必须为 10x30，step0 全刷新，并禁止任一步所有层都缓存。论文 2F/4F 整步 mask 不通过此校验。"
+    },
+    {
+      "id": "current_mask_constraints",
+      "path": "/data/code/FastWAM/audit_runs/cache_cliff_20261029_v1/schedules.py",
+      "line_start": 37,
+      "line_end": 48,
+      "finding_zh": "当前调度沿用 step0 全刷新、step1 前三层刷新、每步至少一层刷新约束；两个论文固定日程均不满足。"
+    },
+    {
+      "id": "native_action_interface",
+      "path": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/src/fastwam/models/wan22/action_dit.py",
+      "line_start": 327,
+      "line_end": 346,
+      "finding_zh": "prepare 计算当前 action encoder 与时间调制；post 实际调用 head(tokens)，没有显式 timestep 参数。实现对照应保留本模型结构，不照论文泛化符号额外添加时间条件。"
+    },
+    {
+      "id": "native_variable_n_schedule",
+      "path": "/data/code/FastWAM/src/fastwam/models/wan22/fastwam.py",
+      "line_start": 1317,
+      "line_end": 1329,
+      "finding_zh": "num_inference_steps 参与重新生成积分日程；设置 N=2/4 不等于保留 N=10 日程且只刷新 2/4 次 Transformer。"
+    },
+    {
+      "id": "previous_block_cache_report",
+      "path": "/data/code/FastWAM/audit_runs/action_block_skipping_20261018_v1/REPORT.md",
+      "line_start": 27,
+      "line_end": 29,
+      "finding_zh": "已完成的早期缓存实验使用分散的 layer-by-step mask 和逐层 output-input 残差，不是论文固定 2F/4F 整段缓存对照。"
+    },
+    {
+      "id": "prior_literature_scope",
+      "path": "/data/code/FastWAM/audit_runs/alternative_directions_20261031_v1/REPORT_ZH.md",
+      "line_start": 24,
+      "line_end": 31,
+      "finding_zh": "现有探索报告已指出 RealtimeWAM 的固定预算和运动门控需要同模型、同后端、同预算口径复现，尚未报告本地复现结果。"
+    },
+    {
+      "id": "bf16_reconstruction_diagnostic",
+      "path": "/data/code/FastWAM/audit_runs/alternative_directions_20261031_v1/REPORT_ZH.md",
+      "line_start": 97,
+      "line_end": 107,
+      "finding_zh": "三个已保存校准 trace 的 age-zero BF16 x+(y-x) 重建改变约 3.4%-3.9% 隐藏元素。此诊断说明有限精度差分重建需要控制，但没有直接测量整段与逐层 2F/4F 的差异或 SR。"
+    }
+  ],
+  "equivalence_assessment": {
+    "same_cache_object_as_velocity_reuse": false,
+    "real_arithmetic_equivalence_under_synchronous_refresh": true,
+    "required_conditions_zh": [
+      "全部 30 层在相同步刷新，并在其余步全部复用，所有层缓存具有共同刷新锚点 a。",
+      "整段 Transformer 边界与 30 层 ActionLoop 的输入/输出边界一致，embedding 和 head 留在缓存段之外。",
+      "观测与指令条件、噪声、十步积分网格和每步 embedding/head 相同。",
+      "等价推导采用精确实数运算。"
+    ],
+    "telescoping_identity": "r_l(a) = h_l(a) - h_(l-1)(a); h_i + sum_l r_l(a) = h_i + B(h_a) - h_a.",
+    "finite_precision_equivalence_verified": false,
+    "finite_precision_difference_zh": "现有 BF16 路径分别舍入 30 个层残差并逐层相加；整段缓存对整个 B(h)-h 做一次差分，复用时只加一次。浮点减法/加法不满足上述精确望远镜抵消，不能据代数恒等式声称 BF16 输出逐位一致。异步层 mask 更没有共同锚点，不能视为同一个整段残差。",
+    "simple_mask_drop_in_supported_by_current_runtime": false,
+    "simple_mask_blockers": [
+      "runtime_mask_validation rejects completely cached steps",
+      "current_mask_constraints require step1 layers0_to2 fresh",
+      "whole_transformer and per_layer BF16 reconstruction paths require independent numerical comparison"
+    ]
+  },
+  "historical_verification": {
+    "verified_local_realtimewam_2f_4f_implementation_found": false,
+    "verified_local_realtimewam_2f_4f_result_found": false,
+    "search_scope_zh": "检查当前模型源码、实验入口、ActionLoop 和旧缓存运行器，以及 audit_runs 主要顶层代码/报告；找到的是文献讨论、逐层缓存或改变积分步数的实验。此结论是已检查范围内未发现，不是对所有外部工件的穷尽性证明。",
+    "existing_fixed_n_results_are_substitutes": false,
+    "paper_reported_results_are_local_results": false
+  },
+  "follow_up_requirements": {
+    "independent_experiment_required": true,
+    "required_before_zh": "后续若声称优于相关 FastWAM 缓存方法，或以动态预算作为主要贡献，应独立评估该直接相关基线。它不阻塞本轮固定/自由配额和权重的受控机制筛查。",
+    "implementation_zh": "新增独立整段 action Transformer 残差运行器，保留原十步 scheduler、噪声、视频条件和 native head；不通过修改已封存协议来容纳整步跳过。",
+    "validation_sequence_zh": [
+      "先用每步刷新的 10F 版本核对 native Full：相同输入、噪声、条件和积分日程，记录实际调用数、输出一致性与缓存重置。",
+      "按论文固定 {0,3} 和 {0,3,6,9} 实现整段缓存；记录缓存 dtype，核实 10 次 Euler 更新和 60/120 次 action 层调用。",
+      "单独比较同步逐层 mask 与整段残差缓存的数值差异，必要时加入 FP32 差分/相加控制；不得预先声称二者等价。",
+      "在相同新状态、噪声和指标下进行配对动作误差评估，再开展独立闭环 SR 与端到端时延验证。",
+      "若研究动态预算，另外实现物理末端位移门控，并验证关节动作反归一化与正运动学；本项目旧归一化动作 RMS 门控不能替代。"
+    ],
+    "budget_comparison_zh": "2F=60、4F=120 action 层调用，分别独立报告成本；当前核心预算 124/138 与它们不相等，不得称为同预算比较。若增加匹配成本的变体，应另行标记为扩展对照，不能冒充论文原 2F/4F。",
+    "latency_scope_zh": "层调用数只是计算量代理；实际效率必须包含相同的 prefill、embedding/head、Euler、缓存操作、门控和系统开销。"
+  },
+  "claims_not_supported_by_this_audit": [
+    "RealtimeWAM 2F/4F has been reproduced in this repository",
+    "Whole-transformer and per-layer BF16 caching are numerically identical",
+    "Reusing an old velocity is equivalent to residual caching",
+    "2F/4F matches the current 124/138 action-layer-call budgets",
+    "Any local action error, closed-loop success-rate or latency advantage of RealtimeWAM"
+  ]
+}

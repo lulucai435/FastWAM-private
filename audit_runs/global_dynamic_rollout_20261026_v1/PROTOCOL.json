@@ -1,0 +1,71 @@
+{
+  "tasks": [
+    "adjust_bottle",
+    "beat_block_hammer",
+    "blocks_ranking_rgb",
+    "click_alarmclock",
+    "handover_block",
+    "hanging_mug",
+    "open_laptop",
+    "open_microwave",
+    "place_a2b_left",
+    "place_burger_fries",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "methods": [
+    "full_cg",
+    "global50_cg",
+    "dynamic_005",
+    "dynamic_003"
+  ],
+  "episodes_per_task_method": 20,
+  "expected_rollouts": 960,
+  "shards": 4,
+  "task_partition": "task indices [shard::4]",
+  "condition": "demo_clean",
+  "instruction_type": "unseen",
+  "language_candidate_count": 100,
+  "seed": 42,
+  "scene_seed_start": 4300000,
+  "max_scene_candidates_per_task": 1000,
+  "pairing": "Full expert-admitted scenes, serialized setup RNG, exact initial camera/proprio hashes and actor poses; same instruction and action noise seed42; policy outcomes never filter scenes",
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "schedules": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/SCHEDULES.json",
+  "selector": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/selector/SELECTOR.json",
+  "selector_frozen": true,
+  "retraining": false,
+  "budgets": [
+    0,
+    25,
+    40,
+    50,
+    60,
+    65,
+    70,
+    75
+  ],
+  "dynamic_tolerances": [
+    0.005,
+    0.003
+  ],
+  "full_baseline": "Native full action computation with Compile+CUDA Graph; no probe",
+  "primary_metrics": [
+    "per-task SR",
+    "macro SR",
+    "paired SR delta with task/episode bootstrap CI",
+    "actual planning latency",
+    "budget histogram",
+    "episode steps and replans"
+  ],
+  "timing": "Steady infer_action includes probe/decision/copies, excludes preprocessing/warmup/simulation; also record rollout wall and warmup separately",
+  "recovery": "Only complete manifest/video/pair-verified episodes skipped. Incomplete episodes replay canonical scene. Unique task shard owns all methods. No automatic retries.",
+  "limitations": [
+    "20 trials per task is a limited formal evaluation, not the native100-trial default",
+    "All12 tasks used for similarity calibration and predictor development; unseen instructions do not imply unseen tasks",
+    "Compiled backend differences can affect SR; Full is the deployment baseline, not expert actions"
+  ]
+}

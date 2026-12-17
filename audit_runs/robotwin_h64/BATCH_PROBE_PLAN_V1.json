@@ -1,0 +1,53 @@
+{
+  "status": "approved_ready_for_one_shot_submission",
+  "scope": "One finite single-GPU Spot H64 batch-capacity probe, batch1..32 with exponential/binary search, three real optimizer steps per candidate (one warmup plus two measured), no checkpoints or full training. No optimizer CPU offload. At most 3 hours worker phases.",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "job_name": "fastwam-h64-batch-probe-v1-spot",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "requested_gpus": 1,
+  "priority": "NORMAL",
+  "quota_type": "spot",
+  "automatic_fault_tolerance": false,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "bash /data/code/FastWAM/audit_runs/robotwin_h64/batch_probe_source_v1/scripts/robotwin_h64_batch_probe_worker.sh",
+  "environment": {
+    "H64_SOURCE_ARCHIVE": "/data/code/FastWAM/audit_runs/robotwin_h64/batch_probe_source_v1.tar.gz",
+    "H64_SOURCE_SHA256": "0c928ca9d74efc9daa4086fd9a212c95985d2361304f9b706644e86e308828dc",
+    "H64_PREFLIGHT_OUTPUT": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_batch_probe_v1_spot",
+    "FASTWAM_ROBOTWIN_DATA": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0",
+    "FASTWAM_ROBOTWIN_STATS": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384_dataset_stats.json",
+    "FASTWAM_ACTION_BACKBONE": "/share/L202500128/ckpt/MemoryWAM/formal_prep_1e235d2/ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt",
+    "DIFFSYNTH_MODEL_BASE_PATH": "/share/L202500128/ckpt/MemoryWAM/models"
+  },
+  "source": {
+    "base_commit": "7faa71108368fbb3b6885649f112af607427a2d4",
+    "files": 243,
+    "content_sha256": "cf6febab0a2110a8b5585f910f658dc85d23a217a2e6138f55e396e53ad39d00",
+    "archive_sha256": "0c928ca9d74efc9daa4086fd9a212c95985d2361304f9b706644e86e308828dc"
+  },
+  "pre_submission_gates": [
+    "Explicit user approval of this exact one-GPU target",
+    "Completed download manifest, checksum verification, dataset extraction and resolved actual dataset root",
+    "Current quota/capacity check; pool occupancy is not member quota",
+    "No active duplicate preflight job, no existing output directory",
+    "Re-verify frozen source manifest and archive SHA256",
+    "Confirm input paths and installed SCO create help before submitting"
+  ],
+  "post_submission_gates": [
+    "Verify resolved Spot quota, one-GPU worker, image, mounts and command",
+    "Verify actual hardware and CUDA",
+    "Require BATCH_CAPACITY.json; only actual CUDA OOM bounds capacity, other errors fail closed",
+    "Report largest passing batch, OOM bound and measured memory/throughput; if batch1 OOM, do not infer multi-GPU impossibility"
+  ],
+  "dispatch_directory": "dispatch_v4",
+  "spot_authorization": {
+    "user_message": "试一下",
+    "context": "User requests testing single-card batch capacity after discussion of untested bs16; retain prior Spot preference and same known one-GPU target.",
+    "scope": "One finite single-GPU Spot H64 batch-capacity probe, batch1..32 with exponential/binary search, three real optimizer steps per candidate (one warmup plus two measured), no checkpoints or full training. No optimizer CPU offload. At most 3 hours worker phases."
+  },
+  "completion_kind": "batch_capacity"
+}

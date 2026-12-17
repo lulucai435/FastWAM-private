@@ -1,0 +1,138 @@
+{
+  "version": "v3",
+  "skill": {
+    "requested": "/public/home/lulucai/.agents/skills/research-paper-writing/SKILL.md",
+    "available": false,
+    "fallback": "User-provided six-step SOP; no claim of having read the missing skill."
+  },
+  "toolchain": "python-pptx; same-scene SVG; LibreOffice PDF rendering",
+  "slides": 20,
+  "paper_figures": 3,
+  "layout_precheck": [],
+  "source_hashes": {
+    "audit_runs/fastwam_joint_budget_20261024_v1/RESULTS.json": "385ccae5a9df78a952201de5634bf06f9a48e652a8b855891f21364fed1965aa",
+    "audit_runs/fastwam_joint_budget_20261024_v1/global50.json": "3a92f3a0de01810b1ff1b1dea27d635330d1b7226d789c3e4b34a02e92bd75bc",
+    "audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md": "faaaaf9752111f5538718d8c2525a34a965d5d28bca36b5514dd498f9eed91ae",
+    "audit_runs/action_residual_acs_20261019_v1/protocol.py": "9342742eaae8dc98de1bfc52a251dec352ddf25ac93841b27611477560b13677",
+    "audit_runs/action_residual_acs_20261019_v1/runtime.py": "651bc39479c8b18dc51e979e69be88bdbe38588f97fd7cba69ebb22ab581d2f3",
+    "audit_runs/action_residual_acs_20261019_v1/source/src/fastwam/models/wan22/fastwam.py": "f37240c06104ca72c2e67ce1dcdac79b9421a60dba6ed7f191a10a51b59ccf02",
+    "audit_runs/full_bac_20261021_v1/attempts/bac_d43394a4-6dc9-4572-a52a-0a7da408b61e/REPORT.md": "e791bd91f0365be5c231cb9c665b4effb4579a872255effbeedd136727cd7ce3",
+    "audit_runs/next_wam_20261022_v1/RESULTS.json": "ae183bd75a6e18e453bbbc5b19fd60be7cf408bc58971311c26803ddbec35bec",
+    "audit_runs/motus_bac_20261023_v1/RESULTS.json": "3fe27607d4fb97f6619d36dcfbe4ad7141fecaa51721122da2774fdb462eed82",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_000/similarities.npz": "51e91a669582422f7a4c4889945098eca419eb71043365ea4fcc400ecabcd526",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_001/similarities.npz": "cece0ba4e9cfb1b32e1cab9f2b64b7d9f2e8ac2ec7fb44889616ded1cb33ae16",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_002/similarities.npz": "a2bfe0305c238da80da2efe61979829f557dca319ad9e89e913a8608fef28d93",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_009/similarities.npz": "ddf24ac6849a38ae825c175f85336fe0a0fae1ad8259bf51e3495313a2bae029",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_010/similarities.npz": "6eb9da1966a9e77ec9c55e0f7c88d6557f238a9656e89fb245772685882ff03d",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_011/similarities.npz": "4a092a203effd325f30a41cb72a34865a85cb677150f5d8cbedc24aeb618ee3f",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_018/similarities.npz": "808a5730e6495b985dd07cabc5cb3b19083c748f92e7b92fde89bdded6ff7184",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_019/similarities.npz": "d68a1b3df258df5047c87836204c72c7f5671f92fe991ad41c115986022c884f",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_020/similarities.npz": "40af9c6ce21f28a2e71f7abd8ee0407f6b473f0319dd74b41591275013ec5257",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_027/similarities.npz": "3a4b0f991fbfcdbded6b3892bf26c37571c6af295ec3823febd0defad6f8537d",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_028/similarities.npz": "d00f4660c5e1aa2d4b441464692f7e9f32cac74abc436c80105dea0dd88ed0cf",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_029/similarities.npz": "60726423ca1bf35409f369b5c854a040550c775d3810dbd8c76e367c2e3a47b5",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_036/similarities.npz": "13c6a11c13061a79a24c1d8ba111ea366cdf7c9a05798fe7a786f862b1394db9",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_037/similarities.npz": "1b32bb2f407e4c9b93aad7c1c488053a01dc3b564b9400a92b6976395aaa3fdc",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_038/similarities.npz": "ae5800ee15b2f6d5e38790a8734a6d4fcc879e739a3acbdf917aa636d8dd6eb8",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_045/similarities.npz": "e12268af9c6d23e2bdca3b17474e54b4a9cc535b2e6f6d65201e647a09517052",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_046/similarities.npz": "28a7c8e1f664069c84fcf91184d71addc709f0eedd72b8bbcaa779fefb823746",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_047/similarities.npz": "3b84d77d15a05e91570c05e0569db1f34e0ef821f1495fc78ef283f65495a0b6",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_054/similarities.npz": "bb0cfbba1f87085593bda6d2257f53f195fab2f2999a073834b3986f779de90c",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_055/similarities.npz": "4bc8cbe51d169c0525d4d376bad1e99e503cf317d9cb772e0637ca54a7ddd697",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_056/similarities.npz": "8f5451bba7bfad1c9c3522cfe178e048608304d7613316ef792c6c75f872d900",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_063/similarities.npz": "28536851ea3ec7feaa8e0641b74113fc6160cf0352b4afd5ff77c97392d117cf",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_064/similarities.npz": "72fcb6dd670a07bdc022e144e043fcebe95203287f60a05816052dc9c29aac8f",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_065/similarities.npz": "0d33392e6db758dfdfaf7b2532e5c022e7ab6a1f6409b202b6418c3f7e4dd278",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_072/similarities.npz": "7276f2967576d75228572f13b08fe9c76e9704ec216dc74df30b021fcd23e2d4",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_073/similarities.npz": "11b80c60c3b00ea8d3477c437dc6caa2c0c4e1fb8410027cb802e2c43f6ae383",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_074/similarities.npz": "c453f91698d870281a0304575a10d883c9b1814ddfd897eee6a3514edb1dcbee",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_081/similarities.npz": "b16dfe9e5fda785e24eb2da902dbc01c7a751a00354a3a9883f9fc1f0fbdff11",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_082/similarities.npz": "89bbee892b19bded0ca99c98b226ac4339fc56caccfc1da750b2f58768de2660",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_083/similarities.npz": "0bd69e523aa4f559f83bbca36532dd70556cd0dc3cf84a3ab0c76ce5e1337452",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_090/similarities.npz": "f20c0d46dfbbcdd940b303dcb386f7a89d09a2838018801fecd68b9a342068e1",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_091/similarities.npz": "0d990591e4fdce3ea33065a69d65030e6b1a380c81ef58b5e4a18f5dbdd9121b",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_092/similarities.npz": "1f155675bc5616a155c1be1a198c79ce132c0228806e230327d7f09083bd6906",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_099/similarities.npz": "258f747455651b08ac9dc0e86eb0848044dc0ba9f783ae2d41df8864814b2dbe",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_100/similarities.npz": "24e989f57cb5e26ad290f608e9bd0f0c339756db1e6813df721506fe2c97f6e5",
+    "audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration/state_101/similarities.npz": "b28586a046da947a3ee9e78b20fbb3e1bd127356000d44d541d66752621a3606"
+  },
+  "old_version_hashes": {
+    "BAC_FastWAM_20261025.pdf": "ab7d72eefbfea88fcde8ef162058128fbf845a33b91cf9422ca483512f3b716a",
+    "BAC_FastWAM_20261025.pptx": "824f87aa4231242d7f8ad18caeae943f4e33e1b31db364bfe5535b152a8ce239",
+    "build_deck.py": "2f21aa1d01f73b58e403201dd097de1a9c831824a9734882db1e28988d23050b",
+    "export_pdf.py": "41c8a25b6d1ea513223c3a2801a4dcfa63c3ce6122246a3bad76c0a92f6ee852",
+    "pdf_validation.json": "474e5e7064e614a292e641ef5d5d5877e02248254a188b793761f8c37425531a",
+    "preview.html": "3a632fe5f94f889ed1ed5ffc7675a8c1a217b2af5087be50bd7d91d9986f2857",
+    "slides.json": "e2d977796a3b97171ce2ff5e1364d18d4cc15475c2877140cf706cf1e8fe0051",
+    "speaker_notes.txt": "3765c74ad5c388b183bf0ad0565c1d63d77203c503b0c7ae9f3720fe961b13f8",
+    "validation.json": "dabf273235c32c32901527f1b40e29a0039c5650a9358a3cb322c879e63d2ee3"
+  },
+  "asset_types": {
+    "architecture": "code-based schematic",
+    "residual": "mechanism schematic",
+    "similarity": "real calibration measurements",
+    "schedule": "real frozen mask",
+    "timing": "audited measurements",
+    "dynamic_budget": "unvalidated proposal"
+  },
+  "rendering_pending": false,
+  "narrative": {
+    "main_slides": 16,
+    "appendix_slides": 4,
+    "sequence": [
+      "Original BAC setting",
+      "ACS and BUA",
+      "FastWAM transfer questions",
+      "Shared calibration and whole-layer adaptation",
+      "Evidence",
+      "Dynamic per-call budgets"
+    ]
+  },
+  "web_sources": [
+    {
+      "url": "https://arxiv.org/html/2506.13456v1",
+      "sections": [
+        "3.1",
+        "3.2",
+        "3.3",
+        "3.4",
+        "4.1",
+        "A.6",
+        "A.8",
+        "A.9"
+      ],
+      "verified": "2026-10-25",
+      "claims": "DP-T evaluation; task-specific offline schedules; ACS; BUA; prescribed update budgets. No required AUC component found."
+    }
+  ],
+  "rendering": {
+    "engine": "LibreOffice 6.4.7 Impress PDF export",
+    "main_pdf_pages": 20,
+    "figure_pdf_pages": 3,
+    "visual_review": "All 20 pages reviewed. Shortened one question on page6 to remove an orphan question mark; final page6 re-rendered. Three paper figures are pixel-identical to previously reviewed v2 figures.",
+    "layout_precheck": "pass",
+    "native_content": [
+      {
+        "file": "BAC_FastWAM_v3.pptx",
+        "slides": 20,
+        "native_shapes": 1011,
+        "native_connectors": 123,
+        "raster_pictures": 0
+      },
+      {
+        "file": "figures/paper_figures.pptx",
+        "slides": 3,
+        "native_shapes": 390,
+        "native_connectors": 15,
+        "raster_pictures": 0
+      }
+    ],
+    "experiment_sources_unchanged": true,
+    "v1_and_v2_preserved": true,
+    "changed_slide_xml": [
+      3
+    ],
+    "unchanged_other_slides": "All other19 slide XML files are identical; raster differences can arise from regenerated font subsets.",
+    "revision": "Slide3 clarifies fixed checkpoint/task/budget, different rollout seeds, and fresh residual values per planning call."
+  }
+}

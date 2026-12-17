@@ -1,0 +1,11 @@
+{
+  "numpy": "1.26.4",
+  "feature_bitwise_exact": 0,
+  "feature_allclose_1e12": 32,
+  "prediction_exact": 32,
+  "max_feature_abs_error": 2.220446049250313e-16,
+  "max_coordinate_abs_error": 3.552713678800501e-15,
+  "inputs_unchanged": true,
+  "cuda_visibility_unchanged": true,
+  "missing_history_raises": true
+}

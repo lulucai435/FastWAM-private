@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "ok，启动CPU offload，最大的bs",
+  "scope": "One finite single-GPU CPU-optimizer-offload capacity probe on the previously reviewed Spot target. No formal training, evaluation or automatic resubmission.",
+  "plan_file": "audit_runs/robotwin_h64/BATCH_PROBE_PLAN_V2_OFFLOAD.json",
+  "plan_sha256": "37868a1f8c174a3c6f646400942d3cca73df0f7c1cdedba5250e4bf552bd88e8",
+  "submission_attempt_limit": 1
+}

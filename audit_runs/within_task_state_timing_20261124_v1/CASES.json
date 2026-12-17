@@ -1,0 +1,1761 @@
+{
+  "tasks": {
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 0,
+        "seed_interval_start": 2081124000,
+        "seed_interval_end_exclusive": 2081124100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 0,
+        "seed_interval_start": 2081124000,
+        "seed_interval_end_exclusive": 2081124100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 2,
+        "scene_id": 0,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 0,
+        "seed_interval_start": 2081124000,
+        "seed_interval_end_exclusive": 2081124100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 4
+      },
+      {
+        "task": "handover_block",
+        "case_id": 3,
+        "scene_id": 1,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 3,
+        "seed_interval_start": 2081124100,
+        "seed_interval_end_exclusive": 2081124200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 4,
+        "scene_id": 1,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 3,
+        "seed_interval_start": 2081124100,
+        "seed_interval_end_exclusive": 2081124200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 5,
+        "scene_id": 1,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 3,
+        "seed_interval_start": 2081124100,
+        "seed_interval_end_exclusive": 2081124200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 3
+      },
+      {
+        "task": "handover_block",
+        "case_id": 6,
+        "scene_id": 2,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 6,
+        "seed_interval_start": 2081124200,
+        "seed_interval_end_exclusive": 2081124300,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 7,
+        "scene_id": 2,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 6,
+        "seed_interval_start": 2081124200,
+        "seed_interval_end_exclusive": 2081124300,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 8,
+        "scene_id": 2,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 6,
+        "seed_interval_start": 2081124200,
+        "seed_interval_end_exclusive": 2081124300,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 11
+      },
+      {
+        "task": "handover_block",
+        "case_id": 9,
+        "scene_id": 3,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 9,
+        "seed_interval_start": 2081124300,
+        "seed_interval_end_exclusive": 2081124400,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 10,
+        "scene_id": 3,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 9,
+        "seed_interval_start": 2081124300,
+        "seed_interval_end_exclusive": 2081124400,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 11,
+        "scene_id": 3,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 9,
+        "seed_interval_start": 2081124300,
+        "seed_interval_end_exclusive": 2081124400,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 1
+      },
+      {
+        "task": "handover_block",
+        "case_id": 12,
+        "scene_id": 4,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 12,
+        "seed_interval_start": 2081124400,
+        "seed_interval_end_exclusive": 2081124500,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 13,
+        "scene_id": 4,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 12,
+        "seed_interval_start": 2081124400,
+        "seed_interval_end_exclusive": 2081124500,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 14,
+        "scene_id": 4,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 12,
+        "seed_interval_start": 2081124400,
+        "seed_interval_end_exclusive": 2081124500,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 2
+      },
+      {
+        "task": "handover_block",
+        "case_id": 15,
+        "scene_id": 5,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 15,
+        "seed_interval_start": 2081124500,
+        "seed_interval_end_exclusive": 2081124600,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 16,
+        "scene_id": 5,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 15,
+        "seed_interval_start": 2081124500,
+        "seed_interval_end_exclusive": 2081124600,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 17,
+        "scene_id": 5,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 15,
+        "seed_interval_start": 2081124500,
+        "seed_interval_end_exclusive": 2081124600,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 0
+      },
+      {
+        "task": "handover_block",
+        "case_id": 18,
+        "scene_id": 6,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 18,
+        "seed_interval_start": 2081124600,
+        "seed_interval_end_exclusive": 2081124700,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 19,
+        "scene_id": 6,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 18,
+        "seed_interval_start": 2081124600,
+        "seed_interval_end_exclusive": 2081124700,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 20,
+        "scene_id": 6,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 18,
+        "seed_interval_start": 2081124600,
+        "seed_interval_end_exclusive": 2081124700,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 5
+      },
+      {
+        "task": "handover_block",
+        "case_id": 21,
+        "scene_id": 7,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 21,
+        "seed_interval_start": 2081124700,
+        "seed_interval_end_exclusive": 2081124800,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 22,
+        "scene_id": 7,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 21,
+        "seed_interval_start": 2081124700,
+        "seed_interval_end_exclusive": 2081124800,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 23,
+        "scene_id": 7,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 21,
+        "seed_interval_start": 2081124700,
+        "seed_interval_end_exclusive": 2081124800,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 9
+      },
+      {
+        "task": "handover_block",
+        "case_id": 24,
+        "scene_id": 8,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 24,
+        "seed_interval_start": 2081124800,
+        "seed_interval_end_exclusive": 2081124900,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 25,
+        "scene_id": 8,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 24,
+        "seed_interval_start": 2081124800,
+        "seed_interval_end_exclusive": 2081124900,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 26,
+        "scene_id": 8,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 24,
+        "seed_interval_start": 2081124800,
+        "seed_interval_end_exclusive": 2081124900,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 6
+      },
+      {
+        "task": "handover_block",
+        "case_id": 27,
+        "scene_id": 9,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 27,
+        "seed_interval_start": 2081124900,
+        "seed_interval_end_exclusive": 2081125000,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 28,
+        "scene_id": 9,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 27,
+        "seed_interval_start": 2081124900,
+        "seed_interval_end_exclusive": 2081125000,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 29,
+        "scene_id": 9,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 27,
+        "seed_interval_start": 2081124900,
+        "seed_interval_end_exclusive": 2081125000,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            0.005,
+            0.025
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 10
+      },
+      {
+        "task": "handover_block",
+        "case_id": 30,
+        "scene_id": 10,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 30,
+        "seed_interval_start": 2081125000,
+        "seed_interval_end_exclusive": 2081125100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 31,
+        "scene_id": 10,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 30,
+        "seed_interval_start": 2081125000,
+        "seed_interval_end_exclusive": 2081125100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 32,
+        "scene_id": 10,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 30,
+        "seed_interval_start": 2081125000,
+        "seed_interval_end_exclusive": 2081125100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.065,
+            -0.055
+          ],
+          "ylim": [
+            0.225,
+            0.245
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 7
+      },
+      {
+        "task": "handover_block",
+        "case_id": 33,
+        "scene_id": 11,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 33,
+        "seed_interval_start": 2081125100,
+        "seed_interval_end_exclusive": 2081125200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 34,
+        "scene_id": 11,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 33,
+        "seed_interval_start": 2081125100,
+        "seed_interval_end_exclusive": 2081125200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        }
+      },
+      {
+        "task": "handover_block",
+        "case_id": 35,
+        "scene_id": 11,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 33,
+        "seed_interval_start": 2081125100,
+        "seed_interval_end_exclusive": 2081125200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.17,
+            -0.15
+          ],
+          "ylim": [
+            0.1,
+            0.13
+          ],
+          "object_attribute": "box"
+        },
+        "donor_scene_id": 8
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "case_id": 0,
+        "scene_id": 0,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 0,
+        "seed_interval_start": 2081134000,
+        "seed_interval_end_exclusive": 2081134100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 1,
+        "scene_id": 0,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 0,
+        "seed_interval_start": 2081134000,
+        "seed_interval_end_exclusive": 2081134100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 2,
+        "scene_id": 0,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 0,
+        "seed_interval_start": 2081134000,
+        "seed_interval_end_exclusive": 2081134100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 6
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 3,
+        "scene_id": 1,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 3,
+        "seed_interval_start": 2081134100,
+        "seed_interval_end_exclusive": 2081134200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 4,
+        "scene_id": 1,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 3,
+        "seed_interval_start": 2081134100,
+        "seed_interval_end_exclusive": 2081134200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 5,
+        "scene_id": 1,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 3,
+        "seed_interval_start": 2081134100,
+        "seed_interval_end_exclusive": 2081134200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 5
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 6,
+        "scene_id": 2,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 6,
+        "seed_interval_start": 2081134200,
+        "seed_interval_end_exclusive": 2081134300,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 7,
+        "scene_id": 2,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 6,
+        "seed_interval_start": 2081134200,
+        "seed_interval_end_exclusive": 2081134300,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 8,
+        "scene_id": 2,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 6,
+        "seed_interval_start": 2081134200,
+        "seed_interval_end_exclusive": 2081134300,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 1
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 9,
+        "scene_id": 3,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 9,
+        "seed_interval_start": 2081134300,
+        "seed_interval_end_exclusive": 2081134400,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 10,
+        "scene_id": 3,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 9,
+        "seed_interval_start": 2081134300,
+        "seed_interval_end_exclusive": 2081134400,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 11,
+        "scene_id": 3,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 9,
+        "seed_interval_start": 2081134300,
+        "seed_interval_end_exclusive": 2081134400,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 8
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 12,
+        "scene_id": 4,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 12,
+        "seed_interval_start": 2081134400,
+        "seed_interval_end_exclusive": 2081134500,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 13,
+        "scene_id": 4,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 12,
+        "seed_interval_start": 2081134400,
+        "seed_interval_end_exclusive": 2081134500,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 14,
+        "scene_id": 4,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 12,
+        "seed_interval_start": 2081134400,
+        "seed_interval_end_exclusive": 2081134500,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 2
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 15,
+        "scene_id": 5,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 15,
+        "seed_interval_start": 2081134500,
+        "seed_interval_end_exclusive": 2081134600,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 16,
+        "scene_id": 5,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 15,
+        "seed_interval_start": 2081134500,
+        "seed_interval_end_exclusive": 2081134600,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 17,
+        "scene_id": 5,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 15,
+        "seed_interval_start": 2081134500,
+        "seed_interval_end_exclusive": 2081134600,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 3
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 18,
+        "scene_id": 6,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 18,
+        "seed_interval_start": 2081134600,
+        "seed_interval_end_exclusive": 2081134700,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 19,
+        "scene_id": 6,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 18,
+        "seed_interval_start": 2081134600,
+        "seed_interval_end_exclusive": 2081134700,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 20,
+        "scene_id": 6,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 18,
+        "seed_interval_start": 2081134600,
+        "seed_interval_end_exclusive": 2081134700,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 7
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 21,
+        "scene_id": 7,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 21,
+        "seed_interval_start": 2081134700,
+        "seed_interval_end_exclusive": 2081134800,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 22,
+        "scene_id": 7,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 21,
+        "seed_interval_start": 2081134700,
+        "seed_interval_end_exclusive": 2081134800,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 23,
+        "scene_id": 7,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 21,
+        "seed_interval_start": 2081134700,
+        "seed_interval_end_exclusive": 2081134800,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 10
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 24,
+        "scene_id": 8,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 24,
+        "seed_interval_start": 2081134800,
+        "seed_interval_end_exclusive": 2081134900,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 25,
+        "scene_id": 8,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 24,
+        "seed_interval_start": 2081134800,
+        "seed_interval_end_exclusive": 2081134900,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 26,
+        "scene_id": 8,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 24,
+        "seed_interval_start": 2081134800,
+        "seed_interval_end_exclusive": 2081134900,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 11
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 27,
+        "scene_id": 9,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 27,
+        "seed_interval_start": 2081134900,
+        "seed_interval_end_exclusive": 2081135000,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 28,
+        "scene_id": 9,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 27,
+        "seed_interval_start": 2081134900,
+        "seed_interval_end_exclusive": 2081135000,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 29,
+        "scene_id": 9,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 27,
+        "seed_interval_start": 2081134900,
+        "seed_interval_end_exclusive": 2081135000,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "near",
+          "xlim": [
+            -0.245,
+            -0.235
+          ],
+          "ylim": [
+            -0.049,
+            -0.039
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 4
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 30,
+        "scene_id": 10,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 30,
+        "seed_interval_start": 2081135000,
+        "seed_interval_end_exclusive": 2081135100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 31,
+        "scene_id": 10,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 30,
+        "seed_interval_start": 2081135000,
+        "seed_interval_end_exclusive": 2081135100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 32,
+        "scene_id": 10,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 30,
+        "seed_interval_start": 2081135000,
+        "seed_interval_end_exclusive": 2081135100,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "far",
+          "xlim": [
+            -0.16,
+            -0.151
+          ],
+          "ylim": [
+            0.039,
+            0.049
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 9
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 33,
+        "scene_id": 11,
+        "kind": "prospective_within_task_timing",
+        "name": "fixed97",
+        "arm": "fixed97",
+        "control_index": 33,
+        "seed_interval_start": 2081135100,
+        "seed_interval_end_exclusive": 2081135200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 34,
+        "scene_id": 11,
+        "kind": "prospective_within_task_timing",
+        "name": "acquire_once",
+        "arm": "acquire_once",
+        "control_index": 33,
+        "seed_interval_start": 2081135100,
+        "seed_interval_end_exclusive": 2081135200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        }
+      },
+      {
+        "task": "hanging_mug",
+        "case_id": 35,
+        "scene_id": 11,
+        "kind": "prospective_within_task_timing",
+        "name": "yoked_once",
+        "arm": "yoked_once",
+        "control_index": 33,
+        "seed_interval_start": 2081135100,
+        "seed_interval_end_exclusive": 2081135200,
+        "perturbation": {
+          "version": "native_xy_bands_v1",
+          "band": "middle",
+          "xlim": [
+            -0.21,
+            -0.19
+          ],
+          "ylim": [
+            -0.005,
+            0.005
+          ],
+          "object_attribute": "mug"
+        },
+        "donor_scene_id": 0
+      }
+    ]
+  },
+  "policy_outcome_used_for_selection": false
+}

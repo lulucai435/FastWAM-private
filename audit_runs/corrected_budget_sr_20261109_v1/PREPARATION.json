@@ -1,0 +1,19 @@
+{
+  "candidate_methods": {
+    "qfixed_weighted_b124_cg": "qfixed_weighted_b124",
+    "terminal_plain_b97_cg": "terminal_plain_b97"
+  },
+  "old_runtime": "/data/code/FastWAM/audit_runs/weighted138_sr_20261104_v1",
+  "old_manifest_sha256": "4bf08ff5c5aaca8858ec523177c04b6f0c6b3864225e6f99cdd688a04b738e13",
+  "template_sources": {
+    "run_common.py": "aa09941104a8c5f86c14ae1760e863b5843fb6a1cf3baddaf1f179f6053772da",
+    "sr_adapter.py": "9fb5f7cdc0dc895a9c370a20b4fc0700b29d6e18d412c6c643680bc7c7b80df1",
+    "run_shard.py": "13d0bfd0254f716f19609a3be3b32d6f1d0c00cc13a33e71298466770253007d",
+    "scene_state.py": "34485880823b47fd76e4e222136eef1ccbbd5de098276a086928f69362696a53",
+    "admission.py": "b2aa1920c7739653484c9fb90d6f5de5e4bfb7eaaafdd9e2f62bc26db90fd8a6",
+    "robotwin_root/script/eval_policy.py": "ba0ad0a7ae2fa0a6e39d6439483b245b6267c916f370a5392ff4169fa7bf8c9d"
+  },
+  "scene_count": 120,
+  "new_rollouts": 240,
+  "scored_rollouts_started": false
+}

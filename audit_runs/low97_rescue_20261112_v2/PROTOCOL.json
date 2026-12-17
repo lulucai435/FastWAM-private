@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    "click_alarmclock",
+    "place_burger_fries",
+    "handover_block",
+    "hanging_mug",
+    "put_bottles_dustbin",
+    "stack_blocks_three"
+  ],
+  "method": "search",
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "maximum_rollouts": 188,
+  "historical_high_only": 8,
+  "historical_low_only": 2,
+  "search": "Controls97 and165 first per scene. Window widths1,2,4 in fixed order; all other plans97, including after window.",
+  "early_stop": "Only high-only cases stop after the first successful rollout executing both budgets; guards run all4 windows.",
+  "reproduction": "Intervene only if both current control outcomes reproduce the historical success pair; keep all mismatches in report.",
+  "causal_gate": "Before each intervention window, observation and action hashes must match the current fixed97 control.",
+  "interpretation": "Retrospective selected-scene diagnostic, not online controller, unbiased SR, or evidence of generalization.",
+  "input_capture": "All control plans and each intervention window plus adjacent plans; no extra transformer calls.",
+  "task_method_timeout_seconds": 10800,
+  "phase_timeout_seconds": 43200,
+  "static_resume_root": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1",
+  "static_after_attempt": "local_after_rescue_v2_20261112_01",
+  "seed_start": 4300000,
+  "max_seed_candidates": 0
+}

@@ -1,0 +1,8 @@
+[
+  "task_config/README.fastwam.md",
+  "task_config/_camera_config.yml",
+  "task_config/_embodiment_config.yml",
+  "task_config/_eval_step_limit.yml",
+  "task_config/demo_clean.yml",
+  "task_config/demo_randomized.yml"
+]

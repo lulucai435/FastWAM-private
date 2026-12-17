@@ -1,0 +1,48 @@
+{
+  "tasks": [
+    "handover_block",
+    "hanging_mug"
+  ],
+  "arms": [
+    "fixed97",
+    "acquire_once",
+    "transport_once"
+  ],
+  "method": "search",
+  "seed_start": 2026111700,
+  "task_seed_starts": {
+    "handover_block": 2026111700,
+    "hanging_mug": 2026112700
+  },
+  "max_seed_candidates": 1000,
+  "seed": 42,
+  "H": 32,
+  "N": 10,
+  "replan_steps": 8,
+  "sigma_shift": 5.0,
+  "maximum_rollouts": 18,
+  "scenes_per_task": 3,
+  "first_plan_budget": 97,
+  "max_upgrades": 1,
+  "task_method_timeout_seconds": 21600,
+  "phase_timeout_seconds": 43200,
+  "selection": "Ascending seeds; native expert admission only; no policy outcome search or early stopping",
+  "unknown": "97",
+  "stage_observation": "privileged current simulator state and own causal history; no world-feature predictor claim",
+  "timing": "selector+model recorded separately; no low97 candidate before choosing165",
+  "missed_stage": "retain and report untriggered rollout; never replace scene or window",
+  "sources": {
+    "schedules": "audit_runs/low97_rescue_20261112_v2/SCHEDULES.json"
+  },
+  "stage_rules": {
+    "version": "stage_proxy_20261117_v1",
+    "near_object_m": 0.25,
+    "approach_progress_m": 0.01,
+    "lifted_above_initial_m": 0.02,
+    "transport_progress_m": 0.005,
+    "first_plan_budget": 97,
+    "low_budget": 97,
+    "high_budget": 165,
+    "max_upgrades": 1
+  }
+}

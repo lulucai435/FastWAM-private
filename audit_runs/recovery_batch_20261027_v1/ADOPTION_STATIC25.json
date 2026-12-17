@@ -1,0 +1,25 @@
+{
+  "verified_episodes": 20,
+  "files": {
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0000.json": "9f05207c2a166bf6e337ca3dd2e23632e4253dd64ae655f84bbb922e337afbdc",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0001.json": "0c01bd9b38992e00d6a6d143e37afd6821869e778ab21e35448c16dab3b8dcf5",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0002.json": "d05e40adc326c98bb2f6cbad14289bf3addad3789393b7c6ea166320ac841cb0",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0003.json": "481d6863228bf0f61bf8ca016f04d31302d488a72a11ebb29bddbb7efdcd3224",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0004.json": "8b065887c2230de570612e77aef9ba5072bbd53d67dac70631597440467ae0af",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0005.json": "7eba455e0ca8e709b9a8ab77383edd70817e212b8d1c4288075572a33c10971f",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0006.json": "a84b08e283d3736a9b2556674539c1efd6edb213c3379b75ad00f95feeea6f71",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0007.json": "99f34b9e4bff3f555f66493adc478aa903dec862650efd04906a6ee0490e0d76",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0008.json": "90da145c4be2c64900dff087c602b24382a091c4823f4d967c19d806c2d00321",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0009.json": "16aad589287a4c516599598239ef15de079b3c39e21b500b3d8aaf1e4fd317bb",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0010.json": "4e2b8ac0dc21c1b8fde56aec58e22bd637ec114896dbebcc33611bd651461f57",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0011.json": "bc891ca1d158e46ae583f1d76f6253fb1dd51fa1b02aa5d7d55fd883b4cc26c3",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0012.json": "ce643a1a4e4da7cb453022f90cdc38a2b31cd860c319ba0b7b3c99b61956904a",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0013.json": "4bf2054c15d0a0e8e52aeeae5621e518e523f4d2c4088bf05d76a95e717e0dbb",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0014.json": "bdafd0e25e1d08a3c273161fe388358b669953bb434d7fef6980e71b4b466d8b",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0015.json": "3354e8d10781576c0b16980597addff6c95ab0798c5d6633846afd9f85f1746f",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0016.json": "b7c4d06c0eec4f21c198094af24e95e9639361d532fa510faff5e624e4ac8929",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0017.json": "122408262bc04167fb6e183618ed5bb1b0e9ea48f1b9b50d830b0e13162ddd66",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0018.json": "d998abbfac17557eacc83d4a32658bccfb73d5583237b7b6ce89ad70f0c85211",
+    "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/runs/adjust_bottle/global25_cg/episodes/0019.json": "bc42cd7665aa59ae813135deb5fd3394687945e108b85b26b590f80519e25448"
+  }
+}

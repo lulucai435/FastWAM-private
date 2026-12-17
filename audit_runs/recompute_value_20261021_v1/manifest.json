@@ -1,0 +1,27 @@
+{
+  "files": {
+    "features.py": "9cf3e0a66d407832c0a547b5c812d5b09addf218dcad963afc7d44b8d20e58ce",
+    "value_runtime.py": "6878b133839e2c659f977a21f484f8d536326e430f25dd26220097ff76d00d7b",
+    "predictors.py": "ef04e9a46231e642c8fec77a44f4900bf695ab0314ea722a72eefcb964b832aa",
+    "run_experiment.py": "a3eccb15682eee768578fbc0f80a77d1777235e56063aebfe07ef1c0c6f2cbb2",
+    "test_experiment.py": "5bbff22bedd923e06f08019de08fab535377fbe50f0713600c5141d9d024a5ec",
+    "prepare.py": "087336eb27661c060a9c0f3f96f36fa3aa528a12897acfd37c8a3868e12eae3f",
+    "submit.py": "48b921f6acefd94f2c4068029be864b6bedbef702cda43aee7bbaad1011f7e1e",
+    "worker.sh": "44e1377aafd82078ba63e537e12c2b074925225bbef50f394711e19e08a4da11",
+    "config.json": "45b7b6dba9b2981cd0c68f9b59eb3b0bf93ec2e80d02f137ffc40240f91f2af2",
+    "inputs.json": "59de513431acec425c4914fc4706546080640782cc0b979feb4dd078ed1b7eb8",
+    "README.md": "37ea61c5f813081971e6cc80ac9addd5d83d5b08ac639c29867121607892af26",
+    "submission_plan.json": "bbd6a58e18629bb85b1c8b617f6b6b2ff88fe22969ecf1e2d30e81d52590b790",
+    "prior_pilot.json": "b80a4e4084e3b45ff501492baa0b529ff6cb45302ac2cb7c03c0fbee47b8fd10"
+  },
+  "base_root": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1",
+  "base_files": {
+    "model_io.py": "2a5ac3df02692470783c20b7f9d8837e0cc955d6dd34ff6fc4e57bfc05cc2ba0",
+    "protocol.py": "9342742eaae8dc98de1bfc52a251dec352ddf25ac93841b27611477560b13677",
+    "legacy_runtime.py": "22490349ca573707ec700d49659942a2bbca5ea31b63acf29b023ca4d0375f38",
+    "source_manifest.json": "83b4d7a759d19c64dd2408d00077b0426237817442f429db8cf5a919cc70456b",
+    "experiment_manifest.json": "40458147a98eeba70a569ce2b28f4dd3748129e175647c0ef2b1aaaa218a90f5",
+    "BASE_EXECUTION_MANIFEST.json": "89ffbb13247115f02e347e121cd71a2433b0f5d31d6c6fe9d00962d564afc99d",
+    "INPUTS.json": "eb29ecc1a145a5cefbc48d88fcccf4b347af7b6a432987d389ddf3becfe7f965"
+  }
+}

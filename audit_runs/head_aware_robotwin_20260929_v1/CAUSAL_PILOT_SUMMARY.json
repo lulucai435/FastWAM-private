@@ -1,0 +1,176 @@
+{
+  "state_ids": [
+    0
+  ],
+  "profile_complete_sha256": "00b6676c1c347b2d2a6f5e32800ff1c6b710249b53bf78b4c111e786a9e616a7",
+  "causal_complete_sha256": "4d066f2c1ba769e104fb34b64c81f9c03abe7d0241c4a8806f2ea4b1ba09bc72",
+  "sham_max_rmse": 0.0,
+  "head_results": [
+    {
+      "group": "action",
+      "layer": 14,
+      "head": 3,
+      "candidate_remove_video_rmse": 0.0023231188677755193,
+      "candidate_remove_action_rmse": 0.0028366811753808042,
+      "random_remove_video_rmse": 0.003112947903578628,
+      "random_remove_action_rmse": 0.0023070634528438924,
+      "preferred_removal_rmse": 0.0028366811753808042,
+      "nonpreferred_removal_rmse": 0.0023231188677755193,
+      "causal_specificity_eps_1e_minus_6": 1.2209707578755773
+    },
+    {
+      "group": "action",
+      "layer": 17,
+      "head": 18,
+      "candidate_remove_video_rmse": 0.0025470558042983388,
+      "candidate_remove_action_rmse": 0.0031711441261055547,
+      "random_remove_video_rmse": 0.003056462612217885,
+      "random_remove_action_rmse": 0.0024586748027640793,
+      "preferred_removal_rmse": 0.0031711441261055547,
+      "nonpreferred_removal_rmse": 0.0025470558042983388,
+      "causal_specificity_eps_1e_minus_6": 1.244927258168536
+    },
+    {
+      "group": "action",
+      "layer": 27,
+      "head": 19,
+      "candidate_remove_video_rmse": 0.002062074873405449,
+      "candidate_remove_action_rmse": 0.0035398934245100796,
+      "random_remove_video_rmse": 0.010452292783393234,
+      "random_remove_action_rmse": 0.004740932316666037,
+      "preferred_removal_rmse": 0.0035398934245100796,
+      "nonpreferred_removal_rmse": 0.002062074873405449,
+      "causal_specificity_eps_1e_minus_6": 1.7163184284558923
+    },
+    {
+      "group": "action",
+      "layer": 28,
+      "head": 18,
+      "candidate_remove_video_rmse": 0.002318790916710546,
+      "candidate_remove_action_rmse": 0.006721603593118264,
+      "random_remove_video_rmse": 0.024792772076586183,
+      "random_remove_action_rmse": 0.002860315144495935,
+      "preferred_removal_rmse": 0.006721603593118264,
+      "nonpreferred_removal_rmse": 0.002318790916710546,
+      "causal_specificity_eps_1e_minus_6": 2.897935130572409
+    },
+    {
+      "group": "action",
+      "layer": 29,
+      "head": 19,
+      "candidate_remove_video_rmse": 0.002502494572197641,
+      "candidate_remove_action_rmse": 0.0059411859947131355,
+      "random_remove_video_rmse": 0.004825487141085598,
+      "random_remove_action_rmse": 0.0027856381121201235,
+      "preferred_removal_rmse": 0.0059411859947131355,
+      "nonpreferred_removal_rmse": 0.002502494572197641,
+      "causal_specificity_eps_1e_minus_6": 2.3735565719628906
+    },
+    {
+      "group": "mixed",
+      "layer": 1,
+      "head": 4,
+      "candidate_remove_video_rmse": 0.0032197387915244772,
+      "candidate_remove_action_rmse": 0.0026693724015923715,
+      "random_remove_video_rmse": 0.004616087235847681,
+      "random_remove_action_rmse": 0.002401544214131708
+    },
+    {
+      "group": "mixed",
+      "layer": 2,
+      "head": 12,
+      "candidate_remove_video_rmse": 0.0031829796365094704,
+      "candidate_remove_action_rmse": 0.0024759841216064836,
+      "random_remove_video_rmse": 0.0031592063708956748,
+      "random_remove_action_rmse": 0.002323691501782534
+    },
+    {
+      "group": "mixed",
+      "layer": 4,
+      "head": 23,
+      "candidate_remove_video_rmse": 0.0026393546699074403,
+      "candidate_remove_action_rmse": 0.002727021088995301,
+      "random_remove_video_rmse": 0.0026612920450989706,
+      "random_remove_action_rmse": 0.002602168434844947
+    },
+    {
+      "group": "mixed",
+      "layer": 18,
+      "head": 1,
+      "candidate_remove_video_rmse": 0.003415749276896438,
+      "candidate_remove_action_rmse": 0.002595692567415324,
+      "random_remove_video_rmse": 0.0037704120640342964,
+      "random_remove_action_rmse": 0.0022822185002971626
+    },
+    {
+      "group": "mixed",
+      "layer": 26,
+      "head": 22,
+      "candidate_remove_video_rmse": 0.0031043025034991445,
+      "candidate_remove_action_rmse": 0.0023637759041171902,
+      "random_remove_video_rmse": 0.0034636202790298298,
+      "random_remove_action_rmse": 0.002563509000196689
+    },
+    {
+      "group": "video",
+      "layer": 23,
+      "head": 3,
+      "candidate_remove_video_rmse": 0.002847821979308692,
+      "candidate_remove_action_rmse": 0.0,
+      "random_remove_video_rmse": 0.0030643367378801775,
+      "random_remove_action_rmse": 0.002533149383795036,
+      "preferred_removal_rmse": 0.002847821979308692,
+      "nonpreferred_removal_rmse": 0.0,
+      "causal_specificity_eps_1e_minus_6": 2848.821979308692
+    },
+    {
+      "group": "video",
+      "layer": 29,
+      "head": 4,
+      "candidate_remove_video_rmse": 0.003019962893984826,
+      "candidate_remove_action_rmse": 0.0,
+      "random_remove_video_rmse": 0.005215270171429415,
+      "random_remove_action_rmse": 0.0026357227543392253,
+      "preferred_removal_rmse": 0.003019962893984826,
+      "nonpreferred_removal_rmse": 0.0,
+      "causal_specificity_eps_1e_minus_6": 3020.962893984826
+    },
+    {
+      "group": "video",
+      "layer": 29,
+      "head": 7,
+      "candidate_remove_video_rmse": 0.002893686486785706,
+      "candidate_remove_action_rmse": 0.0,
+      "random_remove_video_rmse": 0.005671251367049733,
+      "random_remove_action_rmse": 0.0028086121496200046,
+      "preferred_removal_rmse": 0.002893686486785706,
+      "nonpreferred_removal_rmse": 0.0,
+      "causal_specificity_eps_1e_minus_6": 2894.686486785706
+    },
+    {
+      "group": "video",
+      "layer": 29,
+      "head": 8,
+      "candidate_remove_video_rmse": 0.002706624583026962,
+      "candidate_remove_action_rmse": 0.0,
+      "random_remove_video_rmse": 0.015101964227019909,
+      "random_remove_action_rmse": 0.010714496803120158,
+      "preferred_removal_rmse": 0.002706624583026962,
+      "nonpreferred_removal_rmse": 0.0,
+      "causal_specificity_eps_1e_minus_6": 2707.6245830269622
+    },
+    {
+      "group": "video",
+      "layer": 29,
+      "head": 17,
+      "candidate_remove_video_rmse": 0.0033763029447628034,
+      "candidate_remove_action_rmse": 0.0,
+      "random_remove_video_rmse": 0.003088549496695833,
+      "random_remove_action_rmse": 0.003909484341712691,
+      "preferred_removal_rmse": 0.0033763029447628034,
+      "nonpreferred_removal_rmse": 0.0,
+      "causal_specificity_eps_1e_minus_6": 3377.3029447628037
+    }
+  ],
+  "scope_warning": "One frozen state only; no cross-task causal inference or final functionality conclusion."
+}

@@ -1,0 +1,20 @@
+{
+  "task": "move_playingcard_away",
+  "input_fingerprint": "c54cb4346160f9cdde1a27d7e600e6e969fa745d4c9c563a85d6f42255359575",
+  "state_receipts_sha256": "7a3d10287e4cf3ae189aeb7c4784dbb268da381109c75e3bace4f1ade30ade47",
+  "inputs_manifest_sha256": "c968be085eff962dc7c3c88453c472e7f95c4830742049430d1c8f8a0fbfe359",
+  "episodes": [
+    7838,
+    8012,
+    8019,
+    8025,
+    8026,
+    8098,
+    8163,
+    8193
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "1e4ac151dd86351a4832b27fb3e81869c31102a9f10bb59f0622432c2aedef25",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

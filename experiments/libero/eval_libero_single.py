@@ -2,6 +2,7 @@ import json
 import inspect
 import logging
 import os
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -41,6 +42,25 @@ from fastwam.utils.pytorch_utils import set_global_seed
 from fastwam.datasets.lerobot.robot_video_dataset import DEFAULT_PROMPT
 from libero.libero import benchmark, get_libero_path
 from action_ensembler import ActionEnsembler
+from adaptive_refinement_audit import (
+    AuditEpisodeRecorder,
+    audit_enabled,
+    run_oracle_grid,
+)
+from oracle_dynamic_n_audit import (
+    OracleEpisodeRecorder,
+    oracle_dynamic_n_enabled,
+    oracle_mode,
+    run_proper_n_sweep,
+)
+from adaptive_closed_loop import (
+    AdaptiveEpisodeRecorder,
+    adaptive_integration_enabled,
+    run_adaptive_inference,
+)
+from experiments.libero.future_prior_collection import (
+    FuturePriorEpisodeRecorder, future_prior_enabled, validate_collection_config,
+)
 
 OmegaConf.register_new_resolver("eval", eval)
 OmegaConf.register_new_resolver("max", lambda x: max(x))
@@ -181,8 +201,8 @@ def _normalize_proprio(
     return state_batch["state"][state_key]
 
 
-def _obs_to_model_input(
-    obs: dict,
+def _images_to_model_input(
+    imgs: dict,
     cfg: DictConfig,
     processor: FastWAMProcessor,
     width: int,
@@ -190,7 +210,6 @@ def _obs_to_model_input(
     device: str,
     dtype: torch.dtype,
 ):
-    imgs = get_libero_image(obs)
     image_meta = processor.shape_meta["images"]
     if len(image_meta) < int(processor.num_output_cameras):
         raise ValueError(
@@ -235,7 +254,20 @@ def _obs_to_model_input(
 
     x = torch.tensor(rgb).permute(2, 0, 1).unsqueeze(0).to(device=device, dtype=dtype)
     x = x * (2.0 / 255.0) - 1.0
+    return x
 
+
+def _obs_to_model_input(
+    obs: dict,
+    cfg: DictConfig,
+    processor: FastWAMProcessor,
+    width: int,
+    height: int,
+    device: str,
+    dtype: torch.dtype,
+):
+    imgs = get_libero_image(obs)
+    x = _images_to_model_input(imgs, cfg, processor, width, height, device, dtype)
     proprio = _normalize_proprio(_extract_sim_state(obs), processor)
 
     return x, proprio, imgs
@@ -273,6 +305,20 @@ def _denormalize_action(action: torch.Tensor, processor: FastWAMProcessor) -> np
     action = action.to(dtype=torch.float32, device="cpu")
     denorm = normalizer.backward(action)
     return denorm.numpy()
+
+
+def _normalized_action_to_execution(
+    normalized_action: torch.Tensor,
+    processor: FastWAMProcessor,
+    *,
+    binarize_gripper: bool,
+) -> np.ndarray:
+    action = _denormalize_action(normalized_action, processor)[0]
+    action[..., -1] = action[..., -1] * 2 - 1
+    action = invert_gripper_action(action)
+    if binarize_gripper:
+        action[..., -1] = np.sign(action[..., -1])
+    return action
 
 
 def _get_num_video_frames(cfg: DictConfig) -> int:
@@ -367,7 +413,7 @@ def _predict_action_chunk(
     input_w: int,
     input_h: int,
     model_device: str,
-) -> tuple[np.ndarray, dict, Optional[list[Image.Image]]]:
+) -> tuple[np.ndarray, dict, Optional[list[Image.Image]], Optional[dict[str, Any]]]:
     num_inference_steps_cfg = cfg.EVALUATION.get("num_inference_steps", None)
     if num_inference_steps_cfg is None:
         num_inference_steps = int(cfg.get("eval_num_inference_steps", 20))
@@ -412,6 +458,8 @@ def _predict_action_chunk(
 
     compile_action_infer = bool(cfg.EVALUATION.get("compile_action_infer", False))
     infer_method = model.infer_joint if visualize_future_video else model.infer_action
+    if audit_enabled(cfg) and visualize_future_video:
+        raise ValueError("AUDIT.enabled=true currently requires EVALUATION.visualize_future_video=false.")
     if not visualize_future_video and "action_infer_mode" in inspect.signature(infer_method).parameters:
         infer_kwargs["action_infer_mode"] = str(
             cfg.EVALUATION.get("action_infer_mode", "idm")
@@ -431,21 +479,66 @@ def _predict_action_chunk(
             )
             predicted_future_frames = _select_predicted_future_frames(pred["video"], cfg)
         else:
-            pred = model.infer_action(
-                **infer_kwargs,
-                compile_action_infer=compile_action_infer,
+            needs_sampling_metadata = (
+                audit_enabled(cfg)
+                or oracle_dynamic_n_enabled(cfg)
+                or adaptive_integration_enabled(cfg)
+                or future_prior_enabled(cfg)
             )
-    action = pred["action"]  # [T, D]
+            if adaptive_integration_enabled(cfg):
+                pred = run_adaptive_inference(
+                    model=model,
+                    infer_kwargs={
+                        **infer_kwargs,
+                        "compile_action_infer": False,
+                    },
+                )
+            else:
+                audit_kwargs = {"return_sampling_metadata": True} if needs_sampling_metadata else {}
+                if future_prior_enabled(cfg):
+                    audit_kwargs["return_video_probe_cache"] = True
+                pred = model.infer_action(
+                    **infer_kwargs,
+                    compile_action_infer=compile_action_infer,
+                    **audit_kwargs,
+                )
+    normalized_action = pred["action"].detach().to(device="cpu", dtype=torch.float32)  # [T, D]
+    audit_context = None
+    if audit_enabled(cfg) or oracle_dynamic_n_enabled(cfg) or adaptive_integration_enabled(cfg) or future_prior_enabled(cfg):
+        audit_context = {
+            "normalized_action": normalized_action,
+            "sampling": pred["sampling"],
+            "infer_kwargs": {
+                **infer_kwargs,
+                "compile_action_infer": compile_action_infer,
+            },
+            "raw_images": imgs,
+            "raw_proprio": _extract_sim_state(obs),
+            "normalized_proprio": proprio,
+        }
+        if adaptive_integration_enabled(cfg):
+            audit_context["adaptive_controller"] = pred["adaptive_controller"]
+        if future_prior_enabled(cfg):
+            audit_context["video_probe_cache"] = pred["video_probe_cache"]
 
-    action = _denormalize_action(action, processor)[0]  # [T, D]
+    action = _normalized_action_to_execution(
+        normalized_action,
+        processor,
+        binarize_gripper=bool(cfg.EVALUATION.get("binarize_gripper", False)),
+    )
+    return action, imgs, predicted_future_frames, audit_context
 
-    # The dataloader flips the sign of the gripper action to align with other datasets
-    # (0 = close, 1 = open), so flip it back (-1 = open, +1 = close) before executing the action
-    action[..., -1] = action[..., -1] * 2 - 1
-    action = invert_gripper_action(action)
-    if bool(cfg.EVALUATION.get("binarize_gripper", False)):
-        action[..., -1] = np.sign(action[..., -1])
-    return action, imgs, predicted_future_frames
+
+def _source_commit() -> str:
+    if os.environ.get("FASTWAM_SOURCE_COMMIT"):
+        return os.environ["FASTWAM_SOURCE_COMMIT"]
+    try:
+        return subprocess.check_output(
+            ["git", f"--git-dir={project_root / '.git'}", "rev-parse", "HEAD"],
+            text=True,
+        ).strip()
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown"
 
 
 def _get_max_steps(task_suite_name: str) -> int:
@@ -482,6 +575,9 @@ def run_single_episode(
     visualize_future_video = bool(cfg.EVALUATION.get("visualize_future_video", False))
     capture_steps = set(_get_future_frame_capture_steps(cfg)[1:])
 
+    if future_prior_enabled(cfg):
+        validate_collection_config(cfg, action_horizon)
+
     env.reset()
     obs = env.set_init_state(initial_state)
     if use_action_ensembler:
@@ -495,6 +591,112 @@ def run_single_episode(
     current_predicted_future_clip: Optional[dict[str, Any]] = None
     current_replan_step = 0
     current_replan_idx = -1
+    audit_recorder = None
+    oracle_recorder = None
+    adaptive_recorder = None
+    future_recorder = None
+    enabled_instrumentation = sum((
+        audit_enabled(cfg),
+        oracle_dynamic_n_enabled(cfg),
+        adaptive_integration_enabled(cfg),
+        future_prior_enabled(cfg),
+    ))
+    if enabled_instrumentation > 1:
+        raise ValueError("AUDIT, ORACLE_DYNAMIC_N, ADAPTIVE_INTEGRATION, and FUTURE_PRIOR are mutually exclusive.")
+    if future_prior_enabled(cfg):
+        future_recorder = FuturePriorEpisodeRecorder(
+            output_root=Path(os.path.expanduser(os.path.expandvars(str(cfg.EVALUATION.output_dir)))).resolve(),
+            suite=str(cfg.EVALUATION.task_suite_name), task=int(cfg.EVALUATION.task_id), episode=episode_idx,
+            instruction=task_description, initial_state=initial_state,
+            seed=None if cfg.get("seed") is None else int(cfg.seed),
+            source_commit=_source_commit(), checkpoint=str(cfg.ckpt),
+            execution_steps=int(cfg.EVALUATION.replan_steps),
+        )
+    if audit_enabled(cfg):
+        num_inference_steps_cfg = cfg.EVALUATION.get("num_inference_steps", None)
+        n_max = (
+            int(cfg.get("eval_num_inference_steps", 20))
+            if num_inference_steps_cfg is None
+            else int(num_inference_steps_cfg)
+        )
+        audit_recorder = AuditEpisodeRecorder(
+            output_root=Path(
+                os.path.expanduser(os.path.expandvars(str(cfg.EVALUATION.output_dir)))
+            ).resolve(),
+            suite_name=str(cfg.EVALUATION.task_suite_name),
+            task_id=int(cfg.EVALUATION.task_id),
+            episode_id=episode_idx,
+            task_description=task_description,
+            initial_state=initial_state,
+            action_horizon=action_horizon,
+            action_dim=int(model.action_expert.action_dim),
+            replan_steps=replan_steps,
+            n_max=n_max,
+            seed=None if cfg.get("seed") is None else int(cfg.seed),
+            source_commit=_source_commit(),
+            save_observations=bool(cfg.AUDIT.get("save_observations", True)),
+        )
+    if oracle_dynamic_n_enabled(cfg):
+        mode = oracle_mode(cfg)
+        oracle_recorder = OracleEpisodeRecorder(
+            output_root=Path(
+                os.path.expanduser(os.path.expandvars(str(cfg.EVALUATION.output_dir)))
+            ).resolve(),
+            mode=mode,
+            suite_name=str(cfg.EVALUATION.task_suite_name),
+            task_id=int(cfg.EVALUATION.task_id),
+            episode_id=episode_idx,
+            task_description=task_description,
+            initial_state=initial_state,
+            action_horizon=action_horizon,
+            action_dim=int(model.action_expert.action_dim),
+            replan_steps=replan_steps,
+            seed=None if cfg.get("seed") is None else int(cfg.seed),
+            source_commit=_source_commit(),
+            policy_checkpoint=str(cfg.ckpt),
+            evaluation_settings={
+                "num_inference_steps": int(cfg.EVALUATION.get("num_inference_steps") or cfg.get("eval_num_inference_steps", 20)),
+                "sigma_shift": None if cfg.EVALUATION.get("sigma_shift") is None else float(cfg.EVALUATION.sigma_shift),
+                "rand_device": str(cfg.EVALUATION.get("rand_device", "cpu")),
+                "binarize_gripper": bool(cfg.EVALUATION.get("binarize_gripper", False)),
+                "compile_action_infer": bool(cfg.EVALUATION.get("compile_action_infer", False)),
+                "num_steps_wait": num_steps_wait,
+            },
+            oracle_delta=float(cfg.ORACLE_DYNAMIC_N.get("oracle_delta", 0.01)),
+            save_observations=bool(cfg.ORACLE_DYNAMIC_N.get("save_observations", True)),
+        )
+    if adaptive_integration_enabled(cfg):
+        adaptive_recorder = AdaptiveEpisodeRecorder(
+            output_root=Path(
+                os.path.expanduser(os.path.expandvars(str(cfg.EVALUATION.output_dir)))
+            ).resolve(),
+            suite_name=str(cfg.EVALUATION.task_suite_name),
+            task_id=int(cfg.EVALUATION.task_id),
+            episode_id=episode_idx,
+            task_description=task_description,
+            initial_state=initial_state,
+            action_horizon=action_horizon,
+            action_dim=int(model.action_expert.action_dim),
+            replan_steps=replan_steps,
+            seed=None if cfg.get("seed") is None else int(cfg.seed),
+            source_commit=_source_commit(),
+            policy_checkpoint=str(cfg.ckpt),
+            evaluation_settings={
+                "baseline_num_inference_steps": int(
+                    cfg.EVALUATION.get("num_inference_steps")
+                    or cfg.get("eval_num_inference_steps", 20)
+                ),
+                "sigma_shift": (
+                    None
+                    if cfg.EVALUATION.get("sigma_shift") is None
+                    else float(cfg.EVALUATION.sigma_shift)
+                ),
+                "rand_device": str(cfg.EVALUATION.get("rand_device", "cpu")),
+                "binarize_gripper": bool(cfg.EVALUATION.get("binarize_gripper", False)),
+                "compile_action_infer": False,
+                "num_steps_wait": num_steps_wait,
+            },
+        )
 
     t = 0
     done = False
@@ -507,7 +709,7 @@ def run_single_episode(
             continue
 
         if len(pending_actions) == 0:
-            action_chunk, imgs, predicted_future_frames = _predict_action_chunk(
+            action_chunk, imgs, predicted_future_frames, audit_context = _predict_action_chunk(
                 obs=obs,
                 task_description=task_description,
                 model=model,
@@ -518,6 +720,72 @@ def run_single_episode(
                 input_h=input_h,
                 model_device=model_device,
             )
+            if future_recorder is not None:
+                future_recorder.begin_replan(
+                    env_step=t, audit_context=audit_context, execution_action=action_chunk, model=model,
+                )
+                # Probes are now saved on CPU; do not hold layer KV across control steps.
+                del audit_context["video_probe_cache"]
+            if oracle_recorder is not None:
+                reference_action = audit_context["normalized_action"]
+                selected_action = reference_action
+                sweep = None
+                if oracle_mode(cfg) == "oracle":
+                    selected_action, sweep = run_proper_n_sweep(
+                        model=model,
+                        infer_kwargs=audit_context["infer_kwargs"],
+                        reference_action=reference_action,
+                        reference_sampling=audit_context["sampling"],
+                        oracle_delta=float(cfg.ORACLE_DYNAMIC_N.get("oracle_delta", 0.01)),
+                        executed_prefix=replan_steps,
+                        n_max=int(cfg.ORACLE_DYNAMIC_N.get("n_max", 10)),
+                    )
+                    action_chunk = _normalized_action_to_execution(
+                        selected_action,
+                        processor,
+                        binarize_gripper=bool(cfg.EVALUATION.get("binarize_gripper", False)),
+                    )
+                oracle_recorder.begin_replan(
+                    env_step=t,
+                    raw_images=audit_context["raw_images"],
+                    raw_proprio=audit_context["raw_proprio"],
+                    normalized_proprio=audit_context["normalized_proprio"],
+                    reference_action=reference_action,
+                    reference_sampling=audit_context["sampling"],
+                    selected_normalized_action=selected_action,
+                    selected_execution_action=action_chunk,
+                    sweep=sweep,
+                )
+            if adaptive_recorder is not None:
+                adaptive_recorder.begin_replan(
+                    env_step=t,
+                    normalized_action=audit_context["normalized_action"],
+                    execution_action=action_chunk,
+                    sampling=audit_context["sampling"],
+                    controller=audit_context["adaptive_controller"],
+                )
+            if audit_recorder is not None:
+                control_chunk_index = len(audit_recorder.payload["replans"])
+                oracle = None
+                if audit_recorder.should_run_oracle(cfg, control_chunk_index):
+                    oracle = run_oracle_grid(
+                        model=model,
+                        infer_kwargs=audit_context["infer_kwargs"],
+                        baseline_action=audit_context["normalized_action"],
+                        baseline_sampling=audit_context["sampling"],
+                        previous_replan=audit_recorder.previous_replan,
+                        cfg=cfg,
+                    )
+                audit_recorder.begin_replan(
+                    env_step=t,
+                    normalized_action=audit_context["normalized_action"],
+                    execution_action=action_chunk,
+                    sampling=audit_context["sampling"],
+                    raw_images=audit_context["raw_images"],
+                    raw_proprio=audit_context["raw_proprio"],
+                    normalized_proprio=audit_context["normalized_proprio"],
+                    oracle=oracle,
+                )
             if predicted_future_frames is not None:
                 current_replan_idx += 1
                 current_predicted_future_clip = {
@@ -538,7 +806,16 @@ def run_single_episode(
             imgs = get_libero_image(obs)
             replay_images.append(imgs.copy())
 
-        obs, _, done, _ = env.step(pending_actions.pop(0))
+        action_to_execute = pending_actions.pop(0)
+        obs, _, done, _ = env.step(action_to_execute)
+        if future_recorder is not None:
+            future_recorder.add_executed_action(action_to_execute, get_libero_image(obs))
+        if audit_recorder is not None:
+            audit_recorder.add_executed_action(action_to_execute)
+        if oracle_recorder is not None:
+            oracle_recorder.add_executed_action(action_to_execute)
+        if adaptive_recorder is not None:
+            adaptive_recorder.add_executed_action(action_to_execute)
         if visualize_future_video and current_predicted_future_clip is not None:
             current_replan_step += 1
             if current_replan_step in capture_steps:
@@ -593,6 +870,22 @@ def run_single_episode(
             break
         t += 1
     pbar.close()
+    if future_recorder is not None:
+        future_recorder.finalize(success=bool(done), termination_reason="success" if done else "max_steps")
+    if audit_recorder is not None:
+        audit_recorder.finalize(success=bool(done), final_env_step=t)
+    if oracle_recorder is not None:
+        oracle_recorder.finalize(
+            success=bool(done),
+            final_env_step=t,
+            termination_reason="success" if done else "max_steps",
+        )
+    if adaptive_recorder is not None:
+        adaptive_recorder.finalize(
+            success=bool(done),
+            final_env_step=t,
+            termination_reason="success" if done else "max_steps",
+        )
 
     episode_mean_psnr = (
         float(np.mean(episode_future_clip_psnr)) if len(episode_future_clip_psnr) > 0 else None
@@ -626,7 +919,12 @@ def run_single_task(
         results["episode_future_video_psnr"] = []
         results["future_video_psnr_mean"] = None
 
-    for trial_idx in range(int(cfg.EVALUATION.num_trials)):
+    audit_section = cfg.get("AUDIT") or {}
+    target_successes = audit_section.get("target_successful_episodes")
+    max_attempts = int(audit_section.get("max_episode_attempts", cfg.EVALUATION.num_trials))
+    if not audit_enabled(cfg):
+        target_successes, max_attempts = None, int(cfg.EVALUATION.num_trials)
+    for trial_idx in range(max_attempts):
         success, replay_images, predicted_future_video_clips, episode_mean_psnr = run_single_episode(
             env=env,
             initial_state=initial_states[trial_idx],
@@ -687,6 +985,11 @@ def run_single_task(
                     task_description=task_description,
                 )
 
+        if target_successes is not None and results["successes"] >= int(target_successes):
+            break
+
+    results["total_episodes"] = len(results["success_episodes"]) + len(results["failure_episodes"])
+
     close_fn = getattr(env, "close", None)
     if close_fn is not None:
         close_fn()
@@ -736,9 +1039,12 @@ def _run_task_to_file(
         / task.init_states_file
     )
     initial_states = torch.load(init_states_path, weights_only=False)
-    while len(initial_states) < int(task_cfg.EVALUATION.num_trials):
+    attempts = int((task_cfg.get("AUDIT") or {}).get(
+        "max_episode_attempts", task_cfg.EVALUATION.num_trials
+    ))
+    while len(initial_states) < attempts:
         initial_states.extend(
-            initial_states[: int(task_cfg.EVALUATION.num_trials) - len(initial_states)]
+            initial_states[: attempts - len(initial_states)]
         )
 
     video_dir = output_root / suite_name / "videos"

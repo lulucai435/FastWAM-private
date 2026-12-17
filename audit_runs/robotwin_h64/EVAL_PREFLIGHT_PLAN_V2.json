@@ -1,0 +1,74 @@
+{
+  "status": "approved_ready_for_single_submission",
+  "scope": "After pt-vf3r8uly SUCCEEDED and100-step artifacts verify: one single-GPU Spot evaluation preflight, at most2 hours. Full-weight H64 one-pass future-KV/40-action-tail audit, then click_alarmclock H32/H64 matched E24 N10 sigma5, one episode each clean/randomized (four policy rollouts). No full-quality claim, automatic retry, additional training or full task-suite evaluation.",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "job_name": "fastwam-h64-eval-preflight-v2-spot",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "requested_gpus": 1,
+  "priority": "NORMAL",
+  "quota_type": "spot",
+  "automatic_fault_tolerance": false,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "bash /data/code/FastWAM/audit_runs/robotwin_h64/eval_bootstrap_v2.sh",
+  "environment": {
+    "H64_SOURCE_ARCHIVE": "/data/code/FastWAM/audit_runs/robotwin_h64/eval_preflight_driver_v1.tar.gz",
+    "H64_SOURCE_SHA256": "b049c43be6780ce6cdb88379ed6c475dc177a2c8b8b724f4c4fdc9f7d1b6f94b",
+    "H64_PREFLIGHT_OUTPUT": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_eval_preflight_v2_spot",
+    "FASTWAM_ROBOTWIN_DATA": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0",
+    "FASTWAM_ROBOTWIN_STATS": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384_dataset_stats.json",
+    "FASTWAM_ACTION_BACKBONE": "/share/L202500128/ckpt/MemoryWAM/formal_prep_1e235d2/ActionDiT_linear_interp_Wan22_alphascale_1024hdim.pt",
+    "DIFFSYNTH_MODEL_BASE_PATH": "/share/L202500128/ckpt/MemoryWAM/models",
+    "FASTWAM_ROBOTWIN_INIT_CHECKPOINT": "/data/code/FastWAM/data/robotwin_h64_assets/release/robotwin_uncond_3cam_384.pt",
+    "H64_INIT_CHECKPOINT_SHA256": "776475b22566a791854ecf31cf3b50f25e7d8d94c343132ec16eb94994aa9e63",
+    "H64_EVAL_SOURCE": "/data/code/FastWAM/audit_runs/robotwin_h64/eval_source_v2",
+    "H64_EVAL_SOURCE_CONTENT_SHA256": "4f06d192b6a80c13b88b96c713a3d10156a0daa1207f73090717c9887ae3aa57",
+    "H64_EVAL_OVERLAY": "/data/code/FastWAM/data/robotwin_h64_assets/runtime_deps_v1",
+    "H64_EVAL_OUTPUT": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_eval_preflight_v2_spot",
+    "H64_TRAIN_OUTPUT": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_finetune_stage1_v1_spot",
+    "NVIDIA_DRIVER_CAPABILITIES": "all"
+  },
+  "source": {
+    "base_commit": "7faa71108368fbb3b6885649f112af607427a2d4",
+    "files": 250,
+    "content_sha256": "03caf54322b4b3eee051359bf737a1333d1f2389320706522f33b730f4c47264",
+    "archive_sha256": "b049c43be6780ce6cdb88379ed6c475dc177a2c8b8b724f4c4fdc9f7d1b6f94b",
+    "role": "Frozen driver; evaluates using separately frozen and prepared eval_source_v2"
+  },
+  "pre_submission_gates": [
+    "Explicit approval of this exact one-GPU Spot2-hour evaluation-preflight target",
+    "Training pt-vf3r8uly platformSUCCEEDED plus verified100-update artifacts and completion marker, before any GPU create",
+    "Verify frozen driver, evaluation source/runtime paths, official release and trained checkpoint provenance",
+    "Inspect current SCO create help and pool capacity; do not infer effective member quota from totals",
+    "Refuse duplicate display name or existing output; exactly one create attempt"
+  ],
+  "post_submission_gates": [
+    "Verify resource target,image,AFS mounts and NVIDIA_DRIVER_CAPABILITIES=all",
+    "Verify actual oneGPU/CUDA and source/runtime/checkpoint hashes",
+    "Require full-weight KV/tail audit passed without old-tail reuse",
+    "Require both arms complete clean/randomized1episode with matching accepted seeds/instructions E24 N10 sigma5",
+    "Require EVAL_PREFLIGHT_PASSED.json with4rollouts; no convergence or policy-quality claim"
+  ],
+  "dispatch_directory": "dispatch_v9",
+  "authorization": {
+    "approach_approved": true,
+    "submission_approved": true,
+    "scope": "After pt-vf3r8uly SUCCEEDED and100-step artifacts verify: one single-GPU Spot evaluation preflight, at most2 hours. Full-weight H64 one-pass future-KV/40-action-tail audit, then click_alarmclock H32/H64 matched E24 N10 sigma5, one episode each clean/randomized (four policy rollouts). No full-quality claim, automatic retry, additional training or full task-suite evaluation.",
+    "reason": "User authorized evaluation of current checkpoint after environment-limit failure"
+  },
+  "completion_kind": "eval_preflight",
+  "prerequisite_job_id": "pt-vf3r8uly",
+  "previous_rejected_attempt": {
+    "directory": "dispatch_v8",
+    "reason": "tjEnvVarSizeExceed",
+    "job_created": false
+  },
+  "environment_bootstrap": {
+    "path": "/data/code/FastWAM/audit_runs/robotwin_h64/eval_bootstrap_v2.sh",
+    "worker_command": "bash /data/code/FastWAM/audit_runs/robotwin_h64/eval_preflight_driver_v1/scripts/robotwin_h64_eval_preflight_worker.sh",
+    "sha256": "c097abcec5d3af863e54f494a52692ba314af80a4289055a39f1ef752aa0b7ba"
+  }
+}

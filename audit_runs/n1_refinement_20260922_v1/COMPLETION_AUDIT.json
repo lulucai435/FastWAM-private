@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "job_id": "pt-632p5jom",
+  "output": "/data/ckpt/FastWAM/audits/20260922_n1_refinement_v1",
+  "manifests": {
+    "harness_sha256": {
+      "sha256": "30cda6924588a1a7c42d3ced0e9f65256cb490851ddac8fc8d416628e8186d73",
+      "files": 15
+    },
+    "shared_harness_sha256": {
+      "sha256": "a04f83947a895cf79e093a5624816e27d8e3151e141c40bcd26be4bff51ffe20",
+      "files": 570
+    },
+    "source_sha256": {
+      "sha256": "c73d737887edf870752086a491479cb6c477a85afc0a2710eacdeeab79ed12bb",
+      "files": 213
+    }
+  },
+  "original_provenance_verified": true,
+  "raw_episodes_verified": 144,
+  "summary_exactly_recomputed": true,
+  "worker_report_exactly_recomputed": true,
+  "test_cases": {
+    "cpu_tests.xml": 94,
+    "n1_tests.xml": 47
+  },
+  "test_note": "The 47 N1-specific cases overlap the 94 combined regression cases.",
+  "runtime": {
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8",
+    "baseline_environment_reruns": 0,
+    "baseline_offline_replays": 0,
+    "future_probes": 0,
+    "future_rgb_decodes": 0,
+    "per_state_n10_teachers": 0
+  },
+  "historical_bootstrap_max_rmse": 0,
+  "actual_post_bootstrap_schedules": {
+    "zero_prior_n1_s075": {
+      "timesteps": [
+        752
+      ],
+      "deltas": [
+        -0.75
+      ],
+      "endpoint": 0
+    },
+    "previous_prior_n1_s075": {
+      "timesteps": [
+        752
+      ],
+      "deltas": [
+        -0.75
+      ],
+      "endpoint": 0
+    },
+    "zero_prior_n1_s050": {
+      "timesteps": [
+        500
+      ],
+      "deltas": [
+        -0.5
+      ],
+      "endpoint": 0
+    },
+    "previous_prior_n1_s050": {
+      "timesteps": [
+        500
+      ],
+      "deltas": [
+        -0.5
+      ],
+      "endpoint": 0
+    }
+  },
+  "artifact_sha256": {
+    "SUMMARY.json": "04c91ae30cecefd4cda3fa9c08395869f014327efaae9db96040d00cbcea3326",
+    "RESULTS.md": "7654cc233fa91809ed0ad96ab12cfb8cb9c2713ca08d6952c41f266d244981ec",
+    "runtime.json": "bffd7dc3cf15fe0e027d70e66ba99668bdf5343311dc5c7b7751cb5def86b7d6",
+    "COLLECTION_COMPLETE.json": "fa6b1074196ffb99af078519b934b04c8138f7c3323b38771e75afebb6d0ac27",
+    "config.yaml": "676a3eb46340b27048f07ba0666529832b6f19f8d0147899fbe3dc55e5a951a0"
+  },
+  "planner_calls": 2304,
+  "evaluated_action_nfe": 3600,
+  "bootstrap_calls": 144,
+  "warmup_calls": 15,
+  "warmup_action_nfe": 42,
+  "measured_compile_graph_changes": 0,
+  "platform_state": "SUCCEEDED",
+  "completed_at_utc": "2026-09-22T13:03:13Z",
+  "config_exactly_matches_previous_except_output_paths": true
+}

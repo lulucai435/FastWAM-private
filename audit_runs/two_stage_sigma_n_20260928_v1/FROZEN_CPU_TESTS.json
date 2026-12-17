@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "cpu_only": true,
+  "plan_sha256": "3042901b5d4b9bc61a2724679272a77877aa53ca0c33a26946d462710372c673",
+  "results": [
+    {
+      "command": [
+        "/data/code/FastWAM/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1/frozen_v1",
+        "-p",
+        "test_*.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "...................\n----------------------------------------------------------------------\nRan 19 tests in 0.328s\n\nOK\n"
+    },
+    {
+      "command": [
+        "/data/code/FastWAM/.venv/bin/python",
+        "/data/code/FastWAM/audit_runs/prior_guided_compute_20260927_v1/frozen_v1/test_model_prior.py"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "......\n----------------------------------------------------------------------\nRan 6 tests in 1.091s\n\nOK\n"
+    },
+    {
+      "command": [
+        "bash",
+        "-n",
+        "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1/frozen_v1/run_a.sh"
+      ],
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ]
+}

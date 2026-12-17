@@ -1,0 +1,47 @@
+{
+  "exact_matches": 6,
+  "checks": [
+    {
+      "state_id": "handover_block_0003_p0001_17e4c5a03b2322d9de46",
+      "arm": "low",
+      "native_denorm_sha256": "17cb0297130942a38ea0b16eaa7f8d71d5e4c71402fb5ebae0c1288fdeed8029",
+      "path": "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/runs/handover_block_0003_p0001_17e4c5a03b2322d9de46/low0/ACTIONS.npz",
+      "path_sha256": "a61ebbc75fc5c25290875454b81499cda728a2f4ed4c968605b42596a7b1deeb"
+    },
+    {
+      "state_id": "handover_block_0003_p0001_17e4c5a03b2322d9de46",
+      "arm": "high",
+      "native_denorm_sha256": "e471096ced16cc690ffc46e16da7027d41146b6e1d60795d927f5d381de40ccb",
+      "path": "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/runs/handover_block_0003_p0001_17e4c5a03b2322d9de46/high0/ACTIONS.npz",
+      "path_sha256": "41957f426b5ebed28cd9c330bd54482881f80a5d4ae5c740832fdd3ad8600e24"
+    },
+    {
+      "state_id": "hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb",
+      "arm": "low",
+      "native_denorm_sha256": "a8cedfec17d1ee56ddd6f867a7a25253c988234726ebd830b825f6557284767f",
+      "path": "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/runs/hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb/low0/ACTIONS.npz",
+      "path_sha256": "7e436c9b3c8016dcd02bf2a70d412eda8203a32a336a5ecdd94c4ed2d358660c"
+    },
+    {
+      "state_id": "hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb",
+      "arm": "high",
+      "native_denorm_sha256": "609fc9c8f24e525657c729fcbbf7559385ef8613fa25e8c611d4df2c31282988",
+      "path": "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/runs/hanging_mug_0008_p0006_2fcac02eeab0eb9e6beb/high0/ACTIONS.npz",
+      "path_sha256": "4287937df0171989c11154cdfeafb06bc809c95145eedfe367b77c008d1bc6cb"
+    },
+    {
+      "state_id": "hanging_mug_0003_p0010_31eeae9a93254e190f94",
+      "arm": "low",
+      "native_denorm_sha256": "2de4caaf4f1289b41968429ae9e769ef3d27cb311f1a7352f31f6244fb6e6a03",
+      "path": "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/runs/hanging_mug_0003_p0010_31eeae9a93254e190f94/low0/ACTIONS.npz",
+      "path_sha256": "1f1a00ff92f46c9445749b7daabfddc840f1936e72185122d2cf783909808401"
+    },
+    {
+      "state_id": "hanging_mug_0003_p0010_31eeae9a93254e190f94",
+      "arm": "high",
+      "native_denorm_sha256": "fe864b2fc824ecaa54b76ceb664287a0985d8c8378570b313e682df6db0bae8a",
+      "path": "/data/code/FastWAM/audit_runs/action_local_feedback_20261116_v1/runs/hanging_mug_0003_p0010_31eeae9a93254e190f94/high0/ACTIONS.npz",
+      "path_sha256": "dec8de098845ea5923f168e84b2bca18cf90a7192acc7fc52d96d703a99d9285"
+    }
+  ]
+}

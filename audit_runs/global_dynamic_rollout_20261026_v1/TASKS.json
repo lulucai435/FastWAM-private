@@ -1,0 +1,98 @@
+[
+  {
+    "dataset_task_block": 0,
+    "official_task_name": "adjust_bottle",
+    "cohort_instruction": "Using the left arm, pick the dark drink bottle with logo upright",
+    "official_description": "Pick up the bottle on the table headup with the correct arm",
+    "description_sha256": "fa82a82a7c64498407896ab171bf731eddd679bd2189b827404a8feb3ffb237b",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 2,
+    "official_task_name": "beat_block_hammer",
+    "cohort_instruction": "Use the medium-sized metal hammer to hammer the block.",
+    "official_description": "there is a hammer and a block on the table, use the arm to <grab the hammer> and <beat the block>",
+    "description_sha256": "f2e419c385c80a3d8dac0bec0516b19eea6cdfa1985d754466afaff7211e8262",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 3,
+    "official_task_name": "blocks_ranking_rgb",
+    "cohort_instruction": "Pick up red block using the right arm, set it on the left, repeat the placement with the left arm for green block, and the right arm for blue block.",
+    "official_description": "<Place> the red block, green block, and blue block <in the order> of red, green, and blue from left to right, <placing in a row>.",
+    "description_sha256": "7bafb690d8e02604d5726975946997d679005c655400ba48fdd46957855f19c3",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 5,
+    "official_task_name": "click_alarmclock",
+    "cohort_instruction": "Touch the black alarm-clock's button on the top side.",
+    "official_description": "click the alarm clock's center of the top side button on the table",
+    "description_sha256": "46cc55f23d3224ff3bbdd5958b90d23fba6f2dbda0ac72471e0c5744697e0424",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 9,
+    "official_task_name": "handover_block",
+    "cohort_instruction": "Grab the red block on the table with the left arm, switch to the right arm, and drop it on the blue pad.",
+    "official_description": "use the left arm to grasp the red block on the table, handover it to the right arm and place it on the blue pad",
+    "description_sha256": "8fed548a88ebeadc164889398e20532f622509c867c0a075653e2bf35b8daa19",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 11,
+    "official_task_name": "hanging_mug",
+    "cohort_instruction": "Pick the medium mug with smooth texture using your left arm, turn it, set it on the table, and hang it on the dark gray angled rack with the right arm.",
+    "official_description": "Use left arm to pick the mug on the table, rotate the mug and put the mug down in the middle of the table, use the right arm to pick the mug and hang it onto the rack.",
+    "description_sha256": "e5bc861b815a35af4b278347de0ef1c0c3d3e0d1b3605e7fa9f7961dc4506c31",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 18,
+    "official_task_name": "open_laptop",
+    "cohort_instruction": "Use the right arm to raise the black laptop with red Toshiba logo.",
+    "official_description": "use one arm to open the laptop",
+    "description_sha256": "f96ef444acfda857c968b2994b67d482fd0c277fed88612bb86cfb8e7689bef9",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 19,
+    "official_task_name": "open_microwave",
+    "cohort_instruction": "Grip the gray appliance with transparent glass top's handle and pull it open.",
+    "official_description": "Use one arm to open the microwave.",
+    "description_sha256": "8a353e548865196cd5103aab644cd76eed4a50e139e4ded65545a86d489cfca5",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 22,
+    "official_task_name": "place_a2b_left",
+    "cohort_instruction": "Use the right arm to move the cardboard-like coffee-box to the left of the rounded rectangular blue soap bar.",
+    "official_description": "use appropriate arm to place object A on the left of object B",
+    "description_sha256": "4b8a3c065fc3b37412efb393e54149f7ac35f24a275b87657383a2af727a34e9",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 27,
+    "official_task_name": "place_burger_fries",
+    "cohort_instruction": "Pick the small rounded hamburg, then the Red fries box, and place them on the medium dark brown tray.",
+    "official_description": "Use dual arm to pick the hamburg and frenchfries and put them onto the tray.",
+    "description_sha256": "3e1170931f4b2c77f4402681d8c64a29b9ee642f3202d4a2816591c789724455",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 42,
+    "official_task_name": "put_bottles_dustbin",
+    "cohort_instruction": "Pick up the bottle with small ridged green cap, the hand-sized bottle, and the black soda bottle with white top, moving them one by one into the plastic dustbin.",
+    "official_description": "use arms to grab the bottles and put them into the dustbin to the left of the table",
+    "description_sha256": "c0321d06f242eea50447fe9c9e5647b9c8399eef6b61b43243ca920e3eed55e1",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  },
+  {
+    "dataset_task_block": 49,
+    "official_task_name": "stack_blocks_three",
+    "cohort_instruction": "Use the left arm, the right arm, and the left arm to move red block, green block, blue block to the center and stack blue block on green block, green block on red block.",
+    "official_description": "there are three blocks on the table, the color of the blocks is <red, green and blue>, <move the blocks to the center of the table>, and <stack the blue block on the green block, and the green block on the red block>",
+    "description_sha256": "d6b05f79328f1f9e6fd0a9a47443c1169e402a9d6d60eefbaee2ef5b2033fac6",
+    "mapping_basis": "cohort instruction semantics and official task description; not positional task-list indexing"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "baseline_compiled_capture_and_replay_exact": true,
+  "slice_summary_matches_original_indexing": true,
+  "revision_capture_and_replay_exact": true,
+  "device": "NVIDIA H100 80GB HBM3",
+  "torch": "2.7.1+cu128"
+}

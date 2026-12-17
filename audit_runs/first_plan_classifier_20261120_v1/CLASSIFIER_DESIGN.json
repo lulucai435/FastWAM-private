@@ -1,0 +1,25 @@
+{
+  "target": "Predict whether upgrading only plan1 from97 to165 improves final rollout success",
+  "primary_labels": {
+    "0": "known all97 success",
+    "1": "all97 failure and p1-only165 success",
+    "separate": "both policies fail or p1 upgrade not tested"
+  },
+  "decision_time": "After the normal initial observation prefill, before selecting action denoising budget",
+  "main_candidate_features": [
+    "pooled current WAM video/world representations",
+    "current robot proprio",
+    "instruction conditioning"
+  ],
+  "feature_boundary": [
+    "No later trajectory or success label as input",
+    "No previous plan at plan1",
+    "No completed165 action as free feature",
+    "No simulator privileged actor poses in deployed predictor"
+  ],
+  "initial_model": "Small regularized classifier; preprocessing fit on training scenes only",
+  "validation": "Hold out whole canonical scenes; compare task-only; report rescue recall and false upgrades among low97 successes",
+  "followup_rollouts": "Only test original-success scenes actually selected for upgrade by a frozen classifier; retain exact low97 runs for unchanged decisions",
+  "pending_failure_experiment": "Finish10 previously untested all97 failures;102 uniform upgrade guards cancelled",
+  "existing_feature_pilot": "19 labeled initial states with saved shared33-prefix features; offline feasibility only, not free deployment on original ACS schedules"
+}

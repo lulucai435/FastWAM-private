@@ -1,0 +1,553 @@
+{
+  "status": "verified_completed",
+  "job": "pt-1iu7fafn",
+  "runtime": {
+    "started": 1793858016.4960058,
+    "torch": "2.7.1+cu128",
+    "cuda": "12.8",
+    "gpu": "NVIDIA H100 80GB HBM3",
+    "schema": "aten::_scaled_dot_product_flash_attention(Tensor query, Tensor key, Tensor value, float dropout_p=0., bool is_causal=False, bool return_debug_mask=False, *, float? scale=None) -> (Tensor output, Tensor logsumexp, Tensor cum_seq_q, Tensor cum_seq_k, SymInt max_q, SymInt max_k, Tensor rng_state, Tensor unused, Tensor debug_attn_mask)",
+    "gpu_inventory": "NVIDIA H100 80GB HBM3, GPU-ecfc3f6c-489e-a225-78af-38a063d3168d, 580.95.05, 81559 MiB",
+    "pid": 52,
+    "merge_compiled": true,
+    "source_sha256": {
+      "benchmark.py": "e566694beb86aeb3620fe429d4987b72074f8d637ce0dd1f25582764ed7eb514",
+      "partition_attention.py": "b2865c3abc23dcbc306c779de4e834ab71af5bb333974c7711444b579d91a05c",
+      "PROTOCOL.json": "e0a0b00f6ea5df46cfa9988037d9581869639d4b5866217c4822736cc32a5cb8"
+    },
+    "manifest_sha256": "afc0f11585ec172d6abd63f7bb8fb6db14f6a8917699220f46c2c5e23bd4093c",
+    "scope": "Synthetic BF16 10-step attention sequence, one layer; excludes projections, FFN, model, SR",
+    "limitation": "CUDA Graph captured whole sequence. Only merge is torch.compile fused; not whole-model compilation. Fixed arm order can be thermally biased; marginal 5% differences require interleaved repeat."
+  },
+  "source_manifest_entries": 17,
+  "verified_rows": 20,
+  "elapsed_runner_seconds": 29.30459976196289,
+  "comparisons": [
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "joint_no_mask",
+      "baseline": "native_joint",
+      "cuda_event_batch": {
+        "baseline_ms": 0.22120704650878906,
+        "candidate_ms": 0.15115200042724608,
+        "latency_reduction_fraction": 0.3166944597253575,
+        "speedup_factor": 1.4634741576924253
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.22961199283599854,
+        "candidate_ms": 0.15932321548461914,
+        "latency_reduction_fraction": 0.30611980011681483,
+        "speedup_factor": 1.4411709689487466
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "fresh_split",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.15115200042724608,
+        "candidate_ms": 0.1705311965942383,
+        "latency_reduction_fraction": -0.1282099880399532,
+        "speedup_factor": 0.8863598182970412
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.15932321548461914,
+        "candidate_ms": 0.17850659787654877,
+        "latency_reduction_fraction": -0.12040544332211,
+        "speedup_factor": 0.8925340428862106
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "world_cache",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.15115200042724608,
+        "candidate_ms": 0.13432703971862792,
+        "latency_reduction_fraction": 0.11131153184252107,
+        "speedup_factor": 1.125253714694086
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.15932321548461914,
+        "candidate_ms": 0.14220364391803741,
+        "latency_reduction_fraction": 0.1074518331462776,
+        "speedup_factor": 1.1203877136682165
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "attention_cache",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.15115200042724608,
+        "candidate_ms": 0.11313407897949218,
+        "latency_reduction_fraction": 0.2515211266823627,
+        "speedup_factor": 1.3360430543182784
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.15932321548461914,
+        "candidate_ms": 0.12109056115150452,
+        "latency_reduction_fraction": 0.23996913580246915,
+        "speedup_factor": 1.315736040609137
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "joint_no_mask",
+      "baseline": "native_joint",
+      "cuda_event_batch": {
+        "baseline_ms": 0.22008256912231444,
+        "candidate_ms": 0.15059776306152345,
+        "latency_reduction_fraction": 0.3157215327769719,
+        "speedup_factor": 1.461393347737871
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.22835098206996918,
+        "candidate_ms": 0.15857629477977753,
+        "latency_reduction_fraction": 0.30555895428035396,
+        "speedup_factor": 1.4400070476302342
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "fresh_split",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.15059776306152345,
+        "candidate_ms": 0.17039424896240235,
+        "latency_reduction_fraction": -0.131452722128359,
+        "speedup_factor": 0.8838195184319454
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.15857629477977753,
+        "candidate_ms": 0.17823651432991028,
+        "latency_reduction_fraction": -0.12397956187232051,
+        "speedup_factor": 0.889695892987773
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "world_cache",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.15059776306152345,
+        "candidate_ms": 0.11899200439453125,
+        "latency_reduction_fraction": 0.2098687126851967,
+        "speedup_factor": 1.2656124571378744
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.15857629477977753,
+        "candidate_ms": 0.12701749801635742,
+        "latency_reduction_fraction": 0.19901333176719327,
+        "speedup_factor": 1.2484602299389957
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "attention_cache",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.15059776306152345,
+        "candidate_ms": 0.07032447814941406,
+        "latency_reduction_fraction": 0.533031057568335,
+        "speedup_factor": 2.1414700403685574
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.15857629477977753,
+        "candidate_ms": 0.07822737097740173,
+        "latency_reduction_fraction": 0.5066893756974218,
+        "speedup_factor": 2.027120339063765
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "joint_no_mask",
+      "baseline": "native_joint",
+      "cuda_event_batch": {
+        "baseline_ms": 0.3849747085571289,
+        "candidate_ms": 0.21187904357910156,
+        "latency_reduction_fraction": 0.4496286668461509,
+        "speedup_factor": 1.816955098786846
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.39311498403549194,
+        "candidate_ms": 0.21994858980178833,
+        "latency_reduction_fraction": 0.44049807630347027,
+        "speedup_factor": 1.7873039531181194
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "fresh_split",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.21187904357910156,
+        "candidate_ms": 0.19984128952026367,
+        "latency_reduction_fraction": 0.056814274104195595,
+        "speedup_factor": 1.0602365711697295
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.21994858980178833,
+        "candidate_ms": 0.20783394575119019,
+        "latency_reduction_fraction": 0.05507943497848988,
+        "speedup_factor": 1.0582900161319233
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "world_cache",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.21187904357910156,
+        "candidate_ms": 0.1488371181488037,
+        "latency_reduction_fraction": 0.29753733245809266,
+        "speedup_factor": 1.4235631958908939
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.21994858980178833,
+        "candidate_ms": 0.15644170343875885,
+        "latency_reduction_fraction": 0.2887351376985875,
+        "speedup_factor": 1.4059460167402875
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "attention_cache",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.21187904357910156,
+        "candidate_ms": 0.1971161651611328,
+        "latency_reduction_fraction": 0.06967597251994051,
+        "speedup_factor": 1.0748943061361853
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.21994858980178833,
+        "candidate_ms": 0.20485557615756989,
+        "latency_reduction_fraction": 0.06862064293214998,
+        "speedup_factor": 1.0736763622807577
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "joint_no_mask",
+      "baseline": "native_joint",
+      "cuda_event_batch": {
+        "baseline_ms": 0.3843494415283203,
+        "candidate_ms": 0.21087167739868165,
+        "latency_reduction_fraction": 0.45135427656620164,
+        "speedup_factor": 1.8226698164004989
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.3923065960407257,
+        "candidate_ms": 0.21875649690628052,
+        "latency_reduction_fraction": 0.44238384183688007,
+        "speedup_factor": 1.7933483191989374
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "fresh_split",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.21087167739868165,
+        "candidate_ms": 0.1985024070739746,
+        "latency_reduction_fraction": 0.05865780780659924,
+        "speedup_factor": 1.0623129487799987
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.21875649690628052,
+        "candidate_ms": 0.2065524458885193,
+        "latency_reduction_fraction": 0.05578829058955759,
+        "speedup_factor": 1.0590845146629153
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "world_cache",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.21087167739868165,
+        "candidate_ms": 0.129935359954834,
+        "latency_reduction_fraction": 0.38381786706626575,
+        "speedup_factor": 1.6228967809223096
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.21875649690628052,
+        "candidate_ms": 0.1377742737531662,
+        "latency_reduction_fraction": 0.3701934539014339,
+        "speedup_factor": 1.5877891492151905
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "attention_cache",
+      "baseline": "joint_no_mask",
+      "cuda_event_batch": {
+        "baseline_ms": 0.21087167739868165,
+        "candidate_ms": 0.11966912269592285,
+        "latency_reduction_fraction": 0.4325026282705948,
+        "speedup_factor": 1.7621226983881455
+      },
+      "synchronous_wall": {
+        "baseline_ms": 0.21875649690628052,
+        "candidate_ms": 0.12766383588314056,
+        "latency_reduction_fraction": 0.4164112257756888,
+        "speedup_factor": 1.7135353594303973
+      }
+    }
+  ],
+  "timing_spreads": [
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "native_joint",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.029735318888656905,
+        "eager/synchronous_wall": 0.03388328537432916,
+        "cuda_graph/cuda_event_batch": 0.00033274068300229756,
+        "cuda_graph/synchronous_wall": 0.003877603997663703
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "joint_no_mask",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.019558986115899683,
+        "eager/synchronous_wall": 0.017008840094390822,
+        "cuda_graph/cuda_event_batch": 0.0011686220254144822,
+        "cuda_graph/synchronous_wall": 0.01415778151889263
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "fresh_split",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.011712544319577422,
+        "eager/synchronous_wall": 0.04116853783848629,
+        "cuda_graph/cuda_event_batch": 0.0005667312324944501,
+        "cuda_graph/synchronous_wall": 0.019627484739395837
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "world_cache",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.19965003219043545,
+        "eager/synchronous_wall": 0.024121565088400677,
+        "cuda_graph/cuda_event_batch": 0.00044308885397601426,
+        "cuda_graph/synchronous_wall": 0.008199620145392626
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 2,
+      "mode": "attention_cache",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.01088688633723989,
+        "eager/synchronous_wall": 0.04173430063713961,
+        "cuda_graph/cuda_event_batch": 0.0009334089074505679,
+        "cuda_graph/synchronous_wall": 0.008244885402245808
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "native_joint",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.014535827565928191,
+        "eager/synchronous_wall": 0.022218989300498603,
+        "cuda_graph/cuda_event_batch": 0.004228218775742295,
+        "cuda_graph/synchronous_wall": 0.02056364452057588
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "joint_no_mask",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.0034263117352607932,
+        "eager/synchronous_wall": 0.025366936148487028,
+        "cuda_graph/cuda_event_batch": 0.0017849046184867073,
+        "cuda_graph/synchronous_wall": 0.039384506959534854
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "fresh_split",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.009170960217221366,
+        "eager/synchronous_wall": 0.03342778646407603,
+        "cuda_graph/cuda_event_batch": 0.0018103632972543767,
+        "cuda_graph/synchronous_wall": 0.003709896540913366
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "world_cache",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.008482048455774315,
+        "eager/synchronous_wall": 0.019239324905149516,
+        "cuda_graph/cuda_event_batch": 0.0004571532623944969,
+        "cuda_graph/synchronous_wall": 0.00717092914124824
+      }
+    },
+    {
+      "world_tokens": 120,
+      "interval": 4,
+      "mode": "attention_cache",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.01022244943504213,
+        "eager/synchronous_wall": 0.03886114503934816,
+        "cuda_graph/cuda_event_batch": 0.005069123424069507,
+        "cuda_graph/synchronous_wall": 0.013643506833658746
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "native_joint",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.024769999433162746,
+        "eager/synchronous_wall": 0.015618471578360956,
+        "cuda_graph/cuda_event_batch": 0.0002343467981836957,
+        "cuda_graph/synchronous_wall": 0.001838409491499725
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "joint_no_mask",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.004531418807282092,
+        "eager/synchronous_wall": 0.022283631703312108,
+        "cuda_graph/cuda_event_batch": 0.0016372053129458978,
+        "cuda_graph/synchronous_wall": 0.01943531723180109
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "fresh_split",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.008261037540374445,
+        "eager/synchronous_wall": 0.029236740386023675,
+        "cuda_graph/cuda_event_batch": 0.004249798066111424,
+        "cuda_graph/synchronous_wall": 0.006757483419967736
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "world_cache",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.010414846198777243,
+        "eager/synchronous_wall": 0.04207068016338128,
+        "cuda_graph/cuda_event_batch": 0.0009847050975468235,
+        "cuda_graph/synchronous_wall": 0.01119194180190263
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 2,
+      "mode": "attention_cache",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.009176952103215811,
+        "eager/synchronous_wall": 0.04342765898829972,
+        "cuda_graph/cuda_event_batch": 0.0007662635791892365,
+        "cuda_graph/synchronous_wall": 0.005346378010747311
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "native_joint",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.005964970564353395,
+        "eager/synchronous_wall": 0.01490490430221901,
+        "cuda_graph/cuda_event_batch": 0.009314881956113342,
+        "cuda_graph/synchronous_wall": 0.011846091027357586
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "joint_no_mask",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.004945711265730114,
+        "eager/synchronous_wall": 0.022171429492838627,
+        "cuda_graph/cuda_event_batch": 0.0066618733837029405,
+        "cuda_graph/synchronous_wall": 0.007654712032968905
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "fresh_split",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.006465342179595092,
+        "eager/synchronous_wall": 0.03468240566552594,
+        "cuda_graph/cuda_event_batch": 0.005600426549087072,
+        "cuda_graph/synchronous_wall": 0.016980485517440393
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "world_cache",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.006520004457374344,
+        "eager/synchronous_wall": 0.029254852802369787,
+        "cuda_graph/cuda_event_batch": 0.0009013769834366946,
+        "cuda_graph/synchronous_wall": 0.03640812794895021
+      }
+    },
+    {
+      "world_tokens": 480,
+      "interval": 4,
+      "mode": "attention_cache",
+      "relative_full_ranges": {
+        "eager/cuda_event_batch": 0.011927082367476671,
+        "eager/synchronous_wall": 0.047896921751390306,
+        "cuda_graph/cuda_event_batch": 0.0009144725501638998,
+        "cuda_graph/synchronous_wall": 0.014123345832299858
+      }
+    }
+  ],
+  "largest_fresh_split_relative_l2": 0.0031434894345845725,
+  "largest_fresh_split_max_abs": 0.0078125,
+  "source_sha256": {
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/attempts/attempt1/RESULTS.json": "0e109452a7357bc9b765e57ab796050c13d5fefa2a946b452f3ba70697627fce",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/attempts/attempt1/COMPLETE.json": "60e8112fc3a4438f18c6007ffd04a094c7cd612d5b32705afd15bb6cf82fd9c2",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/attempts/attempt1/REPORT_ZH.md": "7f317bd6e10b9726dcd1ee34b258fd07e82a647a5174d5236bd864db9d7af1a0",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261105_v1/MANIFEST.json": "afc0f11585ec172d6abd63f7bb8fb6db14f6a8917699220f46c2c5e23bd4093c",
+    "/data/code/FastWAM/audit_runs/world_action_refresh_20261107_review_v1/audit.py": "143c5e7e25a3cbb6be2c922e740daf616b09982b868db5f43ac09b593150c659"
+  },
+  "limitations": [
+    "Synthetic attention, no action RMSE or SR.",
+    "One device/attempt, fixed arm order, 7 timing samples are not independent hardware replicates.",
+    "No-mask is mathematically equivalent for all-visible masks but BF16 results are not bitwise identical.",
+    "attention_cache uses masked native path and is not the strongest whole-attention-cache control.",
+    "Only merge is compiled; complete attention sequence is CUDA Graph captured; not compiled whole model."
+  ]
+}

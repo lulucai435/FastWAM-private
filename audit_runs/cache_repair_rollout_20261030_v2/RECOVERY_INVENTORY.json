@@ -1,0 +1,135 @@
+{
+  "snapshot_utc": "2026-10-29T16:39:53.368210+00:00",
+  "previous": "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261029_v1",
+  "previous_manifest_sha256": "bb01c61a51fc755a0d069b285553a5df58ae79f0accde3af7f107e01d4bbf26e",
+  "repair_completed_episodes": 0,
+  "failure": "First warmup calls adapt_infer after infer_action becomes a plain function; old adapter requires bound method __func__",
+  "prior_states": [
+    {
+      "name": "pt-najk4vg5",
+      "display_name": "fastwam-global60-resume-s3-20261029-v2",
+      "state": "FAILED",
+      "update_time": "2026-10-29T14:27:37.314434Z"
+    },
+    {
+      "name": "pt-01pmwsld",
+      "display_name": "fastwam-global60-resume-s2-20261029-v2",
+      "state": "SUCCEEDED",
+      "update_time": "2026-10-29T10:38:26.848149Z"
+    },
+    {
+      "name": "pt-8eaz5ow3",
+      "display_name": "fastwam-global60-rollout-s3-20261028-v1",
+      "state": "FAILED",
+      "update_time": "2026-10-28T20:06:12.163669Z"
+    },
+    {
+      "name": "pt-d3nta2jc",
+      "display_name": "fastwam-global60-rollout-s2-20261028-v1",
+      "state": "FAILED",
+      "update_time": "2026-10-28T17:33:56.783909Z"
+    },
+    {
+      "name": "pt-525mczqa",
+      "display_name": "fastwam-global60-rollout-s1-20261028-v1",
+      "state": "SUCCEEDED",
+      "update_time": "2026-10-28T18:47:34.193152Z"
+    },
+    {
+      "name": "pt-octkra0m",
+      "display_name": "fastwam-global60-rollout-s0-20261028-v1",
+      "state": "SUCCEEDED",
+      "update_time": "2026-10-28T17:16:29.535021Z"
+    },
+    {
+      "name": "pt-n2m3fisv",
+      "display_name": "fastwam-cache-repair-sr-s3-20261029-v1",
+      "state": "RUNNING",
+      "update_time": "2026-10-29T16:36:50.434208Z"
+    },
+    {
+      "name": "pt-p9j7bu9b",
+      "display_name": "fastwam-cache-repair-sr-s2-20261029-v1",
+      "state": "FAILED",
+      "update_time": "2026-10-29T16:06:51.243989Z"
+    },
+    {
+      "name": "pt-15tnu8iw",
+      "display_name": "fastwam-cache-repair-sr-s1-20261029-v1",
+      "state": "FAILED",
+      "update_time": "2026-10-29T16:08:26.648428Z"
+    },
+    {
+      "name": "pt-5l3ddz56",
+      "display_name": "fastwam-cache-repair-sr-s0-20261029-v1",
+      "state": "FAILED",
+      "update_time": "2026-10-29T15:57:30.25358Z"
+    }
+  ],
+  "baselines": {
+    "global50_cg": {
+      "expected": 20,
+      "completed": 4,
+      "missing_episode_ids": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "preserve_records": {
+        "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0000.json": "581820a3a2be6785450450650a4ce31fa4868365080c8ceefe4eb653a64fcebe",
+        "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0001.json": "4df85fb898f4d77abf4958dea76355d75e3becccf6176c254e52702b90b4e1e9",
+        "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0002.json": "6f96e1183aba306298d1cc5cce84457d1b143fd5e8b3dc7133d050d95cc7973c",
+        "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/put_bottles_dustbin/global50_cg/episodes/0003.json": "d7e6459deafb6cf9a5203fd914ef72e88091b40b8fbad06c5cc2390d6358d691"
+      }
+    },
+    "global60_cg": {
+      "expected": 20,
+      "completed": 16,
+      "missing_episode_ids": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "preserve_records": {
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0000.json": "e589044eb98a1b31915c9b2cacd203e2858be519b049c5821e11389081c33de3",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0001.json": "2811bed23d35e63762250e4529e8de11697b6a55aadb142411c5ebba71881e5d",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0002.json": "aa991c012256ec202ccab169bc88aa3c69e94f2ce1eb98b5c99e49e509559a63",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0003.json": "9be67f613327f23708be0d44adb45d0380b9b1c41b4a724dd70ecd7021f427ae",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0004.json": "63807a21cbf24bcc1e840995c938d1c8359fe8115fb60287217c2543c6cc2d47",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0005.json": "27d364d4a2b3336f6338c7c9c7015effcf98fc7e60dde06d42e9e121b245345a",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0006.json": "3c7d73303139f085b0711976f06f234179dab3f6ca4d8b5480103748fd1ced5f",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0007.json": "f3112f8ce2941d1a4994d8e63a2864b0e1e3a3ed1710489b88464889c36a55c8",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0008.json": "cf7b43d77a25d96ac8c1945d5f820ecd17d6fa6d8567ed17728301c0d3c81b03",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0009.json": "289389bbf849c45da52dfe7eb6374f4a648db5951d8f1ecf042c4563661244d1",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0010.json": "f2c648a9ee2c7a44cd0c71388f2bbac4bc2abaa56a4dfe9b0d56e889c18004ee",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0011.json": "f79be059cad4597d970dafa6f1c31e7663af1e5b0c3c43c78794d49cc0189135",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0012.json": "e22c1e01e51b734f30b9894f07976e2b7006146cda1df1958e438168887b5185",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0013.json": "58242dfc19a55f2aac8f66560ecf6f5776e9aac6dd4c478a91d5ec57ebb97491",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0014.json": "7b28631b0489fbc79a67a116f0d835ca97e841335f6a9886c2972dc19e0ea27c",
+        "/data/code/FastWAM/audit_runs/global60_rollout_20261028_v1/runs/put_bottles_dustbin/global60_cg/episodes/0015.json": "adea68ccdebcf800a8adb349af3ddb1b38f7987db5c1d7e8568b695277ebb602"
+      }
+    }
+  },
+  "baseline_policy": "Original Global50 pt-n2m3fisv continues; v2 only resumes failed Global60 baseline; no concurrent baseline writers",
+  "stop_rejected_by_auto_review": true,
+  "previous_sources_unchanged": true,
+  "failure_receipts": {
+    "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261029_v1/jobs/0/FAILURE.json": "dd53598fe98fb33b28cd23b0ef77f0d638bc24c893840c0f24a2502de03225ce",
+    "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261029_v1/jobs/1/FAILURE.json": "2e60502ae2d2630a83f426b992e49f2902d1e5a9872a80ae1eeb634951c06e0b",
+    "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261029_v1/jobs/2/FAILURE.json": "7ce55899a19c1490d02860a8171adc31cf0f80ddf2ffe0084cee9c3baef5db18"
+  }
+}

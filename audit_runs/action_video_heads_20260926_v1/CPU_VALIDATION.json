@@ -1,0 +1,19 @@
+{
+  "frozen_manifest_sha256": "5bd26fa69b1ff7fc48525c6b145159c108f936e806c154c7a3fe9bb02fb41b60",
+  "unit_tests": 9,
+  "unit_tests_passed": true,
+  "source_manifest_verified": true,
+  "cohort_verified": true,
+  "imports_passed": true,
+  "resolved_config_passed": true,
+  "asset_hashes": {
+    "models/DiffSynth-Studio/Wan-Series-Converted-Safetensors/models_t5_umt5-xxl-enc-bf16.safetensors": "d92de679881d38af9c89eff7bb1b6d6c9d96cb2b69831e4027e9ecabdd38eb23",
+    "models/DiffSynth-Studio/Wan-Series-Converted-Safetensors/Wan2.2_VAE.safetensors": "0e913a2ca571c75fcb63385a8edadcca73454af5842596cb1ad11e4142590996",
+    "libero_uncond_2cam224.pt": "1000437cfcf55c000094f79a2600634c502bcb5b492476b94bf8509883a49579",
+    "libero_uncond_2cam224_dataset_stats.json": "30f81ad7d5076e97323e3328bce003e01a04cb21327b5bacd21bb72846768638"
+  },
+  "synthetic_archive_to_report_passed": true,
+  "tamper_rejection_passed": true,
+  "actual_gpu_verified": false,
+  "scientific_results_available": false
+}

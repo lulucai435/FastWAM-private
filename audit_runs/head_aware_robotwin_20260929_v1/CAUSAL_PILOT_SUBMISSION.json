@@ -1,0 +1,53 @@
+{
+  "job_id": "pt-kuwy1vmv",
+  "submission_time_local": "2026-09-30T14:17:40.604158+08:00",
+  "authorization": "User explicitly said 提交 after seeing updated CAUSAL_PILOT_PLAN.json",
+  "result": "SUCCEEDED",
+  "plan": {
+    "status": "prepared_pending_explicit_causal_pilot_authorization",
+    "purpose": "One-state causal smoke test of per-head video/action KV-edge removal with 15 distinct same-layer random controls and sham-path calibration. Validates fixed-step velocity and full 10-step denoise action effects, including correct 14D arm/gripper splits, before any 108-state intervention batch. No training or rollout.",
+    "profile": "loop",
+    "workspace": "share-space-01e",
+    "pool": "computing-cluster-01e",
+    "job_name": "fastwam-robotwin-head-causal-pilot-v1-spot",
+    "worker_spec": "N6lS.Iu.I10.1",
+    "workers": 1,
+    "requested_gpus": 1,
+    "priority": "NORMAL",
+    "quota_type": "spot",
+    "automatic_fault_tolerance": false,
+    "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+    "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+    "source": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/source_causal_v1",
+    "source_manifest_sha256": "3a5ada9d8bf193945180485093cdf6d9a2ef0679a32897de8ab22d9387a3cd9c",
+    "profile_output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/profile_analysis_v1",
+    "profile_complete_sha256": "00b6676c1c347b2d2a6f5e32800ff1c6b710249b53bf78b4c111e786a9e616a7",
+    "profile_metadata_sha256": "96e3b312bf93d92e0b3f00b3aba055462f2188842b7744299bb0dbb516297fcf",
+    "candidate_sha256": {
+      "video": "2325a10bdadd514c54b6a28de5ad26139f0c87ee18b9961b6b49be420fd22c1d",
+      "action": "be2fc7c56608634ad40cb98a3b9560121fc1ea5d2c8a1959197ffdcc483e3043",
+      "mixed": "428ec437a031208b57ea5215cbd85c25f3dee2e45dbfbdf26026bf82a99f917f"
+    },
+    "state_ids": [
+      0
+    ],
+    "candidate_heads": 15,
+    "intervention_variants_per_state": 60,
+    "single_forward_steps_per_variant": 3,
+    "expected_single_forward_rows": 180,
+    "expected_full_denoise_rows": 60,
+    "output": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/gpu_causal_pilot_v1",
+    "command": "bash /data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/source_causal_v1/worker_causal_pilot.sh /data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/gpu_causal_pilot_v1 --state-ids 0",
+    "worker_timeout": "2h",
+    "training": false,
+    "weight_changes": false,
+    "environment_rollouts": 0,
+    "expected_sham_calibration_rows": 30
+  },
+  "sco_start_time_utc": "2026-09-30T06:46:54Z",
+  "sco_complete_time_utc": "2026-09-30T06:49:54Z",
+  "validated_single_rows": 180,
+  "validated_full_rows": 60,
+  "validated_sham_rows": 30,
+  "sham_max_rmse": 0.0
+}

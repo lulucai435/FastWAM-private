@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "states": 72,
+  "single_labels": 3456,
+  "age_zero_controls": 1296,
+  "combined_trajectories": 144,
+  "manifest_sha": "deaf2a7cb879ccfb4a205d49ba8198e745dc2188d7124100f3bae590c6c14c46",
+  "all_hashes_verified": true,
+  "all_native_checks_exact": true,
+  "evidence_checks": {
+    "validation_C_log_mse_at_least_10pct_better": false,
+    "heldout_C_log_mse_at_least_10pct_better": false,
+    "heldout_C_beats_shuffled": false,
+    "heldout_task_wins": 0
+  },
+  "raw_diagnostics": {
+    "validation": {
+      "cosine_spearman": 0.5423201420011954,
+      "residual_rmse_spearman": 0.685778624748496,
+      "mean_age_zero_error": 0.0020779482560126577,
+      "fraction_within_1p1x_age_zero_error": 0.4800347222222222,
+      "cosine_vs_null_spearman": 0.5480673340046567
+    },
+    "heldout_tasks": {
+      "cosine_spearman": 0.5966536463526523,
+      "residual_rmse_spearman": 0.6907597371133803,
+      "mean_age_zero_error": 0.0019469777433742922,
+      "fraction_within_1p1x_age_zero_error": 0.5,
+      "cosine_vs_null_spearman": 0.5899255916416656
+    }
+  },
+  "heldout_C_vs_B_log_mse_change": 0.45560679117682623
+}

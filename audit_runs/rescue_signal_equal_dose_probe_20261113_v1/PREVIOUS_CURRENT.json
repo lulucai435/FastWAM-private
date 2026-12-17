@@ -1,0 +1,32 @@
+{
+  "root": "/data/code/FastWAM/audit_runs/rescue_signal_intervention_probe_20261113_v1",
+  "purpose": "Iterative world-action budget signal discovery using short redesigned probes",
+  "status": "four_discovery_iterations_complete",
+  "primary_report": "/data/code/FastWAM/audit_runs/rescue_signal_intervention_probe_20261113_v1/REPORT_ZH.md",
+  "iterations": [
+    {
+      "root": "rescue_signal_search_20261113_v1",
+      "states": 42,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_branch_probe_20261113_v1",
+      "states": 42,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_spatial_probe_20261113_v1",
+      "states": 12,
+      "status": "complete"
+    },
+    {
+      "root": "rescue_signal_intervention_probe_20261113_v1",
+      "states": 12,
+      "status": "complete"
+    }
+  ],
+  "coordinate_errata": "/data/code/FastWAM/audit_runs/rescue_signal_branch_probe_20261113_v1/COORDINATE_ERRATA_ZH.md",
+  "independent_validation": false,
+  "updated_unix": 1794554106.9309325,
+  "next_probe": "Equal-V-dose local visual-content interventions; proposed, not launched"
+}

@@ -1,0 +1,30 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "job_name": "fastwam-future-kv-diagnosis-0924-v1",
+  "pool": "computing-cluster-01e",
+  "pool_zone": "cn-sh-01e",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "worker_count": 1,
+  "gpu_count": 1,
+  "cpu": 22,
+  "memory_gib": 230,
+  "quota_type": "SPOT",
+  "priority": "NORMAL",
+  "automatic_retries": 0,
+  "execution_timeout_seconds": 3600,
+  "termination_grace_seconds": 30,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "mounts": [
+    {"type": "PV_AFS", "id": "01995896-d54c-7816-90b3-0ce73bce9936", "subdir": "/L202500128", "mount_path": "/data"},
+    {"type": "PV_AFS", "id": "01995896-d54c-7816-90b3-0ce73bce9936", "subdir": "/share-folder", "mount_path": "/share"}
+  ],
+  "command": "bash /data/code/FastWAM/audit_runs/one_pass_future_kv_diagnosis_20260924_v1/frozen_v1/run.sh",
+  "source_content_sha256": "ca66b3052f13c28c27f9636d00da2dbaa84dae3ed9500df9cdf32be48b52eed3",
+  "harness_content_sha256": "902b2e1f9326375b35471e6c3238770c3a10b6cc70628fa4a63cd297c347b4e4",
+  "output": "/data/ckpt/FastWAM/audits/20260924_one_pass_future_kv_diagnosis_v1",
+  "state": ["libero_10", 0, 0, 0],
+  "rollouts": 0,
+  "cpu_tests_passed": 2,
+  "cpu_test_limitations": "CPU eager numerical equivalence and Dynamo fullgraph capture only; no CUDA kernel validation on this host. CUDA/NVML availability warnings are expected."
+}

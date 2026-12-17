@@ -1,0 +1,20 @@
+{
+  "task": "place_shoe",
+  "input_fingerprint": "884c653d11b693605b675f9790755749440d6de240c00922dca25f90776dfbbb",
+  "state_receipts_sha256": "2a601c00979a6500c849e5079c87761314778574c11ffd893e597b8e6e399979",
+  "inputs_manifest_sha256": "e088f5a719060e6817890f8a514925a0cad46e0c9dc9aee786e956cb3580857c",
+  "episodes": [
+    19905,
+    19933,
+    20027,
+    20033,
+    20072,
+    20133,
+    20159,
+    20271
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "2bd547267d18169f5821105e0026473aad910b78e4200615565b629456f91758",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

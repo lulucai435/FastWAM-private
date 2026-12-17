@@ -1,0 +1,13 @@
+{
+  "plan": "PHASE_A_ANALYSIS_PLAN.json",
+  "authorization": "User explicitly approved this exact CPU analysis target on 2026-10-09 after the approval question; submit once after all 36 capture states are validated.",
+  "job_id": "pt-trbfcpzk",
+  "job_uid": "9be825872a17429c9930cd33d0ab0c6d",
+  "submitted_at": "2026-10-09T15:29:17+08:00",
+  "observed_state": "RUNNING",
+  "worker_spec": "N6lS.Iu.I10.8c32g",
+  "gpus": 0,
+  "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/analysis_source_v2/worker_diversity_analysis.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/diversity /data/code/FastWAM/audit_runs/head_redundancy_audit/pair_selection_v1 /data/code/FastWAM/audit_runs/head_redundancy_audit/plots /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_capture_v3 /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s0 /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s1 /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s2",
+  "final_state": "SUCCEEDED",
+  "completed_at_utc": "2026-10-09T07:31:16Z"
+}

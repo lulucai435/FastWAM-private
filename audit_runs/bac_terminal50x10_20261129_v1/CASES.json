@@ -1,0 +1,4104 @@
+{
+  "tasks": {
+    "adjust_bottle": [
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960700000,
+        "seed_interval_end_exclusive": 1960700100
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960700100,
+        "seed_interval_end_exclusive": 1960700200
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960700200,
+        "seed_interval_end_exclusive": 1960700300
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960700300,
+        "seed_interval_end_exclusive": 1960700400
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960700400,
+        "seed_interval_end_exclusive": 1960700500
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960700500,
+        "seed_interval_end_exclusive": 1960700600
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960700600,
+        "seed_interval_end_exclusive": 1960700700
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960700700,
+        "seed_interval_end_exclusive": 1960700800
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960700800,
+        "seed_interval_end_exclusive": 1960700900
+      },
+      {
+        "task": "adjust_bottle",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960700900,
+        "seed_interval_end_exclusive": 1960701000
+      }
+    ],
+    "beat_block_hammer": [
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960701000,
+        "seed_interval_end_exclusive": 1960701100
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960701100,
+        "seed_interval_end_exclusive": 1960701200
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960701200,
+        "seed_interval_end_exclusive": 1960701300
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960701300,
+        "seed_interval_end_exclusive": 1960701400
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960701400,
+        "seed_interval_end_exclusive": 1960701500
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960701500,
+        "seed_interval_end_exclusive": 1960701600
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960701600,
+        "seed_interval_end_exclusive": 1960701700
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960701700,
+        "seed_interval_end_exclusive": 1960701800
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960701800,
+        "seed_interval_end_exclusive": 1960701900
+      },
+      {
+        "task": "beat_block_hammer",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960701900,
+        "seed_interval_end_exclusive": 1960702000
+      }
+    ],
+    "blocks_ranking_rgb": [
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960702000,
+        "seed_interval_end_exclusive": 1960702100
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960702100,
+        "seed_interval_end_exclusive": 1960702200
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960702200,
+        "seed_interval_end_exclusive": 1960702300
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960702300,
+        "seed_interval_end_exclusive": 1960702400
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960702400,
+        "seed_interval_end_exclusive": 1960702500
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960702500,
+        "seed_interval_end_exclusive": 1960702600
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960702600,
+        "seed_interval_end_exclusive": 1960702700
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960702700,
+        "seed_interval_end_exclusive": 1960702800
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960702800,
+        "seed_interval_end_exclusive": 1960702900
+      },
+      {
+        "task": "blocks_ranking_rgb",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960702900,
+        "seed_interval_end_exclusive": 1960703000
+      }
+    ],
+    "blocks_ranking_size": [
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960703000,
+        "seed_interval_end_exclusive": 1960703100
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960703100,
+        "seed_interval_end_exclusive": 1960703200
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960703200,
+        "seed_interval_end_exclusive": 1960703300
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960703300,
+        "seed_interval_end_exclusive": 1960703400
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960703400,
+        "seed_interval_end_exclusive": 1960703500
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960703500,
+        "seed_interval_end_exclusive": 1960703600
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960703600,
+        "seed_interval_end_exclusive": 1960703700
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960703700,
+        "seed_interval_end_exclusive": 1960703800
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960703800,
+        "seed_interval_end_exclusive": 1960703900
+      },
+      {
+        "task": "blocks_ranking_size",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960703900,
+        "seed_interval_end_exclusive": 1960704000
+      }
+    ],
+    "click_alarmclock": [
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960704000,
+        "seed_interval_end_exclusive": 1960704100
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960704100,
+        "seed_interval_end_exclusive": 1960704200
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960704200,
+        "seed_interval_end_exclusive": 1960704300
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960704300,
+        "seed_interval_end_exclusive": 1960704400
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960704400,
+        "seed_interval_end_exclusive": 1960704500
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960704500,
+        "seed_interval_end_exclusive": 1960704600
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960704600,
+        "seed_interval_end_exclusive": 1960704700
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960704700,
+        "seed_interval_end_exclusive": 1960704800
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960704800,
+        "seed_interval_end_exclusive": 1960704900
+      },
+      {
+        "task": "click_alarmclock",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960704900,
+        "seed_interval_end_exclusive": 1960705000
+      }
+    ],
+    "click_bell": [
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960705000,
+        "seed_interval_end_exclusive": 1960705100
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960705100,
+        "seed_interval_end_exclusive": 1960705200
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960705200,
+        "seed_interval_end_exclusive": 1960705300
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960705300,
+        "seed_interval_end_exclusive": 1960705400
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960705400,
+        "seed_interval_end_exclusive": 1960705500
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960705500,
+        "seed_interval_end_exclusive": 1960705600
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960705600,
+        "seed_interval_end_exclusive": 1960705700
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960705700,
+        "seed_interval_end_exclusive": 1960705800
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960705800,
+        "seed_interval_end_exclusive": 1960705900
+      },
+      {
+        "task": "click_bell",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960705900,
+        "seed_interval_end_exclusive": 1960706000
+      }
+    ],
+    "dump_bin_bigbin": [
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960706000,
+        "seed_interval_end_exclusive": 1960706100
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960706100,
+        "seed_interval_end_exclusive": 1960706200
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960706200,
+        "seed_interval_end_exclusive": 1960706300
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960706300,
+        "seed_interval_end_exclusive": 1960706400
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960706400,
+        "seed_interval_end_exclusive": 1960706500
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960706500,
+        "seed_interval_end_exclusive": 1960706600
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960706600,
+        "seed_interval_end_exclusive": 1960706700
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960706700,
+        "seed_interval_end_exclusive": 1960706800
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960706800,
+        "seed_interval_end_exclusive": 1960706900
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960706900,
+        "seed_interval_end_exclusive": 1960707000
+      }
+    ],
+    "grab_roller": [
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960707000,
+        "seed_interval_end_exclusive": 1960707100
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960707100,
+        "seed_interval_end_exclusive": 1960707200
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960707200,
+        "seed_interval_end_exclusive": 1960707300
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960707300,
+        "seed_interval_end_exclusive": 1960707400
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960707400,
+        "seed_interval_end_exclusive": 1960707500
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960707500,
+        "seed_interval_end_exclusive": 1960707600
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960707600,
+        "seed_interval_end_exclusive": 1960707700
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960707700,
+        "seed_interval_end_exclusive": 1960707800
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960707800,
+        "seed_interval_end_exclusive": 1960707900
+      },
+      {
+        "task": "grab_roller",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960707900,
+        "seed_interval_end_exclusive": 1960708000
+      }
+    ],
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960708000,
+        "seed_interval_end_exclusive": 1960708100
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960708100,
+        "seed_interval_end_exclusive": 1960708200
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960708200,
+        "seed_interval_end_exclusive": 1960708300
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960708300,
+        "seed_interval_end_exclusive": 1960708400
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960708400,
+        "seed_interval_end_exclusive": 1960708500
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960708500,
+        "seed_interval_end_exclusive": 1960708600
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960708600,
+        "seed_interval_end_exclusive": 1960708700
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960708700,
+        "seed_interval_end_exclusive": 1960708800
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960708800,
+        "seed_interval_end_exclusive": 1960708900
+      },
+      {
+        "task": "handover_block",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960708900,
+        "seed_interval_end_exclusive": 1960709000
+      }
+    ],
+    "handover_mic": [
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960709000,
+        "seed_interval_end_exclusive": 1960709100
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960709100,
+        "seed_interval_end_exclusive": 1960709200
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960709200,
+        "seed_interval_end_exclusive": 1960709300
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960709300,
+        "seed_interval_end_exclusive": 1960709400
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960709400,
+        "seed_interval_end_exclusive": 1960709500
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960709500,
+        "seed_interval_end_exclusive": 1960709600
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960709600,
+        "seed_interval_end_exclusive": 1960709700
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960709700,
+        "seed_interval_end_exclusive": 1960709800
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960709800,
+        "seed_interval_end_exclusive": 1960709900
+      },
+      {
+        "task": "handover_mic",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960709900,
+        "seed_interval_end_exclusive": 1960710000
+      }
+    ],
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960710000,
+        "seed_interval_end_exclusive": 1960710100
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960710100,
+        "seed_interval_end_exclusive": 1960710200
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960710200,
+        "seed_interval_end_exclusive": 1960710300
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960710300,
+        "seed_interval_end_exclusive": 1960710400
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960710400,
+        "seed_interval_end_exclusive": 1960710500
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960710500,
+        "seed_interval_end_exclusive": 1960710600
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960710600,
+        "seed_interval_end_exclusive": 1960710700
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960710700,
+        "seed_interval_end_exclusive": 1960710800
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960710800,
+        "seed_interval_end_exclusive": 1960710900
+      },
+      {
+        "task": "hanging_mug",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960710900,
+        "seed_interval_end_exclusive": 1960711000
+      }
+    ],
+    "lift_pot": [
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960711000,
+        "seed_interval_end_exclusive": 1960711100
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960711100,
+        "seed_interval_end_exclusive": 1960711200
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960711200,
+        "seed_interval_end_exclusive": 1960711300
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960711300,
+        "seed_interval_end_exclusive": 1960711400
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960711400,
+        "seed_interval_end_exclusive": 1960711500
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960711500,
+        "seed_interval_end_exclusive": 1960711600
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960711600,
+        "seed_interval_end_exclusive": 1960711700
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960711700,
+        "seed_interval_end_exclusive": 1960711800
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960711800,
+        "seed_interval_end_exclusive": 1960711900
+      },
+      {
+        "task": "lift_pot",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960711900,
+        "seed_interval_end_exclusive": 1960712000
+      }
+    ],
+    "move_can_pot": [
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960712000,
+        "seed_interval_end_exclusive": 1960712100
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960712100,
+        "seed_interval_end_exclusive": 1960712200
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960712200,
+        "seed_interval_end_exclusive": 1960712300
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960712300,
+        "seed_interval_end_exclusive": 1960712400
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960712400,
+        "seed_interval_end_exclusive": 1960712500
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960712500,
+        "seed_interval_end_exclusive": 1960712600
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960712600,
+        "seed_interval_end_exclusive": 1960712700
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960712700,
+        "seed_interval_end_exclusive": 1960712800
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960712800,
+        "seed_interval_end_exclusive": 1960712900
+      },
+      {
+        "task": "move_can_pot",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960712900,
+        "seed_interval_end_exclusive": 1960713000
+      }
+    ],
+    "move_pillbottle_pad": [
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960713000,
+        "seed_interval_end_exclusive": 1960713100
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960713100,
+        "seed_interval_end_exclusive": 1960713200
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960713200,
+        "seed_interval_end_exclusive": 1960713300
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960713300,
+        "seed_interval_end_exclusive": 1960713400
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960713400,
+        "seed_interval_end_exclusive": 1960713500
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960713500,
+        "seed_interval_end_exclusive": 1960713600
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960713600,
+        "seed_interval_end_exclusive": 1960713700
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960713700,
+        "seed_interval_end_exclusive": 1960713800
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960713800,
+        "seed_interval_end_exclusive": 1960713900
+      },
+      {
+        "task": "move_pillbottle_pad",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960713900,
+        "seed_interval_end_exclusive": 1960714000
+      }
+    ],
+    "move_playingcard_away": [
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960714000,
+        "seed_interval_end_exclusive": 1960714100
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960714100,
+        "seed_interval_end_exclusive": 1960714200
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960714200,
+        "seed_interval_end_exclusive": 1960714300
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960714300,
+        "seed_interval_end_exclusive": 1960714400
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960714400,
+        "seed_interval_end_exclusive": 1960714500
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960714500,
+        "seed_interval_end_exclusive": 1960714600
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960714600,
+        "seed_interval_end_exclusive": 1960714700
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960714700,
+        "seed_interval_end_exclusive": 1960714800
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960714800,
+        "seed_interval_end_exclusive": 1960714900
+      },
+      {
+        "task": "move_playingcard_away",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960714900,
+        "seed_interval_end_exclusive": 1960715000
+      }
+    ],
+    "move_stapler_pad": [
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960715000,
+        "seed_interval_end_exclusive": 1960715100
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960715100,
+        "seed_interval_end_exclusive": 1960715200
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960715200,
+        "seed_interval_end_exclusive": 1960715300
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960715300,
+        "seed_interval_end_exclusive": 1960715400
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960715400,
+        "seed_interval_end_exclusive": 1960715500
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960715500,
+        "seed_interval_end_exclusive": 1960715600
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960715600,
+        "seed_interval_end_exclusive": 1960715700
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960715700,
+        "seed_interval_end_exclusive": 1960715800
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960715800,
+        "seed_interval_end_exclusive": 1960715900
+      },
+      {
+        "task": "move_stapler_pad",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960715900,
+        "seed_interval_end_exclusive": 1960716000
+      }
+    ],
+    "open_laptop": [
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960716000,
+        "seed_interval_end_exclusive": 1960716100
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960716100,
+        "seed_interval_end_exclusive": 1960716200
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960716200,
+        "seed_interval_end_exclusive": 1960716300
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960716300,
+        "seed_interval_end_exclusive": 1960716400
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960716400,
+        "seed_interval_end_exclusive": 1960716500
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960716500,
+        "seed_interval_end_exclusive": 1960716600
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960716600,
+        "seed_interval_end_exclusive": 1960716700
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960716700,
+        "seed_interval_end_exclusive": 1960716800
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960716800,
+        "seed_interval_end_exclusive": 1960716900
+      },
+      {
+        "task": "open_laptop",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960716900,
+        "seed_interval_end_exclusive": 1960717000
+      }
+    ],
+    "open_microwave": [
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960717000,
+        "seed_interval_end_exclusive": 1960717100
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960717100,
+        "seed_interval_end_exclusive": 1960717200
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960717200,
+        "seed_interval_end_exclusive": 1960717300
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960717300,
+        "seed_interval_end_exclusive": 1960717400
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960717400,
+        "seed_interval_end_exclusive": 1960717500
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960717500,
+        "seed_interval_end_exclusive": 1960717600
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960717600,
+        "seed_interval_end_exclusive": 1960717700
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960717700,
+        "seed_interval_end_exclusive": 1960717800
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960717800,
+        "seed_interval_end_exclusive": 1960717900
+      },
+      {
+        "task": "open_microwave",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960717900,
+        "seed_interval_end_exclusive": 1960718000
+      }
+    ],
+    "pick_diverse_bottles": [
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960718000,
+        "seed_interval_end_exclusive": 1960718100
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960718100,
+        "seed_interval_end_exclusive": 1960718200
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960718200,
+        "seed_interval_end_exclusive": 1960718300
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960718300,
+        "seed_interval_end_exclusive": 1960718400
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960718400,
+        "seed_interval_end_exclusive": 1960718500
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960718500,
+        "seed_interval_end_exclusive": 1960718600
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960718600,
+        "seed_interval_end_exclusive": 1960718700
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960718700,
+        "seed_interval_end_exclusive": 1960718800
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960718800,
+        "seed_interval_end_exclusive": 1960718900
+      },
+      {
+        "task": "pick_diverse_bottles",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960718900,
+        "seed_interval_end_exclusive": 1960719000
+      }
+    ],
+    "pick_dual_bottles": [
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960719000,
+        "seed_interval_end_exclusive": 1960719100
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960719100,
+        "seed_interval_end_exclusive": 1960719200
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960719200,
+        "seed_interval_end_exclusive": 1960719300
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960719300,
+        "seed_interval_end_exclusive": 1960719400
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960719400,
+        "seed_interval_end_exclusive": 1960719500
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960719500,
+        "seed_interval_end_exclusive": 1960719600
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960719600,
+        "seed_interval_end_exclusive": 1960719700
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960719700,
+        "seed_interval_end_exclusive": 1960719800
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960719800,
+        "seed_interval_end_exclusive": 1960719900
+      },
+      {
+        "task": "pick_dual_bottles",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960719900,
+        "seed_interval_end_exclusive": 1960720000
+      }
+    ],
+    "place_a2b_left": [
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960720000,
+        "seed_interval_end_exclusive": 1960720100
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960720100,
+        "seed_interval_end_exclusive": 1960720200
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960720200,
+        "seed_interval_end_exclusive": 1960720300
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960720300,
+        "seed_interval_end_exclusive": 1960720400
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960720400,
+        "seed_interval_end_exclusive": 1960720500
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960720500,
+        "seed_interval_end_exclusive": 1960720600
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960720600,
+        "seed_interval_end_exclusive": 1960720700
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960720700,
+        "seed_interval_end_exclusive": 1960720800
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960720800,
+        "seed_interval_end_exclusive": 1960720900
+      },
+      {
+        "task": "place_a2b_left",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960720900,
+        "seed_interval_end_exclusive": 1960721000
+      }
+    ],
+    "place_a2b_right": [
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960721000,
+        "seed_interval_end_exclusive": 1960721100
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960721100,
+        "seed_interval_end_exclusive": 1960721200
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960721200,
+        "seed_interval_end_exclusive": 1960721300
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960721300,
+        "seed_interval_end_exclusive": 1960721400
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960721400,
+        "seed_interval_end_exclusive": 1960721500
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960721500,
+        "seed_interval_end_exclusive": 1960721600
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960721600,
+        "seed_interval_end_exclusive": 1960721700
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960721700,
+        "seed_interval_end_exclusive": 1960721800
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960721800,
+        "seed_interval_end_exclusive": 1960721900
+      },
+      {
+        "task": "place_a2b_right",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960721900,
+        "seed_interval_end_exclusive": 1960722000
+      }
+    ],
+    "place_bread_basket": [
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960722000,
+        "seed_interval_end_exclusive": 1960722100
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960722100,
+        "seed_interval_end_exclusive": 1960722200
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960722200,
+        "seed_interval_end_exclusive": 1960722300
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960722300,
+        "seed_interval_end_exclusive": 1960722400
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960722400,
+        "seed_interval_end_exclusive": 1960722500
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960722500,
+        "seed_interval_end_exclusive": 1960722600
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960722600,
+        "seed_interval_end_exclusive": 1960722700
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960722700,
+        "seed_interval_end_exclusive": 1960722800
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960722800,
+        "seed_interval_end_exclusive": 1960722900
+      },
+      {
+        "task": "place_bread_basket",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960722900,
+        "seed_interval_end_exclusive": 1960723000
+      }
+    ],
+    "place_bread_skillet": [
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960723000,
+        "seed_interval_end_exclusive": 1960723100
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960723100,
+        "seed_interval_end_exclusive": 1960723200
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960723200,
+        "seed_interval_end_exclusive": 1960723300
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960723300,
+        "seed_interval_end_exclusive": 1960723400
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960723400,
+        "seed_interval_end_exclusive": 1960723500
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960723500,
+        "seed_interval_end_exclusive": 1960723600
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960723600,
+        "seed_interval_end_exclusive": 1960723700
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960723700,
+        "seed_interval_end_exclusive": 1960723800
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960723800,
+        "seed_interval_end_exclusive": 1960723900
+      },
+      {
+        "task": "place_bread_skillet",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960723900,
+        "seed_interval_end_exclusive": 1960724000
+      }
+    ],
+    "place_burger_fries": [
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960724000,
+        "seed_interval_end_exclusive": 1960724100
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960724100,
+        "seed_interval_end_exclusive": 1960724200
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960724200,
+        "seed_interval_end_exclusive": 1960724300
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960724300,
+        "seed_interval_end_exclusive": 1960724400
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960724400,
+        "seed_interval_end_exclusive": 1960724500
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960724500,
+        "seed_interval_end_exclusive": 1960724600
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960724600,
+        "seed_interval_end_exclusive": 1960724700
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960724700,
+        "seed_interval_end_exclusive": 1960724800
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960724800,
+        "seed_interval_end_exclusive": 1960724900
+      },
+      {
+        "task": "place_burger_fries",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960724900,
+        "seed_interval_end_exclusive": 1960725000
+      }
+    ],
+    "place_can_basket": [
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960725000,
+        "seed_interval_end_exclusive": 1960725100
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960725100,
+        "seed_interval_end_exclusive": 1960725200
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960725200,
+        "seed_interval_end_exclusive": 1960725300
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960725300,
+        "seed_interval_end_exclusive": 1960725400
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960725400,
+        "seed_interval_end_exclusive": 1960725500
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960725500,
+        "seed_interval_end_exclusive": 1960725600
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960725600,
+        "seed_interval_end_exclusive": 1960725700
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960725700,
+        "seed_interval_end_exclusive": 1960725800
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960725800,
+        "seed_interval_end_exclusive": 1960725900
+      },
+      {
+        "task": "place_can_basket",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960725900,
+        "seed_interval_end_exclusive": 1960726000
+      }
+    ],
+    "place_cans_plasticbox": [
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960726000,
+        "seed_interval_end_exclusive": 1960726100
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960726100,
+        "seed_interval_end_exclusive": 1960726200
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960726200,
+        "seed_interval_end_exclusive": 1960726300
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960726300,
+        "seed_interval_end_exclusive": 1960726400
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960726400,
+        "seed_interval_end_exclusive": 1960726500
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960726500,
+        "seed_interval_end_exclusive": 1960726600
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960726600,
+        "seed_interval_end_exclusive": 1960726700
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960726700,
+        "seed_interval_end_exclusive": 1960726800
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960726800,
+        "seed_interval_end_exclusive": 1960726900
+      },
+      {
+        "task": "place_cans_plasticbox",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960726900,
+        "seed_interval_end_exclusive": 1960727000
+      }
+    ],
+    "place_container_plate": [
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960727000,
+        "seed_interval_end_exclusive": 1960727100
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960727100,
+        "seed_interval_end_exclusive": 1960727200
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960727200,
+        "seed_interval_end_exclusive": 1960727300
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960727300,
+        "seed_interval_end_exclusive": 1960727400
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960727400,
+        "seed_interval_end_exclusive": 1960727500
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960727500,
+        "seed_interval_end_exclusive": 1960727600
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960727600,
+        "seed_interval_end_exclusive": 1960727700
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960727700,
+        "seed_interval_end_exclusive": 1960727800
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960727800,
+        "seed_interval_end_exclusive": 1960727900
+      },
+      {
+        "task": "place_container_plate",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960727900,
+        "seed_interval_end_exclusive": 1960728000
+      }
+    ],
+    "place_dual_shoes": [
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960728000,
+        "seed_interval_end_exclusive": 1960728100
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960728100,
+        "seed_interval_end_exclusive": 1960728200
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960728200,
+        "seed_interval_end_exclusive": 1960728300
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960728300,
+        "seed_interval_end_exclusive": 1960728400
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960728400,
+        "seed_interval_end_exclusive": 1960728500
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960728500,
+        "seed_interval_end_exclusive": 1960728600
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960728600,
+        "seed_interval_end_exclusive": 1960728700
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960728700,
+        "seed_interval_end_exclusive": 1960728800
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960728800,
+        "seed_interval_end_exclusive": 1960728900
+      },
+      {
+        "task": "place_dual_shoes",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960728900,
+        "seed_interval_end_exclusive": 1960729000
+      }
+    ],
+    "place_empty_cup": [
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960729000,
+        "seed_interval_end_exclusive": 1960729100
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960729100,
+        "seed_interval_end_exclusive": 1960729200
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960729200,
+        "seed_interval_end_exclusive": 1960729300
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960729300,
+        "seed_interval_end_exclusive": 1960729400
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960729400,
+        "seed_interval_end_exclusive": 1960729500
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960729500,
+        "seed_interval_end_exclusive": 1960729600
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960729600,
+        "seed_interval_end_exclusive": 1960729700
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960729700,
+        "seed_interval_end_exclusive": 1960729800
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960729800,
+        "seed_interval_end_exclusive": 1960729900
+      },
+      {
+        "task": "place_empty_cup",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960729900,
+        "seed_interval_end_exclusive": 1960730000
+      }
+    ],
+    "place_fan": [
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960730000,
+        "seed_interval_end_exclusive": 1960730100
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960730100,
+        "seed_interval_end_exclusive": 1960730200
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960730200,
+        "seed_interval_end_exclusive": 1960730300
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960730300,
+        "seed_interval_end_exclusive": 1960730400
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960730400,
+        "seed_interval_end_exclusive": 1960730500
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960730500,
+        "seed_interval_end_exclusive": 1960730600
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960730600,
+        "seed_interval_end_exclusive": 1960730700
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960730700,
+        "seed_interval_end_exclusive": 1960730800
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960730800,
+        "seed_interval_end_exclusive": 1960730900
+      },
+      {
+        "task": "place_fan",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960730900,
+        "seed_interval_end_exclusive": 1960731000
+      }
+    ],
+    "place_mouse_pad": [
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960731000,
+        "seed_interval_end_exclusive": 1960731100
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960731100,
+        "seed_interval_end_exclusive": 1960731200
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960731200,
+        "seed_interval_end_exclusive": 1960731300
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960731300,
+        "seed_interval_end_exclusive": 1960731400
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960731400,
+        "seed_interval_end_exclusive": 1960731500
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960731500,
+        "seed_interval_end_exclusive": 1960731600
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960731600,
+        "seed_interval_end_exclusive": 1960731700
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960731700,
+        "seed_interval_end_exclusive": 1960731800
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960731800,
+        "seed_interval_end_exclusive": 1960731900
+      },
+      {
+        "task": "place_mouse_pad",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960731900,
+        "seed_interval_end_exclusive": 1960732000
+      }
+    ],
+    "place_object_basket": [
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960732000,
+        "seed_interval_end_exclusive": 1960732100
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960732100,
+        "seed_interval_end_exclusive": 1960732200
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960732200,
+        "seed_interval_end_exclusive": 1960732300
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960732300,
+        "seed_interval_end_exclusive": 1960732400
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960732400,
+        "seed_interval_end_exclusive": 1960732500
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960732500,
+        "seed_interval_end_exclusive": 1960732600
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960732600,
+        "seed_interval_end_exclusive": 1960732700
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960732700,
+        "seed_interval_end_exclusive": 1960732800
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960732800,
+        "seed_interval_end_exclusive": 1960732900
+      },
+      {
+        "task": "place_object_basket",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960732900,
+        "seed_interval_end_exclusive": 1960733000
+      }
+    ],
+    "place_object_scale": [
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960733000,
+        "seed_interval_end_exclusive": 1960733100
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960733100,
+        "seed_interval_end_exclusive": 1960733200
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960733200,
+        "seed_interval_end_exclusive": 1960733300
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960733300,
+        "seed_interval_end_exclusive": 1960733400
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960733400,
+        "seed_interval_end_exclusive": 1960733500
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960733500,
+        "seed_interval_end_exclusive": 1960733600
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960733600,
+        "seed_interval_end_exclusive": 1960733700
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960733700,
+        "seed_interval_end_exclusive": 1960733800
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960733800,
+        "seed_interval_end_exclusive": 1960733900
+      },
+      {
+        "task": "place_object_scale",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960733900,
+        "seed_interval_end_exclusive": 1960734000
+      }
+    ],
+    "place_object_stand": [
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960734000,
+        "seed_interval_end_exclusive": 1960734100
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960734100,
+        "seed_interval_end_exclusive": 1960734200
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960734200,
+        "seed_interval_end_exclusive": 1960734300
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960734300,
+        "seed_interval_end_exclusive": 1960734400
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960734400,
+        "seed_interval_end_exclusive": 1960734500
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960734500,
+        "seed_interval_end_exclusive": 1960734600
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960734600,
+        "seed_interval_end_exclusive": 1960734700
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960734700,
+        "seed_interval_end_exclusive": 1960734800
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960734800,
+        "seed_interval_end_exclusive": 1960734900
+      },
+      {
+        "task": "place_object_stand",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960734900,
+        "seed_interval_end_exclusive": 1960735000
+      }
+    ],
+    "place_phone_stand": [
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960735000,
+        "seed_interval_end_exclusive": 1960735100
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960735100,
+        "seed_interval_end_exclusive": 1960735200
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960735200,
+        "seed_interval_end_exclusive": 1960735300
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960735300,
+        "seed_interval_end_exclusive": 1960735400
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960735400,
+        "seed_interval_end_exclusive": 1960735500
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960735500,
+        "seed_interval_end_exclusive": 1960735600
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960735600,
+        "seed_interval_end_exclusive": 1960735700
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960735700,
+        "seed_interval_end_exclusive": 1960735800
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960735800,
+        "seed_interval_end_exclusive": 1960735900
+      },
+      {
+        "task": "place_phone_stand",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960735900,
+        "seed_interval_end_exclusive": 1960736000
+      }
+    ],
+    "place_shoe": [
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960736000,
+        "seed_interval_end_exclusive": 1960736100
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960736100,
+        "seed_interval_end_exclusive": 1960736200
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960736200,
+        "seed_interval_end_exclusive": 1960736300
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960736300,
+        "seed_interval_end_exclusive": 1960736400
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960736400,
+        "seed_interval_end_exclusive": 1960736500
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960736500,
+        "seed_interval_end_exclusive": 1960736600
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960736600,
+        "seed_interval_end_exclusive": 1960736700
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960736700,
+        "seed_interval_end_exclusive": 1960736800
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960736800,
+        "seed_interval_end_exclusive": 1960736900
+      },
+      {
+        "task": "place_shoe",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960736900,
+        "seed_interval_end_exclusive": 1960737000
+      }
+    ],
+    "press_stapler": [
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960737000,
+        "seed_interval_end_exclusive": 1960737100
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960737100,
+        "seed_interval_end_exclusive": 1960737200
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960737200,
+        "seed_interval_end_exclusive": 1960737300
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960737300,
+        "seed_interval_end_exclusive": 1960737400
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960737400,
+        "seed_interval_end_exclusive": 1960737500
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960737500,
+        "seed_interval_end_exclusive": 1960737600
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960737600,
+        "seed_interval_end_exclusive": 1960737700
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960737700,
+        "seed_interval_end_exclusive": 1960737800
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960737800,
+        "seed_interval_end_exclusive": 1960737900
+      },
+      {
+        "task": "press_stapler",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960737900,
+        "seed_interval_end_exclusive": 1960738000
+      }
+    ],
+    "put_bottles_dustbin": [
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960738000,
+        "seed_interval_end_exclusive": 1960738100
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960738100,
+        "seed_interval_end_exclusive": 1960738200
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960738200,
+        "seed_interval_end_exclusive": 1960738300
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960738300,
+        "seed_interval_end_exclusive": 1960738400
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960738400,
+        "seed_interval_end_exclusive": 1960738500
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960738500,
+        "seed_interval_end_exclusive": 1960738600
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960738600,
+        "seed_interval_end_exclusive": 1960738700
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960738700,
+        "seed_interval_end_exclusive": 1960738800
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960738800,
+        "seed_interval_end_exclusive": 1960738900
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960738900,
+        "seed_interval_end_exclusive": 1960739000
+      }
+    ],
+    "put_object_cabinet": [
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960739000,
+        "seed_interval_end_exclusive": 1960739100
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960739100,
+        "seed_interval_end_exclusive": 1960739200
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960739200,
+        "seed_interval_end_exclusive": 1960739300
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960739300,
+        "seed_interval_end_exclusive": 1960739400
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960739400,
+        "seed_interval_end_exclusive": 1960739500
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960739500,
+        "seed_interval_end_exclusive": 1960739600
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960739600,
+        "seed_interval_end_exclusive": 1960739700
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960739700,
+        "seed_interval_end_exclusive": 1960739800
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960739800,
+        "seed_interval_end_exclusive": 1960739900
+      },
+      {
+        "task": "put_object_cabinet",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960739900,
+        "seed_interval_end_exclusive": 1960740000
+      }
+    ],
+    "rotate_qrcode": [
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960740000,
+        "seed_interval_end_exclusive": 1960740100
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960740100,
+        "seed_interval_end_exclusive": 1960740200
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960740200,
+        "seed_interval_end_exclusive": 1960740300
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960740300,
+        "seed_interval_end_exclusive": 1960740400
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960740400,
+        "seed_interval_end_exclusive": 1960740500
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960740500,
+        "seed_interval_end_exclusive": 1960740600
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960740600,
+        "seed_interval_end_exclusive": 1960740700
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960740700,
+        "seed_interval_end_exclusive": 1960740800
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960740800,
+        "seed_interval_end_exclusive": 1960740900
+      },
+      {
+        "task": "rotate_qrcode",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960740900,
+        "seed_interval_end_exclusive": 1960741000
+      }
+    ],
+    "scan_object": [
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960741000,
+        "seed_interval_end_exclusive": 1960741100
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960741100,
+        "seed_interval_end_exclusive": 1960741200
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960741200,
+        "seed_interval_end_exclusive": 1960741300
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960741300,
+        "seed_interval_end_exclusive": 1960741400
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960741400,
+        "seed_interval_end_exclusive": 1960741500
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960741500,
+        "seed_interval_end_exclusive": 1960741600
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960741600,
+        "seed_interval_end_exclusive": 1960741700
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960741700,
+        "seed_interval_end_exclusive": 1960741800
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960741800,
+        "seed_interval_end_exclusive": 1960741900
+      },
+      {
+        "task": "scan_object",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960741900,
+        "seed_interval_end_exclusive": 1960742000
+      }
+    ],
+    "shake_bottle": [
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960742000,
+        "seed_interval_end_exclusive": 1960742100
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960742100,
+        "seed_interval_end_exclusive": 1960742200
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960742200,
+        "seed_interval_end_exclusive": 1960742300
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960742300,
+        "seed_interval_end_exclusive": 1960742400
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960742400,
+        "seed_interval_end_exclusive": 1960742500
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960742500,
+        "seed_interval_end_exclusive": 1960742600
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960742600,
+        "seed_interval_end_exclusive": 1960742700
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960742700,
+        "seed_interval_end_exclusive": 1960742800
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960742800,
+        "seed_interval_end_exclusive": 1960742900
+      },
+      {
+        "task": "shake_bottle",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960742900,
+        "seed_interval_end_exclusive": 1960743000
+      }
+    ],
+    "shake_bottle_horizontally": [
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960743000,
+        "seed_interval_end_exclusive": 1960743100
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960743100,
+        "seed_interval_end_exclusive": 1960743200
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960743200,
+        "seed_interval_end_exclusive": 1960743300
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960743300,
+        "seed_interval_end_exclusive": 1960743400
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960743400,
+        "seed_interval_end_exclusive": 1960743500
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960743500,
+        "seed_interval_end_exclusive": 1960743600
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960743600,
+        "seed_interval_end_exclusive": 1960743700
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960743700,
+        "seed_interval_end_exclusive": 1960743800
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960743800,
+        "seed_interval_end_exclusive": 1960743900
+      },
+      {
+        "task": "shake_bottle_horizontally",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960743900,
+        "seed_interval_end_exclusive": 1960744000
+      }
+    ],
+    "stack_blocks_three": [
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960744000,
+        "seed_interval_end_exclusive": 1960744100
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960744100,
+        "seed_interval_end_exclusive": 1960744200
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960744200,
+        "seed_interval_end_exclusive": 1960744300
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960744300,
+        "seed_interval_end_exclusive": 1960744400
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960744400,
+        "seed_interval_end_exclusive": 1960744500
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960744500,
+        "seed_interval_end_exclusive": 1960744600
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960744600,
+        "seed_interval_end_exclusive": 1960744700
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960744700,
+        "seed_interval_end_exclusive": 1960744800
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960744800,
+        "seed_interval_end_exclusive": 1960744900
+      },
+      {
+        "task": "stack_blocks_three",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960744900,
+        "seed_interval_end_exclusive": 1960745000
+      }
+    ],
+    "stack_blocks_two": [
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960745000,
+        "seed_interval_end_exclusive": 1960745100
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960745100,
+        "seed_interval_end_exclusive": 1960745200
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960745200,
+        "seed_interval_end_exclusive": 1960745300
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960745300,
+        "seed_interval_end_exclusive": 1960745400
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960745400,
+        "seed_interval_end_exclusive": 1960745500
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960745500,
+        "seed_interval_end_exclusive": 1960745600
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960745600,
+        "seed_interval_end_exclusive": 1960745700
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960745700,
+        "seed_interval_end_exclusive": 1960745800
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960745800,
+        "seed_interval_end_exclusive": 1960745900
+      },
+      {
+        "task": "stack_blocks_two",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960745900,
+        "seed_interval_end_exclusive": 1960746000
+      }
+    ],
+    "stack_bowls_three": [
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960746000,
+        "seed_interval_end_exclusive": 1960746100
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960746100,
+        "seed_interval_end_exclusive": 1960746200
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960746200,
+        "seed_interval_end_exclusive": 1960746300
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960746300,
+        "seed_interval_end_exclusive": 1960746400
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960746400,
+        "seed_interval_end_exclusive": 1960746500
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960746500,
+        "seed_interval_end_exclusive": 1960746600
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960746600,
+        "seed_interval_end_exclusive": 1960746700
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960746700,
+        "seed_interval_end_exclusive": 1960746800
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960746800,
+        "seed_interval_end_exclusive": 1960746900
+      },
+      {
+        "task": "stack_bowls_three",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960746900,
+        "seed_interval_end_exclusive": 1960747000
+      }
+    ],
+    "stack_bowls_two": [
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960747000,
+        "seed_interval_end_exclusive": 1960747100
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960747100,
+        "seed_interval_end_exclusive": 1960747200
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960747200,
+        "seed_interval_end_exclusive": 1960747300
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960747300,
+        "seed_interval_end_exclusive": 1960747400
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960747400,
+        "seed_interval_end_exclusive": 1960747500
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960747500,
+        "seed_interval_end_exclusive": 1960747600
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960747600,
+        "seed_interval_end_exclusive": 1960747700
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960747700,
+        "seed_interval_end_exclusive": 1960747800
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960747800,
+        "seed_interval_end_exclusive": 1960747900
+      },
+      {
+        "task": "stack_bowls_two",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960747900,
+        "seed_interval_end_exclusive": 1960748000
+      }
+    ],
+    "stamp_seal": [
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960748000,
+        "seed_interval_end_exclusive": 1960748100
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960748100,
+        "seed_interval_end_exclusive": 1960748200
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960748200,
+        "seed_interval_end_exclusive": 1960748300
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960748300,
+        "seed_interval_end_exclusive": 1960748400
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960748400,
+        "seed_interval_end_exclusive": 1960748500
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960748500,
+        "seed_interval_end_exclusive": 1960748600
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960748600,
+        "seed_interval_end_exclusive": 1960748700
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960748700,
+        "seed_interval_end_exclusive": 1960748800
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960748800,
+        "seed_interval_end_exclusive": 1960748900
+      },
+      {
+        "task": "stamp_seal",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960748900,
+        "seed_interval_end_exclusive": 1960749000
+      }
+    ],
+    "turn_switch": [
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 0,
+        "scene_id": 0,
+        "seed_interval_start": 1960749000,
+        "seed_interval_end_exclusive": 1960749100
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 1,
+        "scene_id": 1,
+        "seed_interval_start": 1960749100,
+        "seed_interval_end_exclusive": 1960749200
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 2,
+        "scene_id": 2,
+        "seed_interval_start": 1960749200,
+        "seed_interval_end_exclusive": 1960749300
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 3,
+        "scene_id": 3,
+        "seed_interval_start": 1960749300,
+        "seed_interval_end_exclusive": 1960749400
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 4,
+        "scene_id": 4,
+        "seed_interval_start": 1960749400,
+        "seed_interval_end_exclusive": 1960749500
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 5,
+        "scene_id": 5,
+        "seed_interval_start": 1960749500,
+        "seed_interval_end_exclusive": 1960749600
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 6,
+        "scene_id": 6,
+        "seed_interval_start": 1960749600,
+        "seed_interval_end_exclusive": 1960749700
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 7,
+        "scene_id": 7,
+        "seed_interval_start": 1960749700,
+        "seed_interval_end_exclusive": 1960749800
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 8,
+        "scene_id": 8,
+        "seed_interval_start": 1960749800,
+        "seed_interval_end_exclusive": 1960749900
+      },
+      {
+        "task": "turn_switch",
+        "arm": "author_terminal",
+        "case_id": 9,
+        "scene_id": 9,
+        "seed_interval_start": 1960749900,
+        "seed_interval_end_exclusive": 1960750000
+      }
+    ]
+  }
+}

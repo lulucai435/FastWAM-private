@@ -1,0 +1,25 @@
+{
+  "objective": "Test signed world-content budget responses with equal actual V perturbation strength",
+  "n_states": 12,
+  "development_counts": {
+    "rescue": 2,
+    "harm": 6,
+    "tie": 4
+  },
+  "source_experiment": "rescue_signal_intervention_probe_20261113_v1",
+  "fixed_regions": true,
+  "additional_simulator_rollouts": 0,
+  "full_budget_suffixes": 0,
+  "common_prefix_full_blocks": 33,
+  "dose_levels": [
+    0.5,
+    1.0
+  ],
+  "dose_definition": "Within each state and budget layer separately: base target L2=0.8*minimum full replacement L2 over all unique regions; match actual native-bf16 delta L2 using alpha in [0,1]",
+  "dose_valid_relative_tolerance": 0.05,
+  "region_controls": "Reuse all nine slots and region/ring indices from prior experiment, no outcome-based reselection",
+  "no_op": "Native baseline versus replacing selected V with identical current values must be bitwise exact",
+  "primary_contrast": "I=(intervened165-native165)-(intervened97-native97); lost=-dot(I,D)/dot(D,D), D=native165-native97; compare target-minus-matched-random within state",
+  "limit": "Layer7/29 doses matched within layers, not across; early action mechanism, not final benefit",
+  "max_gpu_seconds": 1200
+}

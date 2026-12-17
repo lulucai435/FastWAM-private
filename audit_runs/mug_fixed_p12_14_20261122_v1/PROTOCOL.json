@@ -1,0 +1,18 @@
+{
+  "experiment": "mug_fixed_p12_14_20261122_v1",
+  "tasks": [
+    "hanging_mug"
+  ],
+  "phases": [
+    "interventions"
+  ],
+  "task_seed_starts": {
+    "hanging_mug": 4300003
+  },
+  "maximum_rollouts": 4,
+  "new_rollouts": 3,
+  "reused_rollouts": 1,
+  "policy": "plans12-14=165,otherwise97",
+  "stopping": "Run all3missing scenes regardless of outcomes; no window changes",
+  "interpretation": "Selected failed development scenes; scene2 is the discovery case and is not independent confirmation. Remaining3 assess same-window transfer across initial scenes. No overall SR claim."
+}

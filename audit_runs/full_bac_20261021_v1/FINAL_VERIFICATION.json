@@ -1,0 +1,39 @@
+{
+  "verified_at": "2026-10-21T12:11:19.700918+00:00",
+  "job": "pt-weanpp56",
+  "platform_state": "SUCCEEDED",
+  "status": "PASS",
+  "stages": 7,
+  "wall_samples": 900,
+  "action_samples": 360,
+  "native_bitwise_states": 36,
+  "chosen": "bac_m7_k5",
+  "plan": {
+    "updates_before_bua": 7,
+    "top_k": 5,
+    "selected_blocks": [
+      0,
+      2,
+      4,
+      5,
+      81
+    ],
+    "selected_names": [
+      "0.joint_attention",
+      "0.ffn",
+      "1.context_attention",
+      "1.ffn",
+      "27.joint_attention"
+    ],
+    "skipped_submodule_calls": 264,
+    "total_submodule_calls": 900,
+    "skipped_by_kind": {
+      "joint_attention": 88,
+      "context_attention": 88,
+      "ffn": 88
+    },
+    "updates_added_by_bua": 6
+  },
+  "manifest_sha256": "6a103e4d8166ee14e3808bc65d918a4dc93e65e6bee1f164a1665456a557d984",
+  "sr_measured": false
+}

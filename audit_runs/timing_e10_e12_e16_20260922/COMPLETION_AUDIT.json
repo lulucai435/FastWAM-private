@@ -1,0 +1,31 @@
+{
+  "objective_file": "/data/codex-persistent/home/attachments/2b781219-1da7-4114-af7c-709f159c8773/pasted-text-1.txt",
+  "completion_scope": "Timing implications of the existing matched E10/E12/E16 runs; no new scientific experiment or adaptive controller",
+  "requirements": [
+    {"requirement": "Inspect existing runs first", "status": "satisfied", "evidence": "RECOVERED.json identifies and hashes raw episodes and historical task timers; frozen evaluator only logs mixed task-level duration."},
+    {"requirement": "Matched 36 episodes, SR and planner calls", "status": "satisfied", "evidence": "RESULT_RECHECK.json verifies all 108 matched records and exact initial-state equality; E10 ep3 excluded."},
+    {"requirement": "Calls per episode and normal Action NFE", "status": "satisfied", "evidence": "RECOVERED.json: 558/472/408 calls, 5580/4720/4080 normal NFE; baseline actual-NFE fields checked."},
+    {"requirement": "Historical normal model, environment and rollout times if available", "status": "satisfied_with_unavailability_disclosed", "evidence": "Only contaminated task-level timers exist; RESULTS.md reports unavailable, SUMMARY.json preserves nulls and separately labels standardized estimates."},
+    {"requirement": "One compact main comparison table", "status": "satisfied", "evidence": "RESULTS.md, Matched 36-episode comparison."},
+    {"requirement": "Quantify E12/E16 reductions without calling theory a measurement", "status": "satisfied", "evidence": "15.41%/26.88% measured calls and NFE; 7.17/12.55 seconds benchmark-estimated planning savings; historical wall-clock reduction explicitly unavailable."},
+    {"requirement": "Video prefill, Action N10, VAE/misc and total planning latency", "status": "satisfied", "evidence": "Raw RESULT.json has 40 normal total samples and 20 component passes; SUMMARY.json and RESULTS.md separate instrumented components from normal totals and include uncached text encoding."},
+    {"requirement": "Environment wall time for 2 and 6 actions", "status": "satisfied", "evidence": "20 measured fixed-action fragments; raw per-step sums independently verified; OSMesa rendering included, warm-up excluded."},
+    {"requirement": "Both latency-headroom ratios and interpretation", "status": "satisfied", "evidence": "Mean ratios 0.335/0.111; per-suite and median checks in SUMMARY.json; RESULTS.md limits inference to simulator headroom in principle."},
+    {"requirement": "Single-seed probe cost and probe/plan ratio", "status": "satisfied", "evidence": "20 RGB and 20 VAE-feature samples with one seed-0 Video forward each, exact causal decode/residual helpers; ratios 0.879/1.281. Component timings also recorded."},
+    {"requirement": "Exclude four-seed audits and offline processing from normal controller", "status": "satisfied", "evidence": "Frozen benchmark disables all audit modes; standalone single-seed probe helper only. Offline decode/features included only in explicitly hypothetical online-probe path."},
+    {"requirement": "Correct CUDA synchronization", "status": "satisfied", "evidence": "Frozen measured() synchronizes before and after call; component timing is a separate pass; CPU tests verify ordering."},
+    {"requirement": "Separate compile/warmup and provide mean/median", "status": "satisfied", "evidence": "12 normal warm-up samples excluded; 103.17-second model load and 86.38-second first call separately reported; summaries include mean, median, P25/P75."},
+    {"requirement": "No full episode reruns, training, sigma/NFE changes or adaptive reuse", "status": "satisfied", "evidence": "Frozen benchmark only replays four fixed inputs and short action fragments; H32/N10/sigma1/shift5; logged-action RMSE exactly zero for all four states; 213 source files unchanged."},
+    {"requirement": "Finite authorized resource usage and real completion", "status": "satisfied", "evidence": "AUTHORIZATION.md, frozen run.sh timeout1800, JOB_STATUS.json SUCCEEDED with zero retries, actual H100 runtime recorded. No replacement submitted."},
+    {"requirement": "Compact English deliverable", "status": "satisfied", "evidence": "RESULTS.md contains the full comparison, timing breakdown, headroom, probe cost and limitations; raw data/verification linked."}
+  ],
+  "limitations_not_hidden": [
+    "Historical clean inference/env/rollout durations cannot be recovered from mixed aggregate timers.",
+    "Four frozen states are not all historical states; count-times-latency estimates are not measured historical speedups.",
+    "Component instrumentation adds synchronization; it is not the uninstrumented end-to-end total.",
+    "Small cache-export incremental cost is not statistically resolved by sequential measurements.",
+    "Simulator timing headroom does not prove asynchronous control quality or real-robot performance.",
+    "Completed-job console log retrieval expired; direct runtime samples, hashes and platform status verified instead."
+  ],
+  "required_work_remaining": []
+}

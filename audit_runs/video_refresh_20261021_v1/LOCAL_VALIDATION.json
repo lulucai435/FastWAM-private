@@ -1,0 +1,23 @@
+{
+  "ast": "pass",
+  "shell_syntax": "pass",
+  "unit_tests": "test_damped (__main__.PolicyTests) ... ok\ntest_episode_reset (__main__.PolicyTests) ... ok\ntest_future_inputs_never_used_on_skips (__main__.PolicyTests) ... ok\ntest_invalid_options (__main__.PolicyTests) ... ok\ntest_linear_uses_true_refreshes_only (__main__.PolicyTests) ... ok\ntest_refresh_schedule_counts (__main__.PolicyTests) ... ok\ntest_text_cache_keys (__main__.PolicyTests) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.016s\n\nOK\n",
+  "cohort_policy_counts": {
+    "1": {
+      "fresh": 409,
+      "reused": 0
+    },
+    "2": {
+      "fresh": 219,
+      "reused": 190
+    },
+    "3": {
+      "fresh": 153,
+      "reused": 256
+    },
+    "4": {
+      "fresh": 119,
+      "reused": 290
+    }
+  }
+}

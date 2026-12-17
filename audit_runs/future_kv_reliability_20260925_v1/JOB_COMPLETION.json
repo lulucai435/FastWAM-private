@@ -1,0 +1,15 @@
+{
+  "job_id": "pt-c4qgw3xw",
+  "state": "SUCCEEDED",
+  "source": "read-only SCO describe after the user's completion notification",
+  "start_time": "2026-09-25T07:00:56Z",
+  "complete_time": "2026-09-25T07:41:43Z",
+  "worker_runtime_seconds": 2447,
+  "current_retries": 0,
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "gpu_source": "runtime.json and worker startup logs",
+  "production_source_sha256": "ca66b3052f13c28c27f9636d00da2dbaa84dae3ed9500df9cdf32be48b52eed3",
+  "harness_content_sha256": "cd3b91a9e44b94c41fb442f6ec57ffe6fa7248c49684d11f4e43f7deae7d137a",
+  "harness_manifest_file_sha256": "f893192e62ba70557a5e8b81f08d1be475220e71ce4ea9ff390ebe0503281b3c",
+  "note": "The two harness hashes have different definitions and both match; no source drift. Full independent collection verification is recorded separately."
+}

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "scope": "CPU video decoding only; not the complete dataset/padding validator, GPU preflight, or policy evaluation",
+  "staging_dataset": "/data/code/FastWAM/data/robotwin_h64_assets/.extract-dataset-nwaj95l6/robotwin2.0",
+  "episode": 11000,
+  "chunk": "chunk-011",
+  "entrypoint": "fastwam.datasets.lerobot.lerobot.datasets.video_utils.decode_video_frames",
+  "requested_backend": "torchcodec",
+  "observed_backend": "existing torchvision/pyav fallback",
+  "warning": "TorchCodec could not load libtorchcodec in the current PyTorch 2.7.1+cu128 CPU CCI environment; all three files decoded successfully through the existing fallback",
+  "configuration_or_dependencies_changed": false,
+  "tolerance_seconds": 0.0001,
+  "sample_indices": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60, 64, 152, 152],
+  "decoded_shape_per_camera": [19, 3, 480, 640],
+  "fps": 50.0,
+  "total_frames_per_camera": 153,
+  "codec": "libdav1d",
+  "all_values_finite": true,
+  "repeated_terminal_frames_bitwise_equal": true,
+  "file_size_and_mtime_unchanged_during_read": true,
+  "cameras": [
+    {"name": "cam_high", "file_bytes": 600527},
+    {"name": "cam_left_wrist", "file_bytes": 101124},
+    {"name": "cam_right_wrist", "file_bytes": 350013}
+  ],
+  "process_exit_code": 0
+}

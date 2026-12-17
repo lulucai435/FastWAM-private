@@ -1,0 +1,31 @@
+{
+  "scope": "Small local physical-feedback feasibility experiment on three previously known development states; no model training and no new rollout SR",
+  "objective": "Determine whether executing actual97/165 candidate8 from a reproducible matched physical state yields observable and interpretable local differences",
+  "selection": [
+    {"task": "handover_block", "scene": 3, "index": 1, "known_source_outcome": "rescue", "prefix": "one165"},
+    {"task": "hanging_mug", "scene": 8, "index": 6, "known_source_outcome": "rescue", "prefix": "six97"},
+    {"task": "hanging_mug", "scene": 3, "index": 10, "known_source_outcome": "harm", "prefix": "ten97"}
+  ],
+  "runs_per_state": ["low0", "high0", "low1"],
+  "total_short_replays": 9,
+  "candidate_actions": 8,
+  "reconstruction": "Fresh native process per branch; canonical setup/RNG, recorded common action prefix, actual source candidate, exact native action denormalization and observation cadence; no WAM regeneration",
+  "source_checks": "Initial canonical actors/observations and normalized source model inputs at prefix/current plan points must match; do not silently transfer old outcome labels to a drifting replay",
+  "midstate_checks": {
+    "positions_qpos_drive_targets_maxabs": 1e-7,
+    "linear_angular_velocities_qvel_maxabs": 1e-6,
+    "quaternion_sign_invariant_maxabs": 1e-7,
+    "contact_point_position_maxabs": 1e-6,
+    "discrete": "Exact semantic entity identities, counters, flags, contact pair multiset and captured RNG; no process-specific pointer comparison",
+    "repeat": "Compare low0/low1 physical step counts, full trajectory and final state using same tolerances; mismatch invalidates labels instead of loosening tolerance"
+  },
+  "recording": ["Before branch actual object/target/robot state", "Every native physics step after scene.step before native success check", "Real contacts and positions, actual articulation qpos/qvel, commanded gripper values separately", "Object/target poses and velocities, native functional-point goal quantities", "Per action requested/executed counts, physics dt/time, TOPP fallback, native early success/step limit", "End state, observed contact transitions and continuous changes"],
+  "feedback": "Continuous measurements and literal physical events first; no learned or outcome-fitted thresholds, no universal release-is-failure, no fixed progress-to-goal quality label",
+  "duration": "Eight nominal actions may execute for unequal physical durations; record and report actual seconds and early termination; no added settling window",
+  "comparison": "Describe97/165 differences against repeated97 variation; count unavailable or semantically ambiguous feedback as unknown, never zero quality",
+  "runtime": "Local GPU for native SAPIEN rendering and robot planner, no WAM checkpoint/inference, sequential branches; no SCO submission",
+  "case_timeout_seconds": 900,
+  "pilot_timeout_seconds": 10800,
+  "advance": "Only use data for subsequent quality supervision if matching/repeatability passes and local feedback has an explicit valid interpretation; this experiment does not establish dynamic-budget SR or speed improvement",
+  "limitations": ["Three outcome-selected development states, not independent validation", "No full original midstate simulator snapshot exists; source observation matching plus new physical alignment is the available reconstruction check", "Local event is not final rollout success or causal budget value", "One rescue state has prior165 and does not establish fixed97-prefix gains"]
+}

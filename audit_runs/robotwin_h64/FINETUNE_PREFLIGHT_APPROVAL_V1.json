@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "提交",
+  "scope": "One reviewed single-GPU Spot H32-to-H64 warm-start preflight, CPU optimizer offload, microbatch8 accumulation8, two updates plus resume to step3, at most90 minutes. No long training, evaluation, or automatic resubmission.",
+  "plan_file": "audit_runs/robotwin_h64/FINETUNE_PREFLIGHT_PLAN_V1.json",
+  "plan_sha256": "62302e1a978b7e2017560aad2504af844659527bae4c3191c915f76ab19bd173",
+  "submission_attempt_limit": 1
+}

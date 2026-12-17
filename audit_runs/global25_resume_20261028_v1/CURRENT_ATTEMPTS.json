@@ -1,0 +1,12 @@
+{
+  "global25_cg": {
+    "job": "pt-71akfqdc",
+    "state": "STARTING",
+    "submission_root": "/data/code/FastWAM/audit_runs/global25_resume_20261028_v1/jobs/global25",
+    "runtime_progress": "/data/code/FastWAM/audit_runs/global_static25_75_rollout_20261027_v1/jobs/0/PROGRESS.json",
+    "resource_verified": true,
+    "target_rollouts": 240,
+    "resume_verified_rollouts": 33,
+    "checked_at": "2026-10-27T17:33:11.817849+00:00"
+  }
+}

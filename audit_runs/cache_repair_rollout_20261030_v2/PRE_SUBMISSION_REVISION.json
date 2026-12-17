@@ -1,0 +1,12 @@
+{
+  "reason": "Independent review found runpy missing evaluator script import path; canceled local submit during hashing before any cloud create",
+  "cloud_jobs_created": 0,
+  "archived_files": {
+    "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261030_v2/pre_submission_revisions/001/LOCAL_VALIDATION.json": "2e55c0327c4f71e96e5acd35bf2f837231028f09a30223c305e3fa7c0d1074c1",
+    "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261030_v2/pre_submission_revisions/001/MANIFEST.json": "9f4466c56052f62c8e641f03c93358e6f73f54af27e5d840f694dddbfbcc4e5b",
+    "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261030_v2/pre_submission_revisions/001/gpu_preflight.py": "93464fecefea5335bbe0c38fca4534a1a90a2c25f359d5cd36db524ab1a45719",
+    "/data/code/FastWAM/audit_runs/cache_repair_rollout_20261030_v2/pre_submission_revisions/001/test_gpu_preflight.py": "bd4d16d7ebfd97c4fe2de487afd0ea194083dd7bb73c87f3dd8fd5a283136f2b"
+  },
+  "previous_seal_used_for_gpu_execution": false,
+  "original_experiments_untouched": true
+}

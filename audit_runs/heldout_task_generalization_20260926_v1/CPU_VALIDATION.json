@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "cpu_only": true,
+  "gpu_runtime_verified": false,
+  "verified_at": "2026-09-26T07:36:36.381867+00:00",
+  "commands": [
+    [
+      "/data/code/FastWAM/.venv/bin/python",
+      "/data/code/FastWAM/audit_runs/heldout_task_generalization_20260926_v1/frozen_v1/preflight.py"
+    ],
+    [
+      "/data/code/FastWAM/.venv/bin/python",
+      "/data/code/FastWAM/audit_runs/heldout_task_generalization_20260926_v1/frozen_v1/test_heldout.py"
+    ],
+    [
+      "bash",
+      "-n",
+      "/data/code/FastWAM/audit_runs/heldout_task_generalization_20260926_v1/frozen_v1/run.sh"
+    ]
+  ],
+  "unit_tests": 10,
+  "harness_content_sha256": "6a79e9ddf18477b21d5b9637a105f79eb8e2e68cd1211d6eb798c38c709e16c8",
+  "harness_manifest_sha256": "98b8444b07da8e736f6f4309daa18bbc66165f0b78067dca685a9de566abec71"
+}

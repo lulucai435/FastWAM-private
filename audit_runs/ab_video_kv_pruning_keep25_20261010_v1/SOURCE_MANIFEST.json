@@ -1,0 +1,2215 @@
+{
+  "format_version": 1,
+  "base_commit": "7faa71108368fbb3b6885649f112af607427a2d4",
+  "upstream_source_content_sha256": "c73d737887edf870752086a491479cb6c477a85afc0a2710eacdeeab79ed12bb",
+  "bundle_sha256": "99f5b87a1926cbf252df0b6292364b71c08cfc44c1d0017f38d9f78dc0aef7a0",
+  "code_sha256": "dcd376f85171f00be84e891bb9270005b74d00c08dbc2711ca734547a11cea64",
+  "files": {
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/INPUTS.json": "b5b11c9bc5bd0bb458091b2af5fb3af755b6d060e4c7cd80fae0f8ad783667ad",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/PROTOCOL.md": "ba9ba2e6206fe25d6e9d847816ddb48f69cf4255f97ac2477926c8c10d17a85a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/SOURCE_COMPARISON.json": "8b2ee6df8cf2b352dbb39f89006fe88f1377ee8a0cf36cbcc73230a666b07859",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/UPSTREAM_REPLAY_SOURCE_MANIFEST.json": "e129de1e4cd8a1cd18bcef01243f5ccca30b085fa48a756abfe30e12049be40e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/provided/fastwam_ab_pruning/CODEX_HANDOFF.md": "dee99154886c41d4cf988040295cddafb9755933a76465e955e0f72c5762305c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/provided/fastwam_ab_pruning/README.md": "f4c450c3dbddf40e71e634b542b0eb3396b35bc67c685ef7f3966f587b866260",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/provided/fastwam_ab_pruning/ab_select.py": "a177ec307d592de1c6dfb8b569cafd94f85dc2cf13293b43c78825e2e3af4337",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/provided/fastwam_ab_pruning/install_patch.py": "2b3fdc081a9c3ca87a9b32a7aa919d7e4f2d2c2da26b4bc5f7c327a98fd197d3",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/provided/fastwam_ab_pruning/test_ab_select.py": "d11252f3bae73793dcb39c9497ae52e89c8e4b177e431f7662b18c83f77e7ef0",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/run_worker.sh": "59eb0cd69a363291d6460c6062e714f0ad9f3a6b365fbdce906fe0583070e6ea",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/audit_runs/local_integration_error_20260916_v1/sample_manifest.json": "6763b28a44059233a925605e432b4c58e70710683d65341507c53c6e0c242567",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/data/libero_2cam.yaml": "d2ba368bd906992a2f3ca6229da9a5abd58163e2e64a8c4569d012efef039008",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/data/libero_2cam_lerobot_v30.yaml": "9c243358de9e978f210d827569cf8bf074fec6b7a3d47b079e8827342562edc1",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/data/robotwin.yaml": "f1ba509fac21fc59d5a210d6f68bcf94640729ce00dce695b7ca6df24c7b5aa7",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/libero_runtime/config.yaml": "4f85420d75940e508dc755c0f47fa4bbbd71dd7fa65ede482fc4f96e1b7845f7",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/model/fastwam.yaml": "0c9378106366d35f99ea3a82ef30afdfbab9a1d330af3e6de6c94c4490d24868",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/model/fastwam_idm.yaml": "7c95ab549c677ade48c7664beb85202aae15ad8c86dba99fbe4b14f2047aeb76",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/model/fastwam_joint.yaml": "ab2a243f7452478b6ba779cc2507e08d503874e7e7ae6ddcc3f081055b0730ad",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/model/fastwam_optional_idm.yaml": "f5c01951f483d453f7a0ef01bc7026eb8c2922b32361230a99e0d09d898904db",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/sim_libero.yaml": "f948b1bd3dd1fbf55a70cfc286ced69e3806725cfdd5fb3c808c0e47da130375",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/sim_robotwin.yaml": "b96b579a8f243c935f1e17f8f3d6e9b7cb6bf2f2a6823272f626ecc33d68056f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/task/libero_idm_2cam224_1e-4.yaml": "5df6cf62843806b0d9d2fb48b873945865bbfa74d135c58032651d54d6992c4e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/task/libero_joint_2cam224_1e-4.yaml": "1c46f34058c9c5363bab6814a0b86eb13be3a0077e944db7d39cf151da07636e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/task/libero_optional_idm_2cam224_1e-4.yaml": "367794491e728cba5fdb63929e69ab19f3c75b89eb6631754ae6a67d114d542c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/task/libero_uncond_2cam224_1e-4.yaml": "27bdc30545aa06bca81137690a241d469d5a67a433881976bd79da3d4171d1a0",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/task/robotwin_idm_3cam_384_1e-4.yaml": "2e67c9f301105752962af825e57e5b46ef5e6ba4290e397e5efc7abb88652619",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/task/robotwin_joint_3cam_384_1e-4.yaml": "daf4cb5246728ba60ae6903fbfd9d5e029d7172f30916b8143f81783450fa874",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/task/robotwin_uncond_3cam_384_1e-4.yaml": "2f78a207415b452b05e0238f3e00eb9942d7960413076b5b3cdcf1ce09caef9f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/configs/train.yaml": "42a60765bfdd842af01aacdde6066ce63be00698377fe7729110b795be684016",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/ADAPTIVE_REFINEMENT_AUDIT.md": "32fb877ffca72cc246131f9b1bb89ab88c06234a7fb158286c79ba522e9b45df",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/AUDIT_COMPLETION.md": "c0f41c620751c123b748dee1fd7aaeec5cc2d23e14c9cc369528c7e81461da2c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/CURRENT_ACTION_NSTAR_AUDIT.md": "2315020ca86a5ca32cb6e7a5d888283deb248dae24f88f3b8221a2ec584f75e8",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/CURRENT_ACTION_NSTAR_COMPLETION.md": "ccc7bb254e2b98faac9409ee649b311e35d3bbb02945555ec9044382d06d0436",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FEATURE_NSTAR_AUDIT.md": "67007bd68a7286f09739dea5fdd075ec6f84f8979396728f8533b967f44748b9",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FEATURE_NSTAR_COMPLETION.md": "ba433e8a4465f73c97202f6d697525abefb5737320933fbed32574c9cd913e8a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FIRST_STEP_SCALAR_AUDIT.md": "9986697ce76d50dbae361d6671e92af2b3250cd036b76298460d8b06562b5e55",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FIXED_N_CLOSED_LOOP_PROTOCOL.md": "bf4c16e88f85fdfee932fd195df162df408f31d32bde12566866f6a2ebb1d3e9",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FOLLOWUP_COMPLETION.md": "351f6ebd450c65096a16eaa94268ea43be7582b7ea171fd98f85306dfd0e1db6",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FOLLOWUP_REFINEMENT_AUDIT.md": "5d9e0e318bccb4c9fbcf04487c60a42ba26d389c722b2f12dadafb08b0873ee9",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FUTURE_PRIOR_E12_C0_PROTOCOL.md": "9f0aed9f08522a06d7bdf10e795f22ae6e4b497e69965fb1f26a5e2a53814da0",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FUTURE_PRIOR_E12_C0_REQUEST.md": "0f86bc6bc3c2b3ecb0e07c60b85db9d2eca884fed3914901a7929848b8063796",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/FUTURE_PRIOR_FEASIBILITY.md": "5d68c8e7497fcee5cade387467a4e43cb78a52d97f51694680a547b9af701851",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/LOCAL_INTEGRATION_ERROR_AUDIT_PLAN.md": "a75a62985361e1fc032388c26ac99269abe2af724e4940403f348d19eb05f4df",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/ORACLE_DYNAMIC_N_AUDIT.md": "c126492ec816085f5f67b153877766e90fea40dfa33cdd4574c914f03a4313a2",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/PHASE2_ADAPTIVE_REPLAY_PLAN.md": "9b22f8e5f43f4688034f073341aa01ac3514eeb089dbfc300f06569bafed9ca1",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/PHASE3_CLOSED_LOOP_PROTOCOL.md": "68e1e4bdfb0f7ee6c98e5d49b19f76d2db2efb70f686a09178bdef329a9240c3",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/docs/TOKEN_DISPERSION_CALIBRATION_PLAN.md": "69edcd49e1039ebb267193d676d0707ed4eaa1bc06fef0fd1accc96153a2202c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/ab_video_kv/controls.py": "396bb440cb15a72ac7dfa1d937372a005e19c7cfde786de5f28654367cb01c19",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/ab_video_kv/run_pilot.py": "e834f5943b9920093cb351431822561afb5b012c0a8b0d341393a37398e1c49c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/ab_video_kv/summary.py": "1fb736340e9322f3d0a5cb3a3e4ec325c6dcb08e05abc5f6365cc7d405dc0852",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/action_ensembler.py": "13490f701ea9be8d618e199189648c5c3184b5d6a41b32665565e093c0209534",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/adaptive_closed_loop.py": "fb73d20389216d8e8a56754546ee3ca023d9930bac7b7efc567106ee38e38601",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/adaptive_closed_loop_preflight_tasks.csv": "834800cdd2d552b325e7d6e5ee46ede9e9cb84fe580535e7cb0cb771665d6e19",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/adaptive_refinement_audit.py": "6a20fdfe5ad735d91b113c0dfa9a135fa9c0c663969bec2b87ac06a39605917b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/adaptive_refinement_tasks.txt": "13f19ed1ec047c8fefb872e3a0e9f5a06baef64f743ef572cff2fc7becce2d52",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/adaptive_replay_core.py": "8b87921f60e073e3ff467dca6f95e899ff91ae4406ab72abf79c129502954d98",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_adaptive_closed_loop.py": "50b6ca933c973533a5ea4db1645cc476b5987838ae0443677084666eae05ce59",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_adaptive_refinement_audit.py": "597d70cf0f82ab419b2840963f0e0c0e2e3ae88142e9a1529060436456078334",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_current_action_nstar_audit.py": "bc2a6fd77f0bd75b6f631be79768de40b8adf6039e153c31b2ca1f523d1550b8",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_feature_nstar_audit.py": "4fb318e3075f117586393a3ebe6038e3073a7536bd760b180a5b4c7e110785f4",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_first_step_scalar_audit.py": "94bdc500683129b648d1d3ce3798a8d4a2261718d6f31f8a6d4173304cfd9132",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_fixed_n_closed_loop.py": "7a6997a10e0b283603db2759410cd7f5a128055ad5ed5df9e982da823ce23f0a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_followup_refinement_audit.py": "e669cb0fd9eb997726051878d18db7b623fe1435ecd3a5ed16f9c136e96a07d8",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_future_prior.py": "8d8e07eb55a1a3844df579ff897714a6c107bb84da3306dd9125554fe9374e69",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_future_prior_e12.py": "f2213234c7ac20aa6057aedc60c59a5d61d229b44ac18766581157a75e84910c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/analyze_oracle_dynamic_n_audit.py": "c60ff397ef58322a8e9e7f6fa172fd80369ba6ca03b70f073d380db638c398c0",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/audit_d29_cross_task_mapping.py": "99dfd05550e74812028cd1de202251d3ef8e5bacffd15962064da94b6845122b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/audit_d29_instance_consistency.py": "87ae5eeca19bdc84e62c370be6126ff820d0dd6a469a821b03aab89b1fe6a78f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/audit_future_prior_inputs.py": "a76b50cb17f4f01549d4c7676df7d072e0c1bcbf1febccd2abd9f6ea92388445",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/build_future_prior_e12_residuals.py": "a8c41d88c7cb336f8c3bdf2f0e90b1dd5190418f517ffd45bca73a8d097e85f7",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/build_future_prior_residuals.py": "a0195d803adca5e88549878835bf940401f9e670e9c99ac45676a2993ac8416a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/calibrate_token_dispersion.py": "130ad2a61cf5155887d5fcb676e006ddd234f8f0fccfc84a33a8b3f90f0524ed",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/collect_adaptive_replay.py": "516008641032cd0b69667ed7a1e60b19f99b792c5e0d3ba0518221a3f4ef7fc4",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/collect_local_integration_error.py": "69237e05fe1fc869c121ebfb7e65d4b899d583d5e2c49c4f23ae0286d083aa7a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/eval_libero_single.py": "0ebeb8fa964a06d145895f612c1122e30001e00a53c80fd244e3999b3c254874",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/extract_current_action_nstar_audit.py": "93e5c6e2704c763f8863890a6b2902ab37aeff45bc318c6c433656289e4bcab9",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/extract_feature_nstar_audit.py": "2aee1594de5ee84e99b1ff2305ddd8ca31be93fba97767a5ca111c9ad985ca66",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/extract_first_step_scalar_audit.py": "8916405fae161b60edb40132fd90bcf6e81ec65228d30e0a20c1cababa9aaf6e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/extract_oracle_token_dispersion.py": "642aa7ec8762c8d642234cbecbdcfb3a7d1edfee9afa4d15dda5307e60a559b1",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/finalize_adaptive_replay.py": "44fee27d9ed172e57cb1489c238952319e8c844675eb197026921adccd8aaacd",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/finalize_local_integration_error.py": "a79192b4ca76516ca5c47679500cb4f76f4f09599c174df73ea1d67f79de851a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/fixed_n_closed_loop_preflight_tasks.csv": "f34a93afd488fb8adb4d40ac6c43b6e45c5c41772c51e95ece18d88b9f743507",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/followup_refinement_audit.py": "44b7e79b59b74a071e83e3e0346f2fc9a1ae96cb747704fa57c270bd2732fb21",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/future_prior_collection.py": "5d4c2abf9f08e4bcd103c5c1b2a8ebf5bf21d9d1814ec9f9110f8c7dbb28ba39",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/future_prior_e12.py": "8da7eae1813b1abb6bf506a4257e2abeb659df89bf379feeb6ef525195c22d1a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/future_prior_preflight_tasks.csv": "e3ad4b611a2d7b2d3cfbb939d761f7206201b0daa129ac75e19d07eca32d190d",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/future_prior_probe.py": "b59d474700aeed47a4136a67e68252f43381e96d48d4c13305d23c30f1952fc5",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/future_prior_tasks.csv": "7a5e3d66db3409a134342dc54d47a576d9682be67eb6cb554fe373197c7f011b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/libero_utils.py": "e7acb0656d3e3847f799065ffef40c5c4ede081fbd85e35e245c42a9f089df42",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/local_integration_error_core.py": "976276b8e489a4f7995eb7ed5198054eaffd4bf737ecc203e82f3ffe8a5bcf5c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/oracle_dynamic_n_audit.py": "675106f91d01487545563020ef09c47b172e3f55f8aff124de86e6e68bcde371",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/oracle_dynamic_n_preflight_tasks.csv": "f34a93afd488fb8adb4d40ac6c43b6e45c5c41772c51e95ece18d88b9f743507",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/oracle_dynamic_n_tasks.csv": "7a5e3d66db3409a134342dc54d47a576d9682be67eb6cb554fe373197c7f011b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/prepare_future_probe_validation.py": "28d51653fb9ce7f3b1c7e4429275cca12b51be21acc5e18b14804c0df1054777",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/prepare_local_integration_error_audit.py": "5c044ab9daf1a77be5ada30e17e0deacbb74ad446c053ccb288ee2b4462d61b8",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/reference_future_probe_actions.py": "65a69e7930cec38b19d4acddf3c146edf0912743d712b6ef1ab5101465f1cb3c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/report_token_dispersion_calibration.py": "d4e52c258d0167dee7ca379faf7e0a35cc76edad5c59c4d3a5c38ee0ef994e4a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/run_adaptive_replay_gpu.py": "2f543afc9b64dc5dcbcce0f2bad485c0a68bce1e0822a9bd8baba82107f45d5e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/run_future_prior_e12_pipeline.py": "ce49c8f16b95c049c96006f8d6b1cfc1a12a15ef2dabb4e6ae56a5af2a873139",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/run_future_prior_pipeline.py": "0b06f2c6688af8df1dbe970535010c4118c39aa889a407842b0d66558e0d4d3c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/run_libero_manager.py": "5076fa41771241b8dda679204bf7f536d6d4e4630506874498811fbb0599e2cb",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/run_local_integration_error_gpu.py": "09eb5607c335cbf00196225f0672a005cbde801f22100c7d510bda9c49375cf8",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/summarize_local_integration_error.py": "4dabb9fcfbe86af87c42a38f017294260af627708027f1ad8e3242655db6a0ca",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/summarize_results.py": "52f780b16b15efbc1b0d1a214d3784f1b483b7910a1fa40669add8679dfef1b7",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/validate_future_prior_probe.py": "8188b25176074c5ee95322c7809b620546e9d23f89b67e5c0d5effb6e46cfb34",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_adaptive_closed_loop.py": "4b923427cb6c6151d752a26181c1344842eb502cff72acc48dd5e049d7e8146b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_adaptive_refinement_audit.py": "060f67eab09cc6dc83ec2036a6ad3f412b5c19d98b404e5c46e3154f392b2257",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_adaptive_replay.py": "ad0a9717c7d214cd16f9992fcc307ca7308478998e0ed8397badedac60b99ad4",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_current_action_nstar_audit.py": "690ed8f9688343b7b132d6599832e2a86c621f994c552a9badfe776f130e452a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_d29_cross_task_mapping.py": "9ca1b55d49cc83a5ea55788dff52d90b8c8faeae44c67cc4581d02ea66bbd05d",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_d29_instance_consistency.py": "37dd7ca2f69dac3779f152136d8205b24f674bf8c80ac1987a7c0a6ec575f769",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_feature_nstar_audit.py": "43ed6fd688c7519bcbfc3509f3a85660c3bf4304a69c49c3b11d6e79fb725e8e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_first_step_scalar_audit.py": "45dc0729d4dca9bf3aaad61a1c38d2980b340c4312412a47d7ce1e2135f8d5a0",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_fixed_n_closed_loop.py": "45835380d2373df4977a4b29f651ee48e044eadcec1abb67f2cdea3edc54d36f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_followup_refinement_audit.py": "f6df29fc491f2e602f5a0f25e610aa159ed2093c250f7d4cd0f019e8b9572e03",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_future_prior_gate.py": "8c1d0aba183b70e5f349d316eaff8f61d2067b22c261e17a5e2e804808f32554",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_local_integration_error.py": "5621c87cd693089e936a7910ac7fa33052c54c5ea71975619c2cb03e5ab7f69c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_oracle_dynamic_n_completion.py": "f71b291c6b37bd9cacf2aca9ad6c26a65c2c7a9b6f6844089aa983158c014f5f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/verify_token_dispersion_calibration.py": "7c3de0aca33016dfe818f0ab7f59c542fa0cef3f35a423f3d76778a312450b52",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/libero/worker_pool.py": "557f2f39f42b977935169eb4fd093c4c047223b865bc4ec97e840c5f785c4e40",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/robotwin/eval_robotwin_single.py": "0b100b74737916b50369159762553b2e53c0ef289b48b42dae8f8bcac63966f8",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/robotwin/fastwam_policy/__init__.py": "f95d847740d78e88e41b5387dc5c6a9b858548a8898b2cd1f0bf00a78737e3eb",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/robotwin/fastwam_policy/deploy_policy.py": "57a34b527b6bc446a6f9e2e4a1b7098a449b7fc09275b20ee7e446e6ef0656ac",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/robotwin/fastwam_policy/deploy_policy.yml": "6b551ed68cf76599cac3783cca436a3d0f784e4db86e9c013fc9a9b5f287bd17",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/experiments/robotwin/run_robotwin_manager.py": "0bf9e26fba1126b67e849d778fee96cf121284a6ab9809f402a8d3cfe8d267cb",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/pyproject.toml": "aff80fedac0504511edf4fca83e4497051abe36080b13b890dd9e833557a82c2",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/__init__.py": "5a71e51c716ea7579151f36996bebb1ff82c6fedd0c45c68f2918cf5812f1053",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/accelerate_configs/accelerate_zero0.yaml": "dacdf1cee3675246567f1f61e943c6762a4700b8b40c888af8fdf89773adc35b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/accelerate_configs/accelerate_zero1_ds.yaml": "5b9e24f38c199fdff6bbd17981d86e2624f855f707660094c99f711efc8e0833",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/accelerate_configs/accelerate_zero2_ds.yaml": "3b838fbf44cd279613797e9ac3265f306806391963be593cb47787d38240a2e1",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/diagnose_feature_gpu_memory.sh": "7d2d6455a9b3d17a6c08e6b7baf1932ba10ba8b7b42d4f2c5b18a68bdbd350ea",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/dryrun_fastwam.py": "102e89470ae21392ab0e868f4df20eef19ee902cecebf4c0fcf9d937d6c29c50",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/ds_configs/ds_zero1_config.json": "8b65ebcb8de8c3c89113695a61783cdb97c2aa5003477f0ca743aa511bc68312",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/ds_configs/ds_zero2_config.json": "57a47cd51dc5434250e2975ab46fe6f9f0e742f5e5b6ae50a587368959bae77a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/precompute_text_embeds.py": "6be7ade7c56287ee640683a2dceedaf0bb5fc1b783802ca6a81fe27a53017edc",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/preprocess_action_dit_backbone.py": "0fb11f04756d71e6b1b1d26cdf9e5831dfead339da38aa25c02f171d7f484a94",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_adaptive_closed_loop.sh": "195417a44212938fc8e3c2d7fb4b2a097599263b6e04a45e26468c42d6e0ed7e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_adaptive_refinement_audit.sh": "d475b2e7f50fb782c68c3a6fcb6932147bcdc9fe06d69696bbcd3b545897a783",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_adaptive_refinement_preflight.sh": "4d0baeaa1e0fc2d05a659665c5bed8a58120967d44ec0d2c5dbfb154056bf8a7",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_adaptive_replay.sh": "551ee56e899e9c823a3b39e4d6662b36f4f3fb4504772f9e5756b9944375a3f9",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_current_action_nstar_audit.sh": "fc2df1994edbb237a0bc9c18385f5819e3df67d421f55a7afd2cf823e80ba371",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_feature_nstar_audit.sh": "c47aa6d851ef580ff554c87e045862726733110c07cd86d1407f5d0c5b1ee09c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_first_step_scalar_audit.sh": "355eabc7efdb034f0f092c77b9e78d98826ea282aa49436df9914961be9c2f59",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_fixed_n_closed_loop.sh": "e19f12b920c22cebe412b4e565fb71ff0d282703c3a553b619c0bb7dab956fed",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_followup_refinement_audit.sh": "eab974c03dda78f23ad6a8996fe2325a7d5456983d9dbb2d0ad812901acb3e58",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_future_prior_e12_pipeline.sh": "21fff204208380ef18da7d25f0162f6dfdbcd79484b54eb726dc4746079cd1b4",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_future_prior_pipeline.sh": "b2a1a571a9aeb2828df06e72baebcecb055e026b6c48bcabb02864c13c6319c7",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_future_probe_validation.sh": "801043917d494539dc5531267a3ac8f1744e583e788ea7caf06d67239857875e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_local_integration_error_audit.sh": "8ac8c0eb85b9dad2f8df6ab995c48f9c0312d766237536f7c9d0c74d75e5b8bc",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_oracle_dynamic_n_audit.sh": "62f25112639465fd66fa5ffe18052a3076b64f71aa5494597decf47e479908ff",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/run_token_dispersion_calibration.sh": "ea0064e56d661afc9f1d3aaf7901e86208e4b6938ce31d08ccb2bebaa88c8813",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/snapshot_refinement_source.py": "518a632218d22bf4013bdd1c98b3aee98816a42cbcbea61b05fbcfc5edee8740",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/train.py": "9fb7bff4bcc0eb47294b6815c547e8cf47c02532da4d58bcb072e1f18ba67ef8",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/train_zero1.sh": "c6f9eaaada0ab2a0a0a2da3033f2fd9bbd85a5b24b67b779aedf431991b93cc5",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/scripts/train_zero2.sh": "5b8e78d8a8f126313511d1874517378b40894de54d97414fec00705bce7b26c1",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/__init__.py": "c4149c5ff0f9abd1517360daf761e692feb8570eb7a0caa2dfde52d4412c3e23",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/dataset_utils.py": "3bc17590049c7cb54061acf8d731b07892e7f530c5d7eeac2613fa77a285a392",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/base_lerobot_dataset.py": "c076b4028c5414d3c08199f1501698c3a4e15ac4fe09c6c7a67fa7f462a13b4a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/constants.py": "11ac9260341e1560c5eb0dd7acb79ed63c74180b8ab4113c27622ff213db417f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/lerobot/datasets/compute_stats.py": "7d7daab219332b5abdfd5ec67ccaf3502e8eb583a17a4e482c3f3d4f7a691e89",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/lerobot/datasets/utils.py": "40f1b94e6ceb50765fb8dfa3d498887c2a0fc2eb49f09770c5f36190e7110c98",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/lerobot/datasets/video_utils.py": "cb647a1e955c3279e39ce8d7af7a37ea7432bbd71534c183f9ceebc8557dd89f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/lerobot/lerobot_dataset.py": "a71b26a73a0e460198b8316db2acb77b43a719d4ab9706150e2ba53773ffda64",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/processors/base_processor.py": "1f47bc85fee11e3d16714b2f1e3a2dc874f4609a1706a788617156d34b48b58e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/processors/fastwam_processor.py": "3aa0e275b3815b67785c6e38ac5fc400472f9d09ac18b2ab269ea77bf574ade4",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/robot_video_dataset.py": "04f830e4c7dcc93be8e1d3514e502719aed94e62074364edbc1257e533a27de9",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/transforms/action_state_merger.py": "669d6991415fc5eca44b32b129d15fee1e06e2f17d59d90350c252598033b427",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/transforms/image.py": "4d7ab61d0844918525244db653831f0f632730046b2714a6163ff57c441a16fa",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/transforms/misc.py": "8b505bd9e3a54ab2db7efcd64f0929d2e0303f5db1123de1074fd01fa9887e2b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/transforms/relative_action.py": "e555e0558e948c4eea3d1119e274fa5d923af30862eec4380fb8528f4a319c47",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/transforms/rotation.py": "0de34b252d60b956cda07c0c19baebbd3c8a28916face700c6664c5815e11e91",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/utils/normalizer.py": "5ac89a646cd6395e98feaa832f8fdf7c7e00857080af3d9c15710e243c43ad43",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot/utils/rotation.py": "6169162f98faf02a3fe5201e2b8a1069fe299840d036ee7cad8af5fa8f561542",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot3/__init__.py": "26f0c3a4afdbd54f723cab81d2288781844e61ee367fd88bc0a821c7929cb79f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot3/base_lerobot_dataset.py": "7dc96f86caf8239795a0dce0161e25969ac002ebf037dfb9695608c40d89d769",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot3/lerobot_dataset.py": "4acae53b736c47c1ed6cb42ad41a68cb0a64cf6578791c5f9e50a8dd9f5541e1",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/datasets/lerobot3/robot_video_dataset.py": "62230146222dfe0719c43f72d9f8e913cd4998d8f68a3f9d09b9b8d3db7441d5",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/__init__.py": "ae4c5733f4bbf7caf31df2ae6f789516f6a10cd84a321f7d0375a7034253ac6d",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/ab_select.py": "a177ec307d592de1c6dfb8b569cafd94f85dc2cf13293b43c78825e2e3af4337",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/action_dit.py": "6cdb5ca1fdd624bc27f615696b85bb393f356d840847af728dae20346df8ddbb",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/fastwam.py": "20308a081ce750bde5e5c334661773d001e2360f584a2e03b824b639054db738",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/fastwam.py.pre_ab_bak": "eebecd00c9f122f3aad21250a8a753de298f4076987b8f715163b4868053c908",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/fastwam_idm.py": "5ebdaabb42d4e6c0c6543760ad2ea9b3c8ef9415ebab44fbf845f73f52280bba",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/fastwam_joint.py": "a61aab79cfc607af02ab816849329a13c1dcd0bbcbf63c6584a345d8a67bb2b6",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/fastwam_optional_idm.py": "bd508293545895bae159a42998992cece9c1f1aca373e6f03521ea05f55749b2",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/helpers/__init__.py": "f26116de229557a37a4812dc4ee75971f5f9e8b80240786ea4d0e5b0ff703cbf",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/helpers/gradient.py": "ba5d8f7272eb029dc6cd2849ca99b70f6ad5abb838d21c818beb0590620dc793",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/helpers/io.py": "1c6c1bc8a975b47092912833194fce25e2e3ac886fbab72d73af3ff5a00b3c62",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/helpers/loader.py": "4ee28e876fa33ecd41a394c77d7be12819d5b4db1b2c676e1a0c3b7d93e9e068",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/helpers/state_dict_converters.py": "81d213373e5056a8d8bf31768b9b04164138ea78d0b306e316334841499f4bf9",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/mot.py": "e5de8a85fc8e42260f7adafa212b7efc33381e9c90a54918c7bb3d0fe906028b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/mot.py.pre_ab_bak": "7c4c9036843ae07fcd17770778d176ebebc5cc27247ba4be5f31ff71b5d67643",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/schedulers/scheduler_continuous.py": "73d4fe6e435697c8f425c6f628ed14fa3d6c3cfc48d2bb808ffb674dbd44691d",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/wan22.py": "b85349beeeb018d5be3f5b932bee3d640274d09c5e1e0fa0fa01e8ad0e02356e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/wan_video_dit.py": "578712e83fac2815d3e3a3fd9134178028082deba361433122fe3c5764982dd6",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/wan_video_text_encoder.py": "aedf7f131556a39b99a273deec3a85d67f41b5367cef41f310f33a807ae60a87",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/models/wan22/wan_video_vae.py": "cb2b1b53f35a1a201c640ec52d12a7c4cb4ba1df322155addd3dc409e04dc07c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/runtime.py": "230a814b7a42a3f74145513f5775a3c6cd56ffa244635c536b3d1f384c5f82d0",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/trainer.py": "71a0c1e82cedc89f7abb3dc9fd30e41270af729901edcd527d0f21c88af860d5",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/__init__.py": "2893c05b99b17162941c70a41859c2808f8ae390be367a26cac7d5ab93ee197b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/config_resolvers.py": "01c48cbd42b86e636b70ccc3e193a81147162ba890777102b2c61086fa415340",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/fs.py": "69e6df236b43360428a613686c8f37c531c0d16a3a2c5b06a725c46b49d657c5",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/logging_config.py": "cadc4f6ad487c3f37171a6defad36d23d9ab8bf262f73a461cd9ee9b03b757e7",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/misc.py": "05aa51247936a8d3faac27f90b78b65ff83a688259bed55d114b6a617ced532d",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/pytorch_utils.py": "ffc483e7fb435cd654326750eaffdbfc9243837c3140dcc74e45b24abb751a33",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/samplers.py": "4d3bd9b2d498f4ad8f2cf9765d60c4bf5368fa6fa2a7d42d0db6210f66899652",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/video_io.py": "9e9898b021a44e87aa1b4e6d13e3755a9869a2e27a7eb53c72a6802808d5bd80",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/src/fastwam/utils/video_metrics.py": "aaa37e458cc9e4bb79a17923b5ff5900c97b4309f7abd50db44cf76e9143ffd6",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_adaptive_closed_loop.py": "4cb5de1b71e11482bf7d969036de3516cdbd786224527947e92641be838402db",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_adaptive_refinement_audit.py": "3ffa1dfc8fc3c4d33a8b8924b7ae0580e75a4aa9f8c6e4d1093e65bcf16fec2a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_adaptive_replay_core.py": "4811e2a55089b442b9137ef260d9c0df04230b1798d8c85028dbfa22cf0545d3",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_adaptive_replay_summary.py": "5d69284d74990bfbe8b8a031d0682ff9c4799ecb450dc7ee2719d95aeabe2944",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_current_action_nstar_audit.py": "2cac3c8fa0f30a81f01253b24f5a97782130e814d0f84b937b6f0cc5daad986d",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_feature_nstar_audit.py": "13b79f7ed44868a61aa8448cc41903696d5689bf53f0e3fc283af58836569ad9",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_first_step_scalar_audit.py": "5871df7671435cf507a68ef19822badd6527b4fcb4c87fea385f70346735a164",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_fixed_n_closed_loop.py": "1265ce24835d9711f90bfb095255d6202516f4f9986ee9b49c2253a6ed804c50",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_analysis.py": "fad6c6a4e8784b17680bf3b4d5c808d32d52194defe813d34ed21c808d6e5d5f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_collection.py": "998e2c9f4142dc6edb0e018cb89c031cff7c1ae3f8e3c411784504d1e1cbb064",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_e12.py": "97b5d6340fd0cd37b35c3c3c4cdb28d429ff43a33866adcc48ff4801b727212e",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_e12_pipeline.py": "e8de8acc7a89dc9cbae472e1f4e13eb8635e94bad79f6104ecae0921f68a90f5",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_gate.py": "c34d7f6fb1324f4ef01d712a094df1d6c6a3cfa1086fe71d6754e472c1b53ec4",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_inputs.py": "f29cbe673db70afb785cce78b8848cbf4306c073cd086588ff7c878a98017dcc",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_pipeline.py": "19d835fec7c04e065b9d1bd76d82191f84de5fd0ff849e2b31a1f045dbcc584a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_probe.py": "e6061b18c8b4c6c20018f2781191b422ec84516d02c15e84f50ebd107e62e646",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_future_prior_vae.py": "7d05c487b6be28573f248c9885d1f14e11f1560e8f46be96845c97da5fbacaad",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_local_integration_error_core.py": "43e74202db74d9d1c5cc5e7751d460ef7ecc11c355491220a9989d2daa0cdc2b",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/worktree/tests/test_local_integration_error_summary.py": "fdd1775b55a86df8f6495d72ba75a8f28a319cba63b9c87e0ef82b02d7a9c57f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1/calibration_query_prototypes.pt": "5e02236f94ded45d3cba100c2d9ef1f943bcaf8ec3f34e60c49b17fd6afa1033",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1/calibration_query_prototypes.metadata.json": "2b6e32830fc9cee949ea13e4bd9fe17819e28e3214c970aa8fa25d8e499d3366",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1/calibration_state_ids.json": "02296e093a7a49975f2a4b2a2dbcf11db4a3c1762f731b17f5b9f536ae532e39",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1/real_qkv_snapshots.pt": "a9d0bf578fae6dc6fa505b20fe786ce70ed7f7fac9af1288446ce708642c014c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1/runtime_shapes.json": "66f9d700d907a019f816cf23d089e9c12d1deec1f385debc93baa7f8df6128d3",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1/summary.json": "60cafa0c7ecf9905eeb57035d97a3e9e9531ed83104514078b4a780852328873",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1/frozen_action_errors.csv": "7464f1266c694b86b6e0726f7783c2338b1dd867388eaabe91767a3cde53bfca",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/results_v1/COMPLETE.json": "ff78f62442cde1548d28233967f8b3f909e59d5f0172f958b35f1696219c562c",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_keep25_20261010_v1/INPUTS.json": "b5b11c9bc5bd0bb458091b2af5fb3af755b6d060e4c7cd80fae0f8ad783667ad",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_keep25_20261010_v1/ORIGINAL_PROTOCOL.md": "ba9ba2e6206fe25d6e9d847816ddb48f69cf4255f97ac2477926c8c10d17a85a",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_keep25_20261010_v1/PROTOCOL.md": "c49d59ae99518d04962735a59e60025141547e898e30a75277dc9411d32e4beb",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_keep25_20261010_v1/driver/run_pilot.py": "2f0b754bb4868f6646268a98f477935405c1d5aa7706d7eeabfd627ffd1b6c0f",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_keep25_20261010_v1/driver/summary.py": "720c4b27bcad51462430d92361f649a51bc65655647a6efd95f8e27b73724e67",
+    "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_keep25_20261010_v1/run_worker.sh": "f3b732575d9288876598e8716b2013dd0be195fdfa407e90c5f6d5ad5f817234"
+  },
+  "inputs_sha256": "b5b11c9bc5bd0bb458091b2af5fb3af755b6d060e4c7cd80fae0f8ad783667ad",
+  "checkpoint_path": "/data/code/FastWAM/audit_runs/fixed_n_closed_loop_20260917_assets/libero_uncond_2cam224.pt",
+  "checkpoint_sha256": "1000437cfcf55c000094f79a2600634c502bcb5b492476b94bf8509883a49579",
+  "stats_sha256": "30f81ad7d5076e97323e3328bce003e01a04cb21327b5bacd21bb72846768638",
+  "checkpoint_verified_on_worker": false,
+  "config": "worktree/configs/sim_libero.yaml + task=libero_uncond_2cam224_1e-4; runtime resolved config is saved and hashed",
+  "H": 32,
+  "N": 10,
+  "E": 10,
+  "compiled": false,
+  "states": [
+    {
+      "id": 0,
+      "key": [
+        "libero_10",
+        0,
+        0,
+        0
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0000.npz",
+      "observation_sha256": "ec37bda8a6d05e9a537a3bbd57d4c7359790f3a9bbfedbe6346d93074f1f33c1",
+      "source_episode_sha256": "87345118cf08a1ee82fc0c24464b026699d51c562f270bbed05f0fb9244236d6",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 1,
+      "key": [
+        "libero_10",
+        0,
+        0,
+        17
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0017.npz",
+      "observation_sha256": "524e6a74d2f37bd3120c0e814d769c58193e58fdcb3444e508756e7e72f80829",
+      "source_episode_sha256": "87345118cf08a1ee82fc0c24464b026699d51c562f270bbed05f0fb9244236d6",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 2,
+      "key": [
+        "libero_10",
+        0,
+        0,
+        34
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0034.npz",
+      "observation_sha256": "2a7eb3b42d9bb95e335b0e8ddb017400f6a482ed5149ca6c0be74961ecc56cf2",
+      "source_episode_sha256": "87345118cf08a1ee82fc0c24464b026699d51c562f270bbed05f0fb9244236d6",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 3,
+      "key": [
+        "libero_10",
+        0,
+        1,
+        0
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0035.npz",
+      "observation_sha256": "c17988ceeec8eb07e957e80260a7e4e91a392b0474aeba6222970cef1ddd87f1",
+      "source_episode_sha256": "098c45d1361dd87f976a8465a006522e594d819a17538c7103af36ab3f4062bc",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 4,
+      "key": [
+        "libero_10",
+        0,
+        1,
+        12
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0047.npz",
+      "observation_sha256": "521180b99f181fc6af5d2088ea9ef6a48d17b2e74863d3b0cdc3983f0ce0c4be",
+      "source_episode_sha256": "098c45d1361dd87f976a8465a006522e594d819a17538c7103af36ab3f4062bc",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 5,
+      "key": [
+        "libero_10",
+        0,
+        1,
+        23
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0058.npz",
+      "observation_sha256": "b1f61d9c1324b6fea0e14adaf05f17a645666b3cd314ca5152c700eeec0ed56e",
+      "source_episode_sha256": "098c45d1361dd87f976a8465a006522e594d819a17538c7103af36ab3f4062bc",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 6,
+      "key": [
+        "libero_10",
+        0,
+        2,
+        0
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0059.npz",
+      "observation_sha256": "ea966bf47ea1a17087df3d7b07e005f0c97a50d3fa0a18027c3d4c040b5ed816",
+      "source_episode_sha256": "e6159e3ec87a2e110e5572e1511c305e97dee157c896cd21ebf35d9e886cd39a",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 7,
+      "key": [
+        "libero_10",
+        0,
+        2,
+        12
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0071.npz",
+      "observation_sha256": "3556d39be12dcc5449ba63b48cb8dee87ab2b5b2231dcbd273907bd834658481",
+      "source_episode_sha256": "e6159e3ec87a2e110e5572e1511c305e97dee157c896cd21ebf35d9e886cd39a",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 8,
+      "key": [
+        "libero_10",
+        0,
+        2,
+        24
+      ],
+      "instruction": "put both the alphabet soup and the tomato sauce in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0083.npz",
+      "observation_sha256": "4b9ac476ef374bf45d670f0a11ee50ed7e8a986a83f245b769a831720f0e4d53",
+      "source_episode_sha256": "e6159e3ec87a2e110e5572e1511c305e97dee157c896cd21ebf35d9e886cd39a",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 9,
+      "key": [
+        "libero_10",
+        1,
+        0,
+        0
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0084.npz",
+      "observation_sha256": "a68467d57914dba27162a8d34a2f575cee35d593b44ac372fad7cdbb3eedcc37",
+      "source_episode_sha256": "7cfc09ba02cf497a6997bed0a7dde5cdc8f8898ebc535cb2dbb8d2051ad34ca2",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 10,
+      "key": [
+        "libero_10",
+        1,
+        0,
+        12
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0096.npz",
+      "observation_sha256": "216c8cbad8ae8f4ed79b1d9ce0efdc87f057e4bc5c77b7b140713898b6b56a61",
+      "source_episode_sha256": "7cfc09ba02cf497a6997bed0a7dde5cdc8f8898ebc535cb2dbb8d2051ad34ca2",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 11,
+      "key": [
+        "libero_10",
+        1,
+        0,
+        23
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0107.npz",
+      "observation_sha256": "bb4c8bacedc0aaac830c96502968d671e5716faee6ba583451035d1e4e138154",
+      "source_episode_sha256": "7cfc09ba02cf497a6997bed0a7dde5cdc8f8898ebc535cb2dbb8d2051ad34ca2",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 12,
+      "key": [
+        "libero_10",
+        1,
+        1,
+        0
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0108.npz",
+      "observation_sha256": "58209c62473320854c80eda5c74c4f51b78264394c4f63e7e58c386fc2cf1eb6",
+      "source_episode_sha256": "c48cc4e144b8c3936c5a93621498b211976e2773e78712ab31e7475447784b68",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 13,
+      "key": [
+        "libero_10",
+        1,
+        1,
+        12
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0120.npz",
+      "observation_sha256": "ab13f0f7d04da470bebf3df2d94b933cfeb0e1e556844da9a437488e24ad30cc",
+      "source_episode_sha256": "c48cc4e144b8c3936c5a93621498b211976e2773e78712ab31e7475447784b68",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 14,
+      "key": [
+        "libero_10",
+        1,
+        1,
+        24
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0132.npz",
+      "observation_sha256": "ec68645da09bee83c77d8b4d913c3405abcc2975fc8624da262f4ad4b265f98c",
+      "source_episode_sha256": "c48cc4e144b8c3936c5a93621498b211976e2773e78712ab31e7475447784b68",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 15,
+      "key": [
+        "libero_10",
+        1,
+        2,
+        0
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0133.npz",
+      "observation_sha256": "aa3bb48836e6908f7bb7f8ee2ebe43e8deb604b0a3d3a93d8596c18c6d3202ed",
+      "source_episode_sha256": "31c8dc79cab8665dc4141d59ee334a3fe107a43f257416ccd719b66e1c8ec7b2",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 16,
+      "key": [
+        "libero_10",
+        1,
+        2,
+        35
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0168.npz",
+      "observation_sha256": "87c7cc8936cfe2d1c32c8863afc4e730516de0077c33ac8e4578c023a366ecb6",
+      "source_episode_sha256": "31c8dc79cab8665dc4141d59ee334a3fe107a43f257416ccd719b66e1c8ec7b2",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 17,
+      "key": [
+        "libero_10",
+        1,
+        2,
+        69
+      ],
+      "instruction": "put both the cream cheese box and the butter in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0202.npz",
+      "observation_sha256": "8b681eda6e3ba8e44acf9ed2f9c30f8568741e68abf63c9e0c39cf2ea7d58c9a",
+      "source_episode_sha256": "31c8dc79cab8665dc4141d59ee334a3fe107a43f257416ccd719b66e1c8ec7b2",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 18,
+      "key": [
+        "libero_10",
+        2,
+        0,
+        0
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0203.npz",
+      "observation_sha256": "367dfde1830093ce69d8450609428fa782e0e2b47cf08b1532b1ce72ff17b52f",
+      "source_episode_sha256": "2e20650222fb3b5989c37c73ccb2ca80f8b59acc3a5ca4027d5773275b79696e",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 19,
+      "key": [
+        "libero_10",
+        2,
+        0,
+        11
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0214.npz",
+      "observation_sha256": "ba0db1d2d409a71c462ad1d861fd80407f24119bd3e1695f709d59d46f6d6c80",
+      "source_episode_sha256": "2e20650222fb3b5989c37c73ccb2ca80f8b59acc3a5ca4027d5773275b79696e",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 20,
+      "key": [
+        "libero_10",
+        2,
+        0,
+        22
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0225.npz",
+      "observation_sha256": "96d99a8ce42c86d190515177a58401c47277d2f6f0a14e65475e284cd4e927ed",
+      "source_episode_sha256": "2e20650222fb3b5989c37c73ccb2ca80f8b59acc3a5ca4027d5773275b79696e",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 21,
+      "key": [
+        "libero_10",
+        2,
+        1,
+        0
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0226.npz",
+      "observation_sha256": "844060aa6eeaecb707fac143777051d39c20a8dae7eb1efe20d628e26fd6936a",
+      "source_episode_sha256": "74f552a3d301f6ddcfed0c79bd5a92af480c5d2328fb0624cf764b0150820fcc",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 22,
+      "key": [
+        "libero_10",
+        2,
+        1,
+        11
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0237.npz",
+      "observation_sha256": "4a68cd622631ce2c6276832324978a7fa83b482a656fde1bd712fb6fa12a5c9c",
+      "source_episode_sha256": "74f552a3d301f6ddcfed0c79bd5a92af480c5d2328fb0624cf764b0150820fcc",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 23,
+      "key": [
+        "libero_10",
+        2,
+        1,
+        22
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0248.npz",
+      "observation_sha256": "64abaf6078d63488ba0088a8fccd0f87a44c7e87a6d9a7553c7a371337bc73f6",
+      "source_episode_sha256": "74f552a3d301f6ddcfed0c79bd5a92af480c5d2328fb0624cf764b0150820fcc",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 24,
+      "key": [
+        "libero_10",
+        2,
+        2,
+        0
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0249.npz",
+      "observation_sha256": "a2eb493e7a3d13ef696eee5bbc42decea183cb684d8fd0e590845331ff1d4aaf",
+      "source_episode_sha256": "e313851ad7b029da5c77ce5bfd61cd35b2de0cb888eda9d89f01e9c454e9f93c",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 25,
+      "key": [
+        "libero_10",
+        2,
+        2,
+        10
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0259.npz",
+      "observation_sha256": "bf2f74956f256012a032c13fa4e179b89b150aea17e4f3dfdff4b2ed2a6d57aa",
+      "source_episode_sha256": "e313851ad7b029da5c77ce5bfd61cd35b2de0cb888eda9d89f01e9c454e9f93c",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 26,
+      "key": [
+        "libero_10",
+        2,
+        2,
+        20
+      ],
+      "instruction": "turn on the stove and put the moka pot on it",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0269.npz",
+      "observation_sha256": "e2494b3b2a883299368715e47ec0ed176678eff1a32d8718ba86cce8a63b89c0",
+      "source_episode_sha256": "e313851ad7b029da5c77ce5bfd61cd35b2de0cb888eda9d89f01e9c454e9f93c",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 27,
+      "key": [
+        "libero_goal",
+        0,
+        0,
+        0
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0270.npz",
+      "observation_sha256": "40acde63a70e211c5b2919def609c972ce38a97805c824a38927ba8a1f4f59f7",
+      "source_episode_sha256": "95b40d48db7a1733847ee8dc89a242efbacb7f83372cbcf6008079c497c8bafb",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 28,
+      "key": [
+        "libero_goal",
+        0,
+        0,
+        7
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0277.npz",
+      "observation_sha256": "097d680996cda63b4ef7700df768adaee4413a12494d1f96afa58ef5d85c3020",
+      "source_episode_sha256": "95b40d48db7a1733847ee8dc89a242efbacb7f83372cbcf6008079c497c8bafb",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 29,
+      "key": [
+        "libero_goal",
+        0,
+        0,
+        14
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0284.npz",
+      "observation_sha256": "76082b1ecfc6f327af984058c8c3744337a4a8a6e863aec6df50801f51d6baf7",
+      "source_episode_sha256": "95b40d48db7a1733847ee8dc89a242efbacb7f83372cbcf6008079c497c8bafb",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 30,
+      "key": [
+        "libero_goal",
+        0,
+        1,
+        0
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0285.npz",
+      "observation_sha256": "a98638054f4c30e743b6d61a715405a225903b2097ba8cbee6aa2e6b32df261d",
+      "source_episode_sha256": "728c41276ffba77e1bdc0e5e35a9abb308c65b1407f6e25cd30cbdabfced5ac8",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 31,
+      "key": [
+        "libero_goal",
+        0,
+        1,
+        6
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0291.npz",
+      "observation_sha256": "e6725a903fa04d0022b74eef6b611cf7eb963d73ffd932950a8c14f1852f37f6",
+      "source_episode_sha256": "728c41276ffba77e1bdc0e5e35a9abb308c65b1407f6e25cd30cbdabfced5ac8",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 32,
+      "key": [
+        "libero_goal",
+        0,
+        1,
+        11
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0296.npz",
+      "observation_sha256": "3dac930ca5673e2ebaf191e3711f375dee5de540203e10250ba0b399b39d225f",
+      "source_episode_sha256": "728c41276ffba77e1bdc0e5e35a9abb308c65b1407f6e25cd30cbdabfced5ac8",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 33,
+      "key": [
+        "libero_goal",
+        0,
+        2,
+        0
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0297.npz",
+      "observation_sha256": "afebf1e56da98a4ac4ef9c65929946e4be51f827229da613ffba25b32c11314b",
+      "source_episode_sha256": "b71a6b37ab2c82fbbccc7704c1c307dc3ef7b6684c4f7e270081aa3ca597332a",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 34,
+      "key": [
+        "libero_goal",
+        0,
+        2,
+        5
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0302.npz",
+      "observation_sha256": "aec13484106459eeba166c6a819a3487b044667b87829ee6d41c88c35af3c662",
+      "source_episode_sha256": "b71a6b37ab2c82fbbccc7704c1c307dc3ef7b6684c4f7e270081aa3ca597332a",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 35,
+      "key": [
+        "libero_goal",
+        0,
+        2,
+        10
+      ],
+      "instruction": "open the middle drawer of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0307.npz",
+      "observation_sha256": "ed477adbd7e33e914ea55fbb2884beec85bd9ab3ef788a54e3119680727a6366",
+      "source_episode_sha256": "b71a6b37ab2c82fbbccc7704c1c307dc3ef7b6684c4f7e270081aa3ca597332a",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 36,
+      "key": [
+        "libero_goal",
+        1,
+        0,
+        0
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0308.npz",
+      "observation_sha256": "e1c96d8fbad575c8de4eaff4fdb414988e77b2174407dfc7abca0a680e7bfe58",
+      "source_episode_sha256": "aa842511ec8331e921a317b8ba6db6bf76f3cd35f8caf2c60fe8caa2dff810f0",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 37,
+      "key": [
+        "libero_goal",
+        1,
+        0,
+        4
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0312.npz",
+      "observation_sha256": "0913316a34ee0710f274b2452c95c32c8f9d4de917549f7b88e1631d2964b482",
+      "source_episode_sha256": "aa842511ec8331e921a317b8ba6db6bf76f3cd35f8caf2c60fe8caa2dff810f0",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 38,
+      "key": [
+        "libero_goal",
+        1,
+        0,
+        8
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0316.npz",
+      "observation_sha256": "7dffcf81822cc5150c8927c3ae852f233bef6cae5666cf0d0b699ed3a41b2049",
+      "source_episode_sha256": "aa842511ec8331e921a317b8ba6db6bf76f3cd35f8caf2c60fe8caa2dff810f0",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 39,
+      "key": [
+        "libero_goal",
+        1,
+        1,
+        0
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0317.npz",
+      "observation_sha256": "ec6e51e1319806368c4dd2d36f04113db48c9c0d1bd4bf925ee5f2f8cd54ed17",
+      "source_episode_sha256": "6fa0a21faa8304766e52e9343156777901d0a98c0f2a92dedc2677eb9ae9d9e7",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 40,
+      "key": [
+        "libero_goal",
+        1,
+        1,
+        4
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0321.npz",
+      "observation_sha256": "12c74953e73db741896989b99127ba919aabe9d1a2e2e3e6d265daa09e9f9a6f",
+      "source_episode_sha256": "6fa0a21faa8304766e52e9343156777901d0a98c0f2a92dedc2677eb9ae9d9e7",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 41,
+      "key": [
+        "libero_goal",
+        1,
+        1,
+        8
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0325.npz",
+      "observation_sha256": "7fa03510af3b48fa994452873f891a2c4876808881b1254bbf3d50cd685d23b1",
+      "source_episode_sha256": "6fa0a21faa8304766e52e9343156777901d0a98c0f2a92dedc2677eb9ae9d9e7",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 42,
+      "key": [
+        "libero_goal",
+        1,
+        2,
+        0
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0326.npz",
+      "observation_sha256": "1d4bfc67dc9914eaeae9f21d60382699a1d28a136194e0a16fd4de65494dd1de",
+      "source_episode_sha256": "3f2c789e1fa4ab49fda4f8e0368481a83138ad3cd1f87a4523476de56a59f020",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 43,
+      "key": [
+        "libero_goal",
+        1,
+        2,
+        4
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0330.npz",
+      "observation_sha256": "d04113c13a9bdc07e9c9333e33e0c4c4d39df9796e94d79830be348483b4ce1e",
+      "source_episode_sha256": "3f2c789e1fa4ab49fda4f8e0368481a83138ad3cd1f87a4523476de56a59f020",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 44,
+      "key": [
+        "libero_goal",
+        1,
+        2,
+        7
+      ],
+      "instruction": "put the bowl on the stove",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0333.npz",
+      "observation_sha256": "460af438e5c92d787db948c9b26947c5955b7727c563270b06a0f295e48b2ecc",
+      "source_episode_sha256": "3f2c789e1fa4ab49fda4f8e0368481a83138ad3cd1f87a4523476de56a59f020",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 45,
+      "key": [
+        "libero_goal",
+        2,
+        0,
+        0
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0334.npz",
+      "observation_sha256": "b446ab390c8f51fa6626ebdfc0983f06b7edcec4f344c681fb0f602507657c9b",
+      "source_episode_sha256": "3d5df46752bd82035f93c232af20b8731d619b81dcd2d11553c36d8aa5f6e93a",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 46,
+      "key": [
+        "libero_goal",
+        2,
+        0,
+        4
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0338.npz",
+      "observation_sha256": "8fe58fe4acf06b3df5fffb12b0836a6d50a06193e6efe2d9802d790a986cf377",
+      "source_episode_sha256": "3d5df46752bd82035f93c232af20b8731d619b81dcd2d11553c36d8aa5f6e93a",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 47,
+      "key": [
+        "libero_goal",
+        2,
+        0,
+        7
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0341.npz",
+      "observation_sha256": "f35c0bf9b6796ae3fb1077df9dd35482ad57245b9169d30f3bf285c9554994a2",
+      "source_episode_sha256": "3d5df46752bd82035f93c232af20b8731d619b81dcd2d11553c36d8aa5f6e93a",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 48,
+      "key": [
+        "libero_goal",
+        2,
+        1,
+        0
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0342.npz",
+      "observation_sha256": "ea504ac644d2c25bcd91e1536edccf822246e4ccd3c1f5564994261fcc701286",
+      "source_episode_sha256": "58f68296d9733a2a60a951137e2a2155b2db3823806239d93f2f1a7129488aac",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 49,
+      "key": [
+        "libero_goal",
+        2,
+        1,
+        4
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0346.npz",
+      "observation_sha256": "da62ff08d3d3fd5c451535b1a4537c536103c6c4551cfae2fafd3f30de4ebd8c",
+      "source_episode_sha256": "58f68296d9733a2a60a951137e2a2155b2db3823806239d93f2f1a7129488aac",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 50,
+      "key": [
+        "libero_goal",
+        2,
+        1,
+        7
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0349.npz",
+      "observation_sha256": "a7bc0e743503e77734e2d2f2ca77c1ecf1904331b872e07a5441fba3f9937079",
+      "source_episode_sha256": "58f68296d9733a2a60a951137e2a2155b2db3823806239d93f2f1a7129488aac",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 51,
+      "key": [
+        "libero_goal",
+        2,
+        2,
+        0
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0350.npz",
+      "observation_sha256": "8f230366d8328ead4362f1dd7fe2c8f218de18b7f5d2008f6b528d3e7a3626cd",
+      "source_episode_sha256": "5ebe1ce1825b0412e7feb3a4632930ab0b85fa10050caec3349dee9a1f4530ff",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 52,
+      "key": [
+        "libero_goal",
+        2,
+        2,
+        5
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0355.npz",
+      "observation_sha256": "2adeb3118f7df83c1620d1ab11c40341b1066ff4ce3438ecf416afa8b75f29b2",
+      "source_episode_sha256": "5ebe1ce1825b0412e7feb3a4632930ab0b85fa10050caec3349dee9a1f4530ff",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 53,
+      "key": [
+        "libero_goal",
+        2,
+        2,
+        9
+      ],
+      "instruction": "put the wine bottle on top of the cabinet",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0359.npz",
+      "observation_sha256": "0b07e49319eb1ed244f1aa6be77043ed9da15841a6ee2f8dba9529b172da7956",
+      "source_episode_sha256": "5ebe1ce1825b0412e7feb3a4632930ab0b85fa10050caec3349dee9a1f4530ff",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 54,
+      "key": [
+        "libero_object",
+        0,
+        0,
+        0
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0360.npz",
+      "observation_sha256": "50adb940da3fb873661b770462f4d66b9ce26401632ab2bd8483bd50565900e1",
+      "source_episode_sha256": "9fa9ec7bf01894144ea1fd733ee67598711f5c7e3ed2ea49ed36cc3af07b9bef",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 55,
+      "key": [
+        "libero_object",
+        0,
+        0,
+        6
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0366.npz",
+      "observation_sha256": "d9de7f9b97767cf36822b1d6c0c1de1fa8505a961ffd23d3f2aa9fa86fb2360f",
+      "source_episode_sha256": "9fa9ec7bf01894144ea1fd733ee67598711f5c7e3ed2ea49ed36cc3af07b9bef",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 56,
+      "key": [
+        "libero_object",
+        0,
+        0,
+        12
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0372.npz",
+      "observation_sha256": "abc98703f83dd3eac35335b44bed4bcd2a2aa3666380a4d8012c38feae11908b",
+      "source_episode_sha256": "9fa9ec7bf01894144ea1fd733ee67598711f5c7e3ed2ea49ed36cc3af07b9bef",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 57,
+      "key": [
+        "libero_object",
+        0,
+        1,
+        0
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0373.npz",
+      "observation_sha256": "e87d786582cc56e8b81d8863c048a3d639fda1d6c46aa12ea9272942e101e1bf",
+      "source_episode_sha256": "939e48419c192cd6824e99bcbf0a1f056d1080fe5e89d8bc3e63ea8a75b356af",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 58,
+      "key": [
+        "libero_object",
+        0,
+        1,
+        7
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0380.npz",
+      "observation_sha256": "6fdbfb57fa7bb8a979faf004cee88ca944a639883e9eaa93c586cfa7706d02fe",
+      "source_episode_sha256": "939e48419c192cd6824e99bcbf0a1f056d1080fe5e89d8bc3e63ea8a75b356af",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 59,
+      "key": [
+        "libero_object",
+        0,
+        1,
+        13
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0386.npz",
+      "observation_sha256": "e6a938946bb03fde6c4cdf53f5287dc83b54dbf192bd2d6693ee3ae241d6c041",
+      "source_episode_sha256": "939e48419c192cd6824e99bcbf0a1f056d1080fe5e89d8bc3e63ea8a75b356af",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 60,
+      "key": [
+        "libero_object",
+        0,
+        2,
+        0
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0387.npz",
+      "observation_sha256": "ebeaf1dbaa071cf177fc631c6d6758d38ab236e4b38275d6130003cb2e3999d2",
+      "source_episode_sha256": "9b4e675a6891f2cc9b1be74cac96cc2b23e1879f123b44ccba78fdd6a1776c82",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 61,
+      "key": [
+        "libero_object",
+        0,
+        2,
+        7
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0394.npz",
+      "observation_sha256": "fb83b63774d413e7b95a1bc8275e021024eef2ae1594d61e5eaf24e47472fb35",
+      "source_episode_sha256": "9b4e675a6891f2cc9b1be74cac96cc2b23e1879f123b44ccba78fdd6a1776c82",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 62,
+      "key": [
+        "libero_object",
+        0,
+        2,
+        13
+      ],
+      "instruction": "pick up the alphabet soup and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0400.npz",
+      "observation_sha256": "802ea3ec6624e15b4ee4db23794a5e1f3cc1d97a60313756eb1525fa34f3b1e6",
+      "source_episode_sha256": "9b4e675a6891f2cc9b1be74cac96cc2b23e1879f123b44ccba78fdd6a1776c82",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 63,
+      "key": [
+        "libero_object",
+        1,
+        0,
+        0
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0401.npz",
+      "observation_sha256": "2960bc62ea1f1ad89a187ed0d99d3262b8be48ee11bfcb0f2d03595ae448adf1",
+      "source_episode_sha256": "da61218ec93417db03a221b5d625c532a1d994d40deac60a4f21a86b5d3d8802",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 64,
+      "key": [
+        "libero_object",
+        1,
+        0,
+        6
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0407.npz",
+      "observation_sha256": "722e026f361892fff5afa3b2f4355e4fb2fbfbaac58fc3fb5bd38110a221183d",
+      "source_episode_sha256": "da61218ec93417db03a221b5d625c532a1d994d40deac60a4f21a86b5d3d8802",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 65,
+      "key": [
+        "libero_object",
+        1,
+        0,
+        11
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0412.npz",
+      "observation_sha256": "d2a1832e8eb243078d5cfeead4828d76c95c001eb194fcbc85439f5ad4451d90",
+      "source_episode_sha256": "da61218ec93417db03a221b5d625c532a1d994d40deac60a4f21a86b5d3d8802",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 66,
+      "key": [
+        "libero_object",
+        1,
+        1,
+        0
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0413.npz",
+      "observation_sha256": "e4b5af4c6d4fa6c4cd31d6162d84b369605910a2ca8d5a67037e066ae3ca151a",
+      "source_episode_sha256": "568b87bb10d64de96af493f6386211ff53ed15f07689b831a6ee1800794a7dc0",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 67,
+      "key": [
+        "libero_object",
+        1,
+        1,
+        6
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0419.npz",
+      "observation_sha256": "ad352414b71d0c19eafd71d043abc41e57f0026fea6e25a319e38cb7a591f49a",
+      "source_episode_sha256": "568b87bb10d64de96af493f6386211ff53ed15f07689b831a6ee1800794a7dc0",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 68,
+      "key": [
+        "libero_object",
+        1,
+        1,
+        12
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0425.npz",
+      "observation_sha256": "e5f3674941dba2026f766d241df532f92b2a31c209c306b330108b6be0bbced6",
+      "source_episode_sha256": "568b87bb10d64de96af493f6386211ff53ed15f07689b831a6ee1800794a7dc0",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 69,
+      "key": [
+        "libero_object",
+        1,
+        2,
+        0
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0426.npz",
+      "observation_sha256": "24160549e0081692c7f6d70cddfddba47cde6cab32a831d69d535f7c96869200",
+      "source_episode_sha256": "460f79034e0c18f832b79bff18c8229378048d531439dedc67667a3e0235920c",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 70,
+      "key": [
+        "libero_object",
+        1,
+        2,
+        5
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0431.npz",
+      "observation_sha256": "b2d5a2d685c2d7446aa874c8b56570ce5bbce6888c84e03bf98457aae2a16065",
+      "source_episode_sha256": "460f79034e0c18f832b79bff18c8229378048d531439dedc67667a3e0235920c",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 71,
+      "key": [
+        "libero_object",
+        1,
+        2,
+        10
+      ],
+      "instruction": "pick up the cream cheese and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0436.npz",
+      "observation_sha256": "72c54729d2926f719dc772bf0fee99062af7b8b4b666c04f7da737d4d3a3ec67",
+      "source_episode_sha256": "460f79034e0c18f832b79bff18c8229378048d531439dedc67667a3e0235920c",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 72,
+      "key": [
+        "libero_object",
+        2,
+        0,
+        0
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0437.npz",
+      "observation_sha256": "ca7101d30589a895b84895be9a7fa66431d3f2945db88b21d23cb477498c49e9",
+      "source_episode_sha256": "e6b269da4cbfed7185ec72590c2de8557714b3c55bbca4e246df18b460b45b8c",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 73,
+      "key": [
+        "libero_object",
+        2,
+        0,
+        5
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0442.npz",
+      "observation_sha256": "b3abfc1162b3c1333d8f8d3aaf8dd090b90ba235e80cc5c48a744d49a4042d8e",
+      "source_episode_sha256": "e6b269da4cbfed7185ec72590c2de8557714b3c55bbca4e246df18b460b45b8c",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 74,
+      "key": [
+        "libero_object",
+        2,
+        0,
+        10
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0447.npz",
+      "observation_sha256": "be61c9d91bf7c6b0397578e8784cae7279207cbaab480dc46e43a8e127060f75",
+      "source_episode_sha256": "e6b269da4cbfed7185ec72590c2de8557714b3c55bbca4e246df18b460b45b8c",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 75,
+      "key": [
+        "libero_object",
+        2,
+        1,
+        0
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0448.npz",
+      "observation_sha256": "4d81219bd7c3adecc3838a62fda4aa6627cc7e6ce382b612750fd0548171a4d8",
+      "source_episode_sha256": "754ab0a07950c1ffc6e0448ff9164cc24d8267a50e4c081d17006b91553bf10e",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 76,
+      "key": [
+        "libero_object",
+        2,
+        1,
+        5
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0453.npz",
+      "observation_sha256": "9535f4ac7abb4eb310861c197be742896c83bcc56d4c8724812abafadc48157c",
+      "source_episode_sha256": "754ab0a07950c1ffc6e0448ff9164cc24d8267a50e4c081d17006b91553bf10e",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 77,
+      "key": [
+        "libero_object",
+        2,
+        1,
+        10
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0458.npz",
+      "observation_sha256": "1c64154670410631d0120931bd39febc5edfd27d8b9b80809fd7b6645db3f28a",
+      "source_episode_sha256": "754ab0a07950c1ffc6e0448ff9164cc24d8267a50e4c081d17006b91553bf10e",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 78,
+      "key": [
+        "libero_object",
+        2,
+        2,
+        0
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0459.npz",
+      "observation_sha256": "e56103f405d3585572bcbd4faed95aa8d1c0800af2543caf6339a6e5602b1005",
+      "source_episode_sha256": "68d1b82200e0c008161528dc40bc390f3350c7b14a57f0d466e0cfe87d905cb8",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 79,
+      "key": [
+        "libero_object",
+        2,
+        2,
+        6
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0465.npz",
+      "observation_sha256": "2d85ac48c99937ef0c292e5a471375fd7a5a945c1a30a22ff984efcc84d9eda2",
+      "source_episode_sha256": "68d1b82200e0c008161528dc40bc390f3350c7b14a57f0d466e0cfe87d905cb8",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 80,
+      "key": [
+        "libero_object",
+        2,
+        2,
+        11
+      ],
+      "instruction": "pick up the salad dressing and place it in the basket",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0470.npz",
+      "observation_sha256": "323603dfe1b2fee9394af702814ec9763244bf913960aa483ec498aa20c36b1a",
+      "source_episode_sha256": "68d1b82200e0c008161528dc40bc390f3350c7b14a57f0d466e0cfe87d905cb8",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 81,
+      "key": [
+        "libero_spatial",
+        0,
+        0,
+        0
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0471.npz",
+      "observation_sha256": "9be4d12a592fbc4277219c9e266f061576462bfd698a187d5fc34a1d00dcece6",
+      "source_episode_sha256": "c99c4337f621776fce462531e3ed06eb6397e7a851ae1a5b386462e899b0d3ef",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 82,
+      "key": [
+        "libero_spatial",
+        0,
+        0,
+        3
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0474.npz",
+      "observation_sha256": "18eae40105bb3c1582f1d118bf3d7182f9aa528e6e489f6ba0ed35118c939e1f",
+      "source_episode_sha256": "c99c4337f621776fce462531e3ed06eb6397e7a851ae1a5b386462e899b0d3ef",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 83,
+      "key": [
+        "libero_spatial",
+        0,
+        0,
+        6
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0477.npz",
+      "observation_sha256": "ff5e68c7655d0bf3acfc8ba06fabbe81f663e840b97e3a8850b2525569a54f7d",
+      "source_episode_sha256": "c99c4337f621776fce462531e3ed06eb6397e7a851ae1a5b386462e899b0d3ef",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 84,
+      "key": [
+        "libero_spatial",
+        0,
+        1,
+        0
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0478.npz",
+      "observation_sha256": "0349755363003e81aab0685e94b309006d28c0818a1a2290373e1024dce90b87",
+      "source_episode_sha256": "37994cb014ba1d29feade484f9adfc7d54f2ecee37fac61d5e294d0831caab6b",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 85,
+      "key": [
+        "libero_spatial",
+        0,
+        1,
+        5
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0483.npz",
+      "observation_sha256": "4df072f77924ce8c0341af9f20cb477237e4ea501e5323bb9d4a58dabd20fb24",
+      "source_episode_sha256": "37994cb014ba1d29feade484f9adfc7d54f2ecee37fac61d5e294d0831caab6b",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 86,
+      "key": [
+        "libero_spatial",
+        0,
+        1,
+        9
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0487.npz",
+      "observation_sha256": "ba6f7465fe5785d9a9fb0783304aa05921887ac2856fb108b8cec32bcb4fe4fa",
+      "source_episode_sha256": "37994cb014ba1d29feade484f9adfc7d54f2ecee37fac61d5e294d0831caab6b",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 87,
+      "key": [
+        "libero_spatial",
+        0,
+        2,
+        0
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0488.npz",
+      "observation_sha256": "729316712e713cb4024620018ff407997ada4f806b2d602230fd84a9ecc28df5",
+      "source_episode_sha256": "7fd5dd9c7365289f3b9daaff9cd83bb2ab4958fd916515f66a4f129032494e25",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 88,
+      "key": [
+        "libero_spatial",
+        0,
+        2,
+        4
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0492.npz",
+      "observation_sha256": "202e5245547ef04056a931901d81a4477ef74b10bb8d6493aa1021083a6000be",
+      "source_episode_sha256": "7fd5dd9c7365289f3b9daaff9cd83bb2ab4958fd916515f66a4f129032494e25",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 89,
+      "key": [
+        "libero_spatial",
+        0,
+        2,
+        7
+      ],
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0495.npz",
+      "observation_sha256": "01fc96055b3712e58dd3e7199395e0f65f5563bb625bbe587ff9c251d8acc338",
+      "source_episode_sha256": "7fd5dd9c7365289f3b9daaff9cd83bb2ab4958fd916515f66a4f129032494e25",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 90,
+      "key": [
+        "libero_spatial",
+        1,
+        0,
+        0
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0496.npz",
+      "observation_sha256": "44fd079eb17aa43505e18fde9e11c231d5ff1ea55155c8ea8c6ea28b1d816e0b",
+      "source_episode_sha256": "296dfbf632951ca282c9090ac73be09149dd447e027f49d9f02dc066bd181ed8",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 91,
+      "key": [
+        "libero_spatial",
+        1,
+        0,
+        5
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0501.npz",
+      "observation_sha256": "594a3b86cddf5c7bb47cfa5b644d7a915da00eb2c6112e01c93dc03b7b3a3ee2",
+      "source_episode_sha256": "296dfbf632951ca282c9090ac73be09149dd447e027f49d9f02dc066bd181ed8",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 92,
+      "key": [
+        "libero_spatial",
+        1,
+        0,
+        10
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0506.npz",
+      "observation_sha256": "a61b396cfede0eb1b645b8e891867ba51ea753fdccc5d9869810040e0a3d8c9f",
+      "source_episode_sha256": "296dfbf632951ca282c9090ac73be09149dd447e027f49d9f02dc066bd181ed8",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 93,
+      "key": [
+        "libero_spatial",
+        1,
+        1,
+        0
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0507.npz",
+      "observation_sha256": "44eb69f20d5ccf4387de575510c55f0a3acbff7d5405dc05d96d329f9f343344",
+      "source_episode_sha256": "6a23dd26518656e056b1c9cbe1420afcddfe16f6052e11847b25c33d5becbf37",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 94,
+      "key": [
+        "libero_spatial",
+        1,
+        1,
+        5
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0512.npz",
+      "observation_sha256": "d732fe41da82452a8ac45fd7a3277179a5adbda7574bfef7a90dff2de613e7f9",
+      "source_episode_sha256": "6a23dd26518656e056b1c9cbe1420afcddfe16f6052e11847b25c33d5becbf37",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 95,
+      "key": [
+        "libero_spatial",
+        1,
+        1,
+        10
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0517.npz",
+      "observation_sha256": "ea10b073d0ac24f5de6fd3c9e725f1039758946f48b35cd1fbb178dd798f50de",
+      "source_episode_sha256": "6a23dd26518656e056b1c9cbe1420afcddfe16f6052e11847b25c33d5becbf37",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 96,
+      "key": [
+        "libero_spatial",
+        1,
+        2,
+        0
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0518.npz",
+      "observation_sha256": "c8a6b8d48ac5df32305643a130d8f9940d29e041aa1444db812cf81763642c00",
+      "source_episode_sha256": "8eb4bf317aeced1f5e9ace30281355db72425f382e1d9f5232444928716c9e17",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 97,
+      "key": [
+        "libero_spatial",
+        1,
+        2,
+        5
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0523.npz",
+      "observation_sha256": "f09b619622c5c2f8d79ffbf10007796cd9ca007931ca8814d41639258fbbb38b",
+      "source_episode_sha256": "8eb4bf317aeced1f5e9ace30281355db72425f382e1d9f5232444928716c9e17",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 98,
+      "key": [
+        "libero_spatial",
+        1,
+        2,
+        10
+      ],
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0528.npz",
+      "observation_sha256": "21d91b47d4f279f2fe77c730e48c427e6fe29d65990edfca9613abb235794e3a",
+      "source_episode_sha256": "8eb4bf317aeced1f5e9ace30281355db72425f382e1d9f5232444928716c9e17",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 99,
+      "key": [
+        "libero_spatial",
+        2,
+        0,
+        0
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0529.npz",
+      "observation_sha256": "4b2d26965b65518871f152c3b159616a34cb9b117b6b87e4b979394ba8383415",
+      "source_episode_sha256": "e4477f5376808196bcd77821d03a8ebf1d097ebb46950cc159d2c647af788953",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 100,
+      "key": [
+        "libero_spatial",
+        2,
+        0,
+        5
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0534.npz",
+      "observation_sha256": "21d7ae59768a92926b428ba95798d3f4898801aceba3210e46da342718198082",
+      "source_episode_sha256": "e4477f5376808196bcd77821d03a8ebf1d097ebb46950cc159d2c647af788953",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 101,
+      "key": [
+        "libero_spatial",
+        2,
+        0,
+        9
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0538.npz",
+      "observation_sha256": "fa554e04f8709773b35d91ce990ab5b8654e6b4bb0dfd083da4a2496e0d710fd",
+      "source_episode_sha256": "e4477f5376808196bcd77821d03a8ebf1d097ebb46950cc159d2c647af788953",
+      "split": "calibration",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 102,
+      "key": [
+        "libero_spatial",
+        2,
+        1,
+        0
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0539.npz",
+      "observation_sha256": "b3a56223a2bdd7727bc6bf3b863bc187ee4030eb569290fdcbedbeb48d90fa97",
+      "source_episode_sha256": "059f93060ea92b4cc32ac0accf0c84a9bc646e982e7fc9e4c460a9ea482d04fa",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 103,
+      "key": [
+        "libero_spatial",
+        2,
+        1,
+        5
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0544.npz",
+      "observation_sha256": "87327ebfd4d3fc9681f9c6d951583f65b658d1a2e489e706044f244c860d4ba9",
+      "source_episode_sha256": "059f93060ea92b4cc32ac0accf0c84a9bc646e982e7fc9e4c460a9ea482d04fa",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 104,
+      "key": [
+        "libero_spatial",
+        2,
+        1,
+        9
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0548.npz",
+      "observation_sha256": "1f42f5fb539ffe367423397813416feb9076c667f1499f5984bc28e3854a548a",
+      "source_episode_sha256": "059f93060ea92b4cc32ac0accf0c84a9bc646e982e7fc9e4c460a9ea482d04fa",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 105,
+      "key": [
+        "libero_spatial",
+        2,
+        2,
+        0
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0549.npz",
+      "observation_sha256": "6e990d48d11106fda53fd21ad5d74f4e7f267606fffd62723d6631d870426bc8",
+      "source_episode_sha256": "e4fc7e7254190397c003884d8e19c6bb4a66d8f78447e954f28f766e51b335ee",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 106,
+      "key": [
+        "libero_spatial",
+        2,
+        2,
+        4
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0553.npz",
+      "observation_sha256": "c91f4d1ad53766708c56a2739feb03f76cc200ee8e1582f1a3166ea6c99e55d1",
+      "source_episode_sha256": "e4fc7e7254190397c003884d8e19c6bb4a66d8f78447e954f28f766e51b335ee",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    },
+    {
+      "id": 107,
+      "key": [
+        "libero_spatial",
+        2,
+        2,
+        8
+      ],
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "observation_path": "/data/code/FastWAM/audit_runs/previous_action_refinement_20260922_v1/frozen_v1/replay_observations/0557.npz",
+      "observation_sha256": "a3843de331224b04b70b270143c0eba824f4dcf53ed784d08f98b1957c311b8a",
+      "source_episode_sha256": "e4fc7e7254190397c003884d8e19c6bb4a66d8f78447e954f28f766e51b335ee",
+      "split": "reused episode holdout",
+      "noise_sha256": "dbba7b13d98e941588338b7af192cdc03df9c52bb7eeeb656ac6fb5c91d850c5",
+      "noise_format": "32x7 float32 little-endian C-order",
+      "scheduler_sha256": "81bcec719da3770930939a3159c9c4726ca46c902567c4e588f70c46259a4ddd"
+    }
+  ],
+  "calibration_state_ids": [
+    0,
+    1,
+    2,
+    9,
+    10,
+    11,
+    18,
+    19,
+    20,
+    27,
+    28,
+    29,
+    36,
+    37,
+    38,
+    45,
+    46,
+    47,
+    54,
+    55,
+    56,
+    63,
+    64,
+    65,
+    72,
+    73,
+    74,
+    81,
+    82,
+    83,
+    90,
+    91,
+    92,
+    99,
+    100,
+    101
+  ],
+  "confirmation_state_ids": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107
+  ],
+  "extension": "User-requested keep25; keep49 reused without rerun",
+  "prior_job": "pt-f2wtjydi",
+  "prior_root": "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1"
+}

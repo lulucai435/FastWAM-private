@@ -1,0 +1,20 @@
+{
+  "task": "place_bread_skillet",
+  "input_fingerprint": "4ed9186d976f7b7a52850ea0de953cb4241ad4a75878d15adf16f3a06f63de8d",
+  "state_receipts_sha256": "4d59cc69df6f778c4ee933f2f00f90de2563b264d8ee915e32f6dc2f69d0d936",
+  "inputs_manifest_sha256": "e231cb8fbad3974231768ee4882ed19b9ae268a75317b917594a9f8ea7446bcc",
+  "episodes": [
+    12689,
+    12738,
+    12746,
+    12788,
+    12808,
+    12972,
+    13058,
+    13148
+  ],
+  "state_count": 24,
+  "reused_prior": 0,
+  "table_sha256": "b7bea139252314cc5819836aaa5f51cf46b699fe28559c8e4ec979eef87e24f8",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

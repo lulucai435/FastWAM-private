@@ -1,0 +1,137 @@
+{
+  "handover_block": [
+    {
+      "scene": 0,
+      "arm": "fixed68",
+      "plans97": [],
+      "state": null
+    },
+    {
+      "scene": 0,
+      "arm": "progress68to97",
+      "plans97": [
+        18,
+        26,
+        27
+      ],
+      "state": "completed"
+    },
+    {
+      "scene": 1,
+      "arm": "fixed68",
+      "plans97": [],
+      "state": null
+    },
+    {
+      "scene": 1,
+      "arm": "progress68to97",
+      "plans97": [
+        20,
+        25,
+        26
+      ],
+      "state": "completed"
+    }
+  ],
+  "handover_mic": [
+    {
+      "scene": 0,
+      "arm": "fixed68",
+      "plans97": [],
+      "state": null
+    },
+    {
+      "scene": 0,
+      "arm": "progress68to97",
+      "plans97": [
+        20,
+        24,
+        25
+      ],
+      "state": "completed"
+    },
+    {
+      "scene": 1,
+      "arm": "fixed68",
+      "plans97": [],
+      "state": null
+    },
+    {
+      "scene": 1,
+      "arm": "progress68to97",
+      "plans97": [
+        21,
+        24
+      ],
+      "state": "inside"
+    }
+  ],
+  "move_pillbottle_pad": [
+    {
+      "scene": 0,
+      "arm": "fixed68",
+      "plans97": [],
+      "state": null
+    },
+    {
+      "scene": 0,
+      "arm": "progress68to97",
+      "plans97": [
+        15,
+        19,
+        20
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 1,
+      "arm": "fixed68",
+      "plans97": [],
+      "state": null
+    },
+    {
+      "scene": 1,
+      "arm": "progress68to97",
+      "plans97": [
+        15,
+        18,
+        19
+      ],
+      "state": "inside"
+    }
+  ],
+  "move_stapler_pad": [
+    {
+      "scene": 0,
+      "arm": "fixed68",
+      "plans97": [],
+      "state": null
+    },
+    {
+      "scene": 0,
+      "arm": "progress68to97",
+      "plans97": [
+        15,
+        19,
+        20
+      ],
+      "state": "inside"
+    },
+    {
+      "scene": 1,
+      "arm": "fixed68",
+      "plans97": [],
+      "state": null
+    },
+    {
+      "scene": 1,
+      "arm": "progress68to97",
+      "plans97": [
+        12,
+        18,
+        19
+      ],
+      "state": "inside"
+    }
+  ]
+}

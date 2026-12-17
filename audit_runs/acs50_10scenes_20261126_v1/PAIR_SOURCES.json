@@ -1,0 +1,502 @@
+{
+  "adjust_bottle": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/adjust_bottle/0000.json",
+      "sha256": "70c54f0c1347a3590a6f6c2ef57afb62a3e42a0a610aee0eb258d8f8c8c00224"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/adjust_bottle/0001.json",
+      "sha256": "651427883f00d67aeb1f1a34413b2be4f631cf19165e39b16bab7a4f1ab41166"
+    }
+  ],
+  "beat_block_hammer": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/beat_block_hammer/0000.json",
+      "sha256": "b7c53a8bc0178bbdc5994f83571694e05c74478e4a9b27216070a3c4260af953"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/beat_block_hammer/0001.json",
+      "sha256": "2afcc601724a5dc979304b9199de1f302aa5bffe6327081c6076c02fb9223708"
+    }
+  ],
+  "blocks_ranking_rgb": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/blocks_ranking_rgb/0000.json",
+      "sha256": "fd1790843189858d965350bf99bbaf4c364150cb792e51b4c1eb6eb48cc48bd4"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/blocks_ranking_rgb/0001.json",
+      "sha256": "88c54212873169495c20e35ce48b76a7f5df0077818ab3706c0bceaba3073179"
+    }
+  ],
+  "blocks_ranking_size": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/blocks_ranking_size/0000.json",
+      "sha256": "93550d17b912fc6f10bb5013e3275f1f08682238382fef8f5d77801f2e151b90"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/blocks_ranking_size/0001.json",
+      "sha256": "b2739925da11d99fe262f2555b591a4221105a08d8920d5d3e017cd686b0c73e"
+    }
+  ],
+  "click_alarmclock": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/click_alarmclock/0000.json",
+      "sha256": "7e1f4658d12c3b0785861e34d913176ded4e5fd3c5c6d7e413f629d913581032"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/click_alarmclock/0001.json",
+      "sha256": "95be548d24f6a42bb3f45bf39b88f8da239d39ceff2aaf5e881c4fac6638b16b"
+    }
+  ],
+  "click_bell": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/click_bell/0000.json",
+      "sha256": "d34e4bd7479455b11c2fe37565abc9bd0d2faaf7f123111880222aee5551ae75"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/click_bell/0001.json",
+      "sha256": "c6432a3ff65cadb039803f9c0546fad9a02a01a2259df84852344eb874bb625c"
+    }
+  ],
+  "dump_bin_bigbin": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/dump_bin_bigbin/0000.json",
+      "sha256": "f0bc12f0805e251dac2025540fe3d78cd7fe8df23ce112096e138cace5fe5800"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/dump_bin_bigbin/0001.json",
+      "sha256": "43bbb4d132935162816d74a86fde6ba8deb8e464c4b5c55bcdda14e7dbb603bc"
+    }
+  ],
+  "grab_roller": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/grab_roller/0000.json",
+      "sha256": "99dd6307217c5fdb7ae3accebae4d337fdab26f4f211ded0cfb760ad81352a38"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/grab_roller/0001.json",
+      "sha256": "4a731c67f6afac9ce7e27da52d990e525d8bfb3bfb82056b598930fe36987635"
+    }
+  ],
+  "handover_block": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/handover_block/0000.json",
+      "sha256": "c040f8413dd2dac7944f7623a60da32580bd21d65de73474fe91f068d2e6d89b"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/handover_block/0001.json",
+      "sha256": "4f091e89192df2c49f383a38ab55d8dd350a189d6f7e555c5f31f245aa0d54ef"
+    }
+  ],
+  "handover_mic": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/handover_mic/0000.json",
+      "sha256": "07a52c0f820d0e5e3256664910c5926c693ba94dfdf9ef30ee6c15a86fa6cd8f"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/handover_mic/0001.json",
+      "sha256": "3c81ecd84eb15d80ca89f9c44038384e7621ba898a1593da208865a11e1a2d35"
+    }
+  ],
+  "hanging_mug": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/hanging_mug/0000.json",
+      "sha256": "d938e45e084dabe4ddebd8c4e1d896c096e956d8bb4ec0b1152a90622ff39f12"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/hanging_mug/0001.json",
+      "sha256": "0dc0c54f4a81b6a1d112b37557463f5c1681aff040226c21ee800ceca01d46fb"
+    }
+  ],
+  "lift_pot": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/lift_pot/0000.json",
+      "sha256": "cbc29dfccba684c98996e33d220ff5adb831e50dc4560408c6d57d6161ef2e47"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/lift_pot/0001.json",
+      "sha256": "0dea5d263b1b451eb62899e06b244beb1c34ee3fa0371e7a0f97dbb1e9d30365"
+    }
+  ],
+  "move_can_pot": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/move_can_pot/0000.json",
+      "sha256": "8b75c1bf213a93e4e08e7e842386ef7e67e7e69fa179eceb1bf2082a5085633c"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/move_can_pot/0001.json",
+      "sha256": "6cc8c26a2d336e18fd1498a306852eb5eca89bcca21d05723977bf3a7fe543ee"
+    }
+  ],
+  "move_pillbottle_pad": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/move_pillbottle_pad/0000.json",
+      "sha256": "60f1ee71ec3a9eb546af4d4a3cb2e40fa3a2f51ff832717482d2a217bccca981"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/move_pillbottle_pad/0001.json",
+      "sha256": "486d338aab875677ab52fea3a0ea5e55c1564e65a8ca37b94b26fbdf4cff4a96"
+    }
+  ],
+  "move_playingcard_away": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/move_playingcard_away/0000.json",
+      "sha256": "e9963602e37640c1836b9533c8a0f2e4ab1d2c469833be26e39bac5706d535f4"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/move_playingcard_away/0001.json",
+      "sha256": "c9ea68453b9b825a386d30b6cd5f11c91a7d9742a3985df4844ecc94c8d0acb6"
+    }
+  ],
+  "move_stapler_pad": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/move_stapler_pad/0000.json",
+      "sha256": "bbf37de6899ca27b55f97c38e68fa4d4623058cf199774db57859e2e17e7879b"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_terminal97_all50_20261125_v1/closed_loop/pairs/move_stapler_pad/0001.json",
+      "sha256": "2a08556a2e854b12aead149f2fd2faf8e778e66d54bee6f4636b3b45b6a75554"
+    }
+  ],
+  "open_laptop": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/open_laptop/0000.json",
+      "sha256": "e57bf239c1dd3b28ed8b93c649d3d353ab5c29e14ae25b896f72bf2e2a8fe370"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/open_laptop/0001.json",
+      "sha256": "164a2d5d0fe58a9e31bf899948a568a0316170dc90d0159f3230dc7c13c0a68e"
+    }
+  ],
+  "open_microwave": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/open_microwave/0000.json",
+      "sha256": "220e9f4f84dfdfaa933f4f3f24d6b415776daa5e8855c1c2bb37fe0094e8a743"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/open_microwave/0001.json",
+      "sha256": "aa3f20aed5d2bf8c11ac5a627d8b857011adbb8439675db59f0c249c07afa719"
+    }
+  ],
+  "pick_diverse_bottles": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/pick_diverse_bottles/0000.json",
+      "sha256": "9110c853c5069e4e0e2ad841a013384ae7adc12f2b4f6d7eece15e9beb337ef3"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/pick_diverse_bottles/0001.json",
+      "sha256": "757323ed22f84f1199965cb72a54518244cd9a7652de49f5891095fb871d70cd"
+    }
+  ],
+  "pick_dual_bottles": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/pick_dual_bottles/0000.json",
+      "sha256": "3d5ae61403fea52c078becea093add32f244d2d5eca09fdbaeb24de33d8e9019"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/pick_dual_bottles/0001.json",
+      "sha256": "452a01fb9ba2300bbc8cad2cbbacb39a85d0cdedfa6482cd2e1064b900a5e94b"
+    }
+  ],
+  "place_a2b_left": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_a2b_left/0000.json",
+      "sha256": "cb90ccb8c790387344009cc75c5ba372be327d6785452e8eb458bd6366ebb2cd"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_a2b_left/0001.json",
+      "sha256": "e0d859c79f30d1b378f21afb990cd7e888ddd8e77079b936da1421245c777044"
+    }
+  ],
+  "place_a2b_right": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_a2b_right/0000.json",
+      "sha256": "93030d945d36d29251633bb5eb42a82357f73ee3c7a3f0bdc69bb8c5cffe864e"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_a2b_right/0001.json",
+      "sha256": "1a1e63e4521a3201bf2cb2f091b3b3439d0b31a2ba7de429e14194b32c2067db"
+    }
+  ],
+  "place_bread_basket": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_bread_basket/0000.json",
+      "sha256": "d59318accabb35321bfdd4c3474a9162b1a06c4c59185d55eda904267fa95e24"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_bread_basket/0001.json",
+      "sha256": "892299f3b3b44aa578f5152494a74131ec5850d4a373594b0d6c641b9eb8d66b"
+    }
+  ],
+  "place_bread_skillet": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_bread_skillet/0000.json",
+      "sha256": "d50166e556a76ad17e29818daeebb3b4c789aaee5cdc86a3d9d6def687355a1b"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_bread_skillet/0001.json",
+      "sha256": "958e6919c4d2a1d9b49d50c4c0b24794050d23c814cb992b215fd2d634a51457"
+    }
+  ],
+  "place_burger_fries": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_burger_fries/0000.json",
+      "sha256": "7535cd851f799f76e14080177fdff2644d4366f5e473b5553f58e31c2aa6c4e9"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_burger_fries/0001.json",
+      "sha256": "524771620040f196cd406cfd6b54872f64d0c146823ae0fda22ec0facad7edd2"
+    }
+  ],
+  "place_can_basket": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_can_basket/0000.json",
+      "sha256": "704ec58f7e07be8e7ff571efd1bde265c421806ef8eee55aeab6ee50c6aa7802"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_can_basket/0001.json",
+      "sha256": "281486d1d9f7fc0a18ca3704a4187f386dbd6ffd13f744859c18f099ee8ff2ad"
+    }
+  ],
+  "place_cans_plasticbox": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_cans_plasticbox/0000.json",
+      "sha256": "95ad49cdb955b8bf3725f01e7aa05541fcc92ce85d5ea8dea9719210dee44a9c"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_cans_plasticbox/0001.json",
+      "sha256": "2d52e3b6456fddd9e925392308e99aa0eb97a3ce9336e31977a213fe7a84558b"
+    }
+  ],
+  "place_container_plate": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_container_plate/0000.json",
+      "sha256": "1f37b5828a764734dc4dbc4dd58767c18850ee8f56426db5a113ab8b09875dc3"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_container_plate/0001.json",
+      "sha256": "09940ab5a2eb845eccb96e98cc6d31a55d2e89ead41af709cac90d894c3f9a1e"
+    }
+  ],
+  "place_dual_shoes": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_dual_shoes/0000.json",
+      "sha256": "c427871f04e0019dae35a71f42489e4a2a6b1f13ff5a7619a1c18fa3bd7c5c4b"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_dual_shoes/0001.json",
+      "sha256": "e39e8cadb888dea41169dcb16c52a55d30a052789967bba410052ad35a628cd3"
+    }
+  ],
+  "place_empty_cup": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_empty_cup/0000.json",
+      "sha256": "674af79b24bea28cde44e8d64c0ea4092ff5a0cffa2f58d0b38261b2d941f013"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_empty_cup/0001.json",
+      "sha256": "08f743e59ac4ad9ceda9e6fa6c2c068e28bf727895f7f2cb7cca59ed5a8ac881"
+    }
+  ],
+  "place_fan": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_fan/0000.json",
+      "sha256": "b4b9c4919ba83f18374723d580627202de6e914a841505f16ebbab58dbfd56d7"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_fan/0001.json",
+      "sha256": "b1a76e1c8edf256cebf4336095261904197babd71f7c2ffae5974f710afe645a"
+    }
+  ],
+  "place_mouse_pad": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_mouse_pad/0000.json",
+      "sha256": "b55af744b7d65963537cec8b9ee8a60789fcd5580ddb52a1176bfe92bfc941d0"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_mouse_pad/0001.json",
+      "sha256": "865e2b3997f6d8fadf07efcbb5cd3db0d151eea8ec314037e46e41b0ea4a03cd"
+    }
+  ],
+  "place_object_basket": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_object_basket/0000.json",
+      "sha256": "c6d72d5d0fc876a0991ec1278f48512392b62f8a2203f644dad12e4fcf50c7fd"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_object_basket/0001.json",
+      "sha256": "8752b6860375d17366d181d4b542c516761538d02062826f9f4537fb24e5ae92"
+    }
+  ],
+  "place_object_scale": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_object_scale/0000.json",
+      "sha256": "97a215202e06d830d9c2d140932f78ef4e1f6b11db8ef0550aa6495c51d7f9fa"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_object_scale/0001.json",
+      "sha256": "9bd2ee7077b6b9d07acba56fc0468650e70e09dbc01b9e09f9ab97f1814755c5"
+    }
+  ],
+  "place_object_stand": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_object_stand/0000.json",
+      "sha256": "fb058f50e8f60a6972a7ecba30df765e710c8759de3f7fa2464daeb7e96c0bfc"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_object_stand/0001.json",
+      "sha256": "fc26cd51cc43afbaa97ccbaf4e888a2bfa117e7296bf935467bb1856bee2af41"
+    }
+  ],
+  "place_phone_stand": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_phone_stand/0000.json",
+      "sha256": "261d9f95ef4d8968f8dfea03241e35b8e76c2445dd55925a95428a467c4e41f8"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_phone_stand/0001.json",
+      "sha256": "e3b077b988155fcd46f4c5e8216d1f3a2a0c951db5b7dc326789ff8bce554475"
+    }
+  ],
+  "place_shoe": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_shoe/0000.json",
+      "sha256": "6764d4e9c326e2f6f885b788572591c575dbdb2c1999d70540371af20620f298"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/place_shoe/0001.json",
+      "sha256": "357c24001a4462a4574734f9459f5535c12b2448e02417cbba7b67c2be68f6be"
+    }
+  ],
+  "press_stapler": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/press_stapler/0000.json",
+      "sha256": "9d04efc205ae47d7221d806761fe825eb417a0e3cca14dfa3f33a42a7b8892b6"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/press_stapler/0001.json",
+      "sha256": "639782795e060ee12810124d18b37336a120ec692a321dc2422aec0222ff8f08"
+    }
+  ],
+  "put_bottles_dustbin": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/put_bottles_dustbin/0000.json",
+      "sha256": "856a3bb7395503608f5420eb7e160ea3494178e89c49b4bf41f7c0e07d9849fd"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/put_bottles_dustbin/0001.json",
+      "sha256": "a7f4861e50880172922f3570d73c2c403ced74501872cbd95b187a05614eeac0"
+    }
+  ],
+  "put_object_cabinet": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/put_object_cabinet/0000.json",
+      "sha256": "524b5823563ee0e16283827326167c772ed4eaf05c0356f08f981e2c820bd777"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/put_object_cabinet/0001.json",
+      "sha256": "9901fea093a14c172567d30248c97d2df5cd07afd8ff4f5fa56c6bf671c7e305"
+    }
+  ],
+  "rotate_qrcode": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/rotate_qrcode/0000.json",
+      "sha256": "f326d768070da948d0d77c07c30dc1ea0f9497bf57da52afe4ef34d79d1b08ad"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/rotate_qrcode/0001.json",
+      "sha256": "c4b7c32a63a40c38b5c603c8440f16c440d99391209b74e9a9c6c2537ac3e75b"
+    }
+  ],
+  "scan_object": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/scan_object/0000.json",
+      "sha256": "5e727bf52a3d206cde8a9c056d01315b5d8626214a48d6dbd7ee8c41c9e9aa3b"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/scan_object/0001.json",
+      "sha256": "9748267175858156fc41904fced473cea30424ffb9b37b36765b38047b73d9ad"
+    }
+  ],
+  "shake_bottle": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/shake_bottle/0000.json",
+      "sha256": "0ec98b4403a5f5453b9902880b3a367d322b7cb6cd9ff44144952ba42e1ea481"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/shake_bottle/0001.json",
+      "sha256": "609bde1488f4d38c6f3bb163fe0fa1ada1dff2cbb22d51ebc17d95f29e4499c7"
+    }
+  ],
+  "shake_bottle_horizontally": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/shake_bottle_horizontally/0000.json",
+      "sha256": "6f546b88c0db65831fa1ab5f18820888d00d041ed8e98d60478775da6ec2da8b"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/shake_bottle_horizontally/0001.json",
+      "sha256": "252dca8d0a7b47c3afc1e95fcd29a38cf0c3f6c46bcac021b7ef60e0ba0b76d2"
+    }
+  ],
+  "stack_blocks_three": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stack_blocks_three/0000.json",
+      "sha256": "857bcf76b94ce93e39252d634a5b4c85921a41875f60bd20b9ea738ecd1e172c"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stack_blocks_three/0001.json",
+      "sha256": "e8c690310addd7d493eb07e2ce55597a8cea86251b5016412217e537229e7162"
+    }
+  ],
+  "stack_blocks_two": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stack_blocks_two/0000.json",
+      "sha256": "4db83ce0045c549609bd7f1bcf9185d927adf7477b96eed1a940e76e5896882a"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stack_blocks_two/0001.json",
+      "sha256": "b6929a8fd3662b2b134713a03284e0c5752d7ee2cdb003a1eecf4ec177bf0eae"
+    }
+  ],
+  "stack_bowls_three": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stack_bowls_three/0000.json",
+      "sha256": "d61d1ff7d15180af448be39bf49dd2e6e3bcfa140ee1e5618b23b13e7fde6c21"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stack_bowls_three/0001.json",
+      "sha256": "6c73840e042f3503e16a5d60ecf0376f836f4753e760e3757a736ec98323ca8a"
+    }
+  ],
+  "stack_bowls_two": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stack_bowls_two/0000.json",
+      "sha256": "af719493acf668cae6d75be57e24693ca84759fecd38c87991329623c374f624"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stack_bowls_two/0001.json",
+      "sha256": "5f6cd0fc6e37126f105bdb4684b8180a7277b8c4f9ab34bd215c599f14597154"
+    }
+  ],
+  "stamp_seal": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stamp_seal/0000.json",
+      "sha256": "06ecd816804d720408c1685d6d7c6e687cfd956f9fe92f4f26e9fd7adf6a9ef4"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/stamp_seal/0001.json",
+      "sha256": "aaef7bd9665dbed665b222702a3facad21237b88bce4449912abe6c7c79be090"
+    }
+  ],
+  "turn_switch": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/turn_switch/0000.json",
+      "sha256": "fd681b0746df7b174d0eff9b9384c852d4ecbeda80d9d7b3b6bf357fb72f5d79"
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cross_task_dynamic_sr_20261125_v1/pairs/turn_switch/0001.json",
+      "sha256": "2088c0092163e7d958b66ff905f62b1e309b9c54c9c227011ea178a9e065dc66"
+    }
+  ]
+}

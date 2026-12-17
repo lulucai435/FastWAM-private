@@ -1,0 +1,8 @@
+{
+  "approved": true,
+  "user_message": "提交",
+  "scope": "One single-GPU Spot H32-release-to-H64 fine-tuning stage; 100 updates, microbatch8 accumulation8 effective64, BF16 ZeRO2 CPU optimizer offload, LR1e-5, online frozen T5. Fresh optimizer/scheduler from official release; full checkpoints at50/100; entire worker limited to8 hours; no evaluation or automatic resubmission.",
+  "plan_file": "audit_runs/robotwin_h64/FINETUNE_STAGE1_PLAN_V1.json",
+  "plan_sha256": "a055021855c48a0c56534be56d1e40b75d9337e22c622612d572f5108abd1598",
+  "submission_attempt_limit": 1
+}

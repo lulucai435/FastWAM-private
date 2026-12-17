@@ -1,0 +1,18 @@
+{
+  "objective": "Iterative candidate redesign after early-layer extrapolation failed",
+  "source": "rescue_signal_search_20261113_v1",
+  "n_states": 42,
+  "additional_simulator_rollouts": 0,
+  "common_prefix_calls": 33,
+  "first_real_branch": "third denoise, layer7 fresh only97 vs layer29 fresh only165",
+  "two_branch_fresh_calls": 2,
+  "effective_online_budget_if_retaining_selected_branch": [
+    98,
+    166
+  ],
+  "features": "actual third-step candidate difference and local world/action alignment; full suffix only diagnostic",
+  "interpretation": "All current labels used for exploration; not independent validation or online SR",
+  "max_gpu_seconds": 1800,
+  "static_resume_root": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1",
+  "static_after_attempt": "local_after_branch_signal_20261113_01"
+}

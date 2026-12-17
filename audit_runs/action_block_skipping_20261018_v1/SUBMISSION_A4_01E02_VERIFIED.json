@@ -1,0 +1,14 @@
+{
+  "job_id": "pt-f8tcebyi",
+  "pool": "computing-cluster-01e-02",
+  "state": "QUEUEING",
+  "configuration_verified": true,
+  "replicas": 0,
+  "attempt": "a4_01e02",
+  "gpu": 1,
+  "cpu": 8,
+  "memory_gib": 128,
+  "max_running_seconds": 10800,
+  "retries": 0,
+  "retained_job": "pt-ggup14eq"
+}

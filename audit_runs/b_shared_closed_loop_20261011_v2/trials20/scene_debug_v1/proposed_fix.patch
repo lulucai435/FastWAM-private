@@ -1,0 +1,11 @@
+--- a/third_party/RoboTwin/envs/_base_task.py
++++ b/third_party/RoboTwin/envs/_base_task.py
+@@ -338,6 +338,8 @@
+         )
+ 
+     def get_cluttered_table(self, cluttered_numbers=10, xlim=[-0.59, 0.59], ylim=[-0.34, 0.34], zlim=[0.741]):
++        # Each scene owns its bounds; do not mutate shared defaults or caller lists.
++        xlim, ylim, zlim = list(xlim), list(ylim), list(zlim)
+         self.record_cluttered_objects = []  # record cluttered objects
+ 
+         xlim[0] += self.table_xy_bias[0]

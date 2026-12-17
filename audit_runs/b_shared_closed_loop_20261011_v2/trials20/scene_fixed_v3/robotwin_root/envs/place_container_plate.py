@@ -1,0 +1,1 @@
+../../../../robotwin_source/third_party/RoboTwin/envs/place_container_plate.py

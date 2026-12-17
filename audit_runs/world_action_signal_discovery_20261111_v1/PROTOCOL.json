@@ -1,0 +1,32 @@
+{
+  "objective": "Discover action-relevant world signal on existing causal prefixes, no newSR",
+  "states": 400,
+  "source_episodes": 16,
+  "primary": "baseline41+temporal_action4+denoise_action4",
+  "comparators": [
+    "baseline41",
+    "hidden_world49",
+    "action_controls49"
+  ],
+  "readout": "FP32 linear action-head projection of projected gated world attention change; not exact downstream Jacobian",
+  "projection_scope": "Local displacement with held-fixed downstream residuals; actual nonlinear continuation unmodeled",
+  "labels": "Executed8 maximum per-token normalized14dim RMS distance97/138 to165; old97/165 to300 only for replay validation",
+  "training_scene_ids": [
+    0,
+    1,
+    2
+  ],
+  "calibration_scene_ids": [
+    3
+  ],
+  "no_confirmation_access": true,
+  "alpha": 100,
+  "within_episode_raw_ranking_direction": "larger signal gets more budget; never flip direction after outcomes",
+  "cost_scope": "Diagnostic collection601nominal fresh blocks plus warmup/gates; no deployment speed claim",
+  "max_running_seconds": 14400,
+  "static_resume_root": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1",
+  "static_batch_attempt": "local_20261110_after_cont97_01",
+  "static_after_attempt": "local_20261111_after_signal_01",
+  "static_min_completed": 141,
+  "wait_for_root": "/data/code/FastWAM/audit_runs/control_value_continuation97_20261110_v1"
+}

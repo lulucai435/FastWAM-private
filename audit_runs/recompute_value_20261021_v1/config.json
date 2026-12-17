@@ -1,0 +1,78 @@
+{
+  "development_tasks": [
+    0,
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    10
+  ],
+  "heldout_tasks": [
+    2,
+    5,
+    8,
+    11
+  ],
+  "layers": [
+    4,
+    9,
+    14,
+    19,
+    24,
+    29
+  ],
+  "steps": [
+    3,
+    6,
+    9
+  ],
+  "ages": [
+    1,
+    2,
+    4
+  ],
+  "train_states": 24,
+  "validation_states": 24,
+  "heldout_states": 24,
+  "single_labels": 3456,
+  "age_zero_controls": 1296,
+  "combined_trajectories": 144,
+  "primary_target": "log(max(final action RMSE against native,1e-8))",
+  "residual_oracle_metrics": [
+    "cosine_loss",
+    "relative_L2",
+    "absolute_RMSE",
+    "norm_ratio"
+  ],
+  "groups": [
+    "A",
+    "B",
+    "C",
+    "C_shuffled",
+    "oracle_cosine",
+    "oracle_strong"
+  ],
+  "model": "Equal-width random-feature ridge; 3 seeds, 64 nonlinear features plus intercept per seed",
+  "penalties": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "seeds": [
+    17,
+    31,
+    53
+  ],
+  "combined_policy": "Sequential threshold decisions: exactly 3 of 6 candidate layers at each of steps 3/6/9; age 1; train-median thresholds",
+  "limitations": [
+    "Historical inputs: prior pilot contains all 12 tasks; not a pristine blind test",
+    "Held-out means excluded from new predictor fitting and hyperparameter selection",
+    "Main FastWAM checkpoint frozen; predictors are fitted, not training-free",
+    "No Global50 comparison or reuse of its all-task fitted schedule",
+    "No SR, optimized runtime or latency claim; combined policies skip only 9/300 whole-layer calls",
+    "Negative results concern these features and probes, not impossibility of any world-aware method"
+  ]
+}

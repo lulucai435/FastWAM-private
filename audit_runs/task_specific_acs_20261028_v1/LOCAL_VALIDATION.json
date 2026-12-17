@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "Reconstructed pooled similarity and three global masks exactly from original36 calibration states",
+    "All task-specific schedules preserve per-layer recompute counts and protected prefix",
+    "Calibration and evaluation episodes disjoint",
+    "4 CPU tests passed: RMSE time/dimension axes, cost/prefix, split, resume integrity",
+    "All Python ASTs and shell syntax valid",
+    "Worker environment imports passed; GPU parity gates run before collecting each episode"
+  ],
+  "gpu_preflight": "Pending actual SCO worker; no local GPU inference claimed"
+}

@@ -1,0 +1,14 @@
+{
+  "job": "pt-8yi7timo",
+  "platform_state": "SUCCEEDED",
+  "completed_utc": "2026-09-14T17:46:06Z",
+  "episodes": {"fixed": 36, "oracle": 36},
+  "states": {"fixed": 558, "oracle": 550},
+  "candidate_chunks": 5500,
+  "observation_files_verified": 1108,
+  "failures": {"fixed": [["libero_10", 1, 2]], "oracle": [["libero_goal", 0, 1]]},
+  "tests_passed": 46,
+  "frozen_source_files_verified": 136,
+  "independent_summary_matches_worker": true,
+  "max_error_recompute_drift": 1.3877787807814457e-17
+}

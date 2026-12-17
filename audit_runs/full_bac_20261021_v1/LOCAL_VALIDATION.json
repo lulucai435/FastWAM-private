@@ -1,0 +1,6 @@
+{
+  "python_ast": "pass",
+  "bash_syntax": "pass",
+  "tests_exit_code": 0,
+  "tests_output": "test_first_step_must_refresh (__main__.RuntimeTests) ... ok\ntest_fresh_runtime (__main__.RuntimeTests) ... ok\ntest_partial_cache_counts_and_reset (__main__.RuntimeTests) ... ok\ntest_bua_all_downstream_and_no_mutation (__main__.ScheduleTests) ... ok\ntest_bua_official_forward_order_equivalence (__main__.ScheduleTests) ... ok\ntest_counts_and_initial_refresh (__main__.ScheduleTests) ... ok\ntest_dp_bruteforce (__main__.ScheduleTests) ... ok\ntest_official_dp_parity (__main__.ScheduleTests) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.210s\n\nOK\n"
+}

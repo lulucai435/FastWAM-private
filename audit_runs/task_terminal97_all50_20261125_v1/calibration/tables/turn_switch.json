@@ -1,0 +1,20 @@
+{
+  "task": "turn_switch",
+  "input_fingerprint": "167bce0ba77fd42079b17583518dd2751e1825b75865ba60efc14b09c4b0891b",
+  "state_receipts_sha256": "6a79582ed5c0dac252b24139da01e7dd8dd1149a33b2d00cf00f0390b622b49f",
+  "inputs_manifest_sha256": "44ab4ab3c04003b20da568a0373ff26f494c2af3f7667397d1a2de50953d849f",
+  "episodes": [
+    27082,
+    27105,
+    27196,
+    27272,
+    27306,
+    27342,
+    27428,
+    27437
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "d0dac6198e34d65d41cc1ce258ebadd4f9e58de7cc0d39f0d209740ba4acadf6",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

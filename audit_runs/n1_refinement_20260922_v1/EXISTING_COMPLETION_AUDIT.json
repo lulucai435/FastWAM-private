@@ -1,0 +1,272 @@
+{
+  "job_id": "pt-g91h9y1l",
+  "job_state": "SUCCEEDED",
+  "raw_output": "/data/ckpt/FastWAM/audits/20260922_previous_action_refinement_v3",
+  "summary_sha256": "595f60daad14cde4811746ac62ac823e4ffe557a2cdc623b54d39fd2de38f347",
+  "runtime_sha256": "89d9fc36bd1d2028d68e0cfe0639d617cde874e013e1f72ee858cc3cc2a3a906",
+  "collection_sha256": "9a1a549f995a6b83581698e08ab491ddb3e4cdc658c0a723bff0db639faf3f46",
+  "baseline_replay_sha256": "b61a504219a408e139e31fcb08348fd8b7546e759f72f10010a53afa283642ea",
+  "harness_sha256": "a04f83947a895cf79e093a5624816e27d8e3151e141c40bcd26be4bff51ffe20",
+  "source_sha256": "c73d737887edf870752086a491479cb6c477a85afc0a2710eacdeeab79ed12bb",
+  "harness_files_verified": 570,
+  "source_files_verified": 213,
+  "completed_episodes": 108,
+  "baseline_replayed_states": 558,
+  "bootstrap_calls": 108,
+  "new_policy_planner_calls": 1777,
+  "new_policy_action_nfe": 4418,
+  "measured_compile_graphs_delta": 0,
+  "bootstrap_max_historical_rmse": 0.0,
+  "baseline_replay_max_historical_rmse": 0.0,
+  "recomputed_summary_exactly_matches_worker": true,
+  "failures": [
+    {
+      "method": "cold_n2",
+      "suite": "libero_object",
+      "task": 0,
+      "episode": 0,
+      "control_steps": 400,
+      "termination": "max_steps"
+    },
+    {
+      "method": "cold_n2",
+      "suite": "libero_goal",
+      "task": 0,
+      "episode": 1,
+      "control_steps": 400,
+      "termination": "max_steps"
+    },
+    {
+      "method": "zero_prior_n2",
+      "suite": "libero_goal",
+      "task": 0,
+      "episode": 1,
+      "control_steps": 400,
+      "termination": "max_steps"
+    },
+    {
+      "method": "previous_prior_n2",
+      "suite": "libero_goal",
+      "task": 0,
+      "episode": 1,
+      "control_steps": 400,
+      "termination": "max_steps"
+    },
+    {
+      "method": "previous_prior_n2",
+      "suite": "libero_10",
+      "task": 1,
+      "episode": 2,
+      "control_steps": 700,
+      "termination": "max_steps"
+    },
+    {
+      "method": "previous_prior_n2",
+      "suite": "libero_10",
+      "task": 2,
+      "episode": 1,
+      "control_steps": 700,
+      "termination": "max_steps"
+    }
+  ],
+  "runtime_schedule_examples": {
+    "cold_n2": [
+      {
+        "index": 0,
+        "nfe": 10,
+        "start_sigma": 1.0,
+        "prior_source": "none",
+        "timesteps": [
+          1000.0,
+          980.0,
+          952.0,
+          920.0,
+          884.0,
+          832.0,
+          768.0,
+          680.0,
+          556.0,
+          358.0
+        ],
+        "deltas": [
+          -0.021728515625,
+          -0.02587890625,
+          -0.03125,
+          -0.038818359375,
+          -0.049072265625,
+          -0.06396484375,
+          -0.08740234375,
+          -0.1259765625,
+          -0.1982421875,
+          -0.357421875
+        ],
+        "ideal_sigma_nodes": [
+          1.0,
+          0.97826087474823,
+          0.9523810148239136,
+          0.9210526347160339,
+          0.882352888584137,
+          0.8333333134651184,
+          0.7692307829856873,
+          0.6818181872367859,
+          0.5555555820465088,
+          0.3571428656578064,
+          0.0
+        ],
+        "quantized_delta_sum_endpoint": 0.000244140625
+      },
+      {
+        "index": 1,
+        "nfe": 2,
+        "start_sigma": 1.0,
+        "prior_source": "none",
+        "timesteps": [
+          1000.0,
+          832.0
+        ],
+        "deltas": [
+          -0.1669921875,
+          -0.83203125
+        ],
+        "ideal_sigma_nodes": [
+          1.0,
+          0.8333333134651184,
+          0.0
+        ],
+        "quantized_delta_sum_endpoint": 0.0009765625
+      }
+    ],
+    "zero_prior_n2": [
+      {
+        "index": 0,
+        "nfe": 10,
+        "start_sigma": 1.0,
+        "prior_source": "none",
+        "timesteps": [
+          1000.0,
+          980.0,
+          952.0,
+          920.0,
+          884.0,
+          832.0,
+          768.0,
+          680.0,
+          556.0,
+          358.0
+        ],
+        "deltas": [
+          -0.021728515625,
+          -0.02587890625,
+          -0.03125,
+          -0.038818359375,
+          -0.049072265625,
+          -0.06396484375,
+          -0.08740234375,
+          -0.1259765625,
+          -0.1982421875,
+          -0.357421875
+        ],
+        "ideal_sigma_nodes": [
+          1.0,
+          0.97826087474823,
+          0.9523810148239136,
+          0.9210526347160339,
+          0.882352888584137,
+          0.8333333134651184,
+          0.7692307829856873,
+          0.6818181872367859,
+          0.5555555820465088,
+          0.3571428656578064,
+          0.0
+        ],
+        "quantized_delta_sum_endpoint": 0.000244140625
+      },
+      {
+        "index": 1,
+        "nfe": 2,
+        "start_sigma": 0.75,
+        "prior_source": "zero",
+        "timesteps": [
+          752.0,
+          536.0
+        ],
+        "deltas": [
+          -0.2138671875,
+          -0.53515625
+        ],
+        "ideal_sigma_nodes": [
+          0.75,
+          0.5357142686843872,
+          0.0
+        ],
+        "quantized_delta_sum_endpoint": 0.0009765625
+      }
+    ],
+    "previous_prior_n2": [
+      {
+        "index": 0,
+        "nfe": 10,
+        "start_sigma": 1.0,
+        "prior_source": "none",
+        "timesteps": [
+          1000.0,
+          980.0,
+          952.0,
+          920.0,
+          884.0,
+          832.0,
+          768.0,
+          680.0,
+          556.0,
+          358.0
+        ],
+        "deltas": [
+          -0.021728515625,
+          -0.02587890625,
+          -0.03125,
+          -0.038818359375,
+          -0.049072265625,
+          -0.06396484375,
+          -0.08740234375,
+          -0.1259765625,
+          -0.1982421875,
+          -0.357421875
+        ],
+        "ideal_sigma_nodes": [
+          1.0,
+          0.97826087474823,
+          0.9523810148239136,
+          0.9210526347160339,
+          0.882352888584137,
+          0.8333333134651184,
+          0.7692307829856873,
+          0.6818181872367859,
+          0.5555555820465088,
+          0.3571428656578064,
+          0.0
+        ],
+        "quantized_delta_sum_endpoint": 0.000244140625
+      },
+      {
+        "index": 1,
+        "nfe": 2,
+        "start_sigma": 0.75,
+        "prior_source": "own_previous_chunk",
+        "timesteps": [
+          752.0,
+          536.0
+        ],
+        "deltas": [
+          -0.2138671875,
+          -0.53515625
+        ],
+        "ideal_sigma_nodes": [
+          0.75,
+          0.5357142686843872,
+          0.0
+        ],
+        "quantized_delta_sum_endpoint": 0.0009765625
+      }
+    ]
+  }
+}

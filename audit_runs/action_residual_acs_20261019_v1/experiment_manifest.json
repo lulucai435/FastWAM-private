@@ -1,0 +1,26 @@
+{
+  "protocol": "whole-block-residual-acs-v1",
+  "files": {
+    "BASE_EXECUTION_MANIFEST.json": "89ffbb13247115f02e347e121cd71a2433b0f5d31d6c6fe9d00962d564afc99d",
+    "INPUTS.json": "eb29ecc1a145a5cefbc48d88fcccf4b347af7b6a432987d389ddf3becfe7f965",
+    "README.md": "d40b66a56a2e3b37f9001d7de283891251934c6d809d93d25caea8eb596dc477",
+    "SPLITS.json": "14797dcee76277338135a4db701b50cbdaf262c1eb5a09e1fab705021ab339f3",
+    "analyze.py": "838ecdcd8e6ecf04efcb01ff8514deb0d72b65642a53ba59bd4c4389c3c53f4d",
+    "benchmark.py": "69d18bef1c9df9dfc2c4197ae9a5ad22c67754fe49aedb7ae44ce205e4defe3c",
+    "diagnostics.py": "bc9c0574922aa81ff016dc747e78081a98cb901174045a93f4aae116801366f9",
+    "legacy_runtime.py": "22490349ca573707ec700d49659942a2bbca5ea31b63acf29b023ca4d0375f38",
+    "model_io.py": "2a5ac3df02692470783c20b7f9d8837e0cc955d6dd34ff6fc4e57bfc05cc2ba0",
+    "prepare.py": "8543aa8092f296034164a72f812dfb5c8c6c65988096170139db3811f2c1d16d",
+    "protocol.py": "9342742eaae8dc98de1bfc52a251dec352ddf25ac93841b27611477560b13677",
+    "run_audit.py": "674725b38f8b55b5e5a4cd24ef7d58e04cb37224cf0f273367c341539ab5a681",
+    "runtime.py": "651bc39479c8b18dc51e979e69be88bdbe38588f97fd7cba69ebb22ab581d2f3",
+    "skip_schedule.json": "a29a4d065521151f8c6ee66211fcbad6df1d5ffe4daab999378968c9cf21575c",
+    "source_manifest.json": "83b4d7a759d19c64dd2408d00077b0426237817442f429db8cf5a919cc70456b",
+    "submission_plan.json": "d8cced916befa94f63ebadff68fb4d428356715d1b8b0a78bc94fb27b56498ee",
+    "submit.sh": "9556503f5249544e8d3d6f5c9e4a4ac593bf47a0b44c4b45f5b5dc5ecbae5e03",
+    "test_audit.py": "b20ab215acdf0a0653fb989317798eb966f8b198d88089e7ecab225512884f0d",
+    "test_legacy_runtime.py": "a050a00bb40af3c640292da2c4615cb815e91adfb7ed18387dad1a0af2de9183",
+    "test_report.py": "d6c2839167cfffa46b039d28c54f1863735a3192c7b28d38cb8d97ed5f71a936",
+    "worker.sh": "77eb35e4f459211f3d87488f9eccf58824820032d553a16025a766bea1b3ad68"
+  }
+}

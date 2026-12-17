@@ -1,0 +1,41 @@
+{
+  "job_name": "fastwam-ab-video-kv-robotwin-20261010-v1",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "worker_nodes": 1,
+  "gpu_count": 1,
+  "cpu_count": 22,
+  "memory_gib": 230,
+  "quota_type": "spot",
+  "priority": "NORMAL",
+  "fault_tolerance": false,
+  "timeout_seconds": 14400,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "mounts": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "command": "bash /data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/run_worker.sh",
+  "output": "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/results_v1",
+  "source_manifest_sha256": "70679716d711116e48e3592191d110625bd4657ad980b917ae8e97464177bff1",
+  "model_calls_max": 1058,
+  "primary_keep": 60,
+  "one_adaptive_secondary_keep": [],
+  "calibration_states": 36,
+  "confirmation_states": 72,
+  "methods": [
+    "Full",
+    "Random",
+    "A_shared",
+    "A",
+    "B_shared",
+    "B"
+  ],
+  "authorization": "User explicitly asks to repeat the A/B experiment on RoboTwin; same six methods at50% and25% Video retention on existing frozen states, no rollout/training.",
+  "fixed_retention_counts": [
+    60,
+    30
+  ],
+  "dataset": "RoboTwin",
+  "native_E": 24,
+  "comparison_E": 10
+}

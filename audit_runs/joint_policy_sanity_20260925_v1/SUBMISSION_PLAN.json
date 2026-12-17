@@ -1,0 +1,40 @@
+{
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "display_name": "fastwam-joint-sanity-0925-v1",
+  "pool": "computing-cluster-01e",
+  "spec": "N6lS.Iu.I10.1",
+  "workers": 1,
+  "gpus": 1,
+  "quota": "SPOT",
+  "priority": "NORMAL",
+  "timeout_seconds": 10800,
+  "retries": 0,
+  "execution_horizon": 16,
+  "episodes_per_method": 36,
+  "methods": [
+    "baseline",
+    "joint"
+  ],
+  "mounts": [
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/L202500128",
+      "mount_path": "/data"
+    },
+    {
+      "id": "01995896-d54c-7816-90b3-0ce73bce9936",
+      "subdir": "/share-folder",
+      "mount_path": "/share"
+    }
+  ],
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "command": "bash /data/code/FastWAM/audit_runs/joint_policy_sanity_20260925_v1/frozen_v1/run.sh",
+  "output": "/data/ckpt/FastWAM/audits/20260925_joint_policy_sanity_v1",
+  "harness_sha256": "8fe3ae89fd30b25d43fc6dcd4fc974e949e2615fdac6d1ed829fef7f4baacb94",
+  "source_sha256": "ca66b3052f13c28c27f9636d00da2dbaa84dae3ed9500df9cdf32be48b52eed3",
+  "tests": {
+    "harness": 35,
+    "model": 19
+  }
+}

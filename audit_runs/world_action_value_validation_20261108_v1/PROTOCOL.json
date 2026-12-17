@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "objective": "Development screen of world-action interaction as signed computation-value signal",
+  "execution": "One authorized local GPU run; no SCO submission",
+  "candidate_bank": {
+    "low": "exchange1",
+    "high": "global50",
+    "reference": "full"
+  },
+  "expected_calls": {
+    "exchange1": 138,
+    "global50": 165,
+    "full": 300
+  },
+  "shared_prefix": {
+    "calls": 33,
+    "boundary": "step1/layer3, zero-based",
+    "return_contract": "Seven continuation items, 11-tensor interaction payload, then baseline payload (h0,r0,h1,r1,clean0)",
+    "same_prefix_for_all": [
+      "low",
+      "high",
+      "full",
+      "probe_off",
+      "probe_on",
+      "all control readouts"
+    ],
+    "new_metadata_requires_fresh_GPU_gates": true
+  },
+  "collection": {
+    "rows": 144,
+    "train": 96,
+    "validation": 48,
+    "train_tasks": 16,
+    "validation_tasks": 16,
+    "train_episodes": 32,
+    "validation_episodes": 16,
+    "frames_per_episode": 3,
+    "selection": "Retain historical split and all selected input/noise bytes",
+    "inputs_copied": false,
+    "development_only": true,
+    "historically_exposed": true,
+    "old_test_data_permitted": false,
+    "fresh_episode_confirmation": false,
+    "features_written_before_candidate_labels": true
+  },
+  "features": {
+    "input": 14,
+    "prefix": 19,
+    "motion": 8,
+    "interaction_raw": 2,
+    "world_raw": 2,
+    "residual_raw": 2,
+    "interaction": "Native-joint minus action-only influence change at layer2, steps0/1; fixed G1 and no-bias FP32 Wo; RMS numerator and residual denominator",
+    "queries": 8,
+    "action_keys": 32,
+    "motion_definition": "Frozen coarse_motion from exact step0 clean0 using pred0 and scheduler training timestep scale",
+    "world": "Masked current layer2 world V RMS, no action query; denominator1",
+    "residual": "Layer2 step0-to-step1 residual RMS difference and step1 residual RMS",
+    "unavailable_inputs": [
+      "task_id",
+      "candidate suffix outputs",
+      "Full actions",
+      "candidate errors",
+      "future observations"
+    ]
+  },
+  "labels": {
+    "error": "RMSE over first8 normalized actions; RMSE32 auxiliary",
+    "signed_gain": "RMSE8(exchange1, shared-prefix compiled full) - RMSE8(global50, shared-prefix compiled full)",
+    "preserve_negative_gain": true,
+    "same_observation_noise_prefix_and_backend": true,
+    "full_reference_offline_only": true,
+    "old_eager_labels_not_reused": true
+  },
+  "numeric_gate": {
+    "rmse32_max": 0.02,
+    "max_abs_max": 0.25,
+    "scope": "Backend comparisons only; same-backend on/off and replay gates remain exact",
+    "gate_state_ids": [
+      0,
+      6,
+      12,
+      18,
+      24,
+      30,
+      36,
+      42,
+      96
+    ],
+    "checks": [
+      "Actual prefix33 and suffix105/132/267 calls",
+      "One identical shared compiled prefix for every arm",
+      "Readout on/off leaves fixed-budget actions and payload exact",
+      "Plain compiled versus CUDA Graph and repeat replay exact",
+      "Different-input A-B-A exact",
+      "Original whole-compiled diagnostic on gate states"
+    ],
+    "prior_v2_evidence": "V2 smoke passed on eight states, but added baseline metadata changes outputs and must pass new GPU gates"
+  },
+  "analysis": {
+    "ridge_alpha_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "primary": "Increment from the single interaction scalar over common input+prefix+motion controls",
+    "capacity_matching": "Same model family and alpha grid; compare one added interaction/world/residual scalar each",
+    "methods": {
+      "baseline": 41,
+      "plus_interaction": 42,
+      "plus_world": 42,
+      "plus_residual": 42,
+      "interaction_only": 1,
+      "motion_only": 8
+    },
+    "baseline_definition": "input14 + prefix19 + motion8",
+    "grouped_cross_validation": "Nested leave-one-true-task-out OOF within train only; whole episodes stay together",
+    "alpha_selection": "Inner leave-task CV task-macro MSE; exact ties choose larger alpha",
+    "outer_threshold": "Use inner OOF predictions on the outer-training tasks only; never outer-held task features or labels",
+    "standardization": "Fit within each training fold; never use held-out task or validation to fit means/scales",
+    "epsilon": "max(1e-8,0.01*median(train denominator)); independently fit within every training fold",
+    "threshold": "Nonnegative gain threshold, score > threshold chooses high, ties low; kmax=floor(n*12/27) ensures calibration mean calls <=150 without forcing negative predicted gains",
+    "validation_role": "Calibrate final threshold only; resulting validation quality is development diagnostic, not independent confirmation",
+    "test_accessed": false,
+    "signed_target": true,
+    "budget_target": 150,
+    "controls": [
+      "Fixed exchange1",
+      "Fixed global50",
+      "State-independent mixture",
+      "Common controls",
+      "Common controls+interaction",
+      "Common controls+world",
+      "Common controls+residual"
+    ],
+    "uncertainty": "1000 task-then-whole-episode bootstrap replicates; fixed fitted predictions, excludes refit uncertainty",
+    "random_replicates": 1000,
+    "oracle_and_same_histogram_random": "Offline allocation diagnostics only; not an online causal policy",
+    "failure_policy": "Report all prespecified methods; do not expand signal/predictor search after observing validation"
+  },
+  "claims": {
+    "predictive_value_validated": false,
+    "dynamic_rollout_sr_measured": false,
+    "current_collection_measures_deployment_latency": false,
+    "historical_v2_timing": "Prior same-MIG smoke only; new metadata/readout deployment overhead needs separate measurement"
+  },
+  "source_pins": {
+    "/data/code/FastWAM/audit_runs/world_action_value_probe_20261108_v2/MANIFEST.json": "4edfb4a5e5c8858b3322147cb53148bd0cf72eecc89707724451334d24d7b512",
+    "/data/code/FastWAM/audit_runs/world_action_value_pipeline_20261107_v1/PIPELINE.json": "b3c0437ca6384a50dbf7bbb393a5405ffa054f4662c4a7a47ebccf28f4a6b33c",
+    "/data/code/FastWAM/audit_runs/world_action_value_pipeline_20261107_v1/SIGNAL_DESIGN.json": "f9f58871231db93d17fce4f3e4c56a95ee4dd35c2af30b2b78de5db1c72428f0",
+    "/data/code/FastWAM/audit_runs/world_action_value_pipeline_20261107_v1/RUNTIME_DESIGN.json": "09d9f705ed809dd67beaa543819223df13caf434e286a68464c085dd136e7249"
+  }
+}

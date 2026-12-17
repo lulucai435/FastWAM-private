@@ -1,0 +1,27 @@
+{
+  "job_id": "pt-qo1deuj5",
+  "display_name": "fastwam-feature-nstar-0913-v2-lowmem",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e-02",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "worker_count": 1,
+  "quota_type": "SPOT",
+  "timeout_seconds": 3600,
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "afs_volume": "01995896-d54c-7816-90b3-0ce73bce9936",
+  "afs_subdir": "/L202500128",
+  "afs_mount": "/data",
+  "source_snapshot": "/data/code/FastWAM/audit_runs/feature_nstar_20260913_v2/source",
+  "source_sha256": "d9803225ade7f5ae3faa27393c763cbae060b5e24fa6883617b9dadeb044d9c4",
+  "base_commit": "7faa71108368fbb3b6885649f112af607427a2d4",
+  "output": "/data/ckpt/FastWAM/audits/20260913_feature_nstar_v2",
+  "label_csv": "/data/code/FastWAM/audit_runs/followup_20260912_v1/analysis/C_per_state.csv",
+  "label_sha256": "ed35b4b406fc84febdb5f3013252e4849ef349626299d5c988f44f5bd6f4b49d",
+  "load_fix": "meta-device empty bf16 materialization with complete checkpoint coverage enforcement",
+  "predecessor_attempts": [
+    {"job_id": "pt-6h19401t", "state": "FAILED", "reason": "CUDA OOM in legacy random-init transfer"},
+    {"job_id": "pt-roxmg0ae", "state": "FAILED", "reason": "same CUDA OOM on a second host"},
+    {"job_id": "pt-5vr5v8on", "state": "SUCCEEDED", "purpose": "clean-GPU memory diagnostic"}
+  ]
+}

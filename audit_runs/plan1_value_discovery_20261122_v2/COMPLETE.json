@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "states": 120,
+  "main_comparisons": 144,
+  "centered_comparisons": 20,
+  "world_pool_comparisons": 8,
+  "new_rollouts": 0,
+  "report": "/data/code/FastWAM/audit_runs/plan1_value_discovery_20261122_v2/REPORT_ZH.md"
+}

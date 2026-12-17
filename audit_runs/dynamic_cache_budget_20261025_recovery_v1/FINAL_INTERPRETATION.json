@@ -1,0 +1,50 @@
+{
+  "job": "pt-wy9qh499",
+  "status": "SUCCEEDED",
+  "conclusion": "Shallow probe predicts cache sensitivity; dynamic selection shows localized error control, not extra speed over fixed Global50.",
+  "primary_threshold": 0.005,
+  "heldout_tasks": 4,
+  "heldout_states": 122,
+  "route_findings": {
+    "probe": {
+      "spearman_vs_global50_rmse": 0.6473542814279246,
+      "exceedances": 3,
+      "comparison_global50_exceedances": 13
+    },
+    "observation": {
+      "spearman_world_drift_vs_global50_rmse": -0.00961945171569694,
+      "exceedances": 13,
+      "incremental_benefit_demonstrated": false
+    },
+    "predictor": {
+      "exceedances": 1,
+      "mean_rmse8": 0.0024279330846491737,
+      "candidate_only_wall_ms": 43.97713328849097,
+      "budget_histogram": {
+        "0": 16,
+        "25": 11,
+        "50": 95,
+        "75": 0
+      },
+      "mean_rmse_reduction_vs_global50": 0.2642767960336585,
+      "candidate_latency_increase_vs_global50": 0.05662303670778246,
+      "candidate_latency_reduction_vs_global25": 0.11795623540407096
+    }
+  },
+  "evidence_limits": [
+    "All 13 heldout Global50 threshold exceedances occur in task10, episode21460; only one episode per heldout task",
+    "Episode-cluster bootstrap intervals for selected-minus-same-budget-random RMSE include zero",
+    "Observation-only predictor selects Global50 for every heldout state at threshold0.005",
+    "Full+probe predictor improvement over probe-only is not established as robust",
+    "No state in either test split has this specific Global75 schedule RMSE below0.02",
+    "At threshold0.005 all287 seen-task test states already satisfy Global50; oracle has no speed headroom with present four schedules",
+    "Candidate-only timings exclude online diagnostic and routing overhead; budgets timed in separate sequential processes on sameGPU",
+    "No rollout execution or SR measured",
+    "ACS tables calibrated on24 states from8tasks with mandatory common probeprefix, not historical12taskGlobal50"
+  ],
+  "suggested_next_experiment": "Evaluate intermediate budgets such as55/60/65/70 using the same calibration split, before investing in online routing. Add independent heldout episodes and matched-average-compute controls; freeze choices before new tests.",
+  "sources": {
+    "analysis": "audit_runs/dynamic_cache_budget_20261025_recovery_v1/assembled/ANALYSIS.json",
+    "verification": "audit_runs/dynamic_cache_budget_20261025_recovery_v1/FINAL_VERIFICATION.json"
+  }
+}

@@ -140,7 +140,6 @@ def main(cfg: DictConfig):
     ckpt_path = _resolve_path(str(cfg.ckpt), base=PROJECT_ROOT)
     if not ckpt_path.exists():
         raise FileNotFoundError(f"Checkpoint not found: {ckpt_path}")
-    ckpt_tag = _resolve_ckpt_tag(ckpt_path)
 
     robotwin_root = _resolve_path(str(cfg.EVALUATION.robotwin_root), base=PROJECT_ROOT)
     if not robotwin_root.exists():
@@ -155,10 +154,10 @@ def main(cfg: DictConfig):
     gpu_ids = list(range(num_gpus))
 
     output_dir = _resolve_path(str(cfg.EVALUATION.output_dir), base=PROJECT_ROOT)
-    run_ts = output_dir.name
-    if run_ts == "":
-        raise ValueError(f"Invalid EVALUATION.output_dir (missing run_ts): {output_dir}")
-    run_output_dir = PROJECT_ROOT / "evaluate_results" / "robotwin" / ckpt_tag / run_ts
+    # Use the same complete output path forwarded to the single-task worker.
+    run_output_dir = output_dir
+    if not run_output_dir.name:
+        raise ValueError("EVALUATION.output_dir must name a run directory, not a filesystem root")
     run_output_dir.mkdir(parents=True, exist_ok=True)
 
     manager_log = run_output_dir / "manager.log"

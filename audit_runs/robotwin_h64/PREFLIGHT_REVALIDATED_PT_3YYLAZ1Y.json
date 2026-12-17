@@ -1,0 +1,119 @@
+{
+  "passed": true,
+  "training_steps": [
+    1,
+    2
+  ],
+  "resumed_steps": [
+    3
+  ],
+  "scope": "single-GPU microbatch-1 CPU-optimizer-offload smoke only",
+  "exact_scale_preflight_passed": false,
+  "results": {
+    "train": {
+      "steps": [
+        1,
+        2
+      ],
+      "losses": [
+        0.7637,
+        12.6942
+      ],
+      "trainer_state": {
+        "global_step": 2,
+        "epoch": 0,
+        "batch_in_epoch": 2
+      }
+    },
+    "resume": {
+      "steps": [
+        3
+      ],
+      "losses": [
+        2.3839
+      ],
+      "trainer_state": {
+        "global_step": 3,
+        "epoch": 0,
+        "batch_in_epoch": 3
+      }
+    }
+  },
+  "root": "/data/code/FastWAM/audit_runs/robotwin_h64/gpu_preflight_v3_spot1",
+  "runtime": {
+    "torch_version": "2.7.1+cu128",
+    "cuda_version": "12.8",
+    "gpu_name": "NVIDIA H100 80GB HBM3",
+    "gpu_memory_bytes": 85017624576,
+    "source_archive": "/data/code/FastWAM/audit_runs/robotwin_h64/preflight_source_v3.tar.gz",
+    "source_sha256": "797d132e163ffde9d46ce35b67969af55d094a737c157ac21e71083c70362d5f"
+  },
+  "evidence": {
+    "data_validation.json": {
+      "bytes": 5815,
+      "sha256": "8af731533c758cdefd7bdb216586c6a99597f0500c315b97c3dbc431efbc7931"
+    },
+    "runtime.json": {
+      "bytes": 317,
+      "sha256": "c8f6d312d9fb9a9bd4c579965fef5c873b9c0a3f2acaab8a72d9d0c60f771ddc"
+    },
+    "hardware.csv": {
+      "bytes": 116,
+      "sha256": "0298b60d28f7e4c75f6b1b6d022eb905960369a162f59a9671bfcc2fd16edc5f"
+    },
+    "train_console.log": {
+      "bytes": 12800,
+      "sha256": "78fbd4e805ed815ff573aa5745f49f297f0701c52d7c3ff99db1df41499ae034"
+    },
+    "train/checkpoints/state/step_000002/trainer_state.json": {
+      "bytes": 59,
+      "sha256": "fff6c8f8fb3e945d090c57e2bfbafe20457ba2a61533655d87568b168a20343b"
+    },
+    "train/checkpoints/weights/step_000002.pt": {
+      "bytes": 12041813369
+    },
+    "train/checkpoints/state/step_000002/scheduler.bin": {
+      "bytes": 1401
+    },
+    "train/checkpoints/state/step_000002/random_states_0.pkl": {
+      "bytes": 14757
+    },
+    "train/checkpoints/state/step_000002/pytorch_model/mp_rank_00_model_states.pt": {
+      "bytes": 37585535769
+    },
+    "train/checkpoints/state/step_000002/pytorch_model/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt": {
+      "bytes": 72249133329
+    },
+    "resume_console.log": {
+      "bytes": 14933,
+      "sha256": "54281cd96672153cac56e1675c797652f617f0c55d3857c768ec35eeb8090b0d"
+    },
+    "resume/checkpoints/state/step_000003/trainer_state.json": {
+      "bytes": 59,
+      "sha256": "14184bb09fa553edee7806dd556e447bb82f8dd12050b0fd873e85cc48257075"
+    },
+    "resume/checkpoints/weights/step_000003.pt": {
+      "bytes": 12041813369
+    },
+    "resume/checkpoints/state/step_000003/scheduler.bin": {
+      "bytes": 1401
+    },
+    "resume/checkpoints/state/step_000003/random_states_0.pkl": {
+      "bytes": 14757
+    },
+    "resume/checkpoints/state/step_000003/pytorch_model/mp_rank_00_model_states.pt": {
+      "bytes": 37585535769
+    },
+    "resume/checkpoints/state/step_000003/pytorch_model/bf16_zero_pp_rank_0_mp_rank_00_optim_states.pt": {
+      "bytes": 72249133329
+    }
+  },
+  "checkpoint_check": "nonempty files and trainer state; actual resume evidenced by logs; no full tensor integrity scan",
+  "verifier_sha256": "d7e64cdcb92c6f558497f80d26520377611d17b50c23c280c48988c772245d89",
+  "verified_at": "2026-09-26T08:19:39.643920+00:00",
+  "verification_mode": "posthoc_artifact_check",
+  "job_id": "pt-3yylaz1y",
+  "original_platform_state": "FAILED",
+  "platform_state_changed": false,
+  "gpu_rerun": false
+}

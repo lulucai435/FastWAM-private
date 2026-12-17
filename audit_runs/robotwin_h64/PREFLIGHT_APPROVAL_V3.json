@@ -1,0 +1,10 @@
+{
+  "approved": true,
+  "user_message": "提交",
+  "scope": "Same previously reviewed one-GPU finite 2-step plus resume-to-step-3 preflight, revised to existing on-demand frozen text encoding for actual batches. No formal training or evaluation allocations.",
+  "plan_file": "audit_runs/robotwin_h64/PREFLIGHT_PLAN_V3.json",
+  "plan_sha256": "f3a64673fdb4b8cc2978c217b77a2e0bfbd9194187485c728b288568d479635a",
+  "submission_attempt_limit": 1,
+  "previous_dispatcher": "Exact paused local PID 7202 retired before creating v3; v2 never attempted GPU creation",
+  "static_tests": "10 passed; preflight_v3_cpu_tests.xml"
+}

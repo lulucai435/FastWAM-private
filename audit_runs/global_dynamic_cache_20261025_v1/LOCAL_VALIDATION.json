@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "Actual segmented CPU runtime equals unsplit runtime at all8 budgets",
+    "Exactly33 prefix layer calls; no duplicate prefix work",
+    "Exact per-layer budgets and mandatory prefix preserved",
+    "Forced-prefix ACS objective agrees with exhaustive search",
+    "Causal probe features equal observed prefix in full trajectory",
+    "Alternating budgets and changed inputs do not leak cached residuals",
+    "Task-independent selector returns valid budget and Full fallback"
+  ]
+}

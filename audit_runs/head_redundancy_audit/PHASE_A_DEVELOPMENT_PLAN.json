@@ -1,0 +1,96 @@
+{
+  "status": "all_capture_shards_succeeded_and_metadata_validated",
+  "purpose": "Complete Phase A on the predeclared 36-state RoboTwin development cohort; reuse validated state 0 from pt-2rv569vg and collect only the other 35 states in three bounded shards.",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "pool": "computing-cluster-01e",
+  "worker_spec": "N6lS.Iu.I10.1",
+  "workers_per_job": 1,
+  "requested_gpus_per_job": 1,
+  "jobs": 3,
+  "submission_order": "one at a time; validate each shard before the next submission",
+  "priority": "NORMAL",
+  "quota_type": "spot",
+  "automatic_fault_tolerance": false,
+  "max_create_attempts_per_job": 1,
+  "worker_timeout": "1h",
+  "image": "registry.cn-sh-01.sensecore.cn/ccr-zhicheng-01/llc-dyvla-v2:dynamic-vla-20260829175506",
+  "storage_mount": "01995896-d54c-7816-90b3-0ce73bce9936/L202500128:/data,01995896-d54c-7816-90b3-0ce73bce9936/share-folder:/share",
+  "source": "/data/code/FastWAM/audit_runs/head_redundancy_audit/source_capture_v3",
+  "source_manifest_sha256": "97c245e722e5cb2492cfd653d9c8556dd53267eb2c0be5005b5a8bb26cefa5cd",
+  "reused_model_source_manifest_sha256": "3a5ada9d8bf193945180485093cdf6d9a2ef0679a32897de8ab22d9387a3cd9c",
+  "reused_pilot": {
+    "job_id": "pt-2rv569vg",
+    "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_capture_v3",
+    "state_ids": [
+      0
+    ],
+    "observer_baseline_parity": "bitwise"
+  },
+  "shards": [
+    {
+      "job_name": "fastwam-robotwin-head-redundancy-phase-a-dev-s0-spot",
+      "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s0",
+      "durable_log": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s0.worker.log",
+      "state_ids": [
+        1,
+        2,
+        9,
+        10,
+        11,
+        18,
+        19,
+        20,
+        27,
+        28,
+        29
+      ],
+      "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_capture_v3/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s0 --state-ids 1 2 9 10 11 18 19 20 27 28 29"
+    },
+    {
+      "job_name": "fastwam-robotwin-head-redundancy-phase-a-dev-s1-spot",
+      "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s1",
+      "durable_log": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s1.worker.log",
+      "state_ids": [
+        36,
+        37,
+        38,
+        45,
+        46,
+        47,
+        54,
+        55,
+        56,
+        63,
+        64,
+        65
+      ],
+      "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_capture_v3/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s1 --state-ids 36 37 38 45 46 47 54 55 56 63 64 65"
+    },
+    {
+      "job_name": "fastwam-robotwin-head-redundancy-phase-a-dev-s2-spot",
+      "output": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s2",
+      "durable_log": "/data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s2.worker.log",
+      "state_ids": [
+        72,
+        73,
+        74,
+        81,
+        82,
+        83,
+        90,
+        91,
+        92,
+        99,
+        100,
+        101
+      ],
+      "command": "bash /data/code/FastWAM/audit_runs/head_redundancy_audit/source_capture_v3/worker_diversity.sh /data/code/FastWAM/audit_runs/head_redundancy_audit/phase_a_dev_s2 --state-ids 72 73 74 81 82 83 90 91 92 99 100 101"
+    }
+  ],
+  "expected_output_per_shard": "DIVERSITY_CAPTURE_COMPLETE.json, one state_XXX.npz per listed state, resolved_config.yaml, durable worker log",
+  "training": false,
+  "weight_changes": false,
+  "environment_rollouts": 0,
+  "pairwise_interventions": 0
+}

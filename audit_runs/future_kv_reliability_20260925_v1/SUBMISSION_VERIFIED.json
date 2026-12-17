@@ -1,0 +1,29 @@
+{
+  "job_id": "pt-c4qgw3xw",
+  "job_uid": "6f62962b77de4329b9a23fae97de0103",
+  "created_at": "2026-09-25T14:58:49+08:00",
+  "profile": "loop",
+  "workspace": "share-space-01e",
+  "owner": "L202500128",
+  "pool": "computing-cluster-01e",
+  "quota_type": "SPOT",
+  "priority": "NORMAL",
+  "workers_requested": 1,
+  "gpus_per_worker": 1,
+  "spec": "N6lS.Iu.I10.1",
+  "cpu": 22,
+  "memory_GiB": 230,
+  "image_verified": true,
+  "frozen_v2_command_verified": true,
+  "launcher_timeout_seconds": 10800,
+  "fault_tolerance_backoff_limit": 0,
+  "lme_max_retries": 0,
+  "mounts": [
+    {"type": "PV_AFS", "id": "01995896-d54c-7816-90b3-0ce73bce9936", "subdir": "/L202500128", "mount_path": "/data", "zone": "cn-sh-01e"},
+    {"type": "PV_AFS", "id": "01995896-d54c-7816-90b3-0ce73bce9936", "subdir": "/share-folder", "mount_path": "/share", "zone": "cn-sh-01e"}
+  ],
+  "initial_describe_state": "INIT",
+  "initial_worker_phase": "Pending",
+  "actual_gpu_not_yet_verified": true,
+  "monitor_agent": "/root/monitor_future_kv_reliability"
+}

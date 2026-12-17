@@ -1,0 +1,1 @@
+../../../../robotwin_source/third_party/RoboTwin/envs/stack_bowls_two.py

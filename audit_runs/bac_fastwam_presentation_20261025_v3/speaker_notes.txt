@@ -1,0 +1,105 @@
+01. 从 BAC 到 FastWAM：共享调度，再走向动态预算
+已有实现：多任务平均相似度、整层 residual ACS、固定表编译执行。已有证据：同任务跨episode离线可用和计时收益。未完成：动态预算选择、FastWAM未校准任务验证、规模化SR。
+Source: 2026-10-25 · v3 · 本版按研究问题重组；v1 / v2 保留。
+
+02. BAC 原先加速的是机器人 Diffusion Policy
+https://arxiv.org/html/2506.13456v1
+主实验：DP-T；Robomimic、Push-T、Multimodal Block Pushing、Kitchen。论文称可接入VLA，但不应把主实验写成现代WAM或VLA实证。DP-T也是条件策略，也在rollout中反复规划。
+Source: BAC 原文 §3.1、§4.1；论文版本 arXiv:2506.13456v1。
+
+03. BAC：同一任务跨 episode 共享离线调度表
+https://arxiv.org/html/2506.13456v1
+/data/code/FastWAM/audit_runs/full_bac_20261021_v1/official_reference
+原文依据同任务episode同质性离线生成一次调度；附录列出Lift、Square等任务的不同更新表。是原文采用的校准/实验设定，不等于算法禁止全局校准。预算M/S为给定配置，BUA可能增加更新。
+此页 seed 指环境初始化或动作采样的随机种子；不是训练seed。图中episode A/B/C为共享规则的概念示意，不是声称原文验证了某三个具体seed。共享表不共享缓存张量；当前checkpoint和预算是使用前提。
+Source: BAC §3.2–3.4、附录 A.6、A.8–A.9；官方调度代码。
+
+04. ACS 选更新位置；BUA 修正子模块间的误差传播
+https://arxiv.org/html/2506.13456v1
+ACS: given budget, dynamic programming with feature similarity objective. BUA: use mean pairwise L1 to select top-k error-prone upstream blocks; union downstream FFN update steps into their update sets. More updates can change realized computation. User-mentioned AUC was not found as a required BAC component; use the paper's exact component names.
+/data/code/FastWAM/audit_runs/full_bac_20261021_v1/official_reference
+Source: BAC §3.2、§3.3、§3.4；下方为机制示意，不是实际调度。
+
+05. 引入 FastWAM 后，加速对象变成世界条件下的动作专家
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/source/src/fastwam/models/wan22/fastwam.py
+视频一次prefill；动作循环10步。默认没有future_video_noise，不宣称生成完整未来视频。
+Source: 代码：fastwam.py / infer_action；本实验默认当前帧路径。
+
+06. 迁移后，需要重新回答三个问题
+https://arxiv.org/html/2506.13456v1
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+不把BAC声称为只能用于单任务，也不宣称固定条件或多次规划是WAM独有。跨任务全局表、缓存粒度选择为已做适配；状态预算为待验证提案。
+Source: 依据 BAC 原文设定、FastWAM 代码和本项目移植实验。
+
+07. 改动一：从任务内校准，扩展为多任务共享调度
+https://arxiv.org/html/2506.13456v1
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/global50.json
+36states=12tasks x 3positions, one calibration episode per task. Test episodes differ, tasks overlap. No direct per-task-vs-global quality/cost ablation yet; do not claim global dominates or removes all calibration needs.
+Source: BAC 附录 A.6 / A.8；本项目 calibration、protocol.py、global50.json。
+
+08. 改动二：将调度单元改成整层 residual
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/runtime.py
+整层含混合video/action attention、context cross-attention、FFN。复用时x=x+cache[layer]。cache每chunk置None，首步全算；每步scheduler仍执行。以下两行是机制示意。
+工程适配，不宣称发明ACS。整层内部算或复用一致，但跨层误差仍可能传播；不声称理论上消除BUA处理的问题。Compile+Graph也用于Full，收益比较扣除了该实现差异。
+Source: 代码：runtime.py / ActionLoop.make_step、ActionLoop.__call__。
+
+09. 改动后的产物：一张共享的 10 × 30 执行表
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/global50.json
+135/270可跳过调用复用；占总300调用45%。每层允许更新次数可不同。右侧条形是mask每行True数。
+Source: 真实数据：global50.json；10 × 30 mask；绿色重算，浅蓝复用。
+
+10. 为什么采用整层方案：完整 BAC 移植没有更快
+/data/code/FastWAM/audit_runs/full_bac_20261021_v1/attempts/bac_d43394a4-6dc9-4572-a52a-0a7da408b61e/REPORT.md
+Full92.7564/.0036303；whole50 76.1065/.0039834；ACS m7k0 83.3111/.0038142；ACS+BUA m7k5 82.7043/.0038646。历史视频路径未采用最新全部优化，所以不与58.73跨批比较。
+Source: 历史同批实验 full_bac_20261021_v1；全 32 × 14 动作 RMSE 对原生 Eager Full。
+
+11. 选定方案在优化后的 Full 上再加速 1.37×
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/RESULTS.json
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+主图58.7306/50.936/42.948ms。paired optimizedFull RMSE Global25 .00235999、Global50 .0029044832。event动作37.25→21.04ms是独立插桩，不与wall直接相加。
+Source: 最新 409 状态；延迟为每状态 3 次计时中位数后取均值；动作 RMSE 对优化 Full。
+
+12. 这些实验支持了什么，仍缺什么？
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/GLOBAL50_METHOD_AND_EVALUATION_ZH.md
+同12任务不同episode，不代表FastWAM未见任务泛化。记录轨迹提供输入，Full提供动作比较基准；不是相对GT动作RMSE。闭环2任务×3方法×1episode=6rollout均成功，样本不足。
+Source: RoboTwin：校准 / 验证 / 早期测试各 36 状态；最新离线回放 409 状态。
+
+13. 剩下的问题：固定 Global50 给每次规划相同额度
+同一rollout的不同输入可能具有不同缓存敏感度，但本项目尚未量化该差异。重复规划和动态计算并非WAM独有。不要把前中后时刻直接等同于难度。动态比例仅说明拟议接口。
+Source: 概念示意；下方动态比例不是已测结果，也不是手工规定的轨迹阶段规则。
+
+14. 下一步：不重做 ACS，增加每次规划的预算选择器
+世界条件可作为selector输入，使世界表示与动作计算选择通过同一动作质量目标联系。Full仅用于离线生成监督标签，在线不额外完整跑一遍。若在第2步浅层probe后选择，则需统一计算前缀并重生成兼容suffix调度，计入probe与图切换成本。视频轻量更新器和JEPA尚未训练。
+Source: 方法提案示意：尚未实现动态选择器；75% 为后续候选档位。
+
+15. 先证明动态预算值得做，再设计指标和闭环评估
+Oracle只作离线上限，不能部署。预算含Full/25/50及更激进65/75；若只选Full/25/50，不能期待比始终Global50更快。按episode隔离，增加heldout任务；闭环评估含selector/probe同步开销和图切换。匹配平均预算随机分配是必要对照。
+补充当前适配的关键对照：任务专属相似度表 vs 多任务全局表；整层 vs 子模块在匹配计算/延迟下比较。后续预算选择可利用世界表示、机器人状态或浅层probe；均需防止测试泄漏。
+Source: 研究计划；不是已提交的新实验。
+
+16. 对外的研究表述：已有适配，下一步验证动态分配
+https://arxiv.org/html/2506.13456v1
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/RESULTS.json
+当前不是已完成的新算法论文。共享表还缺task-specific对照；FastWAM未校准任务和大规模SR未完成。未来新颖性需与SAG、D3P、DiCache等区分，不能仅声称首次动态缓存。
+Source: 实证依据见讲者备注；原始 ACS / BUA 归属 BAC，动态预算仍为研究提案。
+
+17. 附录 A｜36 个校准状态如何生成全局统计
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/attempts/recovery_20261020_32722aac-a8ab-40cf-9874-f95bee8e6f4c/features/calibration
+36状态=12任务×每任务1个episode的前/中/后状态。每状态有30×10×10相似度。右图由这36个矩阵用float64取均值得到，第1层范围约0.772–1.000。
+Source: 真实数据：36 个 similarities.npz；右图为第 1 层的全局平均，色标 0.75–1.00。
+
+18. 附录 B｜ACS 怎样把预算变成执行调度
+/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/protocol.py
+https://github.com/ky-ji/BAC/blob/main/BACInfer/analysis/optimal_cache_scheduler.py
+区间分数C(a,b)=sum_j S[a,j]；DP对最后区间起点枚举。逐层预算固定；空步修复保持预算。此图示例允许3次更新，起点为1,4,8。
+Source: 算法：本地 protocol.py 与 BAC 官方调度代码；以下为机制示意，不是实际 Global50。
+
+19. 附录 C｜视频侧直接复用旧 K/V 的收益有限
+/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/REPORT.md
+启动前2chunk刷新，因此p2实际219/409次刷新。当前VAE与显式proprio新鲜。p1/p2/p3/p4延迟42.948/39.860/38.794/38.266；RMSE8 .003565/.045453/.076943/.097371。无JEPA训练结果。
+Source: 最新交叉实验：动作固定 Global50；p 表示视频刷新周期；误差对原生 Full。
+
+20. 附录 D｜Motus 提供了另一种结构上的迁移证据
+/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/RESULTS.json
+8任务校准，12任务测试，其中4任务12状态未参与缓存校准。combined_acs_m5 no_decode 1047.135ms vs native no_decode1506.686ms=1.4389x；unseen meanRMSE .041707 全16×14。不是预训练未见任务。ACS无BUA，动作FFN仍新算。
+Source: motus_bac_20261023_v1：24 校准状态 / 36 测试状态；未进行闭环 SR。

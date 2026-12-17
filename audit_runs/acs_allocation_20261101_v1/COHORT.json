@@ -1,0 +1,2106 @@
+{
+  "selection_policy": {
+    "task_blocks": [
+      0,
+      2,
+      3,
+      5,
+      9,
+      11,
+      18,
+      19,
+      22,
+      27,
+      42,
+      49
+    ],
+    "episode_offsets": [
+      37,
+      137
+    ],
+    "selection": "IDs only; offset37 at1/3 and offset137 at2/3; nearest stride8 frame, lower tie-break",
+    "consulted_outcomes": false,
+    "screened_new_states": 24,
+    "old_reproduction_gates": 2,
+    "new_prompt_policy": "Use the actual selected-frame instruction; freeze it in the input npz.",
+    "old_prompt_policy": "Preserve archived npz exactly; validation uses historical episode-anchor instruction.",
+    "scope": "No episode reuse in checked historical input/cohort manifests. Seen tasks and recorded demonstrations; no claim of model-training novelty or unseen-task generalization.",
+    "history_manifest_count": 59,
+    "history_episode_count": 84
+  },
+  "episodes": [
+    {
+      "task_index": 0,
+      "task_block": 0,
+      "episode_index": 37,
+      "episode_length": 142,
+      "split": "screen",
+      "frames": [
+        48
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000037.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000037.mp4"
+      ]
+    },
+    {
+      "task_index": 0,
+      "task_block": 0,
+      "episode_index": 137,
+      "episode_length": 132,
+      "split": "screen",
+      "frames": [
+        88
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-000/episode_000137.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_high/episode_000137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_left_wrist/episode_000137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-000/observation.images.cam_right_wrist/episode_000137.mp4"
+      ]
+    },
+    {
+      "task_index": 1,
+      "task_block": 2,
+      "episode_index": 1037,
+      "episode_length": 113,
+      "split": "screen",
+      "frames": [
+        40
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001037.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001037.mp4"
+      ]
+    },
+    {
+      "task_index": 1,
+      "task_block": 2,
+      "episode_index": 1137,
+      "episode_length": 448,
+      "split": "screen",
+      "frames": [
+        296
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001137.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001137.mp4"
+      ]
+    },
+    {
+      "task_index": 2,
+      "task_block": 3,
+      "episode_index": 1537,
+      "episode_length": 451,
+      "split": "screen",
+      "frames": [
+        152
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001537.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001537.mp4"
+      ]
+    },
+    {
+      "task_index": 2,
+      "task_block": 3,
+      "episode_index": 1637,
+      "episode_length": 446,
+      "split": "screen",
+      "frames": [
+        296
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-001/episode_001637.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_high/episode_001637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_left_wrist/episode_001637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-001/observation.images.cam_right_wrist/episode_001637.mp4"
+      ]
+    },
+    {
+      "task_index": 3,
+      "task_block": 5,
+      "episode_index": 2537,
+      "episode_length": 80,
+      "split": "screen",
+      "frames": [
+        24
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002537.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002537.mp4"
+      ]
+    },
+    {
+      "task_index": 3,
+      "task_block": 5,
+      "episode_index": 2637,
+      "episode_length": 82,
+      "split": "screen",
+      "frames": [
+        56
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-002/episode_002637.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_high/episode_002637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_left_wrist/episode_002637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-002/observation.images.cam_right_wrist/episode_002637.mp4"
+      ]
+    },
+    {
+      "task_index": 4,
+      "task_block": 9,
+      "episode_index": 4537,
+      "episode_length": 276,
+      "split": "screen",
+      "frames": [
+        88
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004537.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004537.mp4"
+      ]
+    },
+    {
+      "task_index": 4,
+      "task_block": 9,
+      "episode_index": 4637,
+      "episode_length": 278,
+      "split": "screen",
+      "frames": [
+        184
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-004/episode_004637.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_high/episode_004637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_left_wrist/episode_004637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-004/observation.images.cam_right_wrist/episode_004637.mp4"
+      ]
+    },
+    {
+      "task_index": 5,
+      "task_block": 11,
+      "episode_index": 5537,
+      "episode_length": 338,
+      "split": "screen",
+      "frames": [
+        112
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005537.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005537.mp4"
+      ]
+    },
+    {
+      "task_index": 5,
+      "task_block": 11,
+      "episode_index": 5637,
+      "episode_length": 334,
+      "split": "screen",
+      "frames": [
+        224
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-005/episode_005637.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_high/episode_005637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_left_wrist/episode_005637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-005/observation.images.cam_right_wrist/episode_005637.mp4"
+      ]
+    },
+    {
+      "task_index": 6,
+      "task_block": 18,
+      "episode_index": 9037,
+      "episode_length": 354,
+      "split": "screen",
+      "frames": [
+        120
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009037.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009037.mp4"
+      ]
+    },
+    {
+      "task_index": 6,
+      "task_block": 18,
+      "episode_index": 9137,
+      "episode_length": 224,
+      "split": "screen",
+      "frames": [
+        152
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009137.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009137.mp4"
+      ]
+    },
+    {
+      "task_index": 7,
+      "task_block": 19,
+      "episode_index": 9537,
+      "episode_length": 455,
+      "split": "screen",
+      "frames": [
+        152
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009537.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009537.mp4"
+      ]
+    },
+    {
+      "task_index": 7,
+      "task_block": 19,
+      "episode_index": 9637,
+      "episode_length": 418,
+      "split": "screen",
+      "frames": [
+        280
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-009/episode_009637.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_high/episode_009637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_left_wrist/episode_009637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-009/observation.images.cam_right_wrist/episode_009637.mp4"
+      ]
+    },
+    {
+      "task_index": 8,
+      "task_block": 22,
+      "episode_index": 11037,
+      "episode_length": 144,
+      "split": "screen",
+      "frames": [
+        48
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011037.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011037.mp4"
+      ]
+    },
+    {
+      "task_index": 8,
+      "task_block": 22,
+      "episode_index": 11137,
+      "episode_length": 151,
+      "split": "screen",
+      "frames": [
+        96
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-011/episode_011137.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_high/episode_011137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_left_wrist/episode_011137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-011/observation.images.cam_right_wrist/episode_011137.mp4"
+      ]
+    },
+    {
+      "task_index": 9,
+      "task_block": 27,
+      "episode_index": 13537,
+      "episode_length": 244,
+      "split": "screen",
+      "frames": [
+        80
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013537.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013537.mp4"
+      ]
+    },
+    {
+      "task_index": 9,
+      "task_block": 27,
+      "episode_index": 13637,
+      "episode_length": 243,
+      "split": "screen",
+      "frames": [
+        160
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-013/episode_013637.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_high/episode_013637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_left_wrist/episode_013637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-013/observation.images.cam_right_wrist/episode_013637.mp4"
+      ]
+    },
+    {
+      "task_index": 10,
+      "task_block": 42,
+      "episode_index": 21037,
+      "episode_length": 534,
+      "split": "screen",
+      "frames": [
+        176
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021037.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021037.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021037.mp4"
+      ]
+    },
+    {
+      "task_index": 10,
+      "task_block": 42,
+      "episode_index": 21137,
+      "episode_length": 656,
+      "split": "screen",
+      "frames": [
+        440
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-021/episode_021137.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_high/episode_021137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_left_wrist/episode_021137.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-021/observation.images.cam_right_wrist/episode_021137.mp4"
+      ]
+    },
+    {
+      "task_index": 11,
+      "task_block": 49,
+      "episode_index": 24537,
+      "episode_length": 480,
+      "split": "screen",
+      "frames": [
+        160
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024537.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024537.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024537.mp4"
+      ]
+    },
+    {
+      "task_index": 11,
+      "task_block": 49,
+      "episode_index": 24637,
+      "episode_length": 469,
+      "split": "screen",
+      "frames": [
+        312
+      ],
+      "parquet_path": "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/data/chunk-024/episode_024637.parquet",
+      "video_paths": [
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_high/episode_024637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_left_wrist/episode_024637.mp4",
+        "/data/code/FastWAM/data/robotwin_h64_assets/extracted_dataset/robotwin2.0/videos/chunk-024/observation.images.cam_right_wrist/episode_024637.mp4"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": 0,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 0,
+      "task_block": 0,
+      "episode_index": 37,
+      "frame_index": 48,
+      "episode_length": 142,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.3404255319148936,
+      "initial_noise_seed": 20298149,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00000.npz",
+      "observation_sha256": "6ecc6f9540f8e2f94010e05664d8edf0a44c0d55cca5f857aca3e2a07fbe1369"
+    },
+    {
+      "id": 1,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 0,
+      "task_block": 0,
+      "episode_index": 137,
+      "frame_index": 88,
+      "episode_length": 132,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6717557251908397,
+      "initial_noise_seed": 20398189,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00001.npz",
+      "observation_sha256": "6f94a49911548b7880939004a8c7c2abc6ffaac77fd03054cc7f3a91bb8bde7e"
+    },
+    {
+      "id": 2,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 1,
+      "task_block": 2,
+      "episode_index": 1037,
+      "frame_index": 40,
+      "episode_length": 113,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.35714285714285715,
+      "initial_noise_seed": 21298141,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00002.npz",
+      "observation_sha256": "ec9ef16f23a62308346aa398efab88670e1cb4040064d07323cb5968a6264f1d"
+    },
+    {
+      "id": 3,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 1,
+      "task_block": 2,
+      "episode_index": 1137,
+      "frame_index": 296,
+      "episode_length": 448,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6621923937360179,
+      "initial_noise_seed": 21398397,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00003.npz",
+      "observation_sha256": "61614c0cd242ffd5a44d48a08f5238319c36e0e39c22ba21efad5373e9ea0c75"
+    },
+    {
+      "id": 4,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 2,
+      "task_block": 3,
+      "episode_index": 1537,
+      "frame_index": 152,
+      "episode_length": 451,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.3377777777777778,
+      "initial_noise_seed": 21798253,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00004.npz",
+      "observation_sha256": "0f7c4108aff696ae5b18dd7fe46e5c7046a82c7b626f77f59bcc39b9101bedce"
+    },
+    {
+      "id": 5,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 2,
+      "task_block": 3,
+      "episode_index": 1637,
+      "frame_index": 296,
+      "episode_length": 446,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6651685393258427,
+      "initial_noise_seed": 21898397,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00005.npz",
+      "observation_sha256": "08fa365b132fb26c1acc95c81652be02f16108e006462a92149bb18b2cf74617"
+    },
+    {
+      "id": 6,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 3,
+      "task_block": 5,
+      "episode_index": 2537,
+      "frame_index": 24,
+      "episode_length": 80,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.3037974683544304,
+      "initial_noise_seed": 22798125,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00006.npz",
+      "observation_sha256": "595f167aca0a081798c3e291eb970bc52e7bc19f9b20f88c8e31ecb81384b5c2"
+    },
+    {
+      "id": 7,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 3,
+      "task_block": 5,
+      "episode_index": 2637,
+      "frame_index": 56,
+      "episode_length": 82,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.691358024691358,
+      "initial_noise_seed": 22898157,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00007.npz",
+      "observation_sha256": "5eb0c594d2de89b5ffa4aaf4d2ab6bef858228407276104c917cc550092cbb5b"
+    },
+    {
+      "id": 8,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 4,
+      "task_block": 9,
+      "episode_index": 4537,
+      "frame_index": 88,
+      "episode_length": 276,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.32,
+      "initial_noise_seed": 24798189,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00008.npz",
+      "observation_sha256": "8ce0ec67b5a9cf337c4c8fefe547ead8dca492996762a7c939d994039a6b0c17"
+    },
+    {
+      "id": 9,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 4,
+      "task_block": 9,
+      "episode_index": 4637,
+      "frame_index": 184,
+      "episode_length": 278,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6642599277978339,
+      "initial_noise_seed": 24898285,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00009.npz",
+      "observation_sha256": "a6601c7a82af54322e85cc56ff60166e2b1e7f91beaa12e8a6aedf03537dd4d9"
+    },
+    {
+      "id": 10,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 5,
+      "task_block": 11,
+      "episode_index": 5537,
+      "frame_index": 112,
+      "episode_length": 338,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.3323442136498516,
+      "initial_noise_seed": 25798213,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00010.npz",
+      "observation_sha256": "ecb000e5612930b2b198947696b5eb7bfea2ba3fbb86cf93ccd56724ac25ae49"
+    },
+    {
+      "id": 11,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 5,
+      "task_block": 11,
+      "episode_index": 5637,
+      "frame_index": 224,
+      "episode_length": 334,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6726726726726727,
+      "initial_noise_seed": 25898325,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00011.npz",
+      "observation_sha256": "6cc5e9f341f92710cd771fcdce75e7b8f96f40102a5edb8a9d9d27eeb68487b1"
+    },
+    {
+      "id": 12,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 6,
+      "task_block": 18,
+      "episode_index": 9037,
+      "frame_index": 120,
+      "episode_length": 354,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.33994334277620397,
+      "initial_noise_seed": 29298221,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00012.npz",
+      "observation_sha256": "0a039006dd9e90cb94dac3cba4024b8bd74f0a35ba5c26d6aa22d68a4cf964e7"
+    },
+    {
+      "id": 13,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 6,
+      "task_block": 18,
+      "episode_index": 9137,
+      "frame_index": 152,
+      "episode_length": 224,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6816143497757847,
+      "initial_noise_seed": 29398253,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00013.npz",
+      "observation_sha256": "3e3c312648200b34d74b13343a6482a5ade234f9eb0c1a815c6545f6a008aee1"
+    },
+    {
+      "id": 14,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 7,
+      "task_block": 19,
+      "episode_index": 9537,
+      "frame_index": 152,
+      "episode_length": 455,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.33480176211453744,
+      "initial_noise_seed": 29798253,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00014.npz",
+      "observation_sha256": "d220cc513aa2c2f65808240a3d603c273c0c218d1ea0123c3c54d2c8c16c3120"
+    },
+    {
+      "id": 15,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 7,
+      "task_block": 19,
+      "episode_index": 9637,
+      "frame_index": 280,
+      "episode_length": 418,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6714628297362111,
+      "initial_noise_seed": 29898381,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00015.npz",
+      "observation_sha256": "70f225926e81e2566ddde8b85dff9797e9dde39d660aad99a2cde1161d61badc"
+    },
+    {
+      "id": 16,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 8,
+      "task_block": 22,
+      "episode_index": 11037,
+      "frame_index": 48,
+      "episode_length": 144,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.3356643356643357,
+      "initial_noise_seed": 31298149,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00016.npz",
+      "observation_sha256": "4df5d9407154b410d118b132e86bd03df1569c3f428b24857f9d6b245177dc4a"
+    },
+    {
+      "id": 17,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 8,
+      "task_block": 22,
+      "episode_index": 11137,
+      "frame_index": 96,
+      "episode_length": 151,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.64,
+      "initial_noise_seed": 31398197,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00017.npz",
+      "observation_sha256": "e7b95f85f95816b61b4e76fc584184d044ee76d2d249a76e435a10bad548b2d8"
+    },
+    {
+      "id": 18,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 9,
+      "task_block": 27,
+      "episode_index": 13537,
+      "frame_index": 80,
+      "episode_length": 244,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.3292181069958848,
+      "initial_noise_seed": 33798181,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00018.npz",
+      "observation_sha256": "76fe65a03356e441d7cee3a3dec483be862dfe716051b7e439b90e9872c6671b"
+    },
+    {
+      "id": 19,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 9,
+      "task_block": 27,
+      "episode_index": 13637,
+      "frame_index": 160,
+      "episode_length": 243,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6611570247933884,
+      "initial_noise_seed": 33898261,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00019.npz",
+      "observation_sha256": "c0555e3eac9e6c5dbd92f622597b2bbcabdd43a3ff35c5348c28fdbc90fa59ac"
+    },
+    {
+      "id": 20,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 10,
+      "task_block": 42,
+      "episode_index": 21037,
+      "frame_index": 176,
+      "episode_length": 534,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.3302063789868668,
+      "initial_noise_seed": 41298277,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00020.npz",
+      "observation_sha256": "64c49d47d2f8f246e85b7bc9929e5bfba16ea7252b506c2bd3dbe6cc3700bc33"
+    },
+    {
+      "id": 21,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 10,
+      "task_block": 42,
+      "episode_index": 21137,
+      "frame_index": 440,
+      "episode_length": 656,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6717557251908397,
+      "initial_noise_seed": 41398541,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00021.npz",
+      "observation_sha256": "0ff22f14a84970ae2168aae498229dc7c319d64fedb6030fae9c6f885c1d3a3c"
+    },
+    {
+      "id": 22,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 11,
+      "task_block": 49,
+      "episode_index": 24537,
+      "frame_index": 160,
+      "episode_length": 480,
+      "sequence_index": 0,
+      "phase_fraction": [
+        1,
+        3
+      ],
+      "observed_frame_fraction": 0.33402922755741127,
+      "initial_noise_seed": 44798261,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00022.npz",
+      "observation_sha256": "534db7088036bd21426e1467d63de8f148a0dd72eb1c2a131a01a1602644d09d"
+    },
+    {
+      "id": 23,
+      "split": "screen",
+      "evaluation_role": "screen",
+      "task_index": 11,
+      "task_block": 49,
+      "episode_index": 24637,
+      "frame_index": 312,
+      "episode_length": 469,
+      "sequence_index": 0,
+      "phase_fraction": [
+        2,
+        3
+      ],
+      "observed_frame_fraction": 0.6666666666666666,
+      "initial_noise_seed": 44898413,
+      "file": "/data/code/FastWAM/audit_runs/acs_allocation_20261101_v1/inputs/state_00023.npz",
+      "observation_sha256": "43f2d97dfe1cc3b1e06e6a11e119f2fd4076461176baed6af8d0f792180c0544"
+    },
+    {
+      "file": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs/state_0018.npz",
+      "observation_sha256": "e6e6e257e08838ba601821917b97a1f930371d4651ecde6abcb8d740a7e4f310",
+      "initial_noise_seed": 20501021,
+      "id": 24,
+      "episode_index": 240,
+      "task_index": 0,
+      "frame_index": 0,
+      "sequence_index": 0,
+      "split": "validation",
+      "archive_dir": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/collected/world/development/00018",
+      "archive_id": 18,
+      "evaluation_role": "reproduction_gate",
+      "arm_names": [
+        "full",
+        "global50",
+        "global60"
+      ],
+      "prompt_source_frame_index": 13,
+      "prompt_source_file": "/data/code/FastWAM/audit_runs/head_aware_robotwin_20260929_v1/frozen_inputs_v1/state_003.npz"
+    },
+    {
+      "file": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/jobs/world/test/inputs/state_00000.npz",
+      "observation_sha256": "b55fff5c72c23c80a129baeb91e58c9f03f73012b51c0a199d3e63f001c7d57b",
+      "initial_noise_seed": 20721021,
+      "id": 25,
+      "episode_index": 460,
+      "task_index": 0,
+      "frame_index": 0,
+      "sequence_index": 0,
+      "split": "test",
+      "archive_dir": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/collected/world/test/00000",
+      "archive_id": 0,
+      "evaluation_role": "reproduction_gate",
+      "arm_names": [
+        "full",
+        "global50",
+        "global60"
+      ],
+      "prompt_source_frame_index": 0
+    }
+  ],
+  "historical_manifest_audit": [
+    {
+      "path": "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_20261010_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_keep25_20261010_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/ab_video_kv_pruning_robotwin_20261010_v1/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11020,
+        11240,
+        11460,
+        13520,
+        13740,
+        13960,
+        21020,
+        21240,
+        21460,
+        24520,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_block_skipping_20261018_v1/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11020,
+        11240,
+        11460,
+        13520,
+        13740,
+        13960,
+        21020,
+        21240,
+        21460,
+        24520,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_block_skipping_20261018_v1/attempts/a1/submitted_scripts/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11020,
+        11240,
+        11460,
+        13520,
+        13740,
+        13960,
+        21020,
+        21240,
+        21460,
+        24520,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_head_interaction_20260927_v2/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_head_interaction_20260927_v2/frozen_v2/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_head_interaction_20260927_v2/frozen_v2_fix1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_residual_acs_20261019_v1/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11020,
+        11240,
+        11460,
+        13520,
+        13740,
+        13960,
+        21020,
+        21240,
+        21460,
+        24520,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_video_heads_20260926_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_video_heads_20260926_v1/frozen_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/action_video_heads_20260926_v1/results_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/b_shared_perf_20261013_v1/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11020,
+        11240,
+        11460,
+        13520,
+        13740,
+        13960,
+        21020,
+        21240,
+        21460,
+        24520,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/b_shared_perf_20261013_v2/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11020,
+        11240,
+        11460,
+        13520,
+        13740,
+        13960,
+        21020,
+        21240,
+        21460,
+        24520,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/COHORT.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11020,
+        11240,
+        11460,
+        13520,
+        13740,
+        13960,
+        21020,
+        21240,
+        21460,
+        24520,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/REUSED_INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/jobs/action/development/inputs/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/jobs/action/test/inputs/INPUTS.json",
+      "episode_indices": [
+        460,
+        1460,
+        1960,
+        2960,
+        4960,
+        5960,
+        9460,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/jobs/sensitivity/development/inputs/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/jobs/sensitivity/test/inputs/INPUTS.json",
+      "episode_indices": [
+        460,
+        1460,
+        1960,
+        2960,
+        4960,
+        5960,
+        9460,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/jobs/world/development/inputs/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/budget_indicators_20261028_v1/jobs/world/test/inputs/INPUTS.json",
+      "episode_indices": [
+        460,
+        1460,
+        1960,
+        2960,
+        4960,
+        5960,
+        9460,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/cache_cliff_20261029_v1/COHORT.json",
+      "episode_indices": [
+        240,
+        460,
+        1240,
+        1460,
+        1740,
+        1960,
+        2740,
+        2960,
+        4740,
+        4960,
+        5740,
+        5960,
+        9240,
+        9460,
+        9740,
+        9960,
+        11240,
+        11460,
+        13740,
+        13960,
+        21240,
+        21460,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1/COHORT.json",
+      "episode_indices": [
+        20,
+        240,
+        400,
+        1020,
+        1240,
+        1400,
+        1520,
+        1740,
+        1900,
+        2520,
+        2740,
+        2900,
+        4520,
+        4740,
+        4900,
+        5520,
+        5740,
+        5900,
+        9020,
+        9240,
+        9400,
+        9520,
+        9740,
+        9900,
+        11020,
+        11240,
+        11400,
+        13520,
+        13740,
+        13900,
+        21020,
+        21240,
+        21400,
+        24520,
+        24740,
+        24900
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1/REUSED_INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1/jobs/development/inputs/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/control_feature_budget_20261027_v1/jobs/test/inputs/INPUTS.json",
+      "episode_indices": [
+        400,
+        1400,
+        1900,
+        2900,
+        4900,
+        5900,
+        9400,
+        9900,
+        11400,
+        13900,
+        21400,
+        24900
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_recovery_v1/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_recovery_v1/assembled/inputs/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/COHORT.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/dynamic_cache_budget_20261025_v1/attempts/3e25e5d9-3a4c-4b1e-a7c3-c5af9beb8aa9/inputs/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/fastwam_joint_budget_20261024_v1/INPUTS.json",
+      "episode_indices": [
+        460,
+        1460,
+        1960,
+        2960,
+        4960,
+        5960,
+        9460,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/future_kv_reliability_20260925_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/future_kv_reliability_20260925_v1/frozen_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/future_kv_reliability_20260925_v1/frozen_v2/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/COHORT.json",
+      "episode_indices": [
+        20,
+        100,
+        240,
+        320,
+        480,
+        1020,
+        1100,
+        1240,
+        1320,
+        1480,
+        1520,
+        1600,
+        1740,
+        1820,
+        1980,
+        2520,
+        2600,
+        2740,
+        2820,
+        2980,
+        4520,
+        4600,
+        4740,
+        4820,
+        4980,
+        5520,
+        5600,
+        5740,
+        5820,
+        5980,
+        9020,
+        9100,
+        9240,
+        9320,
+        9480,
+        9520,
+        9600,
+        9740,
+        9820,
+        9980,
+        11020,
+        11100,
+        11240,
+        11320,
+        11480,
+        13520,
+        13600,
+        13740,
+        13820,
+        13980,
+        21020,
+        21100,
+        21240,
+        21320,
+        21480,
+        24520,
+        24600,
+        24740,
+        24820,
+        24980
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/REUSED_INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/jobs/development/inputs/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/global_dynamic_cache_20261025_v1/jobs/test/inputs/INPUTS.json",
+      "episode_indices": [
+        100,
+        320,
+        480,
+        1100,
+        1320,
+        1480,
+        1600,
+        1820,
+        1980,
+        2600,
+        2820,
+        2980,
+        4600,
+        4820,
+        4980,
+        5600,
+        5820,
+        5980,
+        9100,
+        9320,
+        9480,
+        9600,
+        9820,
+        9980,
+        11100,
+        11320,
+        11480,
+        13600,
+        13820,
+        13980,
+        21100,
+        21320,
+        21480,
+        24600,
+        24820,
+        24980
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/frozen_v3/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/frozen_v3_fix1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/frozen_v3_fix2/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/heldout_task_generalization_20260926_v1/COHORT.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/heldout_task_generalization_20260926_v1/frozen_v1/COHORT.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/heldout_task_generalization_20260926_v1/frozen_v2/COHORT.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/inference_breakdown_20261015_v1/INPUTS.json",
+      "episode_indices": [
+        20,
+        240,
+        460,
+        1020,
+        1240,
+        1460,
+        1520,
+        1740,
+        1960,
+        2520,
+        2740,
+        2960,
+        4520,
+        4740,
+        4960,
+        5520,
+        5740,
+        5960,
+        9020,
+        9240,
+        9460,
+        9520,
+        9740,
+        9960,
+        11020,
+        11240,
+        11460,
+        13520,
+        13740,
+        13960,
+        21020,
+        21240,
+        21460,
+        24520,
+        24740,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/input_specific_acs_20261028_v1/INPUTS.json",
+      "episode_indices": [
+        460,
+        1460,
+        1960,
+        2960,
+        4960,
+        5960,
+        9460,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/motus_bac_20261023_v1/INPUTS.json",
+      "episode_indices": [
+        20,
+        460,
+        1020,
+        1460,
+        1520,
+        1960,
+        2520,
+        2960,
+        4520,
+        4960,
+        5520,
+        5960,
+        9020,
+        9460,
+        9520,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/one_pass_future_kv_20260924_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/pre_action_difficulty_20260927_v1/all_layers/frozen_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/prior_guided_compute_20260927_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/prior_guided_compute_20260927_v1/frozen_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/recompute_value_20261021_v1/inputs.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/task_specific_acs_20261028_v1/INPUTS.json",
+      "episode_indices": [
+        460,
+        1460,
+        1960,
+        2960,
+        4960,
+        5960,
+        9460,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1/frozen_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/two_stage_sigma_n_20260928_v1/prepared_v1/INPUTS.json",
+      "episode_indices": []
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/video_refresh_20261021_v1/jobs/predict/attempts/predict_18b325d4-a654-4238-a609-18caec67db90/inputs/inputs.json",
+      "episode_indices": [
+        460,
+        1460,
+        1960,
+        2960,
+        4960,
+        5960,
+        9460,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/video_refresh_20261021_v1/jobs/reuse/attempts/reuse_53d6a32e-f79d-4927-8c07-a8857de225ac/inputs/inputs.json",
+      "episode_indices": [
+        460,
+        1460,
+        1960,
+        2960,
+        4960,
+        5960,
+        9460,
+        9960,
+        11460,
+        13960,
+        21460,
+        24960
+      ]
+    },
+    {
+      "path": "/data/code/FastWAM/audit_runs/world_read_diagnostic_20261020_v1/inputs.json",
+      "episode_indices": [
+        20,
+        240,
+        1020,
+        1240,
+        1520,
+        1740,
+        2520,
+        2740,
+        4520,
+        4740,
+        5520,
+        5740,
+        9020,
+        9240,
+        9520,
+        9740,
+        11020,
+        11240,
+        13520,
+        13740,
+        21020,
+        21240,
+        24520,
+        24740
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "reason": "User clarified classification first; cancel102 uniform success-guard rollouts",
+  "cancelled_phase": "success_guards",
+  "do_not_resume_original_full120_runner": true,
+  "continuation_root": "/data/code/FastWAM/audit_runs/first_plan_classifier_20261120_v1",
+  "preserved_work": "Existing completed rollouts and ongoing remaining_failures task; finish only10 pending-failure cohort"
+}

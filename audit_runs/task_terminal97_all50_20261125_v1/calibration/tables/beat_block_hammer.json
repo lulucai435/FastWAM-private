@@ -1,0 +1,20 @@
+{
+  "task": "beat_block_hammer",
+  "input_fingerprint": "833f1415b942603e5e6f16807bbd371d6bb39eeee301463f7e379af96b58fa07",
+  "state_receipts_sha256": "7025ff800558351b36edc51d4a572712b1e7cfdd07bf131aa10c388c9cdd28a6",
+  "inputs_manifest_sha256": "1eb3b6297fa915fbdd25a352029f1fd31e04256493acb8fddebb2004b1d48262",
+  "episodes": [
+    714,
+    775,
+    788,
+    796,
+    1025,
+    1027,
+    1064,
+    1075
+  ],
+  "state_count": 24,
+  "reused_prior": 24,
+  "table_sha256": "da2bf966a13ac7f6cca5542eb91a7d144cb6ea37d7aa656a7a0d6fd5fd9e306d",
+  "protocol_sha256": "7b4f4e26bb4806348186b0fffb6b1b4e25df7074830be7b38e05fd13e4496983"
+}

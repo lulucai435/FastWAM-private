@@ -1,0 +1,822 @@
+{
+  "tasks": {
+    "hanging_mug": [
+      {
+        "task": "hanging_mug",
+        "scene_id": 1,
+        "source_canonical_scene_id": 1,
+        "scene_seed": 4300003,
+        "cohort_name": "hanging_mug_scene1",
+        "kind": "window",
+        "arm": "window165",
+        "name": "valley_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0001.json",
+        "pair_sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0001.json",
+          "sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0001.json",
+          "sha256": "4898a146aea3fb4c2bddfd141a81e15d2a339efb6f1f3f80dc60cc5b65e7552c"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0001.json",
+          "sha256": "23b8dd586553b6ce04384917bd3b733141dbf31285b9f93fa3186d8741824d51"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 4,
+        "execution": "new",
+        "start": 45,
+        "width": 1,
+        "window_plan_numbers1": [
+          46
+        ],
+        "control_indices": [
+          0
+        ],
+        "selection_scene": 1
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 1,
+        "source_canonical_scene_id": 1,
+        "scene_seed": 4300003,
+        "cohort_name": "hanging_mug_scene1",
+        "kind": "window",
+        "arm": "window165",
+        "name": "before_valley_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0001.json",
+        "pair_sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0001.json",
+          "sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0001.json",
+          "sha256": "4898a146aea3fb4c2bddfd141a81e15d2a339efb6f1f3f80dc60cc5b65e7552c"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0001.json",
+          "sha256": "23b8dd586553b6ce04384917bd3b733141dbf31285b9f93fa3186d8741824d51"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 5,
+        "execution": "new",
+        "start": 44,
+        "width": 1,
+        "window_plan_numbers1": [
+          45
+        ],
+        "control_indices": [
+          0
+        ],
+        "selection_scene": 1
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 1,
+        "source_canonical_scene_id": 1,
+        "scene_seed": 4300003,
+        "cohort_name": "hanging_mug_scene1",
+        "kind": "window",
+        "arm": "window165",
+        "name": "ordinary_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0001.json",
+        "pair_sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0001.json",
+          "sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0001.json",
+          "sha256": "4898a146aea3fb4c2bddfd141a81e15d2a339efb6f1f3f80dc60cc5b65e7552c"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0001.json",
+          "sha256": "23b8dd586553b6ce04384917bd3b733141dbf31285b9f93fa3186d8741824d51"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 6,
+        "execution": "new",
+        "start": 42,
+        "width": 1,
+        "window_plan_numbers1": [
+          43
+        ],
+        "control_indices": [
+          0
+        ],
+        "selection_scene": 1
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 1,
+        "source_canonical_scene_id": 1,
+        "scene_seed": 4300003,
+        "cohort_name": "hanging_mug_scene1",
+        "kind": "window",
+        "arm": "window165",
+        "name": "valley_three",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0001.json",
+        "pair_sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0001.json",
+          "sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0001.json",
+          "sha256": "4898a146aea3fb4c2bddfd141a81e15d2a339efb6f1f3f80dc60cc5b65e7552c"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0001.json",
+          "sha256": "23b8dd586553b6ce04384917bd3b733141dbf31285b9f93fa3186d8741824d51"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 7,
+        "execution": "new",
+        "start": 44,
+        "width": 3,
+        "window_plan_numbers1": [
+          45,
+          46,
+          47
+        ],
+        "control_indices": [
+          0
+        ],
+        "selection_scene": 1
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 1,
+        "source_canonical_scene_id": 1,
+        "scene_seed": 4300003,
+        "cohort_name": "hanging_mug_scene1",
+        "kind": "window",
+        "arm": "window165",
+        "name": "ordinary_three",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0001.json",
+        "pair_sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0001.json",
+          "sha256": "fe9db3cad157ab7dcf3ee187f5f19f3f8e60634b9690f19c6897bb2d4758ac1f"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0001.json",
+          "sha256": "4898a146aea3fb4c2bddfd141a81e15d2a339efb6f1f3f80dc60cc5b65e7552c"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0001.json",
+          "sha256": "23b8dd586553b6ce04384917bd3b733141dbf31285b9f93fa3186d8741824d51"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 8,
+        "execution": "new",
+        "start": 41,
+        "width": 3,
+        "window_plan_numbers1": [
+          42,
+          43,
+          44
+        ],
+        "control_indices": [
+          0
+        ],
+        "selection_scene": 1
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 2,
+        "source_canonical_scene_id": 2,
+        "scene_seed": 4300006,
+        "cohort_name": "hanging_mug_scene2",
+        "kind": "window",
+        "arm": "window165",
+        "name": "valley_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0002.json",
+        "pair_sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0002.json",
+          "sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0002.json",
+          "sha256": "3cf3277ff7cc03167b039d2e7b4981a3891d4617fe2a1f5e5ac39045542fcd24"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0002.json",
+          "sha256": "38fb2a7a2d730d06c72f742c3eacb555e816ac6e7564b69e43441807629ba382"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 9,
+        "execution": "new",
+        "start": 43,
+        "width": 1,
+        "window_plan_numbers1": [
+          44
+        ],
+        "control_indices": [
+          1
+        ],
+        "selection_scene": 2
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 2,
+        "source_canonical_scene_id": 2,
+        "scene_seed": 4300006,
+        "cohort_name": "hanging_mug_scene2",
+        "kind": "window",
+        "arm": "window165",
+        "name": "before_valley_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0002.json",
+        "pair_sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0002.json",
+          "sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0002.json",
+          "sha256": "3cf3277ff7cc03167b039d2e7b4981a3891d4617fe2a1f5e5ac39045542fcd24"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0002.json",
+          "sha256": "38fb2a7a2d730d06c72f742c3eacb555e816ac6e7564b69e43441807629ba382"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 10,
+        "execution": "new",
+        "start": 42,
+        "width": 1,
+        "window_plan_numbers1": [
+          43
+        ],
+        "control_indices": [
+          1
+        ],
+        "selection_scene": 2
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 2,
+        "source_canonical_scene_id": 2,
+        "scene_seed": 4300006,
+        "cohort_name": "hanging_mug_scene2",
+        "kind": "window",
+        "arm": "window165",
+        "name": "ordinary_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0002.json",
+        "pair_sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0002.json",
+          "sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0002.json",
+          "sha256": "3cf3277ff7cc03167b039d2e7b4981a3891d4617fe2a1f5e5ac39045542fcd24"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0002.json",
+          "sha256": "38fb2a7a2d730d06c72f742c3eacb555e816ac6e7564b69e43441807629ba382"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 11,
+        "execution": "new",
+        "start": 39,
+        "width": 1,
+        "window_plan_numbers1": [
+          40
+        ],
+        "control_indices": [
+          1
+        ],
+        "selection_scene": 2
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 2,
+        "source_canonical_scene_id": 2,
+        "scene_seed": 4300006,
+        "cohort_name": "hanging_mug_scene2",
+        "kind": "window",
+        "arm": "window165",
+        "name": "valley_three",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0002.json",
+        "pair_sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0002.json",
+          "sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0002.json",
+          "sha256": "3cf3277ff7cc03167b039d2e7b4981a3891d4617fe2a1f5e5ac39045542fcd24"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0002.json",
+          "sha256": "38fb2a7a2d730d06c72f742c3eacb555e816ac6e7564b69e43441807629ba382"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 12,
+        "execution": "new",
+        "start": 42,
+        "width": 3,
+        "window_plan_numbers1": [
+          43,
+          44,
+          45
+        ],
+        "control_indices": [
+          1
+        ],
+        "selection_scene": 2
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 2,
+        "source_canonical_scene_id": 2,
+        "scene_seed": 4300006,
+        "cohort_name": "hanging_mug_scene2",
+        "kind": "window",
+        "arm": "window165",
+        "name": "ordinary_three",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0002.json",
+        "pair_sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0002.json",
+          "sha256": "6ec0008988e58c810d4f7d17c6d53470ae717912c0df14a6c9b40300730829d1"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0002.json",
+          "sha256": "3cf3277ff7cc03167b039d2e7b4981a3891d4617fe2a1f5e5ac39045542fcd24"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0002.json",
+          "sha256": "38fb2a7a2d730d06c72f742c3eacb555e816ac6e7564b69e43441807629ba382"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": false,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 13,
+        "execution": "new",
+        "start": 38,
+        "width": 3,
+        "window_plan_numbers1": [
+          39,
+          40,
+          41
+        ],
+        "control_indices": [
+          1
+        ],
+        "selection_scene": 2
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "source_canonical_scene_id": 8,
+        "scene_seed": 4300013,
+        "cohort_name": "hanging_mug_scene8",
+        "kind": "window",
+        "arm": "window165",
+        "name": "valley_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+          "sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "sha256": "d42d7daf7bba9bb7d6aa82b0596dbf98bab6046cfabb560822919b0d32949cee"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json",
+          "sha256": "f9fb99599140370334b164d6a9fd2e6d31a110f0d2067328a2863fd577032e99"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": true,
+        "phase": "interventions",
+        "case_id": 14,
+        "execution": "new",
+        "start": 28,
+        "width": 1,
+        "window_plan_numbers1": [
+          29
+        ],
+        "control_indices": [
+          2
+        ],
+        "selection_scene": 8
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "source_canonical_scene_id": 8,
+        "scene_seed": 4300013,
+        "cohort_name": "hanging_mug_scene8",
+        "kind": "window",
+        "arm": "window165",
+        "name": "before_valley_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+          "sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "sha256": "d42d7daf7bba9bb7d6aa82b0596dbf98bab6046cfabb560822919b0d32949cee"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json",
+          "sha256": "f9fb99599140370334b164d6a9fd2e6d31a110f0d2067328a2863fd577032e99"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": true,
+        "phase": "interventions",
+        "case_id": 15,
+        "execution": "new",
+        "start": 27,
+        "width": 1,
+        "window_plan_numbers1": [
+          28
+        ],
+        "control_indices": [
+          2
+        ],
+        "selection_scene": 8
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "source_canonical_scene_id": 8,
+        "scene_seed": 4300013,
+        "cohort_name": "hanging_mug_scene8",
+        "kind": "window",
+        "arm": "window165",
+        "name": "ordinary_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+          "sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "sha256": "d42d7daf7bba9bb7d6aa82b0596dbf98bab6046cfabb560822919b0d32949cee"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json",
+          "sha256": "f9fb99599140370334b164d6a9fd2e6d31a110f0d2067328a2863fd577032e99"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": true,
+        "phase": "interventions",
+        "case_id": 16,
+        "execution": "new",
+        "start": 25,
+        "width": 1,
+        "window_plan_numbers1": [
+          26
+        ],
+        "control_indices": [
+          2
+        ],
+        "selection_scene": 8
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "source_canonical_scene_id": 8,
+        "scene_seed": 4300013,
+        "cohort_name": "hanging_mug_scene8",
+        "kind": "window",
+        "arm": "window165",
+        "name": "valley_three",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+          "sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "sha256": "d42d7daf7bba9bb7d6aa82b0596dbf98bab6046cfabb560822919b0d32949cee"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json",
+          "sha256": "f9fb99599140370334b164d6a9fd2e6d31a110f0d2067328a2863fd577032e99"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": true,
+        "phase": "interventions",
+        "case_id": 17,
+        "execution": "new",
+        "start": 27,
+        "width": 3,
+        "window_plan_numbers1": [
+          28,
+          29,
+          30
+        ],
+        "control_indices": [
+          2
+        ],
+        "selection_scene": 8
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 8,
+        "source_canonical_scene_id": 8,
+        "scene_seed": 4300013,
+        "cohort_name": "hanging_mug_scene8",
+        "kind": "window",
+        "arm": "window165",
+        "name": "ordinary_three",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0008.json",
+        "pair_sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0008.json",
+          "sha256": "93a3caeff6f287f1d62edcd32900a5217b36610bad7962998c5d02c2f76d55e8"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0008.json",
+          "sha256": "d42d7daf7bba9bb7d6aa82b0596dbf98bab6046cfabb560822919b0d32949cee"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0008.json",
+          "sha256": "f9fb99599140370334b164d6a9fd2e6d31a110f0d2067328a2863fd577032e99"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": true,
+        "phase": "interventions",
+        "case_id": 18,
+        "execution": "new",
+        "start": 24,
+        "width": 3,
+        "window_plan_numbers1": [
+          25,
+          26,
+          27
+        ],
+        "control_indices": [
+          2
+        ],
+        "selection_scene": 8
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "source_canonical_scene_id": 9,
+        "scene_seed": 4300014,
+        "cohort_name": "hanging_mug_scene9",
+        "kind": "window",
+        "arm": "window165",
+        "name": "valley_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+          "sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "sha256": "18f7ce2e36a98b77809e65f728c52be115563fcebb1dc1aac184f8e60a551aaa"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json",
+          "sha256": "e40079154570ba185441da6c42d5e4ee0a22f9460dc9efc0a8f09e4215ce15af"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 19,
+        "execution": "new",
+        "start": 49,
+        "width": 1,
+        "window_plan_numbers1": [
+          50
+        ],
+        "control_indices": [
+          3
+        ],
+        "selection_scene": 9
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "source_canonical_scene_id": 9,
+        "scene_seed": 4300014,
+        "cohort_name": "hanging_mug_scene9",
+        "kind": "window",
+        "arm": "window165",
+        "name": "before_valley_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+          "sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "sha256": "18f7ce2e36a98b77809e65f728c52be115563fcebb1dc1aac184f8e60a551aaa"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json",
+          "sha256": "e40079154570ba185441da6c42d5e4ee0a22f9460dc9efc0a8f09e4215ce15af"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 20,
+        "execution": "new",
+        "start": 48,
+        "width": 1,
+        "window_plan_numbers1": [
+          49
+        ],
+        "control_indices": [
+          3
+        ],
+        "selection_scene": 9
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "source_canonical_scene_id": 9,
+        "scene_seed": 4300014,
+        "cohort_name": "hanging_mug_scene9",
+        "kind": "window",
+        "arm": "window165",
+        "name": "ordinary_single",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+          "sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "sha256": "18f7ce2e36a98b77809e65f728c52be115563fcebb1dc1aac184f8e60a551aaa"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json",
+          "sha256": "e40079154570ba185441da6c42d5e4ee0a22f9460dc9efc0a8f09e4215ce15af"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 21,
+        "execution": "new",
+        "start": 46,
+        "width": 1,
+        "window_plan_numbers1": [
+          47
+        ],
+        "control_indices": [
+          3
+        ],
+        "selection_scene": 9
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "source_canonical_scene_id": 9,
+        "scene_seed": 4300014,
+        "cohort_name": "hanging_mug_scene9",
+        "kind": "window",
+        "arm": "window165",
+        "name": "valley_three",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+          "sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "sha256": "18f7ce2e36a98b77809e65f728c52be115563fcebb1dc1aac184f8e60a551aaa"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json",
+          "sha256": "e40079154570ba185441da6c42d5e4ee0a22f9460dc9efc0a8f09e4215ce15af"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 22,
+        "execution": "new",
+        "start": 48,
+        "width": 3,
+        "window_plan_numbers1": [
+          49,
+          50,
+          51
+        ],
+        "control_indices": [
+          3
+        ],
+        "selection_scene": 9
+      },
+      {
+        "task": "hanging_mug",
+        "scene_id": 9,
+        "source_canonical_scene_id": 9,
+        "scene_seed": 4300014,
+        "cohort_name": "hanging_mug_scene9",
+        "kind": "window",
+        "arm": "window165",
+        "name": "ordinary_three",
+        "pair_path": "/data/code/FastWAM/audit_runs/mug_similarity_rescue_20261122_v1/pairs/hanging_mug/0009.json",
+        "pair_sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a",
+        "source_pair": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/pairs/hanging_mug/0009.json",
+          "sha256": "1c8b21db8935c278eff691f37455105bc08082d97a2486a65944989fc6a2758a"
+        },
+        "source_pair_manifest_sha256": "85464954cc3b107152f0c34b46aeb8bf720fc9d5baa22f7e22e89270bad9c454",
+        "source_control": {
+          "path": "/data/code/FastWAM/audit_runs/corrected_budget_sr_20261109_v1/runs/hanging_mug/terminal_plain_b97_cg/episodes/0009.json",
+          "sha256": "18f7ce2e36a98b77809e65f728c52be115563fcebb1dc1aac184f8e60a551aaa"
+        },
+        "source_global50": {
+          "path": "/data/code/FastWAM/audit_runs/global_dynamic_rollout_20261026_v1/runs/hanging_mug/global50_cg/episodes/0009.json",
+          "sha256": "e40079154570ba185441da6c42d5e4ee0a22f9460dc9efc0a8f09e4215ce15af"
+        },
+        "source_fixed97_success": false,
+        "source_global50_success": true,
+        "source_full_success": false,
+        "phase": "interventions",
+        "case_id": 23,
+        "execution": "new",
+        "start": 45,
+        "width": 3,
+        "window_plan_numbers1": [
+          46,
+          47,
+          48
+        ],
+        "control_indices": [
+          3
+        ],
+        "selection_scene": 9
+      }
+    ]
+  }
+}

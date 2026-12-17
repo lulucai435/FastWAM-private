@@ -1,0 +1,50 @@
+{
+  "bundle_sha256": "99f5b87a1926cbf252df0b6292364b71c08cfc44c1d0017f38d9f78dc0aef7a0",
+  "sources": [
+    {
+      "source": "/data/code/FastWAM",
+      "files": {
+        "mot.py": {
+          "sha256": "7c4c9036843ae07fcd17770778d176ebebc5cc27247ba4be5f31ff71b5d67643",
+          "insertion_point_count": 1,
+          "bytes": 35953
+        },
+        "fastwam.py": {
+          "sha256": "a75afc55a5632859f0efd2e5174c09677467dee38277455bf25633459d973fda",
+          "insertion_point_count": 1,
+          "bytes": 69733
+        }
+      }
+    },
+    {
+      "source": "/data/code/FastWAM/audit_runs/future_prior_e12_pilot_20260921_v1/source_v2",
+      "files": {
+        "mot.py": {
+          "sha256": "7c4c9036843ae07fcd17770778d176ebebc5cc27247ba4be5f31ff71b5d67643",
+          "insertion_point_count": 1,
+          "bytes": 35953
+        },
+        "fastwam.py": {
+          "sha256": "eebecd00c9f122f3aad21250a8a753de298f4076987b8f715163b4868053c908",
+          "insertion_point_count": 1,
+          "bytes": 65360
+        }
+      }
+    },
+    {
+      "source": "/data/code/FastWAM/audit_runs/head_aware_acceleration_20260928_v3/source_v3_fix1",
+      "files": {
+        "mot.py": {
+          "sha256": "7c4c9036843ae07fcd17770778d176ebebc5cc27247ba4be5f31ff71b5d67643",
+          "insertion_point_count": 1,
+          "bytes": 35953
+        },
+        "fastwam.py": {
+          "sha256": "a75afc55a5632859f0efd2e5174c09677467dee38277455bf25633459d973fda",
+          "insertion_point_count": 1,
+          "bytes": 69733
+        }
+      }
+    }
+  ]
+}
