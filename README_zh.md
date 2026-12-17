@@ -13,6 +13,8 @@
 
 本仓库包含 FastWAM 在 LIBERO / RoboTwin 上的训练与评估代码。
 
+[FastWAM 技能动态预算实验交接（RoboTwin）](docs/skill_budget/README.md)
+
 ## What's New
 
 FastWAM 现在更快、更适合大规模数据，也为研究提供了更灵活的模型选择。本次更新带来了显著的
