@@ -1,6 +1,6 @@
 # FastWAM 私有代码快照
 
-[空白机器环境、权重、仿真器和数据集安装指南](setup/skill_budget/README.md)
+[FastWAM V2 换机指南｜按机器现状选择下载内容](setup/skill_budget/README.md)
 
 本仓库保留 FastWAM 上游 main 至 7faa711 的历史、本地交接提交 3f65478，以及 2026-12-17 工作区的研究代码与未提交改动。它是独立私库，运行中的集群作业不会自动同步状态。
 

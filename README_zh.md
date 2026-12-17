@@ -1,6 +1,6 @@
 # FastWAM
 
-[空白机器一键准备环境、模型和数据](setup/skill_budget/README.md)
+[FastWAM V2 换机指南｜按机器现状选择下载内容](setup/skill_budget/README.md)
 
 **Fast-WAM: Do World Action Models Need Test-time Future Imagination?** 的官方代码仓库。
 
